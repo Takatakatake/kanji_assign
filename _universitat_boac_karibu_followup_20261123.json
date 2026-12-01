@@ -1,0 +1,182 @@
+{
+  "approval": "2026-11-23　大学とトナカイの割り当て改訂\nuniversitat　学ᵁ → 大学。PIV2020「universitato」は上級教育・研究と学位授与を担う機関。以前の「学」群の発番例はユーザーが肯定していたが、今回は日中共通の機関名「大学」を明示的に採用した。「大」は既存字で、学ぶという活動を表す lern＝学 と大学を区別できる。複合語 grand＋lern だけのために全体識別子は設けない。\nboac　鹿ᴮ → 驯鹿ᴮ。2026年7月11日は生物の上位分類として「鹿」を採用した。今回、PIV2020が定義する欧亜のトナカイを「驯鹿」で直接想起できる利点を優先する。Akademio第9公式追加は boac を種 Rangifer tarandus として広く定義する。\nkaribu　兽ᴷᴿ → 驯鹿ᴷ。PIV2020の北米のトナカイ諸亜種の総称。「驯鹿」は既存の中国語動物名で、日本語の馴鹿と対応する。驯は実際に飼育されているかを限定する注釈ではない。\n独立語根のうち包括的な rangifer に従来の無印「驯鹿」を残し、boac と karibu は頭文字で区別する。「学ᵁ」「鹿ᴮ」「兽ᴷᴿ」を今後の独立語根に再利用せず、旧文の復元用に残す。既存の語義注釈、語根分解と固定旧版は保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-23",
+  "changes": [
+    {
+      "root": "universitat",
+      "old_k": "学",
+      "new_k": "大学",
+      "old_disp": "学ᵁ",
+      "new_disp": "大学",
+      "old_row": {
+        "root": "universitat",
+        "kanji": "学",
+        "id": "u",
+        "id_super": "ᵁ",
+        "disp": "学ᵁ",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "学"
+      },
+      "new_row": {
+        "root": "universitat",
+        "kanji": "大学",
+        "id": "",
+        "id_super": "",
+        "disp": "大学",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "大学"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "boac",
+      "old_k": "鹿",
+      "new_k": "驯鹿",
+      "old_disp": "鹿ᴮ",
+      "new_disp": "驯鹿ᴮ",
+      "old_row": {
+        "root": "boac",
+        "kanji": "鹿",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "鹿ᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_row": {
+        "root": "boac",
+        "kanji": "驯鹿",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "驯鹿ᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "驯鹿"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "karibu",
+      "old_k": "兽",
+      "new_k": "驯鹿",
+      "old_disp": "兽ᴷᴿ",
+      "new_disp": "驯鹿ᴷ",
+      "old_row": {
+        "root": "karibu",
+        "kanji": "兽",
+        "id": "kr",
+        "id_super": "ᴷᴿ",
+        "disp": "兽ᴷᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "karibu",
+        "kanji": "驯鹿",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "驯鹿ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "驯鹿"
+      },
+      "new_id": "k",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "universitat": {
+      "root": "universitat",
+      "k": "大学",
+      "band": "basic",
+      "br": "0",
+      "F": "9",
+      "st": "11",
+      "lat": "11",
+      "E": "1",
+      "D": "11",
+      "P": "-1.503"
+    },
+    "boac": {
+      "root": "boac",
+      "k": "驯鹿",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "17",
+      "lat": "4",
+      "E": "0.2353",
+      "D": "17",
+      "P": "5"
+    },
+    "karibu": {
+      "root": "karibu",
+      "k": "驯鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "6",
+      "E": "0.3529",
+      "D": "17",
+      "P": "0.901"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "universitat": "content",
+    "boac": "pejvo",
+    "karibu": "piv"
+  },
+  "explicit_keep": {
+    "rangifer": "驯鹿",
+    "lern": "学",
+    "cerv": "鹿",
+    "kapreol": "鹿ᴷ",
+    "kiang": "兽ᴷ",
+    "gink": "木ᴳᴷ"
+  },
+  "base_owners": {
+    "驯鹿": "rangifer"
+  },
+  "retired_identifiers": {
+    "universitat": {
+      "k": "学",
+      "id": "u",
+      "band": "basic",
+      "F": 9,
+      "P": -1.915
+    },
+    "boac": {
+      "k": "鹿",
+      "id": "b",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "karibu": {
+      "k": "兽",
+      "id": "kr",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    }
+  },
+  "reverse_compatibility": {
+    "学ᵁ": "universitat",
+    "鹿ᴮ": "boac",
+    "兽ᴷᴿ": "karibu"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "approval": "2026年11月29日採用。karcin はヨーロッパの沿岸にすむカニの属 Carcinus。エビを連想させる虾から、krab＝蟹と共用する蟹ᴷᶜに改める。ekv は家馬、ロバ、シマウマなどを含むウマ属 Equus。ĉeval＝马と字を共用する马ᴱは、兽ᴱより具体的で画数も少ない。pecaj はハクサイ（PIV の Pekina brasiko）。「白」「菜」で葉柄と食べる葉物を思い出せる日中の既成名称、白菜を採る。語根 pecaj と形容詞の複数形 pec/a/j が同綴りになる。通常の裸形では後者「片aj」を優先し、白菜の名詞 pecajo と明示境界 @pecaj@ は野菜の語根を表す。elektrod は電極。電気の語根 elektr＝电 と結び付く国際語 electrode に沿って、導体の端を表す「极」に対象の「电」を加える。別語根 elekt＝选（選ぶ）を含む語としては分解しない。apetit は比喩義と短さを尊重し、欲ᴬを維持する。無印の蟹は krab、無印の马は ĉeval。旧表記と旧識別子の復元を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-29",
+  "changes": [
+    {
+      "root": "karcin",
+      "old_k": "虾",
+      "new_k": "蟹",
+      "old_disp": "虾ᴷᶜ",
+      "new_disp": "蟹ᴷᶜ",
+      "old_row": {
+        "root": "karcin",
+        "kanji": "虾",
+        "id": "kc",
+        "id_super": "ᴷᶜ",
+        "disp": "虾ᴷᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虾"
+      },
+      "new_row": {
+        "root": "karcin",
+        "kanji": "蟹",
+        "id": "kc",
+        "id_super": "ᴷᶜ",
+        "disp": "蟹ᴷᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蟹"
+      },
+      "new_id": "kc",
+      "k_changed": true
+    },
+    {
+      "root": "ekv",
+      "old_k": "兽",
+      "new_k": "马",
+      "old_disp": "兽ᴱ",
+      "new_disp": "马ᴱ",
+      "old_row": {
+        "root": "ekv",
+        "kanji": "兽",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "兽ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "ekv",
+        "kanji": "马",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "马ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "马"
+      },
+      "new_id": "e",
+      "k_changed": true
+    },
+    {
+      "root": "pecaj",
+      "old_k": "草",
+      "new_k": "白菜",
+      "old_disp": "草ᴾᶜ",
+      "new_disp": "白菜",
+      "old_row": {
+        "root": "pecaj",
+        "kanji": "草",
+        "id": "pc",
+        "id_super": "ᴾᶜ",
+        "disp": "草ᴾᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "pecaj",
+        "kanji": "白菜",
+        "id": "",
+        "id_super": "",
+        "disp": "白菜",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "白菜"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "elektrod",
+      "old_k": "极",
+      "new_k": "电极",
+      "old_disp": "极ᴱᴸ",
+      "new_disp": "电极",
+      "old_row": {
+        "root": "elektrod",
+        "kanji": "极",
+        "id": "el",
+        "id_super": "ᴱᴸ",
+        "disp": "极ᴱᴸ",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "极"
+      },
+      "new_row": {
+        "root": "elektrod",
+        "kanji": "电极",
+        "id": "",
+        "id_super": "",
+        "disp": "电极",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "电极"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "karcin": {
+      "root": "karcin",
+      "k": "蟹",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "6",
+      "E": "0.3158",
+      "D": "19",
+      "P": "1.112"
+    },
+    "ekv": {
+      "root": "ekv",
+      "k": "马",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "3",
+      "E": "1",
+      "D": "3",
+      "P": "-0.693"
+    },
+    "pecaj": {
+      "root": "pecaj",
+      "k": "白菜",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "5",
+      "E": "0.3125",
+      "D": "16",
+      "P": "0.813"
+    },
+    "elektrod": {
+      "root": "elektrod",
+      "k": "电极",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "12",
+      "lat": "8",
+      "E": "0.6667",
+      "D": "12",
+      "P": "-0.609"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "karcin": "piv",
+    "ekv": "piv",
+    "pecaj": "piv",
+    "elektrod": "pejvo"
+  },
+  "explicit_keep": {
+    "apetit": "欲ᴬ"
+  },
+  "verification_controls": {
+    "apetit": "欲ᴬ",
+    "krab": "蟹",
+    "ĉeval": "马",
+    "karcinom": "癌ᴷᴿ",
+    "pec": "片",
+    "alte": "立葵",
+    "alt": "高",
+    "elektr": "电",
+    "elekt": "选"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "karcin": {
+      "k": "虾",
+      "id": "kc",
+      "band": "piv",
+      "F": 1,
+      "P": 0.007
+    },
+    "ekv": {
+      "k": "兽",
+      "id": "e",
+      "band": "piv",
+      "F": 1,
+      "P": 0.325
+    },
+    "pecaj": {
+      "k": "草",
+      "id": "pc",
+      "band": "piv",
+      "F": 1,
+      "P": 0.04
+    },
+    "elektrod": {
+      "k": "极",
+      "id": "el",
+      "band": "pejvo",
+      "F": 4,
+      "P": -1.252
+    }
+  },
+  "reverse_compatibility": {
+    "虾ᴷᶜ": "karcin",
+    "兽ᴱ": "ekv",
+    "草ᴾᶜ": "pecaj",
+    "极ᴱᴸ": "elektrod"
+  },
+  "assignment_roots": [
+    "karcin",
+    "ekv",
+    "pecaj",
+    "elektrod"
+  ],
+  "linked_roots": [],
+  "preserved_decompositions": {
+    "pecajo": "pecaj/o",
+    "elektrodo": "elektrod/o"
+  },
+  "proposed_ordinary_surface_readings": {
+    "pecaj": "pec/a/j"
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "decision": "2026-11-23　独立語根が一件の識別子グループの無印を独立語根に戻す\n独立語根が一件なら、複数の語根を連結した表記が一致しても、当該独立語根に識別子を追加しない。同じ漢字表記を使う複数の独立語根同士は従来どおり区別する。語構成を表す内部識別子は保つ。両方の原文が同じ平文になる場合は曖昧さを許容し、新版では独立語根の読みを優先する。旧版の読み、及び以前に発行した識別子付きの表記は復元用に残す。",
+  "changes": {
+    "otari": {
+      "old": {
+        "root": "otari",
+        "kanji": "海狮",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "海狮ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海狮"
+      },
+      "new": {
+        "root": "otari",
+        "kanji": "海狮",
+        "id": "",
+        "id_super": "",
+        "disp": "海狮",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海狮"
+      }
+    },
+    "pakiderm": {
+      "old": {
+        "root": "pakiderm",
+        "kanji": "厚皮",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "厚皮ᴾᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "厚皮"
+      },
+      "new": {
+        "root": "pakiderm",
+        "kanji": "厚皮",
+        "id": "",
+        "id_super": "",
+        "disp": "厚皮",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "厚皮"
+      }
+    },
+    "polen": {
+      "old": {
+        "root": "polen",
+        "kanji": "花粉",
+        "id": "pl",
+        "id_super": "ᴾᴸ",
+        "disp": "花粉ᴾᴸ",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "花粉"
+      },
+      "new": {
+        "root": "polen",
+        "kanji": "花粉",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "花粉"
+      }
+    },
+    "hektar": {
+      "old": {
+        "root": "hektar",
+        "kanji": "百亩",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "百亩ᴴ",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "百亩"
+      },
+      "new": {
+        "root": "hektar",
+        "kanji": "百亩",
+        "id": "",
+        "id_super": "",
+        "disp": "百亩",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "百亩"
+      }
+    },
+    "tripanosom": {
+      "old": {
+        "root": "tripanosom",
+        "kanji": "原兽",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "原兽ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "原兽"
+      },
+      "new": {
+        "root": "tripanosom",
+        "kanji": "原兽",
+        "id": "",
+        "id_super": "",
+        "disp": "原兽",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "原兽"
+      }
+    },
+    "deism": {
+      "old": {
+        "root": "deism",
+        "kanji": "神主义",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "神主义ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神主义"
+      },
+      "new": {
+        "root": "deism",
+        "kanji": "神主义",
+        "id": "",
+        "id_super": "",
+        "disp": "神主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神主义"
+      }
+    },
+    "deist": {
+      "old": {
+        "root": "deist",
+        "kanji": "神家",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "神家ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神家"
+      },
+      "new": {
+        "root": "deist",
+        "kanji": "神家",
+        "id": "",
+        "id_super": "",
+        "disp": "神家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神家"
+      }
+    },
+    "dodekaedr": {
+      "old": {
+        "root": "dodekaedr",
+        "kanji": "十二面ᴱ",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "十二面ᴱᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十二面ᴱ"
+      },
+      "new": {
+        "root": "dodekaedr",
+        "kanji": "十二面ᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "十二面ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十二面ᴱ"
+      }
+    },
+    "kseroftalmi": {
+      "old": {
+        "root": "kseroftalmi",
+        "kanji": "干ᴷ目ᴼᶠ",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "干ᴷ目ᴼᶠᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "干ᴷ目ᴼᶠ"
+      },
+      "new": {
+        "root": "kseroftalmi",
+        "kanji": "干ᴷ目ᴼᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "干ᴷ目ᴼᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "干ᴷ目ᴼᶠ"
+      }
+    },
+    "metapsiki": {
+      "old": {
+        "root": "metapsiki",
+        "kanji": "超ᴹ心ᴾˢ",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "超ᴹ心ᴾˢᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超ᴹ心ᴾˢ"
+      },
+      "new": {
+        "root": "metapsiki",
+        "kanji": "超ᴹ心ᴾˢ",
+        "id": "",
+        "id_super": "",
+        "disp": "超ᴹ心ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超ᴹ心ᴾˢ"
+      }
+    },
+    "pedofili": {
+      "old": {
+        "root": "pedofili",
+        "kanji": "童ᴾ爱ᶠ",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "童ᴾ爱ᶠᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "童ᴾ爱ᶠ"
+      },
+      "new": {
+        "root": "pedofili",
+        "kanji": "童ᴾ爱ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "童ᴾ爱ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "童ᴾ爱ᶠ"
+      }
+    },
+    "polifoni": {
+      "old": {
+        "root": "polifoni",
+        "kanji": "多ᴾ声ᶠᴼ",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "多ᴾ声ᶠᴼᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多ᴾ声ᶠᴼ"
+      },
+      "new": {
+        "root": "polifoni",
+        "kanji": "多ᴾ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "多ᴾ声ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多ᴾ声ᶠᴼ"
+      }
+    },
+    "polipodi": {
+      "old": {
+        "root": "polipodi",
+        "kanji": "多ᴾ足ᴾᴼ",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "多ᴾ足ᴾᴼᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多ᴾ足ᴾᴼ"
+      },
+      "new": {
+        "root": "polipodi",
+        "kanji": "多ᴾ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "多ᴾ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多ᴾ足ᴾᴼ"
+      }
+    },
+    "polenolog": {
+      "old": {
+        "root": "polenolog",
+        "kanji": "花粉ᴾᴸ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ学家"
+      },
+      "new": {
+        "root": "polenolog",
+        "kanji": "花粉学家",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉学家"
+      }
+    },
+    "polenologi": {
+      "old": {
+        "root": "polenologi",
+        "kanji": "花粉ᴾᴸ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ学ᴸᴳ"
+      },
+      "new": {
+        "root": "polenologi",
+        "kanji": "花粉学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉学ᴸᴳ"
+      }
+    },
+    "polenoz": {
+      "old": {
+        "root": "polenoz",
+        "kanji": "花粉ᴾᴸ症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ症ᴼ"
+      },
+      "new": {
+        "root": "polenoz",
+        "kanji": "花粉症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉症ᴼ"
+      }
+    }
+  },
+  "singletons": [
+    "otari",
+    "pakiderm",
+    "polen",
+    "hektar",
+    "tripanosom",
+    "deism",
+    "deist",
+    "dodekaedr",
+    "kseroftalmi",
+    "metapsiki",
+    "pedofili",
+    "polifoni",
+    "polipodi"
+  ],
+  "linked": [
+    "polenolog",
+    "polenologi",
+    "polenoz"
+  ]
+}

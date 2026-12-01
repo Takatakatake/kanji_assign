@@ -1,0 +1,448 @@
+{
+  "approval": "2026年11月28日採用。tazet は PIV が Narcissus tazetta（房咲きのスイセン）とする種であり、narcis・dafodil・jonkvil と水仙を共用する。makaon は Papilio machaon（キアゲハ）で、アゲハ類 papilion やチョウ一般 papili と蝶を共用する。turbot は欧州のイシビラメ（Psetta maxima / Scophthalmus maximus）。比目鱼は広くカレイ・ヒラメ類を示し、中国語に欧洲比目鱼という呼称もある。既存の4語根と比目鱼を共用し、無印をpleŭronektに保つ。uter は臓器全体を日中共通の子宮／子宫で示し、胎児を宿す器官を想起しやすくする。uterit は学習者版 uter/it/o、学術版 uterit/o を保って子宫炎ᵀにそろえる。pirus はナシ属 Pyrus で、果実の pir と梨を共用する。無印の梨はpirを維持し、pirusは梨ᴾˢとする。eklezi は信徒の集会・団体としての教会を表すため、集う人を表す会を加える。ekleziano（教会員）と ŝtateklezio（国教会）でも組織の意味を保持する。garaĝ は5文字の短さと、库から車庫を想起できる利点を優先して库ᴳを維持する。旧表記と旧識別子の復元を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-28",
+  "changes": [
+    {
+      "root": "tazet",
+      "old_k": "草",
+      "new_k": "水仙",
+      "old_disp": "草ᵀᶻ",
+      "new_disp": "水仙ᵀ",
+      "old_row": {
+        "root": "tazet",
+        "kanji": "草",
+        "id": "tz",
+        "id_super": "ᵀᶻ",
+        "disp": "草ᵀᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "tazet",
+        "kanji": "水仙",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "水仙ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水仙"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "makaon",
+      "old_k": "虫",
+      "new_k": "蝶",
+      "old_disp": "虫ᴹᴷ",
+      "new_disp": "蝶ᴹ",
+      "old_row": {
+        "root": "makaon",
+        "kanji": "虫",
+        "id": "mk",
+        "id_super": "ᴹᴷ",
+        "disp": "虫ᴹᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "makaon",
+        "kanji": "蝶",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "蝶ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝶"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "turbot",
+      "old_k": "鱼",
+      "new_k": "比目鱼",
+      "old_disp": "鱼ᵀᴮ",
+      "new_disp": "比目鱼ᵀ",
+      "old_row": {
+        "root": "turbot",
+        "kanji": "鱼",
+        "id": "tb",
+        "id_super": "ᵀᴮ",
+        "disp": "鱼ᵀᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "turbot",
+        "kanji": "比目鱼",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "比目鱼ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "比目鱼"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "uter",
+      "old_k": "宫",
+      "new_k": "子宫",
+      "old_disp": "宫ᵁ",
+      "new_disp": "子宫",
+      "old_row": {
+        "root": "uter",
+        "kanji": "宫",
+        "id": "u",
+        "id_super": "ᵁ",
+        "disp": "宫ᵁ",
+        "band": "pejvo",
+        "F": "16",
+        "groupkey": "宫"
+      },
+      "new_row": {
+        "root": "uter",
+        "kanji": "子宫",
+        "id": "",
+        "id_super": "",
+        "disp": "子宫",
+        "band": "pejvo",
+        "F": "16",
+        "groupkey": "子宫"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "pirus",
+      "old_k": "木",
+      "new_k": "梨",
+      "old_disp": "木ᴾᴵ",
+      "new_disp": "梨ᴾˢ",
+      "old_row": {
+        "root": "pirus",
+        "kanji": "木",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "木ᴾᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "pirus",
+        "kanji": "梨",
+        "id": "ps",
+        "id_super": "ᴾˢ",
+        "disp": "梨ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "梨"
+      },
+      "new_id": "ps",
+      "k_changed": true
+    },
+    {
+      "root": "eklezi",
+      "old_k": "教",
+      "new_k": "教会",
+      "old_disp": "教ᴱ",
+      "new_disp": "教会",
+      "old_row": {
+        "root": "eklezi",
+        "kanji": "教",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "教ᴱ",
+        "band": "basic",
+        "F": "19",
+        "groupkey": "教"
+      },
+      "new_row": {
+        "root": "eklezi",
+        "kanji": "教会",
+        "id": "",
+        "id_super": "",
+        "disp": "教会",
+        "band": "basic",
+        "F": "19",
+        "groupkey": "教会"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "uterit",
+      "old_k": "宫ᵁ炎ᵀ",
+      "new_k": "子宫炎ᵀ",
+      "old_disp": "宫ᵁ炎ᵀ",
+      "new_disp": "子宫炎ᵀ",
+      "old_row": {
+        "root": "uterit",
+        "kanji": "宫ᵁ炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "宫ᵁ炎ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "宫ᵁ炎ᵀ"
+      },
+      "new_row": {
+        "root": "uterit",
+        "kanji": "子宫炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "子宫炎ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "子宫炎ᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "tazet": {
+      "root": "tazet",
+      "k": "水仙",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "0.040"
+    },
+    "makaon": {
+      "root": "makaon",
+      "k": "蝶",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "6",
+      "E": "0.4",
+      "D": "15",
+      "P": "0.687"
+    },
+    "turbot": {
+      "root": "turbot",
+      "k": "比目鱼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "6",
+      "E": "0.3529",
+      "D": "17",
+      "P": "0.901"
+    },
+    "uter": {
+      "root": "uter",
+      "k": "子宫",
+      "band": "pejvo",
+      "br": "1",
+      "F": "16",
+      "st": "12",
+      "lat": "4",
+      "E": "0.3333",
+      "D": "12",
+      "P": "-1.733"
+    },
+    "pirus": {
+      "root": "pirus",
+      "k": "梨",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "eklezi": {
+      "root": "eklezi",
+      "k": "教会",
+      "band": "basic",
+      "br": "0",
+      "F": "19",
+      "st": "17",
+      "lat": "6",
+      "E": "0.3529",
+      "D": "17",
+      "P": "-1.402"
+    },
+    "uterit": {
+      "root": "uterit",
+      "k": "子宫炎ᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "tazet": "piv",
+    "makaon": "piv",
+    "turbot": "piv",
+    "uter": "pejvo",
+    "pirus": "piv",
+    "eklezi": "content",
+    "uterit": "piv"
+  },
+  "explicit_keep": {
+    "garaĝ": "库ᴳ",
+    "pir": "梨"
+  },
+  "verification_controls": {
+    "garaĝ": "库ᴳ",
+    "pir": "梨",
+    "narcis": "水仙",
+    "dafodil": "水仙ᴰ",
+    "jonkvil": "水仙ᴶ",
+    "papili": "蝶",
+    "papilion": "蝶ᴾᴺ",
+    "lepidopter": "蝶ᴸ",
+    "licen": "蝶ᴸᶜ",
+    "pleu^ronekt": "比目鱼",
+    "fles": "比目鱼ᶠ",
+    "limand": "比目鱼ᴸ",
+    "plates": "比目鱼ᴾᵀ",
+    "instru": "教",
+    "palac": "宫"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "tazet": {
+      "k": "草",
+      "id": "tz",
+      "band": "piv",
+      "F": 1,
+      "P": 0.04
+    },
+    "makaon": {
+      "k": "虫",
+      "id": "mk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.393
+    },
+    "turbot": {
+      "k": "鱼",
+      "id": "tb",
+      "band": "piv",
+      "F": 1,
+      "P": -0.118
+    },
+    "uter": {
+      "k": "宫",
+      "id": "u",
+      "band": "pejvo",
+      "F": 16,
+      "P": -2.066
+    },
+    "pirus": {
+      "k": "木",
+      "id": "pi",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "eklezi": {
+      "k": "教",
+      "id": "e",
+      "band": "basic",
+      "F": 19,
+      "P": -2.059
+    }
+  },
+  "reverse_compatibility": {
+    "草ᵀᶻ": "tazet",
+    "虫ᴹᴷ": "makaon",
+    "鱼ᵀᴮ": "turbot",
+    "宫ᵁ": "uter",
+    "木ᴾᴵ": "pirus",
+    "教ᴱ": "eklezi",
+    "宫ᵁ炎ᵀ": "uterit"
+  },
+  "mirror_updates": [
+    {
+      "old": {
+        "root": "uterit",
+        "old_k": "宫炎",
+        "old_disp": "宫炎",
+        "new_k": "宫ᵁ炎ᵀ",
+        "new_disp": "宫ᵁ炎ᵀ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 56662,
+            "learner_rendered_head": "uter/it/o⟦宫ᵁ/炎ᵀ/o⟧",
+            "academic_rendered_head": "uterit/o⟦宫ᵁ炎ᵀ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "uterit",
+        "old_k": "宫炎",
+        "old_disp": "宫炎",
+        "new_k": "子宫炎ᵀ",
+        "new_disp": "子宫炎ᵀ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 56662,
+            "learner_rendered_head": "uter/it/o⟦子宫/炎ᵀ/o⟧",
+            "academic_rendered_head": "uterit/o⟦子宫炎ᵀ/o⟧"
+          }
+        ]
+      }
+    }
+  ],
+  "assignment_roots": [
+    "tazet",
+    "makaon",
+    "turbot",
+    "uter",
+    "pirus",
+    "eklezi"
+  ],
+  "linked_roots": [
+    "uterit"
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "approval": "2026-10-25 user adopts armatur=骨架, arund=苇ᴬ and donak=苇ᴰ after the prior review explicitly disclosed consequent identifier changes for androzac, armoraci and diktamn. Existing generator and priority remain authoritative; no identifier exception is added. brusk=暴躁 is retained because the user prefers 粗 for texture/coarseness. pice=云杉 is retained; the user recalls having previously chosen that spelling and now explicitly respects its basic characters and established Chinese/Japanese name. This current statement establishes the ruling; no original earlier ruling was located or claimed. Original meanings, decompositions and fixed legacy remain unchanged. Older intermediate revised texts can be ambiguous after display ownership moves; no claim is made that two versions distinguish every intermediate snapshot.",
+  "changes": [
+    {
+      "root": "armatur",
+      "old_k": "配筋",
+      "new_k": "骨架",
+      "old_disp": "配筋",
+      "new_disp": "骨架",
+      "old_row": {
+        "root": "armatur",
+        "kanji": "配筋",
+        "id": "",
+        "id_super": "",
+        "disp": "配筋",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "配筋"
+      },
+      "new_row": {
+        "root": "armatur",
+        "kanji": "骨架",
+        "id": "",
+        "id_super": "",
+        "disp": "骨架",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "骨架"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "arund",
+      "old_k": "草",
+      "new_k": "苇",
+      "old_disp": "草ᴬᴰ",
+      "new_disp": "苇ᴬ",
+      "old_row": {
+        "root": "arund",
+        "kanji": "草",
+        "id": "ad",
+        "id_super": "ᴬᴰ",
+        "disp": "草ᴬᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "arund",
+        "kanji": "苇",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "苇ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "苇"
+      },
+      "new_id": "a",
+      "k_changed": true
+    },
+    {
+      "root": "donak",
+      "old_k": "草",
+      "new_k": "苇",
+      "old_disp": "草ᴰᴷ",
+      "new_disp": "苇ᴰ",
+      "old_row": {
+        "root": "donak",
+        "kanji": "草",
+        "id": "dk",
+        "id_super": "ᴰᴷ",
+        "disp": "草ᴰᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "donak",
+        "kanji": "苇",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "苇ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "苇"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "androzac",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴬᶜ",
+      "new_disp": "草ᴬᴰ",
+      "old_row": {
+        "root": "androzac",
+        "kanji": "草",
+        "id": "ac",
+        "id_super": "ᴬᶜ",
+        "disp": "草ᴬᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "androzac",
+        "kanji": "草",
+        "id": "ad",
+        "id_super": "ᴬᴰ",
+        "disp": "草ᴬᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ad",
+      "k_changed": false
+    },
+    {
+      "root": "armoraci",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴬᴿᴹ",
+      "new_disp": "草ᴬᶜ",
+      "old_row": {
+        "root": "armoraci",
+        "kanji": "草",
+        "id": "arm",
+        "id_super": "ᴬᴿᴹ",
+        "disp": "草ᴬᴿᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "armoraci",
+        "kanji": "草",
+        "id": "ac",
+        "id_super": "ᴬᶜ",
+        "disp": "草ᴬᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ac",
+      "k_changed": false
+    },
+    {
+      "root": "diktamn",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴰᵀ",
+      "new_disp": "草ᴰᴷ",
+      "old_row": {
+        "root": "diktamn",
+        "kanji": "草",
+        "id": "dt",
+        "id_super": "ᴰᵀ",
+        "disp": "草ᴰᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "diktamn",
+        "kanji": "草",
+        "id": "dk",
+        "id_super": "ᴰᴷ",
+        "disp": "草ᴰᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "dk",
+      "k_changed": false
+    }
+  ],
+  "expected_priority_rows": {
+    "armatur": {
+      "root": "armatur",
+      "k": "骨架",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "19",
+      "lat": "7",
+      "E": "0.368",
+      "D": "19",
+      "P": "0.180"
+    },
+    "arund": {
+      "root": "arund",
+      "k": "苇",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "5",
+      "E": "0.714",
+      "D": "7",
+      "P": "-0.207"
+    },
+    "donak": {
+      "root": "donak",
+      "k": "苇",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "5",
+      "E": "0.714",
+      "D": "7",
+      "P": "-0.207"
+    },
+    "androzac": {
+      "root": "androzac",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "armoraci": {
+      "root": "armoraci",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "diktamn": {
+      "root": "diktamn",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5"
+  },
+  "assignment_roots": [
+    "armatur",
+    "arund",
+    "donak"
+  ],
+  "identifier_only_roots": [
+    "androzac",
+    "armoraci",
+    "diktamn"
+  ],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {
+    "草ᴬᶜ": [
+      "androzac",
+      "armoraci"
+    ],
+    "草ᴰᴷ": [
+      "donak",
+      "diktamn"
+    ],
+    "草ᴬᴰ": [
+      "arund",
+      "androzac"
+    ]
+  },
+  "explicit_keep": {
+    "kan": "苇",
+    "fragmit": "苇ᶠ",
+    "brusk": "暴躁",
+    "pice": "云杉",
+    "nervoz": "躁",
+    "s^agrin": "鲨皮",
+    "almenaŭ": "至少",
+    "forniks": "拱ᶠ",
+    "karen": "船底",
+    "naŭz": "恶心",
+    "grifel": "石笔",
+    "brav": "勇ᴮ",
+    "frivol": "轻浮",
+    "animal": "兽ᴬ",
+    "irigaci": "水渠",
+    "tandem": "串联",
+    "trepan": "钻颅",
+    "anksi": "忧ᴬᴷ",
+    "mikrob": "微生物",
+    "diafragm": "隔膜"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "approval": "2026-10-20 user explicitly adopts mikrob=微生物 and diafragm=隔膜, including mikrobicid=微生物杀 and mikrobologi=微生物学ᴸᴳ. Preserve mikro/bio/logi decomposition, internal BO/LG identifiers, all original meanings and fixed legacy edition.",
+  "changes": [
+    {
+      "root": "mikrob",
+      "old_k": "细菌",
+      "new_k": "微生物",
+      "old_disp": "细菌",
+      "new_disp": "微生物",
+      "old_row": {
+        "root": "mikrob",
+        "kanji": "细菌",
+        "id": "",
+        "id_super": "",
+        "disp": "细菌",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "细菌"
+      },
+      "new_row": {
+        "root": "mikrob",
+        "kanji": "微生物",
+        "id": "",
+        "id_super": "",
+        "disp": "微生物",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "微生物"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "diafragm",
+      "old_k": "光圈",
+      "new_k": "隔膜",
+      "old_disp": "光圈",
+      "new_disp": "隔膜",
+      "old_row": {
+        "root": "diafragm",
+        "kanji": "光圈",
+        "id": "",
+        "id_super": "",
+        "disp": "光圈",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "光圈"
+      },
+      "new_row": {
+        "root": "diafragm",
+        "kanji": "隔膜",
+        "id": "",
+        "id_super": "",
+        "disp": "隔膜",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "隔膜"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mikrobicid",
+      "old_k": "细菌杀",
+      "new_k": "微生物杀",
+      "old_disp": "细菌杀",
+      "new_disp": "微生物杀",
+      "old_row": {
+        "root": "mikrobicid",
+        "kanji": "细菌杀",
+        "id": "",
+        "id_super": "",
+        "disp": "细菌杀",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "细菌杀"
+      },
+      "new_row": {
+        "root": "mikrobicid",
+        "kanji": "微生物杀",
+        "id": "",
+        "id_super": "",
+        "disp": "微生物杀",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "微生物杀"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mikrobologi",
+      "old_k": "细菌学ᴸᴳ",
+      "new_k": "微生物学ᴸᴳ",
+      "old_disp": "细菌学ᴸᴳ",
+      "new_disp": "微生物学ᴸᴳ",
+      "old_row": {
+        "root": "mikrobologi",
+        "kanji": "细菌学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "细菌学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "细菌学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "mikrobologi",
+        "kanji": "微生物学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "微生物学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "微生物学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "mikrob": {
+      "root": "mikrob",
+      "k": "微生物",
+      "band": "pejvo",
+      "br": "1",
+      "F": "10",
+      "st": "26",
+      "lat": "6",
+      "E": "0.231",
+      "D": "26",
+      "P": "0.133"
+    },
+    "diafragm": {
+      "root": "diafragm",
+      "k": "隔膜",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "26",
+      "lat": "8",
+      "E": "0.308",
+      "D": "26",
+      "P": "0.898"
+    },
+    "mikrobicid": {
+      "root": "mikrobicid",
+      "k": "微生物杀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "32",
+      "lat": "10",
+      "E": "0.312",
+      "D": "32",
+      "P": "5"
+    },
+    "mikrobologi": {
+      "root": "mikrobologi",
+      "k": "微生物学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "34",
+      "lat": "11",
+      "E": "0.324",
+      "D": "34",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97"
+  },
+  "assignment_roots": [
+    "diafragm",
+    "mikrob",
+    "mikrobicid",
+    "mikrobologi"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [
+    {
+      "root": "mikrobologi",
+      "old": {
+        "root": "mikrobologi",
+        "old_k": "细菌学",
+        "old_disp": "细菌学",
+        "new_k": "细菌学ᴸᴳ",
+        "new_disp": "细菌学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52041,
+            "learner_rendered_head": "mikrob/o/logi/o⟦细菌/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "mikrobologi/o⟦细菌学ᴸᴳ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "mikrobologi",
+        "old_k": "细菌学",
+        "old_disp": "细菌学",
+        "new_k": "微生物学ᴸᴳ",
+        "new_disp": "微生物学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52041,
+            "learner_rendered_head": "mikrob/o/logi/o⟦微生物/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "mikrobologi/o⟦微生物学ᴸᴳ/o⟧"
+          }
+        ]
+      }
+    }
+  ],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "mikrobiologi": "微生ᴮᴼ学ᴸᴳ",
+    "mikrobrec^i": "微角砾岩",
+    "mikro": "微",
+    "bio": "生ᴮᴼ",
+    "logi": "学ᴸᴳ",
+    "gelaten": "明胶",
+    "ŝakal": "胡狼",
+    "bedaŭr": "惜ᴮ",
+    "raŭk": "哑ᴿ",
+    "buf": "蟆",
+    "lofi": "蟆鱼",
+    "aŭtomat": "自动",
+    "au^tomaci": "自动ᴬᶜ"
+  }
+}

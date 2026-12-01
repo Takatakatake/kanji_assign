@@ -1,0 +1,223 @@
+{
+  "approval": "2026-10-25 user adopts almenaŭ=至少, forniks=拱ᶠ, karen=船底 and naŭz=恶心 for application-wide implementation. 至少 states the lower-bound/minimum meaning; 拱 covers anatomical arch/vault structures beyond the brain; 船底 distinguishes the underwater hull from its keel; 恶心 covers nausea and aversion without equating either with actual vomiting. Detailed original meanings and correct decompositions stay unchanged. ŝagrin=鲨皮 is kept for this implementation, respecting its familiar Chinese/Japanese name; this is not recorded as a permanent veto. Unapproved arund/donak/armatur and other proposals remain unchanged. Fixed legacy remains fixed.",
+  "changes": [
+    {
+      "root": "almenaŭ",
+      "old_k": "至",
+      "new_k": "至少",
+      "old_disp": "至ᴬ",
+      "new_disp": "至少",
+      "old_row": {
+        "root": "almenaŭ",
+        "kanji": "至",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "至ᴬ",
+        "band": "func",
+        "F": "1",
+        "groupkey": "至"
+      },
+      "new_row": {
+        "root": "almenaŭ",
+        "kanji": "至少",
+        "id": "",
+        "id_super": "",
+        "disp": "至少",
+        "band": "func",
+        "F": "1",
+        "groupkey": "至少"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "forniks",
+      "old_k": "脑弓",
+      "new_k": "拱",
+      "old_disp": "脑弓",
+      "new_disp": "拱ᶠ",
+      "old_row": {
+        "root": "forniks",
+        "kanji": "脑弓",
+        "id": "",
+        "id_super": "",
+        "disp": "脑弓",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "脑弓"
+      },
+      "new_row": {
+        "root": "forniks",
+        "kanji": "拱",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "拱ᶠ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "拱"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "karen",
+      "old_k": "龙骨",
+      "new_k": "船底",
+      "old_disp": "龙骨ᴷᴿ",
+      "new_disp": "船底",
+      "old_row": {
+        "root": "karen",
+        "kanji": "龙骨",
+        "id": "kr",
+        "id_super": "ᴷᴿ",
+        "disp": "龙骨ᴷᴿ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "龙骨"
+      },
+      "new_row": {
+        "root": "karen",
+        "kanji": "船底",
+        "id": "",
+        "id_super": "",
+        "disp": "船底",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "船底"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "naŭz",
+      "old_k": "呕",
+      "new_k": "恶心",
+      "old_disp": "呕",
+      "new_disp": "恶心",
+      "old_row": {
+        "root": "naŭz",
+        "kanji": "呕",
+        "id": "",
+        "id_super": "",
+        "disp": "呕",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "呕"
+      },
+      "new_row": {
+        "root": "naŭz",
+        "kanji": "恶心",
+        "id": "",
+        "id_super": "",
+        "disp": "恶心",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "恶心"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "almenaŭ": {
+      "root": "almenaŭ",
+      "k": "至少",
+      "band": "func",
+      "br": "1",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.700",
+      "D": "10",
+      "P": "0.097"
+    },
+    "forniks": {
+      "root": "forniks",
+      "k": "拱",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "9",
+      "lat": "7",
+      "E": "0.778",
+      "D": "9",
+      "P": "-0.720"
+    },
+    "karen": {
+      "root": "karen",
+      "k": "船底",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "19",
+      "lat": "5",
+      "E": "0.263",
+      "D": "19",
+      "P": "0.029"
+    },
+    "naŭz": {
+      "root": "naŭz",
+      "k": "恶心",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "14",
+      "lat": "4",
+      "E": "0.286",
+      "D": "14",
+      "P": "-0.295"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67"
+  },
+  "assignment_roots": [
+    "almenaŭ",
+    "forniks",
+    "karen",
+    "naŭz"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "ĝis": "至",
+    "solstic": "至ˢ",
+    "volb": "拱",
+    "kil": "龙骨",
+    "s^agrin": "鲨皮",
+    "arund": "草ᴬᴰ",
+    "donak": "草ᴰᴷ",
+    "armatur": "配筋",
+    "gol": "球门",
+    "jun": "幼",
+    "fajf": "笛",
+    "trepan": "钻颅",
+    "ŝtip": "木块",
+    "pensi": "年金",
+    "sankci": "裁ˢ",
+    "grifel": "石笔",
+    "brav": "勇ᴮ",
+    "frivol": "轻浮",
+    "animal": "兽ᴬ",
+    "irigaci": "水渠",
+    "tandem": "串联",
+    "anksi": "忧ᴬᴷ",
+    "mikrob": "微生物",
+    "diafragm": "隔膜"
+  },
+  "sagrin_retention_scope": "This implementation only; not a permanent rejection of reconsideration."
+}

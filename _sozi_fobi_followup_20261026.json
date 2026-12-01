@@ -1,0 +1,725 @@
+{
+  "baseline": "624044cc8fa8f21961fbc1b4021d95af8edd3193",
+  "changes": [
+    {
+      "root": "sozi",
+      "old_k": "替身",
+      "new_k": "肖",
+      "old_disp": "替身",
+      "new_disp": "肖ˢ",
+      "old_row": {
+        "root": "sozi",
+        "kanji": "替身",
+        "id": "",
+        "id_super": "",
+        "disp": "替身",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "替身"
+      },
+      "new_row": {
+        "root": "sozi",
+        "kanji": "肖",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "肖ˢ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "肖"
+      },
+      "new_id": "s",
+      "k_changed": true,
+      "role": "assignment"
+    },
+    {
+      "root": "fobi",
+      "old_k": "症",
+      "new_k": "怕",
+      "old_disp": "症",
+      "new_disp": "怕ᶠ",
+      "old_row": {
+        "root": "fobi",
+        "kanji": "症",
+        "id": "",
+        "id_super": "",
+        "disp": "症",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "症"
+      },
+      "new_row": {
+        "root": "fobi",
+        "kanji": "怕",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "怕ᶠ",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "怕"
+      },
+      "new_id": "f",
+      "k_changed": true,
+      "role": "assignment"
+    },
+    {
+      "root": "fob",
+      "old_k": "怕",
+      "new_k": "怕",
+      "old_disp": "怕ᶠ",
+      "new_disp": "怕ᶠᴼ",
+      "old_row": {
+        "root": "fob",
+        "kanji": "怕",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "怕ᶠ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "怕"
+      },
+      "new_row": {
+        "root": "fob",
+        "kanji": "怕",
+        "id": "fo",
+        "id_super": "ᶠᴼ",
+        "disp": "怕ᶠᴼ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "怕"
+      },
+      "new_id": "fo",
+      "k_changed": false,
+      "role": "identifier_only"
+    },
+    {
+      "root": "simptom",
+      "old_k": "症",
+      "new_k": "症",
+      "old_disp": "症ˢ",
+      "new_disp": "症",
+      "old_row": {
+        "root": "simptom",
+        "kanji": "症",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "症ˢ",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "症"
+      },
+      "new_row": {
+        "root": "simptom",
+        "kanji": "症",
+        "id": "",
+        "id_super": "",
+        "disp": "症",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "症"
+      },
+      "new_id": "",
+      "k_changed": false,
+      "role": "identifier_only"
+    },
+    {
+      "root": "agorafobi",
+      "old_k": "场ᴬ症",
+      "new_k": "场ᴬ怕ᶠ",
+      "old_disp": "场ᴬ症",
+      "new_disp": "场ᴬ怕ᶠ",
+      "old_row": {
+        "root": "agorafobi",
+        "kanji": "场ᴬ症",
+        "id": "",
+        "id_super": "",
+        "disp": "场ᴬ症",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "场ᴬ症"
+      },
+      "new_row": {
+        "root": "agorafobi",
+        "kanji": "场ᴬ怕ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "场ᴬ怕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "场ᴬ怕ᶠ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    },
+    {
+      "root": "hidrofobi",
+      "old_k": "水ᴴ症",
+      "new_k": "水ᴴ怕ᶠ",
+      "old_disp": "水ᴴ症",
+      "new_disp": "水ᴴ怕ᶠ",
+      "old_row": {
+        "root": "hidrofobi",
+        "kanji": "水ᴴ症",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ症",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ症"
+      },
+      "new_row": {
+        "root": "hidrofobi",
+        "kanji": "水ᴴ怕ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ怕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ怕ᶠ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    },
+    {
+      "root": "ksenofobi",
+      "old_k": "外ᴷˢ症",
+      "new_k": "外ᴷˢ怕ᶠ",
+      "old_disp": "外ᴷˢ症",
+      "new_disp": "外ᴷˢ怕ᶠ",
+      "old_row": {
+        "root": "ksenofobi",
+        "kanji": "外ᴷˢ症",
+        "id": "",
+        "id_super": "",
+        "disp": "外ᴷˢ症",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "外ᴷˢ症"
+      },
+      "new_row": {
+        "root": "ksenofobi",
+        "kanji": "外ᴷˢ怕ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "外ᴷˢ怕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "外ᴷˢ怕ᶠ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    },
+    {
+      "root": "hidrofob",
+      "old_k": "水ᴴ怕ᶠ",
+      "new_k": "水ᴴ怕ᶠᴼ",
+      "old_disp": "水ᴴ怕ᶠ",
+      "new_disp": "水ᴴ怕ᶠᴼ",
+      "old_row": {
+        "root": "hidrofob",
+        "kanji": "水ᴴ怕ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ怕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ怕ᶠ"
+      },
+      "new_row": {
+        "root": "hidrofob",
+        "kanji": "水ᴴ怕ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ怕ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ怕ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    },
+    {
+      "root": "ksenofob",
+      "old_k": "外ᴷˢ怕ᶠ",
+      "new_k": "外ᴷˢ怕ᶠᴼ",
+      "old_disp": "外ᴷˢ怕ᶠ",
+      "new_disp": "外ᴷˢ怕ᶠᴼ",
+      "old_row": {
+        "root": "ksenofob",
+        "kanji": "外ᴷˢ怕ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "外ᴷˢ怕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "外ᴷˢ怕ᶠ"
+      },
+      "new_row": {
+        "root": "ksenofob",
+        "kanji": "外ᴷˢ怕ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "外ᴷˢ怕ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "外ᴷˢ怕ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    },
+    {
+      "root": "simptomologi",
+      "old_k": "症ˢ学ᴸᴳ",
+      "new_k": "症学ᴸᴳ",
+      "old_disp": "症ˢ学ᴸᴳ",
+      "new_disp": "症学ᴸᴳ",
+      "old_row": {
+        "root": "simptomologi",
+        "kanji": "症ˢ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "症ˢ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "症ˢ学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "simptomologi",
+        "kanji": "症学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "症学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "症学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "role": "mirror"
+    }
+  ],
+  "assignment_roots": [
+    "sozi",
+    "fobi"
+  ],
+  "identifier_only_roots": [
+    "fob",
+    "simptom"
+  ],
+  "mirror_roots": [
+    "agorafobi",
+    "hidrofob",
+    "hidrofobi",
+    "ksenofob",
+    "ksenofobi",
+    "simptomologi"
+  ],
+  "explicit_keep": {
+    "paprik": "甜椒",
+    "sokl": "墩",
+    "piedestal": "墩ᴾ",
+    "postament": "墩ᴾˢ",
+    "falĉ": "收割",
+    "serp": "割",
+    "sekant": "割ˢᴷ",
+    "klarion": "军号",
+    "tim": "怕",
+    "sindrom": "症ˢᴺ",
+    "portret": "肖",
+    "s^malc": "脂ˢ̂",
+    "sfeg": "蜂ˢ",
+    "simuli": "虫ˢ"
+  },
+  "display_reassignment": {
+    "怕ᶠ": [
+      "fob",
+      "fobi"
+    ],
+    "水ᴴ怕ᶠ": [
+      "hidrofob",
+      "hidrofobi"
+    ],
+    "外ᴷˢ怕ᶠ": [
+      "ksenofob",
+      "ksenofobi"
+    ],
+    "症": [
+      "fobi",
+      "simptom"
+    ]
+  },
+  "source_policy": "2026-10-26 direct user approval: sozi=肖ˢ and fobi=怕ᶠ. Remove the unnecessary substitute-role restriction from sozi while retaining the unrelated-lookalike gloss; show fear/avoidance in fobi and align the established fob/fobi family without resegmenting it. Existing algorithm yields fob=怕ᶠᴼ and simptom=症. Six compound displays follow their unchanged component roots and identifiers. Preserve clinical/severe phobia, aversion, hydrophobicity and xenophobia meanings in annotations. Fixed legacy/current only, no intermediate editions or obsolete-display aliases; four current display ownership transfers are explicit. Paprik, pedestal roots and falĉ remain unchanged.",
+  "approval": "2026-10-26 direct user approval: sozi=肖ˢ and fobi=怕ᶠ. Remove the unnecessary substitute-role restriction from sozi while retaining the unrelated-lookalike gloss; show fear/avoidance in fobi and align the established fob/fobi family without resegmenting it. Existing algorithm yields fob=怕ᶠᴼ and simptom=症. Six compound displays follow their unchanged component roots and identifiers. Preserve clinical/severe phobia, aversion, hydrophobicity and xenophobia meanings in annotations. Fixed legacy/current only, no intermediate editions or obsolete-display aliases; four current display ownership transfers are explicit. Paprik, pedestal roots and falĉ remain unchanged.",
+  "expected_priority_rows": {
+    "sozi": {
+      "root": "sozi",
+      "k": "肖",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "7",
+      "lat": "4",
+      "E": "0.571",
+      "D": "7",
+      "P": "-0.570"
+    },
+    "fobi": {
+      "root": "fobi",
+      "k": "怕",
+      "band": "pejvo",
+      "br": "1",
+      "F": "8",
+      "st": "8",
+      "lat": "4",
+      "E": "0.500",
+      "D": "8",
+      "P": "-1.547"
+    },
+    "fob": {
+      "root": "fob",
+      "k": "怕",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "8",
+      "lat": "3",
+      "E": "0.375",
+      "D": "8",
+      "P": "-0.411"
+    },
+    "simptom": {
+      "root": "simptom",
+      "k": "症",
+      "band": "pejvo",
+      "br": "1",
+      "F": "6",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "-1.156"
+    },
+    "agorafobi": {
+      "root": "agorafobi",
+      "k": "场ᴬ怕ᶠ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "hidrofobi": {
+      "root": "hidrofobi",
+      "k": "水ᴴ怕ᶠ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "ksenofobi": {
+      "root": "ksenofobi",
+      "k": "外ᴷˢ怕ᶠ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "hidrofob": {
+      "root": "hidrofob",
+      "k": "水ᴴ怕ᶠᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "ksenofob": {
+      "root": "ksenofob",
+      "k": "外ᴷˢ怕ᶠᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "simptomologi": {
+      "root": "simptomologi",
+      "k": "症学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "12",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5"
+  },
+  "new_roots": [],
+  "mirror_updates": [
+    {
+      "root": "agorafobi",
+      "old": {
+        "root": "agorafobi",
+        "old_k": "场症",
+        "old_disp": "场症",
+        "new_k": "场ᴬ症",
+        "new_disp": "场ᴬ症",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 594,
+            "learner_rendered_head": "agor/a/fobi/o⟦场ᴬ/a/症/o⟧",
+            "academic_rendered_head": "agorafobi/o⟦场ᴬ症/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "agorafobi",
+        "old_k": "场症",
+        "old_disp": "场症",
+        "new_k": "场ᴬ怕ᶠ",
+        "new_disp": "场ᴬ怕ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 594,
+            "learner_rendered_head": "agor/a/fobi/o⟦场ᴬ/a/怕ᶠ/o⟧",
+            "academic_rendered_head": "agorafobi/o⟦场ᴬ怕ᶠ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "hidrofob",
+      "old": {
+        "root": "hidrofob",
+        "old_k": "水怕",
+        "old_disp": "水怕",
+        "new_k": "水ᴴ怕ᶠ",
+        "new_disp": "水ᴴ怕ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 48948,
+            "learner_rendered_head": "hidr/o/fob/a⟦水ᴴ/o/怕ᶠ/a⟧",
+            "academic_rendered_head": "hidrofob/a⟦水ᴴ怕ᶠ/a⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "hidrofob",
+        "old_k": "水怕",
+        "old_disp": "水怕",
+        "new_k": "水ᴴ怕ᶠᴼ",
+        "new_disp": "水ᴴ怕ᶠᴼ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 48948,
+            "learner_rendered_head": "hidr/o/fob/a⟦水ᴴ/o/怕ᶠᴼ/a⟧",
+            "academic_rendered_head": "hidrofob/a⟦水ᴴ怕ᶠᴼ/a⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "hidrofobi",
+      "old": {
+        "root": "hidrofobi",
+        "old_k": "水症",
+        "old_disp": "水症",
+        "new_k": "水ᴴ症",
+        "new_disp": "水ᴴ症",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 14323,
+            "learner_rendered_head": "hidr/o/fobi/o⟦水ᴴ/o/症/o⟧",
+            "academic_rendered_head": "hidrofobi/o⟦水ᴴ症/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "hidrofobi",
+        "old_k": "水症",
+        "old_disp": "水症",
+        "new_k": "水ᴴ怕ᶠ",
+        "new_disp": "水ᴴ怕ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 14323,
+            "learner_rendered_head": "hidr/o/fobi/o⟦水ᴴ/o/怕ᶠ/o⟧",
+            "academic_rendered_head": "hidrofobi/o⟦水ᴴ怕ᶠ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "ksenofob",
+      "old": {
+        "root": "ksenofob",
+        "old_k": "外怕",
+        "old_disp": "外怕",
+        "new_k": "外ᴷˢ怕ᶠ",
+        "new_disp": "外ᴷˢ怕ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 51036,
+            "learner_rendered_head": "ksen/o/fob/o⟦外ᴷˢ/o/怕ᶠ/o⟧",
+            "academic_rendered_head": "ksenofob/o⟦外ᴷˢ怕ᶠ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "ksenofob",
+        "old_k": "外怕",
+        "old_disp": "外怕",
+        "new_k": "外ᴷˢ怕ᶠᴼ",
+        "new_disp": "外ᴷˢ怕ᶠᴼ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 51036,
+            "learner_rendered_head": "ksen/o/fob/o⟦外ᴷˢ/o/怕ᶠᴼ/o⟧",
+            "academic_rendered_head": "ksenofob/o⟦外ᴷˢ怕ᶠᴼ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "ksenofobi",
+      "old": {
+        "root": "ksenofobi",
+        "old_k": "外症",
+        "old_disp": "外症",
+        "new_k": "外ᴷˢ症",
+        "new_disp": "外ᴷˢ症",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 51037,
+            "learner_rendered_head": "ksen/o/fobi/o⟦外ᴷˢ/o/症/o⟧",
+            "academic_rendered_head": "ksenofobi/o⟦外ᴷˢ症/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "ksenofobi",
+        "old_k": "外症",
+        "old_disp": "外症",
+        "new_k": "外ᴷˢ怕ᶠ",
+        "new_disp": "外ᴷˢ怕ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 51037,
+            "learner_rendered_head": "ksen/o/fobi/o⟦外ᴷˢ/o/怕ᶠ/o⟧",
+            "academic_rendered_head": "ksenofobi/o⟦外ᴷˢ怕ᶠ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "simptomologi",
+      "old": {
+        "root": "simptomologi",
+        "old_k": "症学",
+        "old_disp": "症学",
+        "new_k": "症ˢ学ᴸᴳ",
+        "new_disp": "症ˢ学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55019,
+            "learner_rendered_head": "simptom/o/logi/o⟦症ˢ/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "simptomologi/o⟦症ˢ学ᴸᴳ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "simptomologi",
+        "old_k": "症学",
+        "old_disp": "症学",
+        "new_k": "症学ᴸᴳ",
+        "new_disp": "症学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55019,
+            "learner_rendered_head": "simptom/o/logi/o⟦症/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "simptomologi/o⟦症学ᴸᴳ/o⟧"
+          }
+        ]
+      }
+    }
+  ],
+  "other_proof_updates": []
+}

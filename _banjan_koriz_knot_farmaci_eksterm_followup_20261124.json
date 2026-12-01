@@ -1,0 +1,288 @@
+{
+  "approval": "2026-11-24　ベンガルボダイジュ・鼻炎・速度単位・薬学・根絶の5語根\nbanjan　木ᴮᴺ → 榕ᴮ。ベンガルボダイジュ（孟加拉榕）を、同属の fikus＝榕、sikomor＝榕ˢ と共通の字で示す。個々の種は従来の注釈で読み分けられる。\nkoriz　炎ᴷᴿ → 鼻炎。PIV の korizo は rinito。独立語根 koriz は患部「鼻」と病変「炎」の二字で示す。rin＋it の形態に基づく 鼻ᴿ炎ᵀ は維持する。\nknot　结ᴷᵀ → 节ᴷ。PIV の knoto は速度の単位ノット。中国語の単位「节」と一致し、結び目の nod＝结ᴺ と区別できる。\nfarmaci　药ᶠᶜ → 药学。薬の発見・調製・保存を扱う学問を示し、薬そのものの medikament＝药 と薬局の apotek＝药店 から読み分けられる。fizik は「物理」で十分分野を特定できるので現行を維持する。\neksterm　歼 → 灭ᴱᴷ。すっかり滅ぼす・根絶する意味を表し、習慣などの比喩用法にも通じる。esting＝灭、genocid＝灭族 と共用し、専用字「歼」を1字種減らす。\n明示維持は fizik＝物理、kinu＝麦ᴷ、kvino＝草ᴷⱽ。新たな配分によって他語根の識別子を動かさず、旧表記は従来の語根に復元できるよう保持する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-24",
+  "changes": [
+    {
+      "root": "banjan",
+      "old_k": "木",
+      "new_k": "榕",
+      "old_disp": "木ᴮᴺ",
+      "new_disp": "榕ᴮ",
+      "old_row": {
+        "root": "banjan",
+        "kanji": "木",
+        "id": "bn",
+        "id_super": "ᴮᴺ",
+        "disp": "木ᴮᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "banjan",
+        "kanji": "榕",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "榕ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "榕"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "koriz",
+      "old_k": "炎",
+      "new_k": "鼻炎",
+      "old_disp": "炎ᴷᴿ",
+      "new_disp": "鼻炎",
+      "old_row": {
+        "root": "koriz",
+        "kanji": "炎",
+        "id": "kr",
+        "id_super": "ᴷᴿ",
+        "disp": "炎ᴷᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "炎"
+      },
+      "new_row": {
+        "root": "koriz",
+        "kanji": "鼻炎",
+        "id": "",
+        "id_super": "",
+        "disp": "鼻炎",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鼻炎"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "knot",
+      "old_k": "结",
+      "new_k": "节",
+      "old_disp": "结ᴷᵀ",
+      "new_disp": "节ᴷ",
+      "old_row": {
+        "root": "knot",
+        "kanji": "结",
+        "id": "kt",
+        "id_super": "ᴷᵀ",
+        "disp": "结ᴷᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "结"
+      },
+      "new_row": {
+        "root": "knot",
+        "kanji": "节",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "节ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "节"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "farmaci",
+      "old_k": "药",
+      "new_k": "药学",
+      "old_disp": "药ᶠᶜ",
+      "new_disp": "药学",
+      "old_row": {
+        "root": "farmaci",
+        "kanji": "药",
+        "id": "fc",
+        "id_super": "ᶠᶜ",
+        "disp": "药ᶠᶜ",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "药"
+      },
+      "new_row": {
+        "root": "farmaci",
+        "kanji": "药学",
+        "id": "",
+        "id_super": "",
+        "disp": "药学",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "药学"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "eksterm",
+      "old_k": "歼",
+      "new_k": "灭",
+      "old_disp": "歼",
+      "new_disp": "灭ᴱᴷ",
+      "old_row": {
+        "root": "eksterm",
+        "kanji": "歼",
+        "id": "",
+        "id_super": "",
+        "disp": "歼",
+        "band": "pejvo",
+        "F": "9",
+        "groupkey": "歼"
+      },
+      "new_row": {
+        "root": "eksterm",
+        "kanji": "灭",
+        "id": "ek",
+        "id_super": "ᴱᴷ",
+        "disp": "灭ᴱᴷ",
+        "band": "pejvo",
+        "F": "9",
+        "groupkey": "灭"
+      },
+      "new_id": "ek",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "banjan": {
+      "root": "banjan",
+      "k": "榕",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "6",
+      "E": "0.4286",
+      "D": "14",
+      "P": "0.578"
+    },
+    "koriz": {
+      "root": "koriz",
+      "k": "鼻炎",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "22",
+      "lat": "5",
+      "E": "0.2273",
+      "D": "22",
+      "P": "5"
+    },
+    "knot": {
+      "root": "knot",
+      "k": "节",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "4",
+      "E": "0.8",
+      "D": "5",
+      "P": "5"
+    },
+    "farmaci": {
+      "root": "farmaci",
+      "k": "药学",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "-0.033"
+    },
+    "eksterm": {
+      "root": "eksterm",
+      "k": "灭",
+      "band": "pejvo",
+      "br": "1",
+      "F": "9",
+      "st": "5",
+      "lat": "7",
+      "E": "1.4",
+      "D": "5",
+      "P": "-2.223"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "banjan": "piv",
+    "koriz": "piv",
+    "knot": "piv",
+    "farmaci": "content",
+    "eksterm": "pejvo"
+  },
+  "explicit_keep": {
+    "fizik": "物理",
+    "kinu": "麦ᴷ",
+    "kvino": "草ᴷⱽ"
+  },
+  "verification_controls": {
+    "fizik": "物理",
+    "kinu": "麦ᴷ",
+    "kvino": "草ᴷⱽ",
+    "fikus": "榕",
+    "sikomor": "榕ˢ",
+    "rin": "鼻ᴿ",
+    "nod": "结ᴺ",
+    "lig": "结",
+    "diet": "节",
+    "medikament": "药",
+    "apotek": "药店",
+    "farmakologi": "药ᶠ学ᴸᴳ",
+    "esting": "灭",
+    "genocid": "灭族"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "banjan": {
+      "k": "木",
+      "id": "bn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "koriz": {
+      "k": "炎",
+      "id": "kr",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "knot": {
+      "k": "结",
+      "id": "kt",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "farmaci": {
+      "k": "药",
+      "id": "fc",
+      "band": "pejvo",
+      "F": 4,
+      "P": -0.943
+    }
+  },
+  "reverse_compatibility": {
+    "木ᴮᴺ": "banjan",
+    "炎ᴷᴿ": "koriz",
+    "结ᴷᵀ": "knot",
+    "药ᶠᶜ": "farmaci",
+    "歼": "eksterm"
+  }
+}

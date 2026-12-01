@@ -84,12 +84,12 @@
 厅	hal
 针	nadl
 # 地测群の基本形を頻出のgeometri(幾何学14行)へ。geometr(測量士3行)は短語根タイブレークで基本形化していた(2026-07-15 監査是正)
-地测	geometri
+地ᴳ测ᴹᵀ	geometri
 # 原型群の基本形をPEJVO prototip(学術32433行)へ固定。arke→原是正後、arketip(PIV 45289行)が短語根タイブレークでbare原型を奪取した層順逆転を是正(2026-07-18監査)
-原型	prototip
+原ᴾᵀ型	prototip
 # 神主义/神家群の基本形を先在のteism/teist(有神論/有神論者)へ固定。deism=从主义→神主义是正(2026-07-19 REVIEW専用パス・wrong-morpheme是正・diism整合)で新規同字群が生じ、deism/deistがタイブレークでbareを奪取しteism/teistが識別子付きに退化した(churn)。**4語とも真の出典位置は旧PEJVO(deism6076/deist6077/teism40044/teist40045行≤44440)でband=piv誤ラベル(802件の一部)**=同層(PEJVO)内ゆえ層順問題でなく識別子安定の維持=先在のteism/teistをbareに固定しdeism/deistに識別子を付与(現状維持型・原型→prototip型)。2026-07-19 第22回で別AI監査により tier誤記(PIV→PEJVO)是正。
-神主义	teism
-神家	teist
+神ᵀ主义	teism
+神ᵀ家	teist
 任	ajn
 员	an
 # 2026-07-26 第27回続24: 生物名369語根(§4.6 最近縁字による隙間充填)を投入した際、
@@ -104,12 +104,12 @@
 #   蛾 mote 6 / 香脂 ladan 6 / 秧鸡 ral 6 …)で、無印を失うと派生語(helmint/o/logi/o 等)まで識別子付きになる。
 #   ②分類階級でも現行base側が上位の総称・属であることが多い(helmint蠕虫総称/kobrコブラ総称/fikus属/staki属)。
 #   ③蛾群は §14 で裁定済み(mote=イガ。外すと[H]ハード違反)。④猴は ceb が派生語 ceb/ed/oj を持ち2語 vs makak 1語ゆえ据置。
-皮翅	dermapter
+皮ᴰ翅	dermapter
 蛾	mote
 榕	fikus
 爬虫	sau^r
 金丝燕	salangan
-千足	kilopod
+千ᴷᴵ足ᴾᴼ	kilopod
 眼镜蛇	kobr
 蔓	sarment
 香脂	ladan
@@ -133,13 +133,13 @@
 #   气学/气学家: aerologi/aerolog(PIV L44530/44529) → meteologi/meteolog(本体L25189/25195)。対で移す
 #   肠炎: ileit(回腸炎=下位概念,PIV専用) → enterit(腸炎そのもの,本体L9657)
 #   乐主义/乐家: hedonism/hedonist(PIV専用・和訳なし) → optimism/optimist(本体L28553/28555)。対で移す
-速计	rapidometr
-高计	altometr
-气学	meteologi
-气学家	meteolog
-肠炎	enterit
-乐主义	optimism
-乐家	optimist
+速计ᴹ	rapidometr
+高计ᴹ	altometr
+气ᴹ学ᴸᴳ	meteologi
+气ᴹ学家	meteolog
+肠ᴱ炎ᵀ	enterit
+乐ᴼᴾ主义	optimism
+乐ᴼᴾ家	optimist
 # 【2026-07-26 第27回続33 第12レンズ】SI接頭辞ファミリの無印/識別子の割当が 厘 と 毫 で逆だったのを揃える。
 #   厘群: centi=厘(無印・base_override 既定) / centimetr=厘ᶜᴹ  ← 分解に忠実な接頭辞側が無印
 #   毫群: milimetr=毫(無印)           / mili=毫ᴹᴵ            ← 逆になっていた
@@ -148,3 +148,17 @@
 #   接頭辞側を無印にすると最優先層の語がそのまま 毫/米/o と読める(第27回続27の「語根分解に忠実な方を無印」と同じ判定基準)。
 #   動くのは無印の所在のみ=字種・分解・被覆は不変。改善7行(学習者5+学術2) / 後退1行(学術 milimetr/o)。
 毫	mili
+
+爵	baron
+
+# 2026-11-21 サトイモ属を無印にし、サトイモ（kolokasi）には識別子を付ける。
+芋	kolokazi
+
+# 2026-11-23 同義の fenikopter と共用し、従来の無印は flameng に残す。
+火烈鸟	flameng
+# 2026-11-23　海牛目の独立語根2件の基本形は manat。
+海牛	manat
+# 2026-11-23　既存のトナカイの無印は rangifer。北米・欧亜を示す語根は識別子で区別する。
+驯鹿	rangifer
+柠	limon
+茸	agarik

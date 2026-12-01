@@ -1,0 +1,173 @@
+{
+  "approval": "2026-10-29 direct user approval: fuz=燃, with fuel explicitly ranked ahead of fuz because of its familiar English counterpart. Use the existing priority tier, fuel band pejvo→basic and master pejvo→content, without inventing frequency or changing fuel F/P. The unchanged identifier algorithm yields brul=燃, fuel=燃ᶠ, fuz=燃ᶠᶻ. All other rows and identifiers are preserved. gajl=树瘤 and grenad=手雷 are explicitly retained. Keep original annotations, senses and segmentation, including the allowed fuzi versus fuz+i ambiguity. Fixed legacy/current only; no intermediate edition or obsolete alias. Do not replay the historical unconfirmed 170-row priority batch.",
+  "changes": [
+    {
+      "root": "fuz",
+      "old_k": "信管",
+      "new_k": "燃",
+      "old_disp": "信管",
+      "new_disp": "燃ᶠᶻ",
+      "old_row": {
+        "root": "fuz",
+        "kanji": "信管",
+        "id": "",
+        "id_super": "",
+        "disp": "信管",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "信管"
+      },
+      "new_row": {
+        "root": "fuz",
+        "kanji": "燃",
+        "id": "fz",
+        "id_super": "ᶠᶻ",
+        "disp": "燃ᶠᶻ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "燃"
+      },
+      "new_id": "fz",
+      "k_changed": true,
+      "metadata_only": false
+    },
+    {
+      "root": "fuel",
+      "old_k": "燃",
+      "new_k": "燃",
+      "old_disp": "燃ᶠ",
+      "new_disp": "燃ᶠ",
+      "old_row": {
+        "root": "fuel",
+        "kanji": "燃",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "燃ᶠ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "燃"
+      },
+      "new_row": {
+        "root": "fuel",
+        "kanji": "燃",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "燃ᶠ",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "燃"
+      },
+      "new_id": "f",
+      "k_changed": false,
+      "metadata_only": true
+    }
+  ],
+  "expected_priority_rows": {
+    "fuz": {
+      "root": "fuz",
+      "k": "燃",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "16",
+      "lat": "3",
+      "E": "0.188",
+      "D": "16",
+      "P": "-0.248"
+    },
+    "fuel": {
+      "root": "fuel",
+      "k": "燃",
+      "band": "basic",
+      "br": "1",
+      "F": "1",
+      "st": "16",
+      "lat": "4",
+      "E": "0.25",
+      "D": "16",
+      "P": "0.832"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5"
+  },
+  "assignment_roots": [
+    "fuz"
+  ],
+  "metadata_only_roots": [
+    "fuel"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "brul": "燃",
+    "fuzi": "聚变",
+    "fuze": "引信",
+    "gajl": "树瘤",
+    "pirogajl": "火ᴾ树瘤",
+    "grenad": "手雷",
+    "stal": "畜棚",
+    "knedlik": "面团",
+    "dizel": "柴油",
+    "disel": "柴油ᴰˢ",
+    "sozi": "肖ˢ",
+    "fobi": "怕ᶠ",
+    "fob": "怕ᶠᴼ",
+    "simptom": "症",
+    "klarion": "军号",
+    "s^malc": "脂ˢ̂",
+    "sfeg": "蜂ˢ",
+    "simuli": "虫ˢ",
+    "madz": "棍ᴹ",
+    "tribord": "船右",
+    "proces": "程ᴾᶜ",
+    "procez": "程ᴾᶻ",
+    "letargi": "昏睡",
+    "brusk": "暴躁",
+    "pice": "云杉"
+  },
+  "band_changes": {
+    "fuel": {
+      "before": "pejvo",
+      "after": "basic",
+      "master_before": "pejvo",
+      "master_after": "content",
+      "F": 1,
+      "P": "0.832"
+    }
+  },
+  "fuel_before_priority_row": {
+    "root": "fuel",
+    "k": "燃",
+    "band": "pejvo",
+    "br": "1",
+    "F": "1",
+    "st": "16",
+    "lat": "4",
+    "E": "0.25",
+    "D": "16",
+    "P": "0.832"
+  }
+}

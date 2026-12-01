@@ -1,0 +1,509 @@
+{
+  "approval": "2026-11-01 user explicitly requests all accumulated adoptions applied: karot/panak/ginseng share 参 for the user-approved carrot/ginseng visual association, existing character reuse and fewer strokes; preserve distinct botanical meanings in annotations. karoten=参ᴷ素 is explicit representation adoption with internal karot K, not global en=素 or a change to learner karot/en. instig=促 removes single-use 唆 and shares the urging/promoting core with akcel/forc. elegi=哀歌 shares 哀 and avoids an exclusively funeral association. delic=悦 follows the latest direct choice same as delekt, superseding the unadopted 乐 suggestion; preserve delight/pleasure senses. Original generator produces 4 additional identifier-only changes. Fixed legacy and evolving current only; no obsolete aliases or intermediate editions.",
+  "changes": [
+    {
+      "root": "karot",
+      "old_k": "胡萝卜",
+      "new_k": "参",
+      "old_disp": "胡萝卜",
+      "new_disp": "参ᴷ",
+      "old_row": {
+        "root": "karot",
+        "kanji": "胡萝卜",
+        "id": "",
+        "id_super": "",
+        "disp": "胡萝卜",
+        "band": "basic",
+        "F": "2",
+        "groupkey": "胡萝卜"
+      },
+      "new_row": {
+        "root": "karot",
+        "kanji": "参",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "参ᴷ",
+        "band": "basic",
+        "F": "2",
+        "groupkey": "参"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "panak",
+      "old_k": "草",
+      "new_k": "参",
+      "old_disp": "草ᴾᴺ",
+      "new_disp": "参ᴾ",
+      "old_row": {
+        "root": "panak",
+        "kanji": "草",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "草ᴾᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "panak",
+        "kanji": "参",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "参ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "参"
+      },
+      "new_id": "p",
+      "k_changed": true
+    },
+    {
+      "root": "ginseng",
+      "old_k": "草",
+      "new_k": "参",
+      "old_disp": "草ᴳᴳ",
+      "new_disp": "参ᴳ",
+      "old_row": {
+        "root": "ginseng",
+        "kanji": "草",
+        "id": "gg",
+        "id_super": "ᴳᴳ",
+        "disp": "草ᴳᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "ginseng",
+        "kanji": "参",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "参ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "参"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "karoten",
+      "old_k": "萝卜素",
+      "new_k": "参ᴷ素",
+      "old_disp": "萝卜素",
+      "new_disp": "参ᴷ素",
+      "old_row": {
+        "root": "karoten",
+        "kanji": "萝卜素",
+        "id": "",
+        "id_super": "",
+        "disp": "萝卜素",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "萝卜素"
+      },
+      "new_row": {
+        "root": "karoten",
+        "kanji": "参ᴷ素",
+        "id": "",
+        "id_super": "",
+        "disp": "参ᴷ素",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "参ᴷ素"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "instig",
+      "old_k": "唆",
+      "new_k": "促",
+      "old_disp": "唆",
+      "new_disp": "促ᴵ",
+      "old_row": {
+        "root": "instig",
+        "kanji": "唆",
+        "id": "",
+        "id_super": "",
+        "disp": "唆",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "唆"
+      },
+      "new_row": {
+        "root": "instig",
+        "kanji": "促",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "促ᴵ",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "促"
+      },
+      "new_id": "i",
+      "k_changed": true
+    },
+    {
+      "root": "elegi",
+      "old_k": "挽歌",
+      "new_k": "哀歌",
+      "old_disp": "挽歌",
+      "new_disp": "哀歌",
+      "old_row": {
+        "root": "elegi",
+        "kanji": "挽歌",
+        "id": "",
+        "id_super": "",
+        "disp": "挽歌",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "挽歌"
+      },
+      "new_row": {
+        "root": "elegi",
+        "kanji": "哀歌",
+        "id": "",
+        "id_super": "",
+        "disp": "哀歌",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "哀歌"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "delic",
+      "old_k": "珍",
+      "new_k": "悦",
+      "old_disp": "珍",
+      "new_disp": "悦ᴰ",
+      "old_row": {
+        "root": "delic",
+        "kanji": "珍",
+        "id": "",
+        "id_super": "",
+        "disp": "珍",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "珍"
+      },
+      "new_row": {
+        "root": "delic",
+        "kanji": "悦",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "悦ᴰ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "悦"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "delekt",
+      "old_k": "悦",
+      "new_k": "悦",
+      "old_disp": "悦ᴰ",
+      "new_disp": "悦ᴰᴷ",
+      "old_row": {
+        "root": "delekt",
+        "kanji": "悦",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "悦ᴰ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "悦"
+      },
+      "new_row": {
+        "root": "delekt",
+        "kanji": "悦",
+        "id": "dk",
+        "id_super": "ᴰᴷ",
+        "disp": "悦ᴰᴷ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "悦"
+      },
+      "new_id": "dk",
+      "k_changed": false
+    },
+    {
+      "root": "pense",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾˢ",
+      "new_disp": "草ᴾᴺ",
+      "old_row": {
+        "root": "pense",
+        "kanji": "草",
+        "id": "ps",
+        "id_super": "ᴾˢ",
+        "disp": "草ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "pense",
+        "kanji": "草",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "草ᴾᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "pn",
+      "k_changed": false
+    },
+    {
+      "root": "psilofit",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾᶠ",
+      "new_disp": "草ᴾˢ",
+      "old_row": {
+        "root": "psilofit",
+        "kanji": "草",
+        "id": "pf",
+        "id_super": "ᴾᶠ",
+        "disp": "草ᴾᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "psilofit",
+        "kanji": "草",
+        "id": "ps",
+        "id_super": "ᴾˢ",
+        "disp": "草ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ps",
+      "k_changed": false
+    },
+    {
+      "root": "pasiflor",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾᴬˢ",
+      "new_disp": "草ᴾᶠ",
+      "old_row": {
+        "root": "pasiflor",
+        "kanji": "草",
+        "id": "pas",
+        "id_super": "ᴾᴬˢ",
+        "disp": "草ᴾᴬˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "pasiflor",
+        "kanji": "草",
+        "id": "pf",
+        "id_super": "ᴾᶠ",
+        "disp": "草ᴾᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "pf",
+      "k_changed": false
+    }
+  ],
+  "expected_priority_rows": {
+    "karot": {
+      "root": "karot",
+      "k": "参",
+      "band": "basic",
+      "br": "0",
+      "F": "2",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.486"
+    },
+    "panak": {
+      "root": "panak",
+      "k": "参",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.081"
+    },
+    "ginseng": {
+      "root": "ginseng",
+      "k": "参",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "7",
+      "E": "0.875",
+      "D": "8",
+      "P": "-0.156"
+    },
+    "karoten": {
+      "root": "karoten",
+      "k": "参ᴷ素",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "18",
+      "lat": "7",
+      "E": "0.389",
+      "D": "18",
+      "P": "0.297"
+    },
+    "instig": {
+      "root": "instig",
+      "k": "促",
+      "band": "basic",
+      "br": "0",
+      "F": "8",
+      "st": "9",
+      "lat": "6",
+      "E": "0.667",
+      "D": "9",
+      "P": "-1.497"
+    },
+    "elegi": {
+      "root": "elegi",
+      "k": "哀歌",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "23",
+      "lat": "5",
+      "E": "0.217",
+      "D": "23",
+      "P": "1.136"
+    },
+    "delic": {
+      "root": "delic",
+      "k": "悦",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "10",
+      "lat": "5",
+      "E": "0.500",
+      "D": "10",
+      "P": "-0.249"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_fuz_followup_20261029.json": "d7d9f1355887a032f691db3e17d6754c77e128691008141b7686b36a1de2b8d7",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_ligatur_followup_20261031.json": "a290751f80ea0731b8b00305909b43c76aef6d137c1b879214fb48015d53d300",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5"
+  },
+  "assignment_roots": [
+    "karot",
+    "panak",
+    "ginseng",
+    "karoten",
+    "instig",
+    "elegi",
+    "delic"
+  ],
+  "identifier_only_roots": [
+    "delekt",
+    "pense",
+    "psilofit",
+    "pasiflor"
+  ],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {
+    "悦ᴰ": [
+      "delekt",
+      "delic"
+    ],
+    "草ᴾˢ": [
+      "pense",
+      "psilofit"
+    ],
+    "草ᴾᴺ": [
+      "panak",
+      "pense"
+    ],
+    "草ᴾᶠ": [
+      "psilofit",
+      "pasiflor"
+    ]
+  },
+  "explicit_keep": {
+    "vrak": "残船",
+    "ekzempler": "册ᴱ",
+    "invalid": "残疾",
+    "lig": "结",
+    "nod": "结ᴺ",
+    "fuz": "燃ᶠᶻ",
+    "fuel": "燃ᶠ",
+    "knedlik": "面团",
+    "dizel": "柴油",
+    "disel": "柴油ᴰˢ",
+    "brut": "畜",
+    "bud": "棚",
+    "laŭb": "棚ᴸ",
+    "barak": "棚ᴮᴿ",
+    "markez": "棚ᴹ",
+    "s^ed": "棚ˢ̂",
+    "pergol": "棚ᴾ",
+    "hangar": "棚库",
+    "sozi": "肖ˢ",
+    "fobi": "怕ᶠ",
+    "fob": "怕ᶠᴼ",
+    "simptom": "症",
+    "klarion": "军号",
+    "s^malc": "脂ˢ̂",
+    "sfeg": "蜂ˢ",
+    "simuli": "虫ˢ",
+    "madz": "棍ᴹ",
+    "tribord": "船右",
+    "proces": "程ᴾᶜ",
+    "procez": "程ᴾᶻ",
+    "letargi": "昏睡",
+    "brusk": "暴躁",
+    "pice": "云杉",
+    "stab": "参",
+    "referenc": "参ᴿ",
+    "akcel": "促",
+    "forc": "促ᶠ"
+  }
+}

@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 386件
+【草】 370件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -92,8 +92,8 @@
   veronik        草ⱽᴺ        F=2     piv     
   aliari         草ᴬᴬ        F=1     piv     
   abutil         草ᴬᴮ        F=1     piv     
-  androzac       草ᴬᶜ        F=1     piv     
-  arund          草ᴬᴰ        F=1     piv     
+  armoraci       草ᴬᶜ        F=1     piv     
+  androzac       草ᴬᴰ        F=1     piv     
   armeri         草ᴬᴱ        F=1     piv     
   amofil         草ᴬᶠ        F=1     piv     
   argemon        草ᴬᴳ        F=1     piv     
@@ -115,7 +115,6 @@
   arabis         草ᴬᴿᴬ       F=1     piv     
   arabidops      草ᴬᴿᴬᴮ      F=1     piv     
   arenari        草ᴬᴿᴱ       F=1     piv     
-  armoraci       草ᴬᴿᴹ       F=1     piv     
   aspidistr      草ᴬˢᴾ       F=1     piv     
   astilb         草ᴬˢᵀ       F=1     piv     
   akte           草ᴬᵀ        F=1     piv     
@@ -148,17 +147,13 @@
   cinozur        草ᶜᶻ        F=1     piv     
   drab           草ᴰ         F=1     piv     
   difenbaki      草ᴰᴮ        F=1     piv     
-  dafodil        草ᴰᶠ        F=1     piv     
   digitari       草ᴰᴳ        F=1     piv     
   digital        草ᴰᴵ        F=1     piv     
-  donak          草ᴰᴷ        F=1     piv     
+  diktamn        草ᴰᴷ        F=1     piv     
   drimi          草ᴰᴹ        F=1     piv     
   dione          草ᴰᴺ        F=1     piv     
-  dioskore       草ᴰᴿ        F=1     piv     
   daktilis       草ᴰˢ        F=1     piv     
-  diktamn        草ᴰᵀ        F=1     piv     
   drozer         草ᴰᶻ        F=1     piv     
-  eglanteri      草ᴱᴬ        F=1     piv     
   erofil         草ᴱᶠ        F=1     piv     
   egilop         草ᴱᴳ        F=1     piv     
   elitrigi       草ᴱᴵ        F=1     piv     
@@ -182,20 +177,17 @@
   fiteu^m        草ᶠᵀ        F=1     piv     
   frezi          草ᶠᶻ        F=1     piv     
   gage           草ᴳ         F=1     piv     
-  ginseng        草ᴳᴳ        F=1     piv     
   galeops        草ᴳᴸ        F=1     piv     
   gomb           草ᴳᴹ        F=1     piv     
   gnidi          草ᴳᴺ        F=1     piv     
   glosopterid    草ᴳᴾ        F=1     piv     
   gesneri        草ᴳᴿ        F=1     piv     
-  gosipi         草ᴳˢ        F=1     piv     
   gratiol        草ᴳᵀ        F=1     piv     
   glorioz        草ᴳᶻ        F=1     piv     
   hidrokarit     草ᴴᴬ        F=1     piv     
   hesperid       草ᴴᴰ        F=1     piv     
   helikoni       草ᴴᴱ        F=1     piv     
   helode         草ᴴᴱᴸᴼ      F=1     piv     
-  halofit        草ᴴᶠ        F=1     piv     
   harpagofit     草ᴴᴳ        F=1     piv     
   hidrastid      草ᴴᴵ        F=1     piv     
   hidrast        草ᴴᴵᴰ       F=1     piv     
@@ -232,7 +224,6 @@
   klematit       草ᴷᴸᴱ       F=1     piv     
   kleom          草ᴷᴹ        F=1     piv     
   korkor         草ᴷᴼ        F=1     piv     
-  kolokasi       草ᴷᴼᴸ       F=1     piv     
   komelin        草ᴷᴼᴹ       F=1     piv     
   konsolid       草ᴷᴼᴺ       F=1     piv     
   koridal        草ᴷᴼᴿ       F=1     piv     
@@ -243,10 +234,8 @@
   krinum         草ᴷᵁ        F=1     piv     
   knau^ti        草ᴷᵁ̆       F=1     piv     
   kuskut         草ᴷᵁˢ       F=1     piv     
-  kolokazi       草ᴷᶻ        F=1     piv     
   lemn           草ᴸ         F=1     piv     
   logani         草ᴸᴬ        F=1     piv     
-  labrusk        草ᴸᴮ        F=1     piv     
   leguzi         草ᴸᴱ        F=1     piv     
   lige           草ᴸᴳ        F=1     piv     
   lentibulari    草ᴸᴵ        F=1     piv     
@@ -266,7 +255,6 @@
   marubi         草ᴹᴮ        F=1     piv     
   moldavik       草ᴹᴰ        F=1     piv     
   meniant        草ᴹᴱ        F=1     piv     
-  martagon       草ᴹᴳ        F=1     piv     
   manihot        草ᴹᴴ        F=1     piv     
   mirabil        草ᴹᴵ        F=1     piv     
   molini         草ᴹᴸ        F=1     piv     
@@ -295,13 +283,11 @@
   pankraci       草ᴾᴬᴺ       F=1     piv     
   parietari      草ᴾᴬᴿ       F=1     piv     
   partenocis     草ᴾᴬᴿᵀ      F=1     piv     
-  pasiflor       草ᴾᴬˢ       F=1     piv     
-  pecaj          草ᴾᶜ        F=1     piv     
   pedali         草ᴾᴰ        F=1     piv     
   potentil       草ᴾᴱ        F=1     piv     
   pedikular      草ᴾᴱᴰ       F=1     piv     
   persikari      草ᴾᴱᴿ       F=1     piv     
-  psilofit       草ᴾᶠ        F=1     piv     
+  pasiflor       草ᴾᶠ        F=1     piv     
   poligal        草ᴾᴳ        F=1     piv     
   paroniki       草ᴾᴵ        F=1     piv     
   pingvikul      草ᴾᴵᴺ       F=1     piv     
@@ -310,12 +296,12 @@
   plumbag        草ᴾᴸ        F=1     piv     
   plektrant      草ᴾᴸᴱ       F=1     piv     
   polemoni       草ᴾᴹ        F=1     piv     
-  panak          草ᴾᴺ        F=1     piv     
+  pense          草ᴾᴺ        F=1     piv     
   poliant        草ᴾᴼ        F=1     piv     
   pogostemon     草ᴾᴼᴳ       F=1     piv     
   poligonat      草ᴾᴼᴸ       F=1     piv     
   pontederi      草ᴾᴼᴺ       F=1     piv     
-  pense          草ᴾˢ        F=1     piv     
+  psilofit       草ᴾˢ        F=1     piv     
   pejotl         草ᴾᵀ        F=1     piv     
   portulak       草ᴾᵁ        F=1     piv     
   pulsatil       草ᴾᵁᴸ       F=1     piv     
@@ -356,7 +342,6 @@
   sklare         草ˢᴿ        F=1     piv     
   sesleri        草ˢˢ        F=1     piv     
   sature         草ˢᵀ        F=1     piv     
-  stakis         草ˢᵀᴬ       F=1     piv     
   stratiot       草ˢᵀᴿ       F=1     piv     
   strelici       草ˢᵀᴿᴱ      F=1     piv     
   skutelari      草ˢᵁ        F=1     piv     
@@ -376,7 +361,6 @@
   taps           草ᵀˢ        F=1     piv     
   taliktr        草ᵀᵀ        F=1     piv     
   teu^kri        草ᵀᵁ̆       F=1     piv     
-  tazet          草ᵀᶻ        F=1     piv     
   ulmari         草ᵁ         F=1     piv     
   utrikulari     草ᵁᵀ        F=1     piv     
   verbask        草ⱽᴮ        F=1     piv     
@@ -388,7 +372,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 270件
+【木】 255件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -424,7 +408,6 @@
   terebint       木ᵀᴿ        F=1     pejvo   
   viburn         木ⱽ         F=1     pejvo   
   zantoksil      木ᶻᴺ        F=1     pejvo   
-  klementin      木ᴷᴸᴱ       F=4     piv     
   andromed       木ᴬᴰ        F=3     piv     
   grumis^am      木ᴳᴹ        F=3     piv     
   angostur       木ᴬˢ        F=2     piv     
@@ -463,7 +446,6 @@
   bignoni        木ᴮᴳ        F=1     piv     
   biks           木ᴮᴷ        F=1     piv     
   bold           木ᴮᴸ        F=1     piv     
-  banjan         木ᴮᴺ        F=1     piv     
   brusoneti      木ᴮᴼ        F=1     piv     
   bertoleti      木ᴮᴿ        F=1     piv     
   bosveli        木ᴮˢ        F=1     piv     
@@ -485,7 +467,6 @@
   cezalpini      木ᶜᶻ        F=1     piv     
   der            木ᴰ         F=1     piv     
   dalbergi       木ᴰᴮ        F=1     piv     
-  deodar         木ᴰᴰ        F=1     piv     
   delonik        木ᴰᴷ        F=1     piv     
   dileni         木ᴰᴸ        F=1     piv     
   damar          木ᴰᴹ        F=1     piv     
@@ -513,7 +494,6 @@
   gink           木ᴳᴷ        F=1     piv     
   gledic^i       木ᴳᴸ        F=1     piv     
   gari           木ᴳᴿ        F=1     piv     
-  grosulari      木ᴳˢ        F=1     piv     
   guta           木ᴳᵀ        F=1     piv     
   gau^lteri      木ᴳᵁ̆       F=1     piv     
   gvaran         木ᴳⱽ        F=1     piv     
@@ -537,7 +517,6 @@
   kamerops       木ᴷᴬᴹ       F=1     piv     
   kameciparis    木ᴷᴬᴹᴱ      F=1     piv     
   karagan        木ᴷᴬᴿ       F=1     piv     
-  kastane        木ᴷᴬˢ       F=1     piv     
   kaskaril       木ᴷᴬˢᴷ      F=1     piv     
   katalp         木ᴷᴬᵀ       F=1     piv     
   kazuaren       木ᴷᴬᶻ       F=1     piv     
@@ -562,7 +541,6 @@
   kopaiv         木ᴷᴾ        F=1     piv     
   krescenti      木ᴷᴿᴱ       F=1     piv     
   kriptomeri     木ᴷᴿᴵ       F=1     piv     
-  kupres         木ᴷˢ        F=1     piv     
   ksiloste       木ᴷˢᴵ       F=1     piv     
   karite         木ᴷᵀ        F=1     piv     
   kus            木ᴷᵁ        F=1     piv     
@@ -575,7 +553,6 @@
   lagerstrom     木ᴸᴳ        F=1     piv     
   likvidambar    木ᴸᴷ        F=1     piv     
   longan         木ᴸᴺ        F=1     piv     
-  larici         木ᴸᴿ        F=1     piv     
   lentisk        木ᴸˢ        F=1     piv     
   lorant         木ᴸᵀ        F=1     piv     
   lavsoni        木ᴸⱽ        F=1     piv     
@@ -591,14 +568,11 @@
   musend         木ᴹᴺ        F=1     piv     
   monodor        木ᴹᴼ        F=1     piv     
   mirik          木ᴹᴿ        F=1     piv     
-  malus          木ᴹˢ        F=1     piv     
   mangostan      木ᴹᵀ        F=1     piv     
-  mug            木ᴹᵁ        F=1     piv     
   melaleu^k      木ᴹᵁ̆       F=1     piv     
   mangrov        木ᴹⱽ        F=1     piv     
   mezere         木ᴹᶻ        F=1     piv     
   nau^l          木ᴺ         F=1     piv     
-  negund         木ᴺᴳ        F=1     piv     
   orn            木ᴼ         F=1     piv     
   okrom          木ᴼᴷ        F=1     piv     
   opul           木ᴼᴾ        F=1     piv     
@@ -607,19 +581,15 @@
   pistaci        木ᴾᶜ        F=1     piv     
   podokarp       木ᴾᴰ        F=1     piv     
   pterokarp      木ᴾᴱ        F=1     piv     
-  pirus          木ᴾᴵ        F=1     piv     
   pajen          木ᴾᴶ        F=1     piv     
   pilokarp       木ᴾᴷ        F=1     piv     
   palakvi        木ᴾᴸ        F=1     piv     
-  pumili         木ᴾᴹ        F=1     piv     
   pandan         木ᴾᴺ        F=1     piv     
   papau^         木ᴾᴾ        F=1     piv     
-  pinastr        木ᴾᴿ        F=1     piv     
   psidi          木ᴾˢ        F=1     piv     
   pitang         木ᴾᵀ        F=1     piv     
   pau^lini       木ᴾᵁ̆       F=1     piv     
   pau^lovni      木ᴾⱽ        F=1     piv     
-  robur          木ᴿᴮ        F=1     piv     
   ramonc^        木ᴿᶜ̂       F=1     piv     
   rafi           木ᴿᶠ        F=1     piv     
   robini         木ᴿᴵ        F=1     piv     
@@ -643,7 +613,6 @@
   spire          木ˢᴾ        F=1     piv     
   sarak          木ˢᴿ        F=1     piv     
   sasafras       木ˢˢ        F=1     piv     
-  strob          木ˢᵀ        F=1     piv     
   sumak          木ˢᵁ        F=1     piv     
   sviteni        木ˢⱽ        F=1     piv     
   teobrom        木ᵀᴮ        F=1     piv     
@@ -660,7 +629,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 143件
+【鸟】 140件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -669,6 +638,7 @@
   majn           鸟ᴹ         F=3     pejvo   
   ornit          鸟ᴼ         F=3     pejvo   
   pelikan        鸟ᴾᴸ        F=3     pejvo   
+  alcion         鸟ᴬᴸ        F=2     pejvo   
   kivi           鸟ᴷ         F=2     pejvo   
   perdrik        鸟ᴾᴰ        F=2     pejvo   
   botau^r        鸟ᴮᵀ        F=1     pejvo   
@@ -678,7 +648,6 @@
   galbul         鸟ᴳ         F=1     pejvo   
   glareol        鸟ᴳᴿ        F=1     pejvo   
   gastornit      鸟ᴳˢ        F=1     pejvo   
-  kolibr         鸟ᴷᴮ        F=1     pejvo   
   marabu         鸟ᴹᴮ        F=1     pejvo   
   merl           鸟ᴹᴱ        F=1     pejvo   
   menur          鸟ᴹᴺ        F=1     pejvo   
@@ -698,8 +667,8 @@
   sit            鸟ˢᴵ        F=2     piv     
   alka           鸟ᴬᴬ        F=1     piv     
   albatros       鸟ᴬᴮ        F=1     piv     
+  alced          鸟ᴬᴰ        F=1     piv     
   agami          鸟ᴬᴳ        F=1     piv     
-  alced          鸟ᴬᴸ        F=1     piv     
   antus          鸟ᴬᴺ        F=1     piv     
   alektor        鸟ᴬᴿ        F=1     piv     
   au^k           鸟ᴬᵁ̆       F=1     piv     
@@ -709,7 +678,6 @@
   bufag          鸟ᴮᶠ        F=1     piv     
   bukorak        鸟ᴮᴷ        F=1     piv     
   bombicil       鸟ᴮᴹ        F=1     piv     
-  bantam         鸟ᴮᴺ        F=1     piv     
   bernikl        鸟ᴮᴿ        F=1     piv     
   bonazi         鸟ᴮᶻ        F=1     piv     
   c^eti          鸟ᶜ̂        F=1     piv     
@@ -727,7 +695,6 @@
   fitis          鸟ᶠ         F=1     piv     
   fulmar         鸟ᶠᴸ        F=1     piv     
   fenikur        鸟ᶠᴺ        F=1     piv     
-  fenikopter     鸟ᶠᴾ        F=1     piv     
   falaropod      鸟ᶠᴿ        F=1     piv     
   guf            鸟ᴳᶠ        F=1     piv     
   galinag        鸟ᴳᴺ        F=1     piv     
@@ -789,7 +756,6 @@
   ptilonorink    鸟ᴾᵀᴵ       F=1     piv     
   rubetr         鸟ᴿ         F=1     piv     
   s^tern         鸟ˢ̂        F=1     piv     
-  streptopeli    鸟ˢᴱ        F=1     piv     
   sterkorari     鸟ˢᴷ        F=1     piv     
   sul            鸟ˢᴸ        F=1     piv     
   somateri       鸟ˢᴹ        F=1     piv     
@@ -805,116 +771,7 @@
   tring          鸟ᵀᴿ        F=1     piv     
   uri            鸟ᵁᴿ        F=1     piv     
 
-【虫】 107件
-  insekt         虫          F=19    basic   
-  verm           虫ⱽ         F=22    basic   
-  koral          虫ᴷ         F=11    pejvo   
-  pedik          虫ᴾ         F=5     pejvo   
-  akar           虫ᴬ         F=3     pejvo   
-  argonau^t      虫ᴬᴿ        F=2     pejvo   
-  blat           虫ᴮ         F=2     pejvo   
-  entom          虫ᴱ         F=2     pejvo   
-  anelid         虫ᴬᴱ        F=1     pejvo   
-  afid           虫ᴬᶠ        F=1     pejvo   
-  anobi          虫ᴬᴺ        F=1     pejvo   
-  afis           虫ᴬˢ        F=1     pejvo   
-  elater         虫ᴱᴸ        F=1     pejvo   
-  elatr          虫ᴱᵀ        F=1     pejvo   
-  filokser       虫ᶠᴷ        F=1     pejvo   
-  fasciol        虫ᶠˢ        F=1     pejvo   
-  geotrup        虫ᴳ         F=1     pejvo   
-  harpal         虫ᴴ         F=1     pejvo   
-  iksod          虫ᴵᴰ        F=1     pejvo   
-  komatul        虫ᴷᴹ        F=1     pejvo   
-  lumbrik        虫ᴸᴮ        F=1     pejvo   
-  lepism         虫ᴸᴹ        F=1     pejvo   
-  mirmeleon      虫ᴹᴿ        F=1     pejvo   
-  ojstr          虫ᴼ         F=1     pejvo   
-  tine           虫ᵀ         F=1     pejvo   
-  taban          虫ᵀᴮ        F=1     pejvo   
-  tipul          虫ᵀᴾ        F=1     pejvo   
-  lau^s          虫ᴸ         F=7     piv     【動】シラミ
-  gordi          虫ᴳᴿ        F=4     piv     
-  afrodit        虫ᴬᴰ        F=2     piv     
-  alcioni        虫ᴬᴸ        F=2     piv     【動】ウミトサカ属
-  demodeks       虫ᴰᴹ        F=2     piv     【動】ニキビダニ
-  goliat         虫ᴳᴸ        F=2     piv     
-  trombidi       虫ᵀᴹ        F=2     piv     【動】ツツガムシ属(トロンビジウム)
-  ah^eronti      虫ᴬᴴ̂       F=1     piv     
-  akeronti       虫ᴬᴵ        F=1     piv     
-  arkti          虫ᴬᴷ        F=1     piv     
-  atropos        虫ᴬᴾ        F=1     piv     
-  antedon        虫ᴬᵀ        F=1     piv     
-  aleu^rod       虫ᴬᵁ̆       F=1     piv     
-  alveolin       虫ᴬⱽ        F=1     piv     
-  brah^in        虫ᴮᴴ̂       F=1     piv     
-  blapt          虫ᴮᴾ        F=1     piv     
-  brakin         虫ᴮᴿ        F=1     piv     
-  bostrik        虫ᴮˢ        F=1     piv     
-  buprest        虫ᴮᵀ        F=1     piv     
-  cece           虫ᶜ         F=1     piv     
-  c^ik           虫ᶜ̂        F=1     piv     
-  cicindel       虫ᶜᶜ        F=1     piv     
-  cecidomi       虫ᶜᴰ        F=1     piv     
-  cerambik       虫ᶜᴹ        F=1     piv     
-  cerkari        虫ᶜᴿ        F=1     piv     
-  cetoni         虫ᶜᵀ        F=1     piv     
-  ditisk         虫ᴰ         F=1     piv     
-  difilobotri    虫ᴰᶠ        F=1     piv     
-  dermest        虫ᴰᴿ        F=1     piv     
-  drozofil       虫ᴰᶻ        F=1     piv     
-  elafr          虫ᴱᶠ        F=1     piv     
-  eh^inokok      虫ᴱᴴ̂       F=1     piv     
-  ekinokok       虫ᴱᴷ        F=1     piv     
-  ftir           虫ᶠ         F=1     piv     
-  flebotom       虫ᶠᴮ        F=1     piv     
-  falen          虫ᶠᴸ        F=1     piv     
-  frigan         虫ᶠᴿ        F=1     piv     
-  fuzulin        虫ᶠᶻ        F=1     piv     
-  glosin         虫ᴳᴺ        F=1     piv     
-  geris          虫ᴳˢ        F=1     piv     
-  ikneu^mon      虫ᴵᴷ        F=1     piv     
-  ip             虫ᴵᴾ        F=1     piv     
-  karab          虫ᴷᴮ        F=1     piv     
-  kokcinel       虫ᴷᶜ        F=1     piv     
-  koriks         虫ᴷᴷ        F=1     piv     
-  kalosom        虫ᴷᴸ        F=1     piv     
-  kantarid       虫ᴷᴺ        F=1     piv     
-  kopris         虫ᴷᴾ        F=1     piv     
-  krizomel       虫ᴷᴿ        F=1     piv     
-  ksestobi       虫ᴷˢ        F=1     piv     
-  katokal        虫ᴷᵀ        F=1     piv     
-  krizop         虫ᴷᶻ        F=1     piv     
-  licen          虫ᴸᶜ        F=1     piv     
-  lig^e          虫ᴸᴳ̂       F=1     piv     
-  libel          虫ᴸᴸ        F=1     piv     
-  leptinotars    虫ᴸᴺ        F=1     piv     
-  lept           虫ᴸᴾ        F=1     piv     
-  melo           虫ᴹ         F=1     piv     
-  makaon         虫ᴹᴷ        F=1     piv     
-  mant           虫ᴹᴺ        F=1     piv     
-  nepa           虫ᴺ         F=1     piv     
-  nere           虫ᴺᴱ        F=1     piv     
-  nekrofor       虫ᴺᴷ        F=1     piv     
-  nereid         虫ᴺᴿ        F=1     piv     
-  notonekt       虫ᴺᵀ        F=1     piv     
-  oksiur         虫ᴼᴷ        F=1     piv     
-  piral          虫ᴾᴿ        F=1     piv     
-  sfeg           虫ˢ         F=1     piv     
-  simuli         虫ˢᴹ        F=1     piv     
-  spatang        虫ˢᴾ        F=1     piv     
-  sarkopt        虫ˢᴿ        F=1     piv     
-  sarkopsil      虫ˢˢ        F=1     piv     
-  saturni        虫ˢᵀ        F=1     piv     
-  trogi          虫ᵀᴳ        F=1     piv     
-  tenebri        虫ᵀᴺ        F=1     piv     
-  trips          虫ᵀᴿ        F=1     piv     
-  tortrik        虫ᵀᵀ        F=1     piv     
-  vukeri         虫ⱽᴷ        F=1     piv     
-  vanes          虫ⱽᴺ        F=1     piv     
-  zigen          虫ᶻ         F=1     piv     
-
-【鱼】 106件
+【鱼】 104件
   fiŝ            鱼          F=83    basic   
   haring         鱼ᴴ         F=5     basic   
   angil          鱼ᴬ         F=4     basic   
@@ -1012,8 +869,6 @@
   serasalm       鱼ˢˢ        F=1     piv     
   surmulet       鱼ˢᵀ        F=1     piv     
   sturg          鱼ˢᵁ        F=1     piv     
-  skvaten        鱼ˢⱽ        F=1     piv     
-  turbot         鱼ᵀᴮ        F=1     piv     
   trah^in        鱼ᵀᴴ̂       F=1     piv     
   trakin         鱼ᵀᴷ        F=1     piv     
   timal          鱼ᵀᴹ        F=1     piv     
@@ -1022,177 +877,106 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【菌】 90件
-  fung           菌          F=42    basic   
-  bakteri        菌ᴮ         F=36    basic   
-  bacil          菌ᴮᶜ        F=7     basic   
-  skizofit       菌ˢᴷ        F=1     basic   
-  truf           菌ᵀ         F=4     pejvo   
-  fungus         菌ᶠˢ        F=3     pejvo   
-  agarik         菌ᴬᴳ        F=1     pejvo   
-  helvel         菌ᴴᴸ        F=1     pejvo   
-  kladoni        菌ᴷᴰ        F=1     pejvo   
-  micet          菌ᴹᶜ        F=17    piv     【生】菌(放線菌)
-  miko           菌ᴹ         F=6     piv     【生】菌類
-  kandid         菌ᴷᴺ        F=3     piv     【菌】カンジダ
-  bakter         菌ᴮᴬ        F=2     piv     
-  mikot          菌ᴹᴵ        F=2     piv     【菌】担子菌門
-  micen          菌ᴹᴺ        F=2     piv     
-  sporotrik      菌ˢᴾ        F=2     piv     【植】スポロトリックス菌
-  astre          菌ᴬ         F=1     piv     
-  armilari       菌ᴬᴿ        F=1     piv     
-  au^rikulari    菌ᴬᵁ̆       F=1     piv     
-  botrit         菌ᴮᴿ        F=1     piv     
-  botul          菌ᴮᵀ        F=1     piv     
-  boviste        菌ᴮⱽ        F=1     piv     
-  cetrari        菌ᶜ         F=1     piv     
-  c^ampinjon     菌ᶜ̂        F=1     piv     
-  eci            菌ᴱ         F=1     piv     
-  ecidi          菌ᴱᴰ        F=1     piv     
-  entolom        菌ᴱᴺ        F=1     piv     
-  erizif         菌ᴱᴿ        F=1     piv     
-  fitoftor       菌ᶠᶠ        F=1     piv     
-  foliot         菌ᶠᴸ        F=1     piv     
-  fistulin       菌ᶠᵀ        F=1     piv     
-  geastr         菌ᴳ         F=1     piv     
-  giromitr       菌ᴳᴿ        F=1     piv     
-  hidn           菌ᴴ         F=1     piv     
-  hifolom        菌ᴴᶠ        F=1     piv     
-  higrocib       菌ᴴᴳ        F=1     piv     
-  higrofor       菌ᴴᴿ        F=1     piv     
-  inocib         菌ᴵ         F=1     piv     
-  klatr          菌ᴷ         F=1     piv     
-  kolibi         菌ᴷᴮ        F=1     piv     
-  klitocib       菌ᴷᴸ        F=1     piv     
-  kortinari      菌ᴷᴼ        F=1     piv     
-  kopren         菌ᴷᴾ        F=1     piv     
-  kortici        菌ᴷᴿ        F=1     piv     
-  kraterel       菌ᴷᵀ        F=1     piv     
-  klavari        菌ᴷⱽ        F=1     piv     
-  lakari         菌ᴸ         F=1     piv     
-  lobari         菌ᴸᴮ        F=1     piv     
-  lecide         菌ᴸᶜ        F=1     piv     
-  likoperd       菌ᴸᴷ        F=1     piv     
-  lekanor        菌ᴸᴺ        F=1     piv     
-  lepiot         菌ᴸᴾ        F=1     piv     
-  laktari        菌ᴸᴿ        F=1     piv     
-  lepist         菌ᴸˢ        F=1     piv     
-  leptospir      菌ᴸᵀ        F=1     piv     
-  miceli         菌ᴹᴱ        F=1     piv     
-  morkel         菌ᴹᴷ        F=1     piv     
-  meruli         菌ᴹᴸ        F=1     piv     
-  monili         菌ᴹᴼ        F=1     piv     
-  mukor          菌ᴹᴿ        F=1     piv     
-  marasmi        菌ᴹˢ        F=1     piv     
-  macutak        菌ᴹᵀ        F=1     piv     
-  mikoriz        菌ᴹᶻ        F=1     piv     
-  ojdi           菌ᴼ         F=1     piv     
-  peziz          菌ᴾ         F=1     piv     
-  pukcini        菌ᴾᶜ        F=1     piv     
-  penicili       菌ᴾᴵ        F=1     piv     
-  paksil         菌ᴾᴷ        F=1     piv     
-  plute          菌ᴾᴸ        F=1     piv     
-  plasmopar      菌ᴾᴹ        F=1     piv     
-  penicil        菌ᴾᴺ        F=1     piv     
-  polipor        菌ᴾᴾ        F=1     piv     
-  parmeli        菌ᴾᴿ        F=1     piv     
-  peronospor     菌ᴾˢ        F=1     piv     
-  pleu^rot       菌ᴾᵁ̆       F=1     piv     
-  rusul          菌ᴿ         F=1     piv     
-  rocel          菌ᴿᶜ        F=1     piv     
-  rokcel         菌ᴿᴷ        F=1     piv     
-  rizokarp       菌ᴿᶻ        F=1     piv     
-  serpul         菌ˢ         F=1     piv     
-  ŝitak          菌ˢ̂        F=1     piv     
-  sporotrikum    菌ˢᴹ        F=1     piv     
-  strofari       菌ˢᵀ        F=1     piv     
-  trikolom       菌ᵀᴷ        F=1     piv     
-  tremel         菌ᵀᴹ        F=1     piv     
-  usne           菌ᵁ         F=1     piv     
-  umbilikari     菌ᵁᴹ        F=1     piv     
-  ustilag        菌ᵁᵀ        F=1     piv     
-  verticili      菌ⱽ         F=1     piv     
-  volvariel      菌ⱽᴸ        F=1     piv     
-
-【兽】 78件
-  best           兽          F=49    basic   
-  zo             兽ᶻ         F=16    basic   
-  animal         兽ᴬ         F=8     basic   
-  zoologi        兽ᶻᴸ        F=0     basic   
-  civet          兽ᶜᴵ        F=1     pejvo   
-  galeopitek     兽ᴳᴸ        F=1     pejvo   
-  genot          兽ᴳᴺ        F=1     pejvo   
-  hien           兽ᴴᴱ        F=1     pejvo   
-  koal           兽ᴷᴸ        F=1     pejvo   
-  lutr           兽ᴸ         F=1     pejvo   
-  mirmekofag     兽ᴹ         F=1     pejvo   
-  manat          兽ᴹᴬ        F=1     pejvo   
-  marsupial      兽ᴹˢ        F=1     pejvo   
-  mungot         兽ᴹᵁ        F=1     pejvo   
-  otari          兽ᴼ         F=1     pejvo   
-  pakiderm       兽ᴾᴷ        F=1     pejvo   
-  teri           兽ᵀ         F=3     piv     【動】獣亜綱
-  besti          兽ᴮᴵ        F=2     piv     野獣
-  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
-  agvara         兽ᴬᴳ        F=1     piv     
-  alcelaf        兽ᴬᴸ        F=1     piv     
-  armadel        兽ᴬᴿ        F=1     piv     
-  boselaf        兽ᴮᴸ        F=1     piv     
-  bradip         兽ᴮᴿ        F=1     piv     
-  blastocer      兽ᴮˢ        F=1     piv     
-  civetikt       兽ᶜ         F=1     piv     
-  ding           兽ᴰ         F=1     piv     
-  dazip          兽ᴰᴬ        F=1     piv     
-  dendrolag      兽ᴰᴰ        F=1     piv     
-  dugong         兽ᴰᴳ        F=1     piv     
-  desmod         兽ᴰˢ        F=1     piv     
-  dazipod        兽ᴰᶻ        F=1     piv     
-  ekv            兽ᴱ         F=1     piv     
-  ekidn          兽ᴱᴰ        F=1     piv     
-  eh^idn         兽ᴱᴴ̂       F=1     piv     
-  focen          兽ᶠ         F=1     piv     
-  falanger       兽ᶠᴸ        F=1     piv     
-  gau^r          兽ᴳ         F=1     piv     
-  gvemul         兽ᴳᴹ        F=1     piv     
-  gvanak         兽ᴳⱽ        F=1     piv     
-  hin            兽ᴴ         F=1     piv     
-  h^ironekt      兽ᴴ̂        F=1     piv     
-  halih^er       兽ᴴᴴ̂       F=1     piv     
-  haliker        兽ᴴᴸ        F=1     piv     
-  herpest        兽ᴴᴿ        F=1     piv     
-  izatis         兽ᴵ         F=1     piv     
-  kiang          兽ᴷ         F=1     piv     
-  koendu         兽ᴷᴰ        F=1     piv     
-  kaguang        兽ᴷᴳ        F=1     piv     
-  karibu         兽ᴷᴿ        F=1     piv     
-  korsak         兽ᴷˢ        F=1     piv     
-  kironekt       兽ᴷᵀ        F=1     piv     
-  ljam           兽ᴸᴶ        F=1     piv     
-  lutreol        兽ᴸᴸ        F=1     piv     
-  megateri       兽ᴹᴳ        F=1     piv     
-  monodelf       兽ᴹᴺ        F=1     piv     
-  marmoz         兽ᴹᴿ        F=1     piv     
-  martes         兽ᴹᵀ        F=1     piv     
-  mazam          兽ᴹᶻ        F=1     piv     
-  nazu           兽ᴺ         F=1     piv     
-  ocelot         兽ᴼᶜ        F=1     piv     
-  orikteropod    兽ᴼᴰ        F=1     piv     
-  okapi          兽ᴼᴷ        F=1     piv     
-  orcin          兽ᴼᴿ        F=1     piv     
-  orikterop      兽ᴼᵀ        F=1     piv     
-  pudu           兽ᴾ         F=1     piv     
-  pipistrel      兽ᴾᴾ        F=1     piv     
-  pterop         兽ᴾᵀ        F=1     piv     
-  serval         兽ˢ         F=1     piv     
-  smilodont      兽ˢᴹ        F=1     piv     
-  tragelaf       兽ᵀᴳ        F=1     piv     
-  tamandu        兽ᵀᴹ        F=1     piv     
-  unau^          兽ᵁ         F=1     piv     
-  unci           兽ᵁᶜ        F=1     piv     
-  viver          兽ⱽ         F=1     piv     
-  valabi         兽ⱽᴸ        F=1     piv     
-  venad          兽ⱽᴺ        F=1     piv     
-  zibet          兽ᶻᴮ        F=1     piv     
+【虫】 99件
+  insekt         虫          F=19    basic   
+  verm           虫ⱽ         F=22    basic   
+  koral          虫ᴷ         F=11    pejvo   
+  pedik          虫ᴾ         F=5     pejvo   
+  akar           虫ᴬ         F=3     pejvo   
+  argonau^t      虫ᴬᴿ        F=2     pejvo   
+  blat           虫ᴮ         F=2     pejvo   
+  entom          虫ᴱ         F=2     pejvo   
+  anelid         虫ᴬᴱ        F=1     pejvo   
+  afid           虫ᴬᶠ        F=1     pejvo   
+  anobi          虫ᴬᴺ        F=1     pejvo   
+  afis           虫ᴬˢ        F=1     pejvo   
+  elater         虫ᴱᴸ        F=1     pejvo   
+  elatr          虫ᴱᵀ        F=1     pejvo   
+  filokser       虫ᶠᴷ        F=1     pejvo   
+  fasciol        虫ᶠˢ        F=1     pejvo   
+  geotrup        虫ᴳ         F=1     pejvo   
+  harpal         虫ᴴ         F=1     pejvo   
+  iksod          虫ᴵᴰ        F=1     pejvo   
+  komatul        虫ᴷᴹ        F=1     pejvo   
+  lumbrik        虫ᴸᴮ        F=1     pejvo   
+  lepism         虫ᴸᴹ        F=1     pejvo   
+  mirmeleon      虫ᴹᴿ        F=1     pejvo   
+  ojstr          虫ᴼ         F=1     pejvo   
+  taban          虫ᵀᴮ        F=1     pejvo   
+  tipul          虫ᵀᴾ        F=1     pejvo   
+  lau^s          虫ᴸ         F=7     piv     【動】シラミ
+  gordi          虫ᴳᴿ        F=4     piv     
+  afrodit        虫ᴬᴰ        F=2     piv     
+  alcioni        虫ᴬᴸ        F=2     piv     【動】ウミトサカ属
+  demodeks       虫ᴰᴹ        F=2     piv     【動】ニキビダニ
+  goliat         虫ᴳᴸ        F=2     piv     
+  trombidi       虫ᵀᴹ        F=2     piv     【動】ツツガムシ属(トロンビジウム)
+  arkti          虫ᴬᴷ        F=1     piv     
+  antedon        虫ᴬᵀ        F=1     piv     
+  aleu^rod       虫ᴬᵁ̆       F=1     piv     
+  alveolin       虫ᴬⱽ        F=1     piv     
+  brah^in        虫ᴮᴴ̂       F=1     piv     
+  blapt          虫ᴮᴾ        F=1     piv     
+  brakin         虫ᴮᴿ        F=1     piv     
+  bostrik        虫ᴮˢ        F=1     piv     
+  buprest        虫ᴮᵀ        F=1     piv     
+  cece           虫ᶜ         F=1     piv     
+  c^ik           虫ᶜ̂        F=1     piv     
+  cicindel       虫ᶜᶜ        F=1     piv     
+  cecidomi       虫ᶜᴰ        F=1     piv     
+  cerambik       虫ᶜᴹ        F=1     piv     
+  cerkari        虫ᶜᴿ        F=1     piv     
+  cetoni         虫ᶜᵀ        F=1     piv     
+  ditisk         虫ᴰ         F=1     piv     
+  difilobotri    虫ᴰᶠ        F=1     piv     
+  dermest        虫ᴰᴿ        F=1     piv     
+  drozofil       虫ᴰᶻ        F=1     piv     
+  elafr          虫ᴱᶠ        F=1     piv     
+  eh^inokok      虫ᴱᴴ̂       F=1     piv     
+  ekinokok       虫ᴱᴷ        F=1     piv     
+  ftir           虫ᶠ         F=1     piv     
+  flebotom       虫ᶠᴮ        F=1     piv     
+  falen          虫ᶠᴸ        F=1     piv     
+  frigan         虫ᶠᴿ        F=1     piv     
+  fuzulin        虫ᶠᶻ        F=1     piv     
+  glosin         虫ᴳᴺ        F=1     piv     
+  geris          虫ᴳˢ        F=1     piv     
+  ikneu^mon      虫ᴵᴷ        F=1     piv     
+  ip             虫ᴵᴾ        F=1     piv     
+  karab          虫ᴷᴮ        F=1     piv     
+  kokcinel       虫ᴷᶜ        F=1     piv     
+  koriks         虫ᴷᴷ        F=1     piv     
+  kalosom        虫ᴷᴸ        F=1     piv     
+  kantarid       虫ᴷᴺ        F=1     piv     
+  kopris         虫ᴷᴾ        F=1     piv     
+  krizomel       虫ᴷᴿ        F=1     piv     
+  ksestobi       虫ᴷˢ        F=1     piv     
+  katokal        虫ᴷᵀ        F=1     piv     
+  krizop         虫ᴷᶻ        F=1     piv     
+  lig^e          虫ᴸᴳ̂       F=1     piv     
+  libel          虫ᴸᴸ        F=1     piv     
+  leptinotars    虫ᴸᴺ        F=1     piv     
+  lept           虫ᴸᴾ        F=1     piv     
+  melo           虫ᴹ         F=1     piv     
+  mant           虫ᴹᴺ        F=1     piv     
+  nepa           虫ᴺ         F=1     piv     
+  nere           虫ᴺᴱ        F=1     piv     
+  nekrofor       虫ᴺᴷ        F=1     piv     
+  nereid         虫ᴺᴿ        F=1     piv     
+  notonekt       虫ᴺᵀ        F=1     piv     
+  oksiur         虫ᴼᴷ        F=1     piv     
+  piral          虫ᴾᴿ        F=1     piv     
+  simuli         虫ˢ         F=1     piv     
+  spatang        虫ˢᴾ        F=1     piv     
+  sarkopt        虫ˢᴿ        F=1     piv     
+  sarkopsil      虫ˢˢ        F=1     piv     
+  saturni        虫ˢᵀ        F=1     piv     
+  trogi          虫ᵀᴳ        F=1     piv     
+  tenebri        虫ᵀᴺ        F=1     piv     
+  trips          虫ᵀᴿ        F=1     piv     
+  tortrik        虫ᵀᵀ        F=1     piv     
+  vukeri         虫ⱽᴷ        F=1     piv     
+  zigen          虫ᶻ         F=1     piv     
 
 【菊】 69件
   krizantem      菊          F=5     basic   
@@ -1333,6 +1117,160 @@
   terbi          金ᵀᴮ        F=1     piv     
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
+
+【兽】 59件
+  best           兽          F=49    basic   
+  zo             兽ᶻ         F=16    basic   
+  animal         兽ᴬ         F=8     basic   
+  zoologi        兽ᶻᴸ        F=0     basic   
+  civet          兽ᶜᴵ        F=1     pejvo   
+  galeopitek     兽ᴳᴸ        F=1     pejvo   
+  genot          兽ᴳᴺ        F=1     pejvo   
+  hien           兽ᴴᴱ        F=1     pejvo   
+  koal           兽ᴷᴸ        F=1     pejvo   
+  lutr           兽ᴸ         F=1     pejvo   
+  mirmekofag     兽ᴹ         F=1     pejvo   
+  marsupial      兽ᴹˢ        F=1     pejvo   
+  mungot         兽ᴹᵁ        F=1     pejvo   
+  teri           兽ᵀ         F=3     piv     【動】獣亜綱
+  besti          兽ᴮᴵ        F=2     piv     野獣
+  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
+  agvara         兽ᴬᴳ        F=1     piv     
+  alcelaf        兽ᴬᴸ        F=1     piv     
+  armadel        兽ᴬᴿ        F=1     piv     
+  boselaf        兽ᴮᴸ        F=1     piv     
+  blastocer      兽ᴮˢ        F=1     piv     
+  civetikt       兽ᶜ         F=1     piv     
+  dazip          兽ᴰᴬ        F=1     piv     
+  dendrolag      兽ᴰᴰ        F=1     piv     
+  dazipod        兽ᴰᶻ        F=1     piv     
+  ekidn          兽ᴱᴰ        F=1     piv     
+  eh^idn         兽ᴱᴴ̂       F=1     piv     
+  focen          兽ᶠ         F=1     piv     
+  falanger       兽ᶠᴸ        F=1     piv     
+  gau^r          兽ᴳ         F=1     piv     
+  gvemul         兽ᴳᴹ        F=1     piv     
+  gvanak         兽ᴳⱽ        F=1     piv     
+  hin            兽ᴴ         F=1     piv     
+  h^ironekt      兽ᴴ̂        F=1     piv     
+  halih^er       兽ᴴᴴ̂       F=1     piv     
+  haliker        兽ᴴᴸ        F=1     piv     
+  herpest        兽ᴴᴿ        F=1     piv     
+  koendu         兽ᴷᴰ        F=1     piv     
+  kaguang        兽ᴷᴳ        F=1     piv     
+  kironekt       兽ᴷᵀ        F=1     piv     
+  ljam           兽ᴸᴶ        F=1     piv     
+  lutreol        兽ᴸᴸ        F=1     piv     
+  megateri       兽ᴹᴳ        F=1     piv     
+  monodelf       兽ᴹᴺ        F=1     piv     
+  marmoz         兽ᴹᴿ        F=1     piv     
+  martes         兽ᴹᵀ        F=1     piv     
+  mazam          兽ᴹᶻ        F=1     piv     
+  nazu           兽ᴺ         F=1     piv     
+  orikteropod    兽ᴼᴰ        F=1     piv     
+  okapi          兽ᴼᴷ        F=1     piv     
+  orikterop      兽ᴼᵀ        F=1     piv     
+  pudu           兽ᴾ         F=1     piv     
+  serval         兽ˢ         F=1     piv     
+  smilodont      兽ˢᴹ        F=1     piv     
+  tragelaf       兽ᵀᴳ        F=1     piv     
+  tamandu        兽ᵀᴹ        F=1     piv     
+  viver          兽ⱽ         F=1     piv     
+  venad          兽ⱽᴺ        F=1     piv     
+  zibet          兽ᶻᴮ        F=1     piv     
+
+【茸】 48件
+  agarik         茸          F=1     pejvo   
+  bolet          茸ᴮ         F=4     pejvo   
+  truf           茸ᵀ         F=4     pejvo   
+  amanit         茸ᴬᴹ        F=2     pejvo   
+  kantarel       茸ᴷᴺ        F=2     pejvo   
+  helvel         茸ᴴᴸ        F=1     pejvo   
+  micen          茸ᴹᴺ        F=2     piv     【菌】クヌギタケ属。茸ᴹᴺは菌類義。大文字の Miceno 
+  astre          茸ᴬ         F=1     piv     
+  armilari       茸ᴬᴿ        F=1     piv     
+  boviste        茸ᴮⱽ        F=1     piv     
+  c^ampinjon     茸ᶜ̂        F=1     piv     
+  entolom        茸ᴱᴺ        F=1     piv     
+  foliot         茸ᶠᴸ        F=1     piv     
+  fistulin       茸ᶠᵀ        F=1     piv     
+  geastr         茸ᴳ         F=1     piv     
+  giromitr       茸ᴳᴿ        F=1     piv     
+  hidn           茸ᴴ         F=1     piv     
+  hifolom        茸ᴴᶠ        F=1     piv     
+  higrocib       茸ᴴᴳ        F=1     piv     
+  higrofor       茸ᴴᴿ        F=1     piv     
+  inocib         茸ᴵ         F=1     piv     
+  klatr          茸ᴷ         F=1     piv     
+  kolibi         茸ᴷᴮ        F=1     piv     
+  klitocib       茸ᴷᴸ        F=1     piv     
+  kortinari      茸ᴷᴼ        F=1     piv     
+  kopren         茸ᴷᴾ        F=1     piv     
+  kortici        茸ᴷᴿ        F=1     piv     
+  kraterel       茸ᴷᵀ        F=1     piv     
+  klavari        茸ᴷⱽ        F=1     piv     
+  lakari         茸ᴸ         F=1     piv     
+  likoperd       茸ᴸᴷ        F=1     piv     
+  lepiot         茸ᴸᴾ        F=1     piv     
+  laktari        茸ᴸᴿ        F=1     piv     
+  lepist         茸ᴸˢ        F=1     piv     
+  morkel         茸ᴹᴷ        F=1     piv     
+  meruli         茸ᴹᴸ        F=1     piv     
+  marasmi        茸ᴹˢ        F=1     piv     
+  peziz          茸ᴾ         F=1     piv     
+  paksil         茸ᴾᴷ        F=1     piv     
+  plute          茸ᴾᴸ        F=1     piv     
+  polipor        茸ᴾᴾ        F=1     piv     
+  pleu^rot       茸ᴾᵁ̆       F=1     piv     
+  rusul          茸ᴿ         F=1     piv     
+  ŝitak          茸ˢ̂        F=1     piv     
+  strofari       茸ˢᵀ        F=1     piv     
+  trikolom       茸ᵀᴷ        F=1     piv     
+  tremel         茸ᵀᴹ        F=1     piv     
+  volvariel      茸ⱽᴸ        F=1     piv     
+
+【菌】 41件
+  fung           菌          F=42    basic   
+  bakteri        菌ᴮ         F=36    basic   
+  bacil          菌ᴮᶜ        F=7     basic   
+  skizofit       菌ˢᴷ        F=1     basic   
+  fungus         菌ᶠˢ        F=3     pejvo   
+  kladoni        菌ᴷᴰ        F=1     pejvo   
+  micet          菌ᴹᶜ        F=17    piv     【生】菌(放線菌)
+  miko           菌ᴹ         F=6     piv     【生】菌類
+  kandid         菌ᴷᴺ        F=3     piv     【菌】カンジダ
+  bakter         菌ᴮᴬ        F=2     piv     
+  mikot          菌ᴹᴵ        F=2     piv     【菌】担子菌門
+  sporotrik      菌ˢᴾ        F=2     piv     【植】スポロトリックス菌
+  botrit         菌ᴮᴿ        F=1     piv     
+  botul          菌ᴮᵀ        F=1     piv     
+  cetrari        菌ᶜ         F=1     piv     
+  eci            菌ᴱ         F=1     piv     
+  ecidi          菌ᴱᴰ        F=1     piv     
+  erizif         菌ᴱᴿ        F=1     piv     
+  fitoftor       菌ᶠᶠ        F=1     piv     
+  lobari         菌ᴸᴮ        F=1     piv     
+  lecide         菌ᴸᶜ        F=1     piv     
+  lekanor        菌ᴸᴺ        F=1     piv     
+  leptospir      菌ᴸᵀ        F=1     piv     
+  monili         菌ᴹᴼ        F=1     piv     
+  mukor          菌ᴹᴿ        F=1     piv     
+  ojdi           菌ᴼ         F=1     piv     
+  pukcini        菌ᴾᶜ        F=1     piv     
+  penicili       菌ᴾᴵ        F=1     piv     
+  plasmopar      菌ᴾᴹ        F=1     piv     
+  penicil        菌ᴾᴺ        F=1     piv     
+  parmeli        菌ᴾᴿ        F=1     piv     
+  peronospor     菌ᴾˢ        F=1     piv     
+  rocel          菌ᴿᶜ        F=1     piv     
+  rokcel         菌ᴿᴷ        F=1     piv     
+  rizokarp       菌ᴿᶻ        F=1     piv     
+  serpul         菌ˢ         F=1     piv     
+  sporotrikum    菌ˢᴹ        F=1     piv     
+  usne           菌ᵁ         F=1     piv     
+  umbilikari     菌ᵁᴹ        F=1     piv     
+  ustilag        菌ᵁᵀ        F=1     piv     
+  verticili      菌ⱽ         F=1     piv     
 
 【鼠】 38件
   mus            鼠          F=15    basic   
@@ -1482,7 +1420,7 @@
   titi           猴ᵀ         F=1     piv     
   tarsi          猴ᵀᴿ        F=1     piv     
 
-【果】 24件
+【果】 23件
   frukt          果          F=65    basic   
   nuks           果ᴺ         F=14    basic   
   rezult         果ᴿ         F=14    basic   
@@ -1490,7 +1428,6 @@
   frag           果ᶠᴳ        F=9     basic   
   framb          果ᶠᴹ        F=2     basic   
   mirtel         果ᴹ         F=2     basic   
-  citron         果ᶜ         F=12    pejvo   
   aniz           果ᴬ         F=6     pejvo   
   mespil         果ᴹˢ        F=5     pejvo   
   aliz           果ᴬᴸ        F=3     pejvo   
@@ -1604,7 +1541,7 @@
   ciklamen       花ᶜ         F=1     piv     
   krokus         花ᴷ         F=1     piv     
 
-【虾】 20件
+【虾】 19件
   kankr          虾          F=4     basic   
   astak          虾ᴬˢ        F=1     pejvo   
   onisk          虾ᴼ         F=1     pejvo   
@@ -1616,7 +1553,6 @@
   dafni          虾ᴰ         F=1     piv     
   dromi          虾ᴰᴿ        F=1     piv     
   gamar          虾ᴳ         F=1     piv     
-  karcin         虾ᴷᶜ        F=1     piv     
   krangon        虾ᴷᴺ        F=1     piv     
   kril           虾ᴷᴿ        F=1     piv     
   lepad          虾ᴸ         F=1     piv     
@@ -1749,6 +1685,20 @@
   petuni         茄ᴾ         F=1     piv     
   stramoni       茄ˢᵀ        F=1     piv     
 
+【犬】 12件
+  hund           犬          F=60    basic   
+  ŝpic           犬ˢ̂        F=1     basic   
+  dog            犬ᴰ         F=2     pejvo   
+  buldog         犬ᴮ         F=1     pejvo   
+  grifon         犬ᴳ         F=1     pejvo   
+  laniari        犬ᴸ         F=1     pejvo   
+  mops           犬ᴹ         F=1     pejvo   
+  niktereu^t     犬ᴺ         F=1     pejvo   
+  pudel          犬ᴾ         F=1     pejvo   
+  vertag         犬ⱽ         F=1     pejvo   
+  ding           犬ᴰᴺ        F=1     piv     
+  kanis          犬ᴷ         F=1     piv     
+
 【带】 12件
   zon            带          F=43    basic   
   bend           带ᴮ         F=35    basic   
@@ -1775,19 +1725,6 @@
   amblistom      蛙ᴬˢ        F=1     piv     
   bomben         蛙ᴮᴹ        F=1     piv     
   bombinator     蛙ᴮᵀ        F=1     piv     
-
-【犬】 11件
-  hund           犬          F=60    basic   
-  ŝpic           犬ˢ̂        F=1     basic   
-  dog            犬ᴰ         F=2     pejvo   
-  buldog         犬ᴮ         F=1     pejvo   
-  grifon         犬ᴳ         F=1     pejvo   
-  laniari        犬ᴸ         F=1     pejvo   
-  mops           犬ᴹ         F=1     pejvo   
-  niktereu^t     犬ᴺ         F=1     pejvo   
-  pudel          犬ᴾ         F=1     pejvo   
-  vertag         犬ⱽ         F=1     pejvo   
-  kanis          犬ᴷ         F=1     piv     
 
 【团】 11件
   grup           团          F=26    basic   
@@ -1852,6 +1789,18 @@
   kimer          幻ᴷ         F=1     pejvo   
   mirag^         幻ᴹ         F=1     pejvo   
   fantast        幻ᶠˢ        F=2     piv     幻想文学
+
+【脂】 10件
+  gras           脂          F=36    basic   
+  lard           脂ᴸ         F=11    basic   
+  rezin          脂ᴿ         F=12    pejvo   
+  seb            脂ˢ         F=8     pejvo   
+  bedeli         脂ᴮ         F=1     pejvo   
+  lipid          脂ᴸᴾ        F=7     piv     【生化】脂質
+  adip           脂ᴬ         F=4     piv     【化】脂肪
+  steat          脂ˢᵀ        F=4     piv     脂肪
+  kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
+  s^malc         脂ˢ̂        F=2     piv     ラード
 
 【雀】 10件
   alaŭd          雀          F=6     basic   
@@ -1933,17 +1882,6 @@
   arkaik         古ᴬᴵ        F=1     pejvo   
   arh^aik        古ᴬᴷ        F=1     pejvo   
 
-【脂】 9件
-  gras           脂          F=36    basic   
-  lard           脂ᴸ         F=11    basic   
-  rezin          脂ᴿ         F=12    pejvo   
-  seb            脂ˢ         F=8     pejvo   
-  bedeli         脂ᴮ         F=1     pejvo   
-  lipid          脂ᴸᴾ        F=7     piv     【生化】脂質
-  adip           脂ᴬ         F=4     piv     【化】脂肪
-  steat          脂ˢᵀ        F=4     piv     脂肪
-  kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
-
 【射】 9件
   paf            射          F=46    basic   
   radi           射ᴿ         F=120   basic   
@@ -1954,6 +1892,17 @@
   katapult       射ᴷ         F=2     pejvo   
   aktin          射ᴬ         F=9     piv     日射計(放射)
   jekci          射ᴶ         F=7     piv     【数】写像
+
+【松】 9件
+  pin            松          F=8     basic   
+  cembr          松ᶜ         F=1     pejvo   
+  konifer        松ᴷ         F=1     pejvo   
+  pini           松ᴾᴵ        F=1     pejvo   
+  larici         松ᴸ         F=1     piv     
+  mug            松ᴹ         F=1     piv     
+  pumili         松ᴾᴹ        F=1     piv     
+  pinastr        松ᴾˢ        F=1     piv     
+  strob          松ˢ         F=1     piv     
 
 【生】 9件
   nask           生          F=68    basic   
@@ -2021,16 +1970,16 @@
   terafoz        蛛ᵀ         F=1     piv     
   tegenari       蛛ᵀᴳ        F=1     piv     
 
-【矿】 9件
-  min            矿          F=43    basic   
-  mineral        矿ᴹᴿ        F=9     basic   
-  erc            矿ᴱ         F=15    pejvo   
-  selen          矿ˢ         F=6     pejvo   
-  minera         矿ᴹᴵ        F=2     pejvo   
-  arsen          矿ᴬ         F=1     pejvo   
-  antimon        矿ᴬᴺ        F=1     pejvo   
-  hematit        矿ᴴ         F=1     pejvo   
-  telur          矿ᵀ         F=1     pejvo   
+【节】 9件
+  diet           节          F=10    basic   
+  silab          节ˢ         F=23    basic   
+  artik          节ᴬ         F=19    basic   
+  strof          节ˢᵀ        F=3     basic   
+  artr           节ᴬᴿ        F=9     pejvo   
+  gangli         节ᴳ         F=3     pejvo   
+  dietik         节ᴰᴷ        F=2     piv     食餌療法学
+  ganglion       节ᴳᴺ        F=1     piv     
+  knot           节ᴷ         F=1     piv     
 
 【辩】 9件
   pled           辩          F=6     basic   
@@ -2043,17 +1992,6 @@
   retor          辩ᴿ         F=2     pejvo   
   diskurs        辩ᴰˢ        F=1     pejvo   
 
-【镜】 9件
-  spegul         镜          F=22    basic   
-  lupe           镜ᴸ         F=1     basic   
-  teleskop       镜ᵀ         F=0     basic   
-  skop           镜ˢᴷ        F=89    sci     
-  lens           镜ᴸᴺ        F=16    pejvo   
-  lorn           镜ᴸᴿ        F=3     pejvo   
-  reflektor      镜ᴿ         F=2     pejvo   
-  binokl         镜ᴮ         F=1     pejvo   
-  monokl         镜ᴹ         F=1     pejvo   
-
 【队】 9件
   team           队          F=10    basic   
   karavan        队ᴷ         F=6     basic   
@@ -2065,6 +2003,27 @@
   eskadron       队ᴱ         F=1     pejvo   
   skadron        队ˢᴺ        F=1     pejvo   
 
+【饼】 9件
+  tort           饼          F=7     basic   
+  biskvit        饼ᴮ         F=3     basic   
+  vafl           饼ⱽ         F=5     pejvo   
+  pic            饼ᴾ         F=3     pejvo   
+  flan           饼ᶠ         F=2     pejvo   
+  kresp          饼ᴷ         F=2     pejvo   
+  kraken         饼ᴷᴷ        F=2     pejvo   
+  oblat          饼ᴼ         F=2     pejvo   
+  keks           饼ᴷˢ        F=1     pejvo   
+
+【蛾】 8件
+  mote           蛾          F=3     piv     【動】イガ
+  hermini        蛾ᴴ         F=1     pejvo   
+  tine           蛾ᵀ         F=1     pejvo   
+  sfing          蛾ˢ         F=2     piv     【動】スズメガ
+  akeronti       蛾ᴬ         F=1     piv     
+  ah^eronti      蛾ᴬᴴ̂       F=1     piv     
+  atropos        蛾ᴬᵀ        F=1     piv     
+  bombiks        蛾ᴮ         F=1     piv     
+
 【隔】 8件
   izol           隔          F=38    basic   
   vand           隔ⱽ         F=6     pejvo   
@@ -2075,6 +2034,16 @@
   separat        隔ˢᵀ        F=2     piv     【政】分離独立主義
   segregaci      隔ˢᴳ        F=1     piv     
 
+【滑】 8件
+  glit           滑          F=45    basic   
+  glat           滑ᴳᴬ        F=14    basic   
+  ski            滑ˢ         F=12    basic   
+  lubrik         滑ᴸ         F=4     basic   
+  sinovi         滑ˢᴺ        F=4     pejvo   
+  sket           滑ˢᵀ        F=5     piv     滑る
+  s^us           滑ˢ̂        F=3     piv     滑り降りること
+  skut           滑ˢᵁ        F=2     piv     スキーで滑走する
+
 【冠】 8件
   kron           冠          F=49    basic   
   krest          冠ᴷˢ        F=10    basic   
@@ -2084,16 +2053,6 @@
   tiar           冠ᵀ         F=1     pejvo   
   kalot          冠ᴷᴸ        F=2     piv     【数】球冠
   koronari       冠ᴷᴿ        F=2     piv     【解】冠状動脈(の)
-
-【球】 8件
-  pilk           球          F=20    basic   
-  glob           球ᴳ         F=37    basic   
-  sfer           球ˢ         F=29    basic   
-  bulb           球ᴮ         F=14    basic   
-  balon          球ᴮᴺ        F=9     basic   
-  futbal         球ᶠ         F=6     basic   
-  bulbil         球ᴮᴸ        F=1     pejvo   
-  glomerul       球ᴳᴹ        F=2     piv     【解】糸球体
 
 【散】 8件
   dis            散          F=205   pref    
@@ -2125,26 +2084,6 @@
   c^ampan        酒ᶜ̂        F=1     pejvo   
   vodk           酒ⱽᴰ        F=1     pejvo   
 
-【精】 8件
-  ekzakt         精          F=7     basic   
-  rafin          精ᴿ         F=13    pejvo   
-  fajn           精ᶠ         F=9     pejvo   
-  nimf           精ᴺ         F=3     pejvo   
-  niks           精ᴺᴷ        F=2     pejvo   
-  silf           精ˢᴸ        F=1     pejvo   
-  spermat        精ˢ         F=2     piv     【生】精母細胞
-  spermati       精ˢᴵ        F=2     piv     【植】精子(不動精子)
-
-【旋】 8件
-  gir            旋          F=5     pejvo   
-  spiral         旋ˢ         F=14    pejvo   
-  rotaci         旋ᴿ         F=12    pejvo   
-  pivot          旋ᴾ         F=8     pejvo   
-  ciklon         旋ᶜ         F=5     pejvo   
-  turb           旋ᵀ         F=4     pejvo   
-  giro           旋ᴳᴼ        F=2     pejvo   
-  piruet         旋ᴾᴿ        F=2     pejvo   
-
 【装】 8件
   ŝarg           装          F=43    basic   
   kostum         装ᴷ         F=14    basic   
@@ -2165,15 +2104,15 @@
   filistr        俗ᶠ         F=3     pejvo   
   kic^           俗ᴷ         F=2     pejvo   
 
-【板】 8件
-  plank          板          F=8     basic   
-  tabul          板ᵀ         F=49    basic   
-  lad            板ᴸ         F=30    basic   
-  karton         板ᴷ         F=13    basic   
-  bret           板ᴮ         F=10    basic   
-  plak           板ᴾᴷ        F=12    pejvo   
-  panel          板ᴾᴺ        F=8     pejvo   
-  slab           板ˢ         F=1     piv     
+【蝶】 8件
+  papili         蝶          F=17    basic   
+  lepidopter     蝶ᴸ         F=1     pejvo   
+  papilion       蝶ᴾᴺ        F=1     pejvo   
+  licen          蝶ᴸᶜ        F=1     piv     
+  makaon         蝶ᴹ         F=1     piv     
+  pierid         蝶ᴾᴿ        F=1     piv     
+  pieris         蝶ᴾˢ        F=1     piv     
+  vanes          蝶ⱽ         F=1     piv     
 
 【皮】 8件
   haŭt           皮          F=37    basic   
@@ -2184,16 +2123,6 @@
   bast           皮ᴮ         F=1     pejvo   
   tegument       皮ᵀ         F=1     pejvo   
   kortik         皮ᴷ         F=4     piv     【解】皮質
-
-【分】 8件
-  on             分          F=0     suf     
-  divid          分ᴰ         F=28    basic   
-  molekul        分ᴹᴸ        F=12    basic   
-  frakci         分ᶠ         F=8     basic   
-  minut          分ᴹ         F=7     basic   
-  ekvinoks       分ᴱ         F=8     pejvo   
-  gros^          分ᴳ         F=6     pejvo   
-  deci           分ᴰᶜ        F=3     pejvo   
 
 【脉】 8件
   vejn           脉          F=14    basic   
@@ -2225,25 +2154,15 @@
   refer          报ᴿᶠ        F=3     pejvo   
   riport         报ᴿᴵ        F=2     piv     報道する
 
-【极】 8件
-  ekstrem        极          F=21    basic   
-  maksimum       极ᴹ         F=10    basic   
-  arkt           极ᴬ         F=5     basic   
-  polus          极ᴾ         F=32    sci     
-  polar          极ᴾᴿ        F=25    sci     
-  ultra          极ᵁ         F=10    pejvo   
-  elektrod       极ᴱᴸ        F=4     pejvo   
-  paroks         极ᴾᴷ        F=2     pejvo   
-
-【节】 8件
-  diet           节          F=10    basic   
-  silab          节ˢ         F=23    basic   
-  artik          节ᴬ         F=19    basic   
-  strof          节ˢᵀ        F=3     basic   
-  artr           节ᴬᴿ        F=9     pejvo   
-  gangli         节ᴳ         F=3     pejvo   
-  dietik         节ᴰᴷ        F=2     piv     食餌療法学
-  ganglion       节ᴳᴺ        F=1     piv     
+【矿】 8件
+  min            矿          F=43    basic   
+  mineral        矿ᴹᴿ        F=9     basic   
+  erc            矿ᴱ         F=15    pejvo   
+  selen          矿ˢ         F=6     pejvo   
+  minera         矿ᴹᴵ        F=2     pejvo   
+  arsen          矿ᴬ         F=1     pejvo   
+  antimon        矿ᴬᴺ        F=1     pejvo   
+  telur          矿ᵀ         F=1     pejvo   
 
 【转】 8件
   turn           转          F=62    basic   
@@ -2255,15 +2174,15 @@
   transpon       转ᵀˢ        F=4     pejvo   
   relaj          转ᴿᴱ        F=1     pejvo   
 
-【饼】 8件
-  tort           饼          F=7     basic   
-  biskvit        饼ᴮ         F=3     basic   
-  vafl           饼ⱽ         F=5     pejvo   
-  pic            饼ᴾ         F=3     pejvo   
-  kresp          饼ᴷ         F=2     pejvo   
-  kraken         饼ᴷᴷ        F=2     pejvo   
-  oblat          饼ᴼ         F=2     pejvo   
-  keks           饼ᴷˢ        F=1     pejvo   
+【镜】 8件
+  spegul         镜          F=22    basic   
+  lupe           镜ᴸ         F=1     basic   
+  skop           镜ˢᴷ        F=89    sci     
+  lens           镜ᴸᴺ        F=16    pejvo   
+  lorn           镜ᴸᴿ        F=3     pejvo   
+  reflektor      镜ᴿ         F=2     pejvo   
+  binokl         镜ᴮ         F=1     pejvo   
+  monokl         镜ᴹ         F=1     pejvo   
 
 【印】 7件
   pres           印          F=44    basic   
@@ -2310,24 +2229,6 @@
   kompendi       概ᴷᴹ        F=2     pejvo   
   noci           概ᴺ         F=2     pejvo   
 
-【学】 7件
-  lern           学          F=78    basic   
-  logi           学ᴸᴳ        F=233   suf     
-  nomi           学ᴺ         F=19    suf     
-  student        学ˢ         F=15    basic   
-  universitat    学ᵁ         F=9     basic   
-  lingvistik     学ᴸᴺ        F=8     basic   
-  ik             学ᴵ         F=12    pejvo   
-
-【滑】 7件
-  glit           滑          F=45    basic   
-  glat           滑ᴳᴬ        F=14    basic   
-  ski            滑ˢ         F=12    basic   
-  sinovi         滑ˢᴺ        F=4     pejvo   
-  sket           滑ˢᵀ        F=5     piv     滑る
-  s^us           滑ˢ̂        F=3     piv     滑り降りること
-  skut           滑ˢᵁ        F=2     piv     スキーで滑走する
-
 【管】 7件
   tub            管          F=81    basic   
   administr      管ᴬ         F=14    basic   
@@ -2337,6 +2238,15 @@
   s^alm          管ˢ̂        F=6     pejvo   
   kateter        管ᴷ         F=2     pejvo   
 
+【球】 7件
+  pilk           球          F=20    basic   
+  glob           球ᴳ         F=37    basic   
+  sfer           球ˢ         F=29    basic   
+  bulb           球ᴮ         F=14    basic   
+  balon          球ᴮᴺ        F=9     basic   
+  bulbil         球ᴮᴸ        F=1     pejvo   
+  glomerul       球ᴳᴹ        F=2     piv     【解】糸球体
+
 【巨】 7件
   eg             巨          F=269   suf     
   gigant         巨ᴳ         F=4     basic   
@@ -2345,15 +2255,6 @@
   megalo         巨ᴹ         F=3     pejvo   
   ciklop         巨ᶜ         F=2     pejvo   
   enorm          巨ᴱᴺ        F=1     pejvo   
-
-【金盐】 7件
-  orat           金盐         F=1     piv     
-  bismutat       金盐ᴮ        F=1     piv     
-  niobat         金盐ᴺ        F=1     piv     
-  osmiat         金盐ᴼˢ       F=1     piv     
-  reniat         金盐ᴿ        F=1     piv     
-  titanat        金盐ᵀ        F=1     piv     
-  tantalat       金盐ᵀᴺ       F=1     piv     
 
 【甲】 7件
   kiras          甲          F=15    pejvo   
@@ -2391,15 +2292,6 @@
   nunci          使ᴺ         F=2     pejvo   
   legat          使ᴸ         F=1     pejvo   
 
-【市】 7件
-  urb            市          F=72    basic   
-  merkat         市ᴹ         F=25    basic   
-  civit          市ᶜ         F=15    basic   
-  bors           市ᴮ         F=13    basic   
-  bazar          市ᴮᶻ        F=13    basic   
-  municip        市ᴹᴺ        F=3     pejvo   
-  supermarkt     市ˢ         F=1     piv     
-
 【信】 7件
   kred           信          F=49    basic   
   leter          信ᴸ         F=45    basic   
@@ -2426,6 +2318,15 @@
   rektif         整ᴿ         F=3     pejvo   
   rektifik       整ᴿᴷ        F=3     pejvo   
   apretur        整ᴬᴿ        F=2     pejvo   
+
+【旋】 7件
+  gir            旋          F=5     pejvo   
+  spiral         旋ˢ         F=14    pejvo   
+  rotaci         旋ᴿ         F=12    pejvo   
+  ciklon         旋ᶜ         F=5     pejvo   
+  turb           旋ᵀ         F=4     pejvo   
+  giro           旋ᴳᴼ        F=2     pejvo   
+  piruet         旋ᴾ         F=2     pejvo   
 
 【代】 7件
   anstataŭ       代          F=12    prep    
@@ -2490,6 +2391,15 @@
   kinu           麦ᴷ         F=1     pejvo   
   spelt          麦ˢ         F=1     pejvo   
 
+【板】 7件
+  plank          板          F=8     basic   
+  tabul          板ᵀ         F=49    basic   
+  lad            板ᴸ         F=30    basic   
+  bret           板ᴮ         F=10    basic   
+  plak           板ᴾᴷ        F=12    pejvo   
+  panel          板ᴾᴺ        F=8     pejvo   
+  slab           板ˢ         F=1     piv     
+
 【表】 7件
   tabel          表          F=24    basic   
   esprim         表ᴱˢ        F=28    basic   
@@ -2507,6 +2417,15 @@
   hermet         封ᴴᴱ        F=1     pejvo   
   defens         封ᴰ         F=2     piv     放牧を禁じる
   tenur          封ᵀ         F=1     piv     
+
+【分】 7件
+  on             分          F=0     suf     
+  divid          分ᴰ         F=28    basic   
+  frakci         分ᶠ         F=8     basic   
+  minut          分ᴹ         F=7     basic   
+  ekvinoks       分ᴱ         F=8     pejvo   
+  gros^          分ᴳ         F=6     pejvo   
+  deci           分ᴰᶜ        F=3     pejvo   
 
 【魔】 7件
   sorĉ           魔          F=20    basic   
@@ -2544,15 +2463,6 @@
   mufl           炉ᴹ         F=2     pejvo   
   etuv           炉ᴱ         F=2     piv     【医】恒温器・乾燥滅菌炉
 
-【动】 7件
-  mov            动          F=100   basic   
-  motor          动ᴹᵀ        F=35    basic   
-  aŭtomat        动ᴬ         F=18    basic   
-  verb           动ⱽ         F=11    basic   
-  kinet          动ᴷ         F=4     pejvo   
-  au^tomaci      动ᴬᶜ        F=1     pejvo   
-  kinez          动ᴷᶻ        F=7     piv     【医】運動(運動障害)
-
 【废】 7件
   rub            废          F=22    basic   
   ruin           废ᴿᴺ        F=13    basic   
@@ -2561,6 +2471,15 @@
   kasaci         废ᴷ         F=1     pejvo   
   abrog          废ᴬᴿ        F=2     piv     廃止・撤廃
   abrogaci       废ᴬᴮ        F=1     piv     
+
+【极】 7件
+  ekstrem        极          F=21    basic   
+  maksimum       极ᴹ         F=10    basic   
+  arkt           极ᴬ         F=5     basic   
+  polus          极ᴾ         F=32    sci     
+  polar          极ᴾᴿ        F=25    sci     
+  ultra          极ᵁ         F=10    pejvo   
+  paroks         极ᴾᴷ        F=2     pejvo   
 
 【热】 7件
   hejt           热          F=23    basic   
@@ -2578,16 +2497,7 @@
   bant           结ᴮ         F=3     basic   
   tuberkul       结ᵀ         F=7     pejvo   
   komisur        结ᴷᴹ        F=1     pejvo   
-  knot           结ᴷᵀ        F=1     piv     
-
-【药】 7件
-  medikament     药          F=11    basic   
-  apotek         药ᴬ         F=3     basic   
-  drog           药ᴰ         F=8     pejvo   
-  farmaci        药ᶠᶜ        F=4     pejvo   
-  oficin         药ᴼ         F=3     pejvo   
-  farmak         药ᶠ         F=2     pejvo   
-  anter          药ᴬᴺ        F=1     pejvo   
+  ligatur        结ᴸᵀ        F=2     piv     【医】結紮(結紮糸)
 
 【证】 7件
   viz            证          F=9     basic   
@@ -2641,6 +2551,14 @@
   ekt            外ᴱᵀ        F=2     piv     【生】外胚葉
   ksen           外ᴷˢ        F=2     piv     異邦人・外来
 
+【学】 6件
+  lern           学          F=78    basic   
+  logi           学ᴸᴳ        F=233   suf     
+  nomi           学ᴺ         F=19    suf     
+  student        学ˢ         F=15    basic   
+  lingvistik     学ᴸᴺ        F=8     basic   
+  ik             学ᴵ         F=12    pejvo   
+
 【感】 6件
   sent           感          F=52    basic   
   sens           感ˢˢ        F=33    basic   
@@ -2656,14 +2574,6 @@
   armori         徽ᴬ         F=1     pejvo   
   emblem         徽ᴱ         F=1     pejvo   
   kokard         徽ᴷ         F=1     pejvo   
-
-【教】 6件
-  instru         教          F=40    basic   
-  eklezi         教ᴱ         F=19    basic   
-  civiliz        教ᶜ         F=0     basic   
-  pedagogi       教ᴾᴵ        F=3     pejvo   
-  didaktik       教ᴰ         F=2     pejvo   
-  pedagog        教ᴾ         F=2     pejvo   
 
 【形】 6件
   form           形          F=222   basic   
@@ -2705,6 +2615,14 @@
   lancin         刺ᴸ         F=3     piv     【医】刺すように痛む
   strid          刺ˢᵀ        F=2     piv     きしむ音を発する
 
+【市】 6件
+  urb            市          F=72    basic   
+  merkat         市ᴹ         F=25    basic   
+  civit          市ᶜ         F=15    basic   
+  bors           市ᴮ         F=13    basic   
+  bazar          市ᴮᶻ        F=13    basic   
+  municip        市ᴹᴺ        F=3     pejvo   
+
 【字】 6件
   liter          字          F=33    basic   
   alfabet        字ᴬ         F=11    basic   
@@ -2729,6 +2647,14 @@
   kajak          舟ᴷᴶ        F=1     pejvo   
   pirog          舟ᴾ         F=1     pejvo   
 
+【升】 6件
+  litr           升          F=7     basic   
+  promoci        升ᴾ         F=9     pejvo   
+  his            升ᴴ         F=6     pejvo   
+  sor            升ˢ         F=4     pejvo   
+  parvenu        升ᴾⱽ        F=3     pejvo   
+  dies           升ᴰ         F=2     pejvo   
+
 【省】 6件
   ŝpar           省          F=27    basic   
   guberni        省ᴳ         F=9     basic   
@@ -2744,6 +2670,14 @@
   pasi           情ᴾˢ        F=7     basic   
   afekci         情ᴬ         F=3     pejvo   
   patos          情ᴾᵀ        F=3     pejvo   
+
+【精】 6件
+  ekzakt         精          F=7     basic   
+  rafin          精ᴿ         F=13    pejvo   
+  fajn           精ᶠ         F=9     pejvo   
+  nimf           精ᴺ         F=3     pejvo   
+  niks           精ᴺᴷ        F=2     pejvo   
+  silf           精ˢ         F=1     pejvo   
 
 【静】 6件
   trankvil       静          F=18    basic   
@@ -2833,6 +2767,22 @@
   partner        伴ᴾ         F=2     pejvo   
   kompan         伴ᴷᴼ        F=1     piv     
 
+【泡】 6件
+  ŝaŭm           泡          F=22    basic   
+  ampol          泡ᴬ         F=4     basic   
+  bobel          泡ᴮ         F=5     pejvo   
+  infuz          泡ᴵ         F=5     pejvo   
+  efervesk       泡ᴱ         F=3     pejvo   
+  blaz           泡ᴮᴸ        F=3     piv     【医】水疱
+
+【蜂】 6件
+  abel           蜂          F=21    basic   
+  vesp           蜂ⱽ         F=4     basic   
+  krabr          蜂ᴷ         F=1     pejvo   
+  burd           蜂ᴮ         F=1     piv     
+  cinip          蜂ᶜ         F=1     piv     
+  sfeg           蜂ˢ         F=1     piv     
+
 【名】 6件
   nom            名          F=80    basic   
   fam            名ᶠ         F=21    basic   
@@ -2864,6 +2814,14 @@
   album          册ᴬ         F=3     basic   
   volum          册ⱽ         F=3     basic   
   prospekt       册ᴾ         F=2     pejvo   
+
+【蝠】 6件
+  vespert        蝠          F=1     pejvo   
+  desmod         蝠ᴰ         F=1     piv     
+  filostom       蝠ᶠ         F=1     piv     
+  pipistrel      蝠ᴾ         F=1     piv     
+  pterop         蝠ᴾᵀ        F=1     piv     
+  vespertilion   蝠ⱽᴸ        F=1     piv     
 
 【严】 6件
   sever          严          F=7     basic   
@@ -2969,6 +2927,14 @@
   jejun          肠ᴶ         F=1     pejvo   
   mortadel       肠ᴹ         F=1     piv     
 
+【胶】 6件
+  glu            胶          F=32    basic   
+  gum            胶ᴳᴹ        F=19    basic   
+  kaŭĉuk         胶ᴷ         F=17    basic   
+  koloid         胶ᴷᴸ        F=5     pejvo   
+  aglutin        胶ᴬ         F=3     pejvo   
+  mastik         胶ᴹ         F=3     pejvo   
+
 【论】 6件
   diskut         论          F=18    basic   
   teori          论ᵀ         F=25    basic   
@@ -2985,6 +2951,14 @@
   modul          调ᴹᴰ        F=11    pejvo   
   tonal          调ᵀᴸ        F=9     pejvo   
 
+【赏】 6件
+  admir          赏          F=11    basic   
+  aprez          赏ᴬᴾ        F=2     pejvo   
+  gratifik       赏ᴳ         F=2     pejvo   
+  aprec          赏ᴬᶜ        F=1     pejvo   
+  gratifikaci    赏ᴳᶜ        F=1     pejvo   
+  gratif         赏ᴳᴿ        F=1     pejvo   
+
 【适】 6件
   taŭg           适          F=14    basic   
   moder          适ᴹ         F=14    basic   
@@ -2992,6 +2966,22 @@
   adapt          适ᴬ         F=9     basic   
   akomod         适ᴬᴷ        F=3     pejvo   
   adekvat        适ᴬᴰ        F=1     pejvo   
+
+【马】 6件
+  ĉeval          马          F=51    basic   
+  hemion         马ᴴ         F=1     pejvo   
+  mul            马ᴹ         F=1     pejvo   
+  ekv            马ᴱ         F=1     piv     
+  kulan          马ᴷ         F=1     piv     
+  onagr          马ᴼ         F=1     piv     
+
+【鸽】 6件
+  kolomb         鸽          F=22    basic   
+  turt           鸽ᵀ         F=3     pejvo   
+  livi           鸽ᴸ         F=2     pejvo   
+  enad           鸽ᴱ         F=1     pejvo   
+  palumb         鸽ᴾ         F=1     pejvo   
+  streptopeli    鸽ˢ         F=1     piv     
 
 【位】 5件
   situ           位          F=2     basic   
@@ -3070,6 +3060,13 @@
   fiktiv         虚ᶠᵀ        F=4     pejvo   
   imaginar       虚ᴵ         F=2     pejvo   
 
+【教】 5件
+  instru         教          F=40    basic   
+  civiliz        教ᶜ         F=0     basic   
+  pedagogi       教ᴾᴵ        F=3     pejvo   
+  didaktik       教ᴰ         F=2     pejvo   
+  pedagog        教ᴾ         F=2     pejvo   
+
 【禁】 5件
   tabu           禁          F=6     basic   
   prohibici      禁ᴾ         F=3     pejvo   
@@ -3112,19 +3109,26 @@
   incens         香ᴵ         F=10    pejvo   
   mosk           香ᴹ         F=6     pejvo   
 
+【参】 5件
+  stab           参          F=7     basic   
+  referenc       参ᴿ         F=6     basic   
+  karot          参ᴷ         F=2     basic   
+  ginseng        参ᴳ         F=1     piv     
+  panak          参ᴾ         F=1     piv     
+
+【支】 5件
+  apog           支          F=23    basic   
+  fili           支ᶠ         F=3     basic   
+  bronk          支ᴮ         F=8     pejvo   
+  klad           支ᴷ         F=5     piv     【植】分岐群・クレード
+  steg           支ˢ         F=2     piv     【技】控え材・ステー
+
 【治】 5件
   reg            治          F=55    basic   
   domin          治ᴰ         F=9     pejvo   
   krat           治ᴷ         F=5     pejvo   
   krati          治ᴷᴵ        F=3     pejvo   
   regi           治ᴿᴵ        F=3     pejvo   
-
-【鹿】 5件
-  cerv           鹿          F=18    basic   
-  dama           鹿ᴰ         F=3     pejvo   
-  kapreol        鹿ᴷ         F=3     pejvo   
-  boac           鹿ᴮ         F=1     pejvo   
-  tragol         鹿ᵀ         F=1     piv     
 
 【式】 5件
   manier         式          F=27    basic   
@@ -3138,14 +3142,7 @@
   feminism       女ᶠ         F=0     basic   
   femin          女ᶠᴱ        F=4     pejvo   
   ginek          女ᴳ         F=2     pejvo   
-  nj             女ᴺ         F=2     pejvo   
-
-【升】 5件
-  litr           升          F=7     basic   
-  promoci        升ᴾ         F=9     pejvo   
-  his            升ᴴ         F=6     pejvo   
-  parvenu        升ᴾⱽ        F=3     pejvo   
-  dies           升ᴰ         F=2     pejvo   
+  nj             女ᴺ         F=2     pejvo   【接尾】女性名や親族名から女性の愛称を作る
 
 【植】 5件
   plant          植          F=75    basic   
@@ -3188,13 +3185,6 @@
   konsist        成ᴷ         F=7     basic   
   adolt          成ᴬ         F=2     pejvo   
   igx            成ᴵᴳ        F=2     pejvo   
-
-【星】 5件
-  stel           星          F=46    basic   
-  astr           星ᴬ         F=17    basic   
-  satelit        星ˢᵀ        F=10    basic   
-  planed         星ᴾ         F=8     basic   
-  sider          星ˢᴰ        F=4     pejvo   
 
 【石】 5件
   ŝton           石          F=95    basic   
@@ -3280,6 +3270,13 @@
   regres         退ᴿ         F=4     pejvo   
   retret         退ᴿᵀ        F=2     pejvo   
 
+【段】 5件
+  etap           段          F=2     basic   
+  epizod         段ᴱᴾ        F=3     basic   
+  segment        段ˢ         F=5     pejvo   
+  aline          段ᴬ         F=4     pejvo   
+  metamer        段ᴹ         F=2     piv     
+
 【地】 5件
   ter            地          F=142   basic   
   geo            地ᴳ         F=49    pref    
@@ -3308,12 +3305,12 @@
   glos           注ᴳ         F=6     pejvo   
   skoli          注ˢ         F=2     piv     古注・注釈
 
-【蝶】 5件
-  papili         蝶          F=17    basic   
-  lepidopter     蝶ᴸ         F=1     pejvo   
-  papilion       蝶ᴾᴺ        F=1     pejvo   
-  pierid         蝶ᴾᴿ        F=1     piv     
-  pieris         蝶ᴾˢ        F=1     piv     
+【停】 5件
+  halt           停          F=31    basic   
+  paŭz           停ᴾ         F=9     basic   
+  kape           停ᴷ         F=2     pejvo   
+  suspend        停ˢ         F=2     piv     停止
+  stop           停ˢᵀ        F=1     piv     
 
 【填】 5件
   plomb          填          F=4     pejvo   
@@ -3392,6 +3389,20 @@
   pesim          悲ᴾ         F=3     pejvo   
   trist          悲ᵀˢ        F=3     pejvo   
 
+【比目鱼】 5件
+  pleu^ronekt    比目鱼        F=3     pejvo   
+  fles           比目鱼ᶠ       F=1     pejvo   
+  limand         比目鱼ᴸ       F=1     pejvo   
+  plates         比目鱼ᴾᵀ      F=1     pejvo   
+  turbot         比目鱼ᵀ       F=1     piv     
+
+【豹】 5件
+  panter         豹          F=3     pejvo   
+  leopard        豹ᴸ         F=4     pejvo   
+  gepard         豹ᴳ         F=1     pejvo   
+  jaguar         豹ᴶ         F=1     pejvo   
+  unci           豹ᵁ         F=1     piv     
+
 【部】 5件
   part           部          F=49    basic   
   ministeri      部ᴹ         F=15    basic   
@@ -3413,6 +3424,13 @@
   bias           偏ᴮ         F=4     piv     
   deviaci        偏ᴰᶜ        F=2     piv     【史】偏向(党路線からの逸脱)
 
+【包】 5件
+  pak            包          F=32    basic   
+  vind           包ⱽ         F=13    basic   
+  bulk           包ᴮ         F=7     basic   
+  bandaĝ         包ᴮᴺ        F=5     basic   
+  tek            包ᵀ         F=8     pejvo   
+
 【方】 5件
   direkt         方          F=34    basic   
   kub            方ᴷ         F=18    basic   
@@ -3420,33 +3438,12 @@
   recept         方ᴿ         F=3     basic   
   tetragon       方ᵀ         F=1     basic   
 
-【泡】 5件
-  ampol          泡          F=4     basic   
-  bobel          泡ᴮ         F=5     pejvo   
-  infuz          泡ᴵ         F=5     pejvo   
-  efervesk       泡ᴱ         F=3     pejvo   
-  blaz           泡ᴮᴸ        F=3     piv     【医】水疱
-
-【蜂】 5件
-  abel           蜂          F=21    basic   
-  vesp           蜂ⱽ         F=4     basic   
-  krabr          蜂ᴷ         F=1     pejvo   
-  burd           蜂ᴮ         F=1     piv     
-  cinip          蜂ᶜ         F=1     piv     
-
 【暴】 5件
   ŝtorm          暴          F=11    basic   
   tiran          暴ᵀ         F=8     pejvo   
   violent        暴ⱽ         F=5     pejvo   
   brutal         暴ᴮ         F=4     piv     乱暴者
   feroc          暴ᶠ         F=1     piv     
-
-【磨】 5件
-  muel           磨          F=26    basic   
-  polur          磨ᴾ         F=13    basic   
-  fajl           磨ᶠ         F=8     pejvo   
-  erod           磨ᴱ         F=3     pejvo   
-  pumik          磨ᴾᴹ        F=2     pejvo   
 
 【麻】 5件
   kanab          麻          F=4     pejvo   
@@ -3511,12 +3508,12 @@
   cigar          烟ᶜᴵ        F=1     pejvo   
   nikotian       烟ᴺ         F=1     pejvo   
 
-【脉炎】 5件
-  flebit         脉炎         F=1     piv     
-  angiit         脉炎ᴬ        F=1     piv     
-  arteriit       脉炎ᴬᴿ       F=1     piv     
-  vejnit         脉炎ⱽ        F=1     piv     
-  vaskulit       脉炎ⱽˢ       F=1     piv     
+【瘤】 5件
+  veruk          瘤          F=4     basic   
+  tumor          瘤ᵀ         F=7     pejvo   
+  varik          瘤ⱽᴬ        F=4     pejvo   
+  spavin         瘤ˢ         F=1     pejvo   
+  onk            瘤ᴼ         F=3     piv     【医】腫瘍
 
 【袍】 5件
   rob            袍          F=13    basic   
@@ -3531,6 +3528,13 @@
   invent         创ᴵ         F=8     basic   
   trau^mat       创ᵀ         F=6     pejvo   
   trau^m         创ᵀᴿ        F=1     pejvo   
+
+【动】 5件
+  mov            动          F=100   basic   
+  motor          动ᴹᵀ        F=35    basic   
+  verb           动ⱽ         F=11    basic   
+  kinet          动ᴷ         F=4     pejvo   
+  kinez          动ᴷᶻ        F=7     piv     【医】運動(運動障害)
 
 【喷】 5件
   ŝpruc          喷          F=27    basic   
@@ -3566,13 +3570,6 @@
   direktor       导ᴰ         F=5     basic   
   kondukt        导ᴷᵀ        F=22    sci     
   c^ic^eron      导ᶜ̂        F=2     pejvo   
-
-【库】 5件
-  kas            库          F=18    basic   
-  bibliotek      库ᴮ         F=5     basic   
-  garaĝ          库ᴳ         F=3     basic   
-  remiz          库ᴿ         F=2     pejvo   
-  arsenal        库ᴬ         F=1     pejvo   
 
 【弹】 5件
   bomb           弹          F=26    basic   
@@ -3672,19 +3669,19 @@
   feder          联ᶠᴱ        F=9     pejvo   
   federal        联ᶠᴸ        F=2     pejvo   
 
-【胶】 5件
-  glu            胶          F=32    basic   
-  gum            胶ᴳᴹ        F=19    basic   
-  kaŭĉuk         胶ᴷ         F=17    basic   
-  koloid         胶ᴷᴸ        F=5     pejvo   
-  aglutin        胶ᴬ         F=3     pejvo   
-
 【荡】 5件
   vag            荡          F=26    basic   
   diboc^         荡ᴰ         F=13    pejvo   
   fluktu         荡ᶠ         F=3     pejvo   
   libertin       荡ᴸ         F=3     pejvo   
   vagabond       荡ⱽᴮ        F=2     pejvo   
+
+【药】 5件
+  medikament     药          F=11    basic   
+  drog           药ᴰ         F=8     pejvo   
+  oficin         药ᴼ         F=3     pejvo   
+  farmak         药ᶠ         F=2     pejvo   
+  anter          药ᴬᴺ        F=1     pejvo   
 
 【营】 5件
   bivak          营          F=2     pejvo   
@@ -3735,13 +3732,6 @@
   burlesk        谐ᴮ         F=5     pejvo   
   skerc          谐ˢ         F=2     pejvo   
 
-【赏】 5件
-  aprez          赏          F=2     pejvo   
-  gratifik       赏ᴳ         F=2     pejvo   
-  aprec          赏ᴬᶜ        F=1     pejvo   
-  gratifikaci    赏ᴳᶜ        F=1     pejvo   
-  gratif         赏ᴳᴿ        F=1     pejvo   
-
 【赞】 5件
   laŭd           赞          F=11    basic   
   konsent        赞ᴷ         F=24    basic   
@@ -3784,19 +3774,12 @@
   tez            题ᵀᶻ        F=6     basic   
   topik          题ᵀᴾ        F=2     piv     論題・主題
 
-【马】 5件
-  ĉeval          马          F=51    basic   
-  hemion         马ᴴ         F=1     pejvo   
-  mul            马ᴹ         F=1     pejvo   
-  kulan          马ᴷ         F=1     piv     
-  onagr          马ᴼ         F=1     piv     
-
-【鸽】 5件
-  kolomb         鸽          F=22    basic   
-  turt           鸽ᵀ         F=3     pejvo   
-  livi           鸽ᴸ         F=2     pejvo   
-  enad           鸽ᴱ         F=1     pejvo   
-  palumb         鸽ᴾ         F=1     pejvo   
+【鹦】 5件
+  papag          鹦          F=8     basic   
+  konur          鹦ᴷ         F=1     pejvo   
+  kakatu         鹦ᴷᴷ        F=1     pejvo   
+  psitak         鹦ᴾˢ        F=3     piv     【動】ヨウム
+  ara            鹦ᴬ         F=1     piv     
 
 【龟】 5件
   testud         龟          F=8     basic   
@@ -3859,6 +3842,12 @@
   liz            解ᴸ         F=19    suf     【化】溶解・分解
   disoci         解ᴰ         F=5     pejvo   
 
+【蟹】 4件
+  krab           蟹          F=3     basic   
+  limul          蟹ᴸ         F=1     pejvo   
+  pagur          蟹ᴾ         F=1     pejvo   
+  karcin         蟹ᴷᶜ        F=1     piv     
+
 【奇】 4件
   strang         奇          F=8     basic   
   kurioz         奇ᴷ         F=5     basic   
@@ -3901,18 +3890,6 @@
   jad            玉ᴶ         F=2     pejvo   
   jaspis         玉ᴶᴾ        F=1     pejvo   
 
-【菌学】 4件
-  mikologi       菌学         F=1     piv     
-  bakteriologi   菌学ᴮ        F=1     piv     
-  fungologi      菌学ᶠ        F=1     piv     
-  micetologi     菌学ᴹᶜ       F=1     piv     
-
-【具】 4件
-  il             具          F=1276  suf     
-  mebl           具ᴹ         F=16    basic   
-  ator           具ᴬ         F=6     suf     
-  konkret        具ᴷ         F=6     basic   
-
 【空】 4件
   spac           空          F=29    basic   
   vak            空ⱽ         F=12    basic   
@@ -3930,6 +3907,12 @@
   monarki        君主ᴹᴵ       F=3     pejvo   
   monarh^        君主ᴹᴴ̂      F=1     pejvo   
   monarh^i       君主ᴹᴼ       F=1     pejvo   
+
+【群】 4件
+  ar             群          F=501   suf     
+  greg           群ᴳ         F=5     basic   
+  svarm          群ˢ         F=5     pejvo   
+  hord           群ᴴ         F=1     pejvo   
 
 【径】 4件
   trotuar        径          F=3     basic   
@@ -3967,12 +3950,6 @@
   etim           源ᴱ         F=5     pejvo   
   deven          源ᴰ         F=4     pejvo   
 
-【己】 4件
-  si             己          F=95    func    
-  propr          己ᴾ         F=32    basic   
-  egoist         己ᴱ         F=0     basic   
-  propriet       己ᴾᵀ        F=8     pejvo   
-
 【口】 4件
   buŝ            口          F=33    basic   
   faŭk           口ᶠ         F=5     basic   
@@ -4003,6 +3980,12 @@
   apenaŭ         才ᴬ         F=3     func    
   g^eni          才ᴳ̂        F=1     basic   
 
+【裁】 4件
+  tajl           裁          F=7     basic   
+  tajlor         裁ᵀᴿ        F=9     basic   
+  arbitraci      裁ᴬ         F=6     pejvo   
+  sankci         裁ˢ         F=3     pejvo   
+
 【索】 4件
   indeks         索          F=4     basic   
   rig            索ᴿ         F=5     pejvo   
@@ -4015,12 +3998,6 @@
   indic          指ᴵᶜ        F=18    basic   
   indikator      指ᴵᵀ        F=6     pejvo   
 
-【支】 4件
-  apog           支          F=23    basic   
-  fili           支ᶠ         F=3     basic   
-  bronk          支ᴮ         F=8     pejvo   
-  klad           支ᴷ         F=5     piv     【植】分岐群・クレード
-
 【事】 4件
   ke             事          F=9     func    
   afer           事ᴬ         F=24    basic   
@@ -4032,6 +4009,12 @@
   pag^i          侍ᴾ         F=2     pejvo   
   stevard        侍ˢ         F=2     pejvo   
   grum           侍ᴳ         F=1     pejvo   
+
+【鹿】 4件
+  cerv           鹿          F=18    basic   
+  dama           鹿ᴰ         F=3     pejvo   
+  kapreol        鹿ᴷ         F=3     pejvo   
+  tragol         鹿ᵀ         F=1     piv     
 
 【室】 4件
   ĉambr          室          F=68    basic   
@@ -4069,12 +4052,6 @@
   negoc          商ᴺ         F=7     pejvo   
   kvocient       商ᴷⱽ        F=5     pejvo   
 
-【松】 4件
-  pin            松          F=8     basic   
-  cembr          松ᶜ         F=1     pejvo   
-  konifer        松ᴷ         F=1     pejvo   
-  pini           松ᴾᴵ        F=1     pejvo   
-
 【称】 4件
   pretend        称          F=8     basic   
   simetri        称ˢ         F=7     pejvo   
@@ -4092,6 +4069,18 @@
   person         人ᴾ         F=30    basic   
   oni            人ᴼ         F=8     func    
   antrop         人ᴬ         F=16    pejvo   
+
+【水仙】 4件
+  narcis         水仙         F=4     pejvo   
+  jonkvil        水仙ᴶ        F=1     pejvo   
+  dafodil        水仙ᴰ        F=1     piv     
+  tazet          水仙ᵀ        F=1     piv     
+
+【星】 4件
+  stel           星          F=46    basic   
+  astr           星ᴬ         F=17    basic   
+  planed         星ᴾ         F=8     basic   
+  sider          星ˢᴰ        F=4     pejvo   
 
 【正】 4件
   ĝust           正          F=21    basic   
@@ -4141,12 +4130,6 @@
   fizionomi      相ᶠᴺ        F=2     pejvo   
   vezir          相ⱽ         F=2     pejvo   
 
-【藻藻】 4件
-  fukofic        藻藻         F=1     piv     
-  bangific       藻藻ᴮ        F=1     piv     
-  bangiofic      藻藻ᴮᴼ       F=1     piv     
-  ulvofic        藻藻ᵁ        F=1     piv     
-
 【替】 4件
   altern         替          F=20    basic   
   alternativ     替ᴬᵀ        F=0     basic   
@@ -4165,17 +4148,11 @@
   maj^or         大ᴹᴶ̂       F=8     pejvo   
   versal         大ⱽ         F=1     piv     
 
-【担子菌】 4件
-  bazidimicet    担子菌        F=1     piv     
-  bazidimikot    担子菌ᴮᴷ      F=1     piv     
-  bazidiomicet   担子菌ᴮᴼ      F=1     piv     
-  bazidiomikot   担子菌ᴮᶻ      F=1     piv     
-
-【段】 4件
-  etap           段          F=2     basic   
-  epizod         段ᴱᴾ        F=3     basic   
-  segment        段ˢ         F=5     pejvo   
-  metamer        段ᴹ         F=2     piv     
+【智】 4件
+  saĝ            智          F=22    basic   
+  intelekt       智ᴵ         F=11    basic   
+  sprit          智ˢᴾ        F=11    basic   
+  inteligent     智ᴵᴳ        F=8     basic   
 
 【逐】 4件
   ekzil          逐          F=5     pejvo   
@@ -4188,12 +4165,6 @@
   kameli         茶ᴷ         F=3     pejvo   
   mate           茶ᴹ         F=1     pejvo   
   sazank         茶ˢ         F=1     pejvo   
-
-【停】 4件
-  halt           停          F=31    basic   
-  kape           停ᴷ         F=2     pejvo   
-  suspend        停ˢ         F=2     piv     停止
-  stop           停ˢᵀ        F=1     piv     
 
 【定】 4件
   fiks           定          F=38    basic   
@@ -4224,6 +4195,18 @@
   helio          日ᴴ         F=10    pejvo   
   dimanĉ         日ᴰᴹ        F=5     cal     
   diurn          日ᴰ         F=2     pejvo   
+
+【任】 4件
+  ajn            任          F=0     func    
+  arbitr         任ᴬᴿ        F=5     basic   
+  kapric         任ᴷ         F=4     basic   
+  investitur     任ᴵ         F=2     pejvo   
+
+【猫】 4件
+  kat            猫          F=27    basic   
+  felis          猫ᶠ         F=1     pejvo   
+  feloid         猫ᶠᴰ        F=1     pejvo   
+  ocelot         猫ᴼ         F=1     piv     
 
 【配】 4件
   distribu       配          F=16    basic   
@@ -4261,12 +4244,6 @@
   opon           反ᴼ         F=6     basic   
   kontra         反ᴷ         F=2     piv     【楽】コントラファゴット
 
-【比目鱼】 4件
-  pleu^ronekt    比目鱼        F=3     pejvo   
-  fles           比目鱼ᶠ       F=1     pejvo   
-  limand         比目鱼ᴸ       F=1     pejvo   
-  plates         比目鱼ᴾᵀ      F=1     pejvo   
-
 【微】 4件
   mikro          微          F=50    pref    
   nuanc          微ᴺ         F=3     basic   
@@ -4278,12 +4255,6 @@
   rin            鼻ᴿ         F=6     pejvo   【医】鼻
   rostr          鼻ᴿˢ        F=3     pejvo   
   nazal          鼻ᴺᴸ        F=2     pejvo   
-
-【豹】 4件
-  panter         豹          F=3     pejvo   
-  leopard        豹ᴸ         F=4     pejvo   
-  gepard         豹ᴳ         F=1     pejvo   
-  jaguar         豹ᴶ         F=1     pejvo   
 
 【瓶】 4件
   botel          瓶          F=32    basic   
@@ -4303,17 +4274,17 @@
   enkliz         附ᴱ         F=2     piv     【語】後接辞化
   prokliz        附ᴾ         F=2     piv     【言】前接化
 
+【葡】 4件
+  vit            葡          F=5     basic   
+  ampelops       葡ᴬ         F=1     pejvo   
+  uv             葡ᵁ         F=2     piv     【植】ブドウ
+  labrusk        葡ᴸ         F=1     piv     
+
 【服】 4件
   obe            服          F=11    basic   
   konvink        服ᴷ         F=12    basic   
   jak            服ᴶ         F=8     basic   
   persvad        服ᴾ         F=5     pejvo   
-
-【粉】 4件
-  farun          粉          F=10    basic   
-  pulvor         粉ᴾ         F=23    basic   
-  pudr           粉ᴾᴰ        F=5     basic   
-  polen          粉ᴾᴺ        F=10    pejvo   
 
 【片】 4件
   pec            片          F=35    basic   
@@ -4332,12 +4303,6 @@
   garanti        保ᴳ         F=10    basic   
   patron         保ᴾ         F=6     basic   
   kau^ci         保ᴷ         F=2     pejvo   
-
-【包】 4件
-  pak            包          F=32    basic   
-  bulk           包ᴮ         F=7     basic   
-  bandaĝ         包ᴮᴺ        F=5     basic   
-  tek            包ᵀ         F=8     pejvo   
 
 【法】 4件
   jur            法          F=19    basic   
@@ -4362,6 +4327,12 @@
   pastr          牧ᴾˢ        F=14    basic   
   nomad          牧ᴺ         F=5     pejvo   
   pastor         牧ᴾᴼ        F=1     pejvo   
+
+【磨】 4件
+  muel           磨          F=26    basic   
+  polur          磨ᴾ         F=13    basic   
+  fajl           磨ᶠ         F=8     pejvo   
+  erod           磨ᴱ         F=3     pejvo   
 
 【密】 4件
   dens           密          F=43    basic   
@@ -4410,6 +4381,12 @@
   turbul         乱ᵀ         F=6     pejvo   
   perpleks       乱ᴾᴿ        F=4     pejvo   
   pelmel         乱ᴾ         F=3     pejvo   
+
+【卵】 4件
+  ov             卵          F=41    basic   
+  fraj           卵ᶠ         F=6     pejvo   
+  ovol           卵ᴼᴸ        F=6     pejvo   
+  kojon          卵ᴷ         F=2     piv     睾丸
 
 【律】 4件
   leĝ            律          F=39    basic   
@@ -4495,18 +4472,6 @@
   arkiv          档ᴬ         F=4     pejvo   
   arh^iv         档ᴬᴴ̂       F=1     pejvo   
 
-【气学】 4件
-  meteologi      气学         F=1     piv     
-  aerologi       气学ᴬ        F=1     piv     
-  atmosferologi  气学ᴬᵀ       F=1     piv     
-  meteorologi    气学ᴹᴿ       F=1     piv     
-
-【气计】 4件
-  gasmetr        气计         F=1     piv     
-  aerometr       气计ᴬ        F=1     piv     
-  atmometr       气计ᴬᵀ       F=1     piv     
-  gasometr       气计ᴳᴼ       F=1     piv     
-
 【渣】 4件
   feĉ            渣          F=5     basic   
   rekrement      渣ᴿ         F=5     pejvo   
@@ -4518,12 +4483,6 @@
   turism         游ᵀ         F=18    basic   
   ekskurs        游ᴱ         F=7     basic   
   tramp          游ᵀᴹ        F=2     pejvo   
-
-【瘤】 4件
-  veruk          瘤          F=4     basic   
-  tumor          瘤ᵀ         F=7     pejvo   
-  varik          瘤ⱽᴬ        F=4     pejvo   
-  spavin         瘤ˢ         F=1     pejvo   
 
 【秧鸡】 4件
   ral            秧鸡         F=2     piv     【動】クイナ
@@ -4561,12 +4520,6 @@
   mim            仿ᴹ         F=2     pejvo   
   pastic^        仿ᴾ         F=2     pejvo   
 
-【传】 4件
-  komunik        传          F=41    basic   
-  propagand      传ᴾ         F=5     basic   
-  legend         传ᴸ         F=4     basic   
-  transmisi      传ᵀ         F=5     pejvo   
-
 【值】 4件
   ind            值          F=116   suf     
   valor          值ⱽ         F=58    basic   
@@ -4602,12 +4555,6 @@
   salon          厅ˢ         F=12    basic   
   vestibl        厅ⱽ         F=1     pejvo   
   atri           厅ᴬ         F=2     piv     
-
-【压计】 4件
-  manometr       压计         F=2     pejvo   
-  barometr       压计ᴮ        F=1     piv     
-  tensimetr      压计ᵀ        F=1     piv     
-  tensiometr     压计ᵀᴼ       F=1     piv     
 
 【变】 4件
   ŝanĝ           变          F=62    basic   
@@ -4645,6 +4592,12 @@
   pru            头ᴾ         F=2     pejvo   
   kapitul        头ᴷᵀ        F=1     pejvo   
 
+【妆】 4件
+  dot            妆          F=10    basic   
+  tualet         妆ᵀ         F=15    basic   
+  s^mink         妆ˢ̂        F=8     pejvo   
+  kosmetik       妆ᴷ         F=2     pejvo   
+
 【实】 4件
   real           实          F=34    basic   
   efektiv        实ᴱ         F=0     basic   
@@ -4657,17 +4610,17 @@
   opozici        对ᴼ         F=8     basic   
   jes            对ᴶ         F=7     func    
 
-【层】 4件
-  etaĝ           层          F=16    basic   
-  tavol          层ᵀ         F=22    basic   
-  stratus        层ˢ         F=4     pejvo   
-  stratum        层ˢᴹ        F=1     piv     
-
 【庆】 4件
   fest           庆          F=31    basic   
   festival       庆ᶠⱽ        F=4     basic   
   Pask           庆ᴾ         F=3     basic   
   celebr         庆ᶜ         F=2     basic   
+
+【库】 4件
+  kas            库          F=18    basic   
+  garaĝ          库ᴳ         F=3     basic   
+  remiz          库ᴿ         F=2     pejvo   
+  arsenal        库ᴬ         F=1     pejvo   
 
 【录】 4件
   registr        录          F=33    basic   
@@ -4741,17 +4694,17 @@
   plet           盘ᴾ         F=4     basic   
   inventar       盘ᴵ         F=3     pejvo   
 
-【矿盐】 4件
-  borat          矿盐         F=1     piv     【化】ホウ酸塩
-  selenat        矿盐ˢ        F=1     piv     
-  selenit        矿盐ˢᴵ       F=1     piv     
-  telurit        矿盐ᵀ        F=1     piv     
-
 【砍】 4件
   hak            砍          F=28    basic   
   adz            砍ᴬ         F=1     pejvo   
   topor          砍ᵀ         F=1     pejvo   
   tomahok        砍ᵀᴹ        F=1     pejvo   
+
+【视】 4件
+  televid        视          F=20    basic   
+  vide           视ⱽ         F=13    pejvo   
+  televizi       视ᵀᶻ        F=2     pejvo   
+  opt            视ᴼ         F=4     piv     【医】視力
 
 【签】 4件
   lot            签          F=13    basic   
@@ -4795,6 +4748,18 @@
   turg           胀ᵀ         F=4     piv     【生】膨圧で膨れる
   turgesk        胀ᵀˢ        F=1     piv     
 
+【苇】 4件
+  kan            苇          F=14    pejvo   
+  fragmit        苇ᶠ         F=1     pejvo   
+  arund          苇ᴬ         F=1     piv     
+  donak          苇ᴰ         F=1     piv     
+
+【获】 4件
+  akir           获          F=21    basic   
+  rikolt         获ᴿ         F=12    basic   
+  gajn           获ᴳ         F=11    basic   
+  obten          获ᴼ         F=1     piv     
+
 【莺】 4件
   silvi          莺          F=3     pejvo   
   regol          莺ᴿ         F=1     pejvo   
@@ -4812,12 +4777,6 @@
   cirkel         规ᶜ         F=7     basic   
   preskrib       规ᴾ         F=2     basic   
   reglament      规ᴿᴹ        F=2     pejvo   
-
-【视】 4件
-  televid        视          F=20    basic   
-  vide           视ⱽ         F=13    pejvo   
-  televizi       视ᵀᶻ        F=2     pejvo   
-  opt            视ᴼ         F=4     piv     【医】視力
 
 【觉】 4件
   konsci         觉          F=27    basic   
@@ -4872,12 +4831,6 @@
   import         进ᴵ         F=9     basic   
   progresi       进ᴾᴵ        F=4     pejvo   
   avanc          进ᴬ         F=3     pejvo   
-
-【远】 4件
-  tele           远          F=111   pref    
-  apoge          远ᴬ         F=2     pejvo   
-  hipermetrop    远ᴴ         F=2     pejvo   
-  lontan         远ᴸ         F=2     piv     遠方
 
 【连】 4件
   eĉ             连          F=2     func    
@@ -4945,12 +4898,6 @@
   klangul        鸭ᴷ         F=1     pejvo   
   kerkedul       鸭ᴷᴿ        F=1     pejvo   
 
-【鹦】 4件
-  papag          鹦          F=8     basic   
-  konur          鹦ᴷ         F=1     pejvo   
-  kakatu         鹦ᴷᴷ        F=1     pejvo   
-  ara            鹦ᴬ         F=1     piv     
-
 【哀】 3件
   kondolenc      哀          F=4     basic   
   ve             哀ⱽ         F=11    pejvo   
@@ -4970,11 +4917,6 @@
   stomak         胃          F=19    basic   
   gastr          胃ᴳ         F=22    sci     
   gaster         胃ᴳᴱ        F=1     sci     
-
-【医】 3件
-  kurac          医          F=40    basic   
-  medicin        医ᴹ         F=28    basic   
-  hospital       医ᴴ         F=11    basic   
 
 【郁】 3件
   tulip          郁          F=2     basic   
@@ -4996,10 +4938,10 @@
   pest           疫ᴾ         F=6     pejvo   
   epizooti       疫ᴱᶻ        F=1     pejvo   
 
-【炎】 3件
-  katar          炎          F=9     basic   
-  inflam         炎ᴵ         F=25    sci     
-  koriz          炎ᴷᴿ        F=1     piv     
+【悦】 3件
+  plaĉ           悦          F=13    basic   
+  delekt         悦ᴰᴷ        F=3     piv     楽しませる・喜ばせる
+  delic          悦ᴰ         F=2     piv     美味・快楽
 
 【温】 3件
   temperatur     温          F=12    basic   
@@ -5021,15 +4963,20 @@
   kul            蚊ᴷ         F=2     pejvo   
   anofel         蚊ᴬ         F=1     pejvo   
 
-【蛾】 3件
-  mote           蛾          F=3     piv     【動】イガ
-  hermini        蛾ᴴ         F=1     pejvo   
-  bombiks        蛾ᴮ         F=1     piv     
+【我】 3件
+  mi             我          F=20    func    
+  ego            我ᴱ         F=9     pejvo   
+  atm            我ᴬ         F=2     piv     【理】蒸発計
 
 【雅】 3件
   graci          雅          F=8     basic   
   elegant        雅ᴱ         F=9     basic   
   s^ik           雅ˢ̂        F=3     pejvo   
+
+【快】 3件
+  agrabl         快          F=10    basic   
+  alegr          快ᴬᴸ        F=4     pejvo   
+  eu^fori        快ᴱ         F=2     piv     【医】多幸感
 
 【怪】 3件
   monstr         怪          F=5     basic   
@@ -5055,11 +5002,6 @@
   lim            界          F=68    basic   
   mond           界ᴹ         F=63    basic   
   horizont       界ᴴ         F=4     basic   
-
-【蟹】 3件
-  krab           蟹          F=3     basic   
-  limul          蟹ᴸ         F=1     pejvo   
-  pagur          蟹ᴾ         F=1     pejvo   
 
 【外科】 3件
   kirurg         外科         F=2     basic   
@@ -5161,11 +5103,6 @@
   kondens        凝ᴷᴺ        F=10    pejvo   
   koagul         凝ᴷᴳ        F=6     pejvo   
 
-【菌学家】 3件
-  mikolog        菌学家        F=1     piv     
-  bakteriolog    菌学家ᴮ       F=1     piv     
-  fungolog       菌学家ᶠ       F=1     piv     
-
 【金丝燕】 3件
   salangan       金丝燕        F=2     piv     【動】アナツバメ
   apus           金丝燕ᴬ       F=1     pejvo   
@@ -5186,15 +5123,20 @@
   cikori         苦菜ᶜ        F=1     pejvo   
   skarol         苦菜ˢ        F=1     pejvo   
 
+【具】 3件
+  il             具          F=1276  suf     
+  ator           具ᴬ         F=6     suf     
+  konkret        具ᴷ         F=6     basic   
+
 【愚】 3件
   stult          愚          F=5     basic   
   idiot          愚ᴵ         F=6     basic   
   fol            愚ᶠ         F=2     piv     ふざけた狂気・道化
 
-【群】 3件
-  ar             群          F=501   suf     
-  greg           群ᴳ         F=5     basic   
-  hord           群ᴴ         F=1     pejvo   
+【栗】 3件
+  kaŝtan         栗          F=12    basic   
+  maron          栗ᴹ         F=3     pejvo   
+  kastane        栗ᴷˢ        F=1     piv     
 
 【型】 3件
   tip            型          F=42    basic   
@@ -5221,25 +5163,20 @@
   dediĉ          献ᴰ         F=6     basic   
   konsekr        献ᴷ         F=4     pejvo   
 
-【古学】 3件
-  arh^eologi     古学         F=1     piv     
-  arkeologi      古学ᴬᴷ       F=1     piv     
-  paleontologi   古学ᴾ        F=1     piv     
+【己】 3件
+  si             己          F=95    func    
+  propr          己ᴾ         F=32    basic   
+  propriet       己ᴾᵀ        F=8     pejvo   
 
-【古学家】 3件
-  arh^eolog      古学家        F=1     piv     
-  arkeolog       古学家ᴬᴷ      F=1     piv     
-  paleontolog    古学家ᴾ       F=1     piv     
+【狐】 3件
+  vulp           狐          F=11    basic   
+  izatis         狐ᴵ         F=1     piv     
+  korsak         狐ᴷ         F=1     piv     【動】コサックギツネ（Vulpes corsac）
 
 【股】 3件
   koks           股          F=8     basic   
   femur          股ᶠ         F=8     basic   
   akci           股ᴬ         F=7     basic   
-
-【鼓】 3件
-  tambur         鼓          F=12    basic   
-  aplaŭd         鼓ᴬ         F=5     basic   
-  timbal         鼓ᵀᴸ        F=2     pejvo   
 
 【交】 3件
   trafik         交          F=29    basic   
@@ -5276,11 +5213,6 @@
   altitud        高ᴬᵀ        F=3     pejvo   
   hips           高ᴴ         F=3     pejvo   
 
-【高计】 3件
-  altometr       高计         F=1     piv     
-  altimetr       高计ᴬᴵ       F=1     piv     
-  hipsometr      高计ᴴ        F=1     piv     
-
 【号】 3件
   numer          号          F=21    basic   
   signal         号ˢ         F=22    basic   
@@ -5316,11 +5248,6 @@
   loteri         彩ᴸ         F=3     pejvo   
   polikromi      彩ᴾ         F=2     pejvo   
 
-【裁】 3件
-  tajl           裁          F=7     basic   
-  tajlor         裁ᵀᴿ        F=9     basic   
-  arbitraci      裁ᴬ         F=6     pejvo   
-
 【罪】 3件
   kulp           罪          F=22    basic   
   krim           罪ᴷᴿ        F=23    basic   
@@ -5355,11 +5282,6 @@
   mort           死          F=100   basic   
   nekr           死ᴺ         F=5     pejvo   
   letal          死ᴸ         F=1     piv     
-
-【至】 3件
-  ĝis            至          F=30    prep    
-  almenaŭ        至ᴬ         F=1     func    
-  solstic        至ˢ         F=7     pejvo   
 
 【似】 3件
   simil          似          F=16    basic   
@@ -5411,6 +5333,11 @@
   novic          初ᴺ         F=3     pejvo   
   rudiment       初ᴿ         F=2     pejvo   
 
+【薯】 3件
+  maniok         薯          F=4     pejvo   
+  ignam          薯ᴵ         F=1     pejvo   
+  dioskore       薯ᴰ         F=1     piv     
+
 【除】 3件
   escept         除          F=8     basic   
   ektomi         除ᴱᴷ        F=24    suf     【医】切除
@@ -5436,11 +5363,6 @@
   ilumin         照ᴵ         F=10    pejvo   
   iluminaci      照ᴵᶜ        F=1     piv     
 
-【症】 3件
-  fobi           症          F=8     pejvo   
-  simptom        症ˢ         F=6     pejvo   
-  sindrom        症ˢᴺ        F=4     pejvo   
-
 【条】 3件
   stri           条          F=24    basic   
   striat         条ˢᵀ        F=1     basic   
@@ -5460,11 +5382,6 @@
   lip            唇          F=22    basic   
   labi           唇ᴸᴮ        F=2     pejvo   
   labial         唇ᴸᴸ        F=2     pejvo   
-
-【心病】 3件
-  psikopat       心病         F=1     piv     
-  kardiopati     心病ᴷ        F=1     piv     
-  psikopati      心病ᴾᴵ       F=1     piv     
 
 【振】 3件
   vibr           振          F=15    pejvo   
@@ -5501,6 +5418,11 @@
   hidr           水ᴴ         F=63    pref    
   merkred        水ᴹ         F=4     cal     
 
+【水苏】 3件
+  staki          水苏         F=2     piv     【植】イヌゴマ属
+  betonik        水苏ᴮ        F=1     pejvo   
+  stakis         水苏ˢˢ       F=1     piv     
+
 【衰】 3件
   atenu          衰          F=6     pejvo   
   kah^eksi       衰ᴷ         F=2     piv     【医】悪液質
@@ -5521,6 +5443,11 @@
   net            清ᴺ         F=19    basic   
   likvid         清ᴸ         F=12    pejvo   
 
+【精子】 3件
+  spermat        精子         F=2     piv     【生】精母細胞
+  spermati       精子ˢᴵ       F=2     piv     【植】精子(不動精子)
+  spermatozo     精子ˢᶻ       F=1     piv     
+
 【青】 3件
   cian           青          F=1     pejvo   
   livid          青ᴸ         F=2     piv     【医】青ざめた・蒼白の
@@ -5535,11 +5462,6 @@
   spin           脊          F=8     pejvo   
   first          脊ᶠ         F=7     pejvo   
   raki           脊ᴿ         F=3     piv     【医】脊椎(脊柱)
-
-【千】 3件
-  mil            千          F=32    num     
-  kilometr       千ᴷ         F=0     basic   
-  kilo           千ᴷᴵ        F=9     pejvo   
 
 【占】 3件
   okup           占          F=17    basic   
@@ -5591,6 +5513,11 @@
   gel            霜ᴳ         F=1     basic   
   prujn          霜ᴾ         F=5     pejvo   
 
+【促】 3件
+  akcel          促          F=15    basic   
+  instig         促ᴵ         F=8     basic   
+  forc           促ᶠ         F=7     pejvo   
+
 【束】 3件
   fask           束          F=12    basic   
   garb           束ᴳ         F=5     basic   
@@ -5616,6 +5543,11 @@
   histerez       滞ᴴ         F=3     pejvo   
   staz           滞ˢᶻ        F=8     piv     【医】停滞・止血
 
+【袋鼠】 3件
+  makrop         袋鼠         F=2     pejvo   
+  kanguru        袋鼠ᴷ        F=2     pejvo   
+  valabi         袋鼠ⱽ        F=1     piv     
+
 【大豆】 3件
   soj            大豆         F=10    pejvo   
   glicin         大豆ᴳ        F=2     pejvo   
@@ -5636,20 +5568,15 @@
   gnostik        知ᴳ         F=4     piv     【宗】グノーシス
   gnoz           知ᴳᶻ        F=1     piv     
 
-【智】 3件
-  saĝ            智          F=22    basic   
-  intelekt       智ᴵ         F=11    basic   
-  sprit          智ˢᴾ        F=11    basic   
-
 【痴】 3件
   demenc         痴          F=4     pejvo   
   kreten         痴ᴷ         F=2     pejvo   
   imbecil        痴ᴵ         F=2     piv     【医】中等度知的障害者
 
-【中肠】 3件
-  mesenter       中肠         F=1     piv     
-  mesoenter      中肠ᴹᴼ       F=1     piv     
-  mezenter       中肠ᴹᶻ       F=1     piv     
+【中肠ᴱ】 3件
+  mesenter       中肠ᴱ        F=1     piv     
+  mesoenter      中肠ᴱᴹᴼ      F=1     piv     
+  mezenter       中肠ᴱᴹᶻ      F=1     piv     
 
 【抽筋】 3件
   spasm          抽筋         F=8     pejvo   
@@ -5670,6 +5597,11 @@
   raz            剃          F=13    basic   
   barbir         剃ᴮ         F=3     basic   
   tonsur         剃ᵀ         F=2     pejvo   
+
+【堤】 3件
+  dig            堤          F=6     pejvo   
+  g^et           堤ᴳ̂        F=3     pejvo   
+  mole           堤ᴹ         F=1     pejvo   
 
 【帝】 3件
   imperi         帝          F=14    basic   
@@ -5736,6 +5668,11 @@
   cimitar        刀ᶜ         F=1     piv     
   jatagan        刀ᴶ         F=1     piv     
 
+【灯】 3件
+  lamp           灯          F=34    basic   
+  lantern        灯ᴸᴺ        F=10    basic   
+  lucern         灯ᴸᶜ        F=2     pejvo   
+
 【痘】 3件
   akn            痘          F=2     basic   
   variol         痘ⱽ         F=7     pejvo   
@@ -5745,11 +5682,6 @@
   egal           等          F=47    basic   
   izo            等ᴵ         F=36    pref    
   ekvivalent     等ᴱᴷ        F=11    pejvo   
-
-【糖尿】 3件
-  diabet         糖尿         F=6     pejvo   
-  glukuri        糖尿ᴳ        F=1     piv     
-  glukozuri      糖尿ᴳᶻ       F=1     piv     
 
 【逃】 3件
   fuĝ            逃          F=6     basic   
@@ -5766,6 +5698,11 @@
   furunk         毒疮ᶠ        F=2     pejvo   
   karbunkl       毒疮ᴷ        F=2     pejvo   
 
+【橡】 3件
+  kverk          橡          F=8     basic   
+  glan           橡ᴳ         F=5     pejvo   
+  robur          橡ᴿ         F=1     piv     
+
 【突】 3件
   subit          突          F=5     basic   
   impet          突ᴵ         F=11    basic   
@@ -5776,35 +5713,40 @@
   pis            尿ᴾ         F=7     pejvo   
   uro            尿ᵁᴼ        F=3     piv     【医】尿
 
-【任】 3件
-  ajn            任          F=0     func    
-  kapric         任ᴷ         F=4     basic   
-  investitur     任ᴵ         F=2     pejvo   
-
 【忍】 3件
   toler          忍          F=20    basic   
   pacienc        忍ᴾ         F=10    basic   
   stoik          忍ˢ         F=5     pejvo   
-
-【猫】 3件
-  kat            猫          F=27    basic   
-  felis          猫ᶠ         F=1     pejvo   
-  feloid         猫ᶠᴰ        F=1     pejvo   
 
 【猫头鹰】 3件
   strig          猫头鹰        F=6     basic   
   noktu          猫头鹰ᴺ       F=1     pejvo   
   otus           猫头鹰ᴼ       F=1     pejvo   
 
+【燃】 3件
+  brul           燃          F=73    basic   
+  fuel           燃ᶠ         F=1     basic   
+  fuz            燃ᶠᶻ        F=5     pejvo   
+
 【肺】 3件
   pulm           肺          F=15    basic   
   pneu^mon       肺ᴾᴺ        F=7     pejvo   
   pneu^moni      肺ᴾᴵ        F=1     piv     
 
+【柏】 3件
+  cipres         柏          F=2     pejvo   
+  taksus         柏ᵀ         F=1     pejvo   
+  kupres         柏ᴷ         F=1     piv     
+
 【白】 3件
   blank          白          F=68    basic   
   albin          白ᴬ         F=3     pejvo   
   leu^ko         白ᴸ         F=1     pejvo   
+
+【迫】 3件
+  persekut       迫          F=8     basic   
+  kompuls        迫ᴷ         F=2     piv     強制する
+  opres          迫ᴼ         F=1     piv     
 
 【帆】 3件
   vel            帆          F=24    basic   
@@ -5826,11 +5768,6 @@
   proporci       比ᴾ         F=14    basic   
   rati           比ᴿ         F=1     piv     
 
-【皮翅】 3件
-  dermapter      皮翅         F=1     piv     
-  forfikul       皮翅ᶠ        F=1     pejvo   
-  dermopter      皮翅ᴰᴼ       F=1     piv     
-
 【尾】 3件
   vost           尾          F=37    basic   
   kulas          尾ᴷ         F=4     pejvo   
@@ -5840,11 +5777,6 @@
   cent           百          F=45    num     
   hekto          百ᴴ         F=6     pejvo   
   centezimal     百ᶜᶻ        F=2     pejvo   
-
-【票】 3件
-  bilet          票          F=23    basic   
-  balot          票ᴮᴬ        F=21    basic   
-  ĉek            票ᶜ̂        F=10    basic   
 
 【敷】 3件
   pans           敷          F=4     pejvo   
@@ -5871,6 +5803,11 @@
   lapar          腹ᴸ         F=4     pejvo   
   abdomen        腹ᴬ         F=1     pejvo   
 
+【粉】 3件
+  farun          粉          F=10    basic   
+  pulvor         粉ᴾ         F=23    basic   
+  pudr           粉ᴾᴰ        F=5     basic   
+
 【墓】 3件
   tomb           墓          F=17    basic   
   katakomb       墓ᴷ         F=1     pejvo   
@@ -5896,6 +5833,11 @@
   eksplicit      明ᴱ         F=2     pejvo   
   lucid          明ᴸ         F=1     piv     
 
+【棉】 3件
+  vat            棉          F=16    basic   
+  koton          棉ᴷ         F=20    basic   
+  gosipi         棉ᴳ         F=1     piv     
+
 【木瓜】 3件
   papaj          木瓜         F=3     pejvo   
   cidoni         木瓜ᶜ        F=6     pejvo   
@@ -5911,11 +5853,6 @@
   kapacit        容ᴷ         F=5     pejvo   
   kapacitanc     容ᴷᴺ        F=2     pejvo   
 
-【卵】 3件
-  ov             卵          F=41    basic   
-  ovol           卵ᴼᴸ        F=6     pejvo   
-  kojon          卵ᴷ         F=2     piv     睾丸
-
 【利】 3件
   favor          利          F=28    basic   
   profit         利ᴾ         F=33    basic   
@@ -5925,11 +5862,6 @@
   prun           李          F=4     basic   
   prunus         李ᴾˢ        F=6     pejvo   
   padus          李ᴾᴰ        F=1     pejvo   
-
-【硫盐】 3件
-  sulfat         硫盐         F=1     piv     
-  sulfit         硫盐ˢᴵ       F=1     piv     
-  sulfinat       硫盐ˢᴺ       F=1     piv     
 
 【旅】 3件
   vojaĝ          旅          F=42    basic   
@@ -6001,6 +5933,11 @@
   sibl           嘶ˢ         F=4     pejvo   
   s^us^          嘶ˢ̂        F=2     piv     歯擦音
 
+【堡】 3件
+  fuort          堡          F=2     pejvo   
+  fortres        堡ᶠᴿ        F=1     pejvo   
+  burg           堡ᴮ         F=2     piv     【史】城塞
+
 【奸】 3件
   kokr           奸          F=3     pejvo   
   adult          奸ᴬ         F=8     pejvo   
@@ -6016,6 +5953,11 @@
   abnegaci       弃ᴬ         F=2     pejvo   
   abandon        弃ᴬᴰ        F=3     piv     【保険】委付
 
+【怕】 3件
+  tim            怕          F=44    basic   
+  fobi           怕ᶠ         F=8     pejvo   
+  fob            怕ᶠᴼ        F=2     piv     恐怖症
+
 【愿】 3件
   vol            愿          F=48    basic   
   volont         愿ⱽᴺ        F=10    basic   
@@ -6030,6 +5972,11 @@
   tir            拉          F=75    basic   
   hau^l          拉ᴴ         F=1     basic   
   trakci         拉ᵀᴷ        F=1     piv     
+
+【揉】 3件
+  kned           揉          F=8     basic   
+  masaĝ          揉ᴹ         F=3     basic   
+  tau^z          揉ᵀ         F=7     pejvo   
 
 【插】 3件
   stik           插          F=4     pejvo   
@@ -6061,20 +6008,15 @@
   rotang         棕ᴿ         F=1     pejvo   
   arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
 
-【气学家】 3件
-  meteolog       气学家        F=1     piv     
-  aerolog        气学家ᴬ       F=1     piv     
-  meteorolog     气学家ᴹᴿ      F=1     piv     
+【榕】 3件
+  fikus          榕          F=2     piv     【植】イチジク属
+  sikomor        榕ˢ         F=1     pejvo   
+  banjan         榕ᴮ         F=1     piv     
 
 【爬】 3件
   ramp           爬          F=11    basic   
   grimp          爬ᴳ         F=19    basic   
   krabl          爬ᴷ         F=2     pejvo   
-
-【猜】 3件
-  diven          猜          F=25    basic   
-  konjekt        猜ᴷ         F=5     basic   
-  spekulativ     猜ˢ         F=3     pejvo   
 
 【玻】 3件
   vitr           玻          F=53    basic   
@@ -6111,11 +6053,6 @@
   bokal          罐ᴮ         F=2     pejvo   
   kanistr        罐ᴷ         F=1     pejvo   
 
-【网】 3件
-  ret            网          F=64    basic   
-  tenis          网ᵀ         F=8     basic   
-  retikul        网ᴿᴷ        F=3     piv     
-
 【罩】 3件
   mask           罩          F=21    basic   
   kitel          罩ᴷ         F=2     basic   
@@ -6126,30 +6063,20 @@
   mitul          蚌ᴹ         F=3     pejvo   
   lima           蚌ᴸ         F=1     pejvo   
 
-【蝠】 3件
-  vespert        蝠          F=1     pejvo   
-  filostom       蝠ᶠ         F=1     piv     
-  vespertilion   蝠ⱽᴸ        F=1     piv     
-
 【蠕】 3件
   helmint        蠕          F=4     piv     【動】蠕虫
   trikin         蠕ᵀ         F=1     pejvo   
   peristalt      蠕ᴾ         F=3     piv     【生理】蠕動
 
+【醋栗】 3件
+  rib            醋栗         F=11    basic   
+  gros           醋栗ᴳ        F=4     pejvo   
+  grosulari      醋栗ᴳᴸ       F=1     piv     【植・古】スグリ属の旧称。また、セイヨウスグリの別名
+
 【醉】 3件
   rav            醉          F=9     basic   
   ebri           醉ᴱ         F=11    basic   
   ekstaz         醉ᴱᴷ        F=5     pejvo   
-
-【髓病】 3件
-  medolpati      髓病         F=1     piv     
-  mjelopati      髓病ᴹᴶ       F=1     piv     
-  medolopati     髓病ᴹᴼ       F=1     piv     
-
-【黑】 3件
-  nigr           黑          F=60    basic   
-  negr           黑ᴺᴱ        F=7     pejvo   
-  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【专制】 3件
   despot         专制         F=4     pejvo   
@@ -6165,6 +6092,11 @@
   avantaĝ        优          F=6     basic   
   elit           优ᴱ         F=2     pejvo   
   optimum        优ᴼ         F=2     pejvo   
+
+【传】 3件
+  komunik        传          F=41    basic   
+  propagand      传ᴾ         F=5     basic   
+  transmisi      传ᵀ         F=5     pejvo   
 
 【偷】 3件
   ŝtel           偷          F=33    basic   
@@ -6256,15 +6188,15 @@
   prepar         备ᴾᴾ        F=14    basic   
   ekip           备ᴱ         F=11    basic   
 
-【妆】 3件
-  tualet         妆          F=15    basic   
-  s^mink         妆ˢ̂        F=8     pejvo   
-  kosmetik       妆ᴷ         F=2     pejvo   
-
 【宽】 3件
   larĝ           宽          F=29    basic   
   liberal        宽ᴸᴮ        F=3     basic   
   larg           宽ᴸᴳ        F=2     piv     【海】横風受け・幅広
+
+【层】 3件
+  etaĝ           层          F=16    basic   
+  tavol          层ᵀ         F=22    basic   
+  stratum        层ˢᴹ        F=1     piv     
 
 【开】 3件
   ŝalt           开          F=25    basic   
@@ -6330,6 +6262,11 @@
   sekvestr       查封         F=4     pejvo   
   sekvestraci    查封ˢᶜ       F=1     pejvo   
   sekestr        查封ˢˢ       F=1     pejvo   
+
+【树懒】 3件
+  ake            树懒         F=2     piv     【動】ナマケモノ
+  bradip         树懒ᴮ        F=1     piv     
+  unau^          树懒ᵁ        F=1     piv     
 
 【样】 3件
   specimen       样          F=5     basic   
@@ -6436,6 +6373,11 @@
   lanug          绒ᴸ         F=7     pejvo   
   plus^          绒ᴾ         F=3     pejvo   
 
+【缝】 3件
+  kudr           缝          F=27    basic   
+  steb           缝ˢ         F=5     pejvo   
+  sutur          缝ˢᴿ        F=3     piv     【医】縫合
+
 【缠】 3件
   implik         缠          F=11    basic   
   obsed          缠ᴼ         F=4     pejvo   
@@ -6455,11 +6397,6 @@
   flot           舰          F=3     pejvo   
   fregat         舰ᶠᴿ        F=3     pejvo   
   vesel          舰ⱽ         F=2     pejvo   
-
-【获】 3件
-  akir           获          F=21    basic   
-  rikolt         获ᴿ         F=12    basic   
-  obten          获ᴼ         F=1     piv     
 
 【蚀】 3件
   korod          蚀          F=7     pejvo   
@@ -6485,6 +6422,11 @@
   permes         许          F=21    basic   
   licenc         许ᴸ         F=5     basic   
   lic            许ᴸᴵ        F=2     pejvo   
+
+【讽】 3件
+  satir          讽          F=4     basic   
+  karikatur      讽ᴷ         F=4     basic   
+  sarkasm        讽ˢᴿ        F=2     pejvo   
 
 【访】 3件
   vizit          访          F=19    basic   
@@ -6521,15 +6463,20 @@
   detonaci       轰ᴰ         F=6     pejvo   
   bombard        轰ᴮ         F=3     pejvo   
 
+【轴】 3件
+  aks            轴          F=18    basic   
+  pivot          轴ᴾ         F=8     pejvo   
+  s^aft          轴ˢ̂        F=5     pejvo   
+
 【迁】 3件
   migr           迁          F=35    basic   
   emigr          迁ᴱ         F=2     piv     亡命する
   emigraci       迁ᴱᶜ        F=1     piv     
 
-【邮】 3件
-  poŝt           邮          F=56    basic   
-  filatel        邮ᶠ         F=2     basic   
-  filateli       邮ᶠᴵ        F=1     pejvo   
+【远】 3件
+  tele           远          F=111   pref    
+  apoge          远ᴬ         F=2     pejvo   
+  lontan         远ᴸ         F=2     piv     遠方
 
 【释】 3件
   ekzegez        释          F=3     pejvo   
@@ -6596,6 +6543,11 @@
   muze           馆ᴹ         F=5     basic   
   pavilon        馆ᴾ         F=2     pejvo   
 
+【驯鹿】 3件
+  rangifer       驯鹿         F=2     pejvo   
+  boac           驯鹿ᴮ        F=1     pejvo   
+  karibu         驯鹿ᴷ        F=1     piv     
+
 【驳】 3件
   refut          驳          F=4     basic   
   replik         驳ᴿᴾ        F=3     pejvo   
@@ -6611,10 +6563,20 @@
   ciprin         鲤ᶜ         F=2     pejvo   
   karas          鲤ᴷˢ        F=1     piv     
 
-【齿】 3件
-  dent           齿          F=95    basic   
-  dental         齿ᴰᴸ        F=3     pejvo   
-  kanin          齿ᴷ         F=1     pejvo   
+【鲨】 3件
+  ŝark           鲨          F=5     basic   
+  skval          鲨ˢ         F=1     pejvo   
+  skvaten        鲨ˢᵀ        F=1     piv     
+
+【鸡】 3件
+  kok            鸡          F=28    basic   
+  galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
+  bantam         鸡ᴮ         F=1     piv     
+
+【黑】 3件
+  nigr           黑          F=60    basic   
+  negr           黑ᴺᴱ        F=7     pejvo   
+  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -6642,25 +6604,25 @@
   homotet        位似         F=2     piv     【数】相似拡大であること
   homoteti       位似ᴴᴵ       F=2     piv     【数】相似拡大
 
-【胃炎】 2件
-  gastrit        胃炎         F=1     piv     
-  stomakit       胃炎ˢ        F=1     piv     
+【胃ᴳ镜ˢᴷ】 2件
+  gastroskop     胃ᴳ镜ˢᴷ      F=1     piv     
+  gastroskopi    胃ᴳ镜ˢᴷᴳᴵ    F=1     piv     
 
-【胃镜】 2件
-  gastroskop     胃镜         F=1     piv     
-  gastroskopi    胃镜ᴳᴵ       F=1     piv     
+【医】 2件
+  kurac          医          F=40    basic   
+  medicin        医ᴹ         F=28    basic   
 
 【育】 2件
   kresk          育          F=43    basic   
   eduk           育ᴱ         F=35    basic   
 
-【咽炎】 2件
-  angin          咽炎         F=2     pejvo   
-  faringit       咽炎ᶠ        F=1     piv     
+【芋】 2件
+  kolokazi       芋          F=1     piv     【植】サトイモ属（Colocasia）
+  kolokasi       芋ᴷˢ        F=1     piv     【植】サトイモ
 
-【咽镜】 2件
-  faringoskop    咽镜         F=1     piv     
-  faringoskopi   咽镜ᶠᴵ       F=1     piv     
+【咽镜ˢᴷ】 2件
+  faringoskop    咽镜ˢᴷ       F=1     piv     
+  faringoskopi   咽镜ˢᴷᶠᴵ     F=1     piv     
 
 【引】 2件
   cit            引          F=23    basic   
@@ -6678,9 +6640,9 @@
   plum           羽          F=34    basic   
   volan          羽ⱽ         F=3     pejvo   
 
-【雨计】 2件
-  pluvmetr       雨计         F=1     piv     
-  pluvometr      雨计ᴾᴼ       F=1     piv     
+【雨计ᴹ】 2件
+  pluvmetr       雨计ᴹ        F=1     piv     
+  pluvometr      雨计ᴹᴾᴼ      F=1     piv     
 
 【云】 2件
   nub            云          F=24    basic   
@@ -6694,10 +6656,6 @@
   util           益          F=28    basic   
   benefic        益ᴮ         F=2     pejvo   
 
-【悦】 2件
-  plaĉ           悦          F=13    basic   
-  delekt         悦ᴰ         F=3     piv     楽しませる・喜ばせる
-
 【越】 2件
   trans          越          F=153   prep    
   ju             越ᴶ         F=3     pejvo   
@@ -6709,6 +6667,10 @@
 【延】 2件
   prokrast       延          F=14    basic   
   moratori       延ᴹ         F=1     pejvo   
+
+【炎】 2件
+  katar          炎          F=9     basic   
+  inflam         炎ᴵ         F=25    sci     
 
 【央】 2件
   centr          央          F=61    basic   
@@ -6742,10 +6704,6 @@
   oligark        寡头         F=1     pejvo   
   oligarh^       寡头ᴼᴴ̂      F=1     pejvo   
 
-【歌】 2件
-  uta            歌          F=4     pejvo   
-  tanka          歌ᵀ         F=1     pejvo   
-
 【河】 2件
   river          河          F=25    basic   
   potam          河ᴾ         F=1     piv     
@@ -6754,9 +6712,9 @@
   fajr           火          F=61    basic   
   mard           火ᴹ         F=4     cal     
 
-【火硫盐】 2件
-  pirosulfat     火硫盐        F=1     piv     
-  pirosulfit     火硫盐ᴾᴵ      F=1     piv     
+【火烈鸟】 2件
+  flameng        火烈鸟        F=2     piv     【動】フラミンゴ
+  fenikopter     火烈鸟ᶠᴱ      F=1     piv     
 
 【火枪】 2件
   musked         火枪         F=3     pejvo   
@@ -6766,29 +6724,17 @@
   girland        花环         F=2     basic   
   feston         花环ᶠ        F=2     pejvo   
 
-【我】 2件
-  mi             我          F=20    func    
-  atm            我ᴬ         F=2     piv     【理】蒸発計
-
 【介电】 2件
   permitiv       介电         F=3     pejvo   
   dielektrik     介电ᴰ        F=6     pejvo   
 
-【快】 2件
-  agrabl         快          F=10    basic   
-  alegr          快ᴬᴸ        F=4     pejvo   
-
-【械疗】 2件
-  meh^anoterapi  械疗         F=1     piv     
-  mekanikoterapi 械疗ᴹᴷ       F=1     piv     
+【海牛】 2件
+  manat          海牛         F=1     pejvo   
+  dugong         海牛ᴰ        F=1     piv     
 
 【海胆】 2件
   ekin           海胆         F=4     pejvo   
   eh^in          海胆ᴱᴴ̂      F=2     piv     【動】ウニ
-
-【海豹】 2件
-  fok            海豹         F=6     pejvo   
-  rosmar         海豹ᴿ        F=1     pejvo   
 
 【芥】 2件
   mustard        芥          F=4     basic   
@@ -6806,9 +6752,9 @@
   kern           核          F=29    basic   
   nukle          核ᴺ         F=44    basic   
 
-【核配】 2件
-  nuklegami      核配         F=1     piv     
-  nukleogami     核配ᴺᴼ       F=1     piv     
+【核ᴺ配ᴳ】 2件
+  nuklegami      核ᴺ配ᴳ       F=1     piv     
+  nukleogami     核ᴺ配ᴳᴺᴼ     F=1     piv     
 
 【革】 2件
   led            革          F=28    basic   
@@ -6825,10 +6771,6 @@
 【茅】 2件
   espart         茅          F=4     piv     【植】エスパルト
   alf            茅ᴬ         F=1     pejvo   
-
-【冠炎】 2件
-  mitrit         冠炎         F=1     piv     
-  koronariit     冠炎ᴷ        F=1     piv     
 
 【刊】 2件
   revu           刊          F=4     basic   
@@ -6849,10 +6791,6 @@
 【丸】 2件
   pilol          丸          F=3     basic   
   testik         丸ᵀ         F=6     pejvo   
-
-【丸炎】 2件
-  orkidit        丸炎         F=1     piv     
-  testikit       丸炎ᵀ        F=1     piv     
 
 【玩】 2件
   lud            玩          F=87    basic   
@@ -6894,6 +6832,10 @@
   hipokondri     疑病         F=2     pejvo   
   hipoh^ondri    疑病ᴴᴴ̂      F=1     pejvo   
 
+【橘】 2件
+  mandarin       橘          F=3     pejvo   
+  klementin      橘ᴷ         F=4     piv     
+
 【仇】 2件
   venĝ           仇          F=11    basic   
   vendet         仇ⱽᴰ        F=1     piv     
@@ -6926,14 +6868,6 @@
   muskol         筋          F=16    basic   
   tenden         筋ᵀ         F=5     pejvo   
 
-【菌吞】 2件
-  bakteriofag    菌吞         F=1     piv     
-  bakteriofag^   菌吞ᴮᴳ̂      F=1     piv     
-
-【菌杀】 2件
-  fungicid       菌杀         F=1     piv     
-  baktericid     菌杀ᴮ        F=1     piv     
-
 【近】 2件
   proksim        近          F=28    basic   
   miop           近ᴹ         F=4     basic   
@@ -6945,10 +6879,6 @@
 【掘】 2件
   fos            掘          F=27    basic   
   sape           掘ˢ         F=3     pejvo   
-
-【栗】 2件
-  kaŝtan         栗          F=12    basic   
-  maron          栗ᴹ         F=3     pejvo   
 
 【群岛】 2件
   arkipelag      群岛         F=2     pejvo   
@@ -7002,21 +6932,9 @@
   vokal          元          F=5     basic   
   vokoid         元ⱽᴰ        F=2     piv     【語】母音的音、ボコイド
 
-【原型】 2件
-  prototip       原型         F=1     piv     
-  arketip        原型ᴬ        F=1     piv     
-
-【原兽】 2件
-  protozo        原兽         F=3     pejvo   
-  tripanosom     原兽ᵀ        F=1     pejvo   
-
 【限】 2件
   fini           限          F=3     piv     【数】有限の
   restrikt       限ᴿ         F=3     piv     制限・制約
-
-【古主义】 2件
-  arh^aism       古主义        F=1     piv     
-  arkaism        古主义ᴬᴷ      F=1     piv     
 
 【弧】 2件
   ark            弧          F=34    basic   
@@ -7025,6 +6943,14 @@
 【糊】 2件
   past           糊          F=19    basic   
   amel           糊ᴬ         F=9     pejvo   
+
+【虎鲸】 2件
+  ork            虎鲸         F=2     pejvo   
+  orcin          虎鲸ᴼᶜ       F=1     piv     【動】シャチ属（Orcinus）
+
+【鼓】 2件
+  tambur         鼓          F=12    basic   
+  timbal         鼓ᵀᴸ        F=2     pejvo   
 
 【五】 2件
   kvin           五          F=31    num     
@@ -7038,17 +6964,13 @@
   princ          侯          F=17    basic   
   markiz         侯ᴹ         F=4     pejvo   
 
-【光疗】 2件
-  lumterapi      光疗         F=1     piv     
-  fototerapi     光疗ᶠ        F=1     piv     
-
 【厚叶】 2件
   krasul         厚叶         F=2     pejvo   
   semperviv      厚叶ˢ        F=1     pejvo   
 
-【口镜】 2件
-  stomatoskop    口镜         F=1     piv     
-  stomatoskopi   口镜ˢᴵ       F=1     piv     
+【口ˢ镜ˢᴷ】 2件
+  stomatoskop    口ˢ镜ˢᴷ      F=1     piv     
+  stomatoskopi   口ˢ镜ˢᴷˢᴵ    F=1     piv     
 
 【后】 2件
   post           后          F=106   prep    
@@ -7070,10 +6992,6 @@
   konstant       恒          F=24    basic   
   permanent      恒ᴾ         F=1     piv     
 
-【抗粒】 2件
-  antipartikl    抗粒         F=1     piv     
-  antikorpuskl   抗粒ᴬᴷ       F=1     piv     
-
 【校】 2件
   lice           校          F=5     basic   
   gimnazi        校ᴳ         F=4     basic   
@@ -7081,6 +6999,10 @@
 【梗】 2件
   infarkt        梗          F=4     pejvo   
   pedunkl        梗ᴾ         F=3     pejvo   
+
+【洪】 2件
+  inund          洪          F=3     basic   
+  diluv          洪ᴰ         F=2     pejvo   
 
 【甲状】 2件
   tiroid         甲状         F=9     pejvo   
@@ -7098,9 +7020,9 @@
   ladan          香脂         F=3     piv     【植】ラブダナム・香脂
   mirh           香脂ᴹ        F=1     pejvo   
 
-【高测】 2件
-  altometri      高测         F=1     piv     
-  hipsometri     高测ᴴ        F=1     piv     
+【高计ᴹ】 2件
+  altometr       高计ᴹ        F=1     piv     
+  altimetr       高计ᴹᴬᴵ      F=1     piv     
 
 【劫】 2件
   kaper          劫          F=7     pejvo   
@@ -7122,9 +7044,9 @@
   ost            骨          F=52    basic   
   skelet         骨ˢ         F=7     basic   
 
-【骨病】 2件
-  ostopati       骨病         F=1     piv     
-  osteopati      骨病ᴼᴱ       F=1     piv     
+【骨病ᴾ】 2件
+  ostopati       骨病ᴾ        F=1     piv     
+  osteopati      骨病ᴾᴼᴱ      F=1     piv     
 
 【此】 2件
   c^i            此          F=42    func    
@@ -7186,10 +7108,6 @@
   trigonometri   三角         F=3     pejvo   
   trigon         三角ᵀᴿ       F=2     piv     【解】三角
 
-【参】 2件
-  stab           参          F=7     basic   
-  referenc       参ᴿ         F=6     basic   
-
 【山核桃】 2件
   karj           山核桃        F=2     piv     【植】ヒッコリー
   pekan          山核桃ᴾ       F=3     piv     【植】ペカン
@@ -7234,9 +7152,9 @@
   ambici         志          F=4     basic   
   grafi          志ᴳ         F=94    sci     【医】書字障害(失書)
 
-【支镜】 2件
-  bronkoskop     支镜         F=1     piv     
-  bronkoskopi    支镜ᴮᴵ       F=1     piv     
+【支ᴮ镜ˢᴷ】 2件
+  bronkoskop     支ᴮ镜ˢᴷ      F=1     piv     
+  bronkoskopi    支ᴮ镜ˢᴷᴮᴵ    F=1     piv     
 
 【止】 2件
   ĉes            止          F=10    basic   
@@ -7246,6 +7164,10 @@
   privat         私          F=17    basic   
   partikular     私ᴾᵀ        F=3     pejvo   
 
+【至】 2件
+  ĝis            至          F=30    prep    
+  solstic        至ˢ         F=7     pejvo   
+
 【次】 2件
   foj            次          F=39    basic   
   sekundar       次ˢ         F=2     pejvo   
@@ -7254,13 +7176,17 @@
   magnet         磁          F=66    basic   
   magnetofon     磁ᴹᶠ        F=0     basic   
 
-【耳镜】 2件
-  otoskop        耳镜         F=1     piv     
-  otoskopi       耳镜ᴼᴵ       F=1     piv     
+【耳ᴼᵀ镜ˢᴷ】 2件
+  otoskop        耳ᴼᵀ镜ˢᴷ     F=1     piv     
+  otoskopi       耳ᴼᵀ镜ˢᴷᴼᴵ   F=1     piv     
 
 【自治】 2件
   au^tonom       自治         F=7     pejvo   
   au^tonomi      自治ᴬᴵ       F=3     pejvo   
+
+【自动】 2件
+  aŭtomat        自动         F=18    basic   
+  au^tomaci      自动ᴬᶜ       F=1     pejvo   
 
 【自发】 2件
   spontan        自发         F=4     pejvo   
@@ -7278,25 +7204,13 @@
   dizel          柴油         F=6     pejvo   
   disel          柴油ᴰˢ       F=1     pejvo   
 
-【射声】 2件
-  radiofon       射声         F=1     piv     
-  radiofoni      射声ᴿᴵ       F=1     piv     
-
-【射疗】 2件
-  radioterapi    射疗         F=1     piv     
-  aktinoterapi   射疗ᴬ        F=1     piv     
-
-【射计】 2件
-  radiometr      射计         F=1     piv     
-  aktinometr     射计ᴬ        F=1     piv     
+【射ᴿ声ᶠᴼ】 2件
+  radiofon       射ᴿ声ᶠᴼ      F=1     piv     
+  radiofoni      射ᴿ声ᶠᴼᴿᴵ    F=1     piv     
 
 【赦】 2件
   amnesti        赦          F=3     pejvo   
   absolv         赦ᴬᴮ        F=1     pejvo   
-
-【斜计】 2件
-  klinometr      斜计         F=1     piv     
-  strabometr     斜计ˢ        F=1     piv     
 
 【邪】 2件
   pervers        邪          F=3     pejvo   
@@ -7305,6 +7219,10 @@
 【勺】 2件
   kuler          勺          F=9     basic   
   s^kop          勺ˢ̂        F=2     piv     あか汲み
+
+【爵】 2件
+  baron          爵          F=6     pejvo   
+  duk            爵ᴰ         F=5     pejvo   
 
 【主祭】 2件
   prepost        主祭         F=2     pejvo   
@@ -7346,9 +7264,13 @@
   rekompenc      酬          F=4     basic   
   honorari       酬ᴴ         F=2     pejvo   
 
-【十二声】 2件
-  dodekafon      十二声        F=1     piv     
-  dodekafoni     十二声ᴰᴵ      F=1     piv     
+【集邮】 2件
+  filatel        集邮         F=2     basic   
+  filateli       集邮ᶠᴵ       F=1     pejvo   
+
+【住】 2件
+  loĝ            住          F=42    basic   
+  setl           住ˢ         F=3     piv     定住する・入植する
 
 【汁】 2件
   suk            汁          F=26    basic   
@@ -7382,10 +7304,6 @@
   ej             所          F=743   suf     
   kontor         所ᴷ         F=4     pejvo   
 
-【薯】 2件
-  maniok         薯          F=4     pejvo   
-  ignam          薯ᴵ         F=1     pejvo   
-
 【助】 2件
   help           助          F=53    basic   
   adjunkt        助ᴬ         F=3     pejvo   
@@ -7406,9 +7324,17 @@
   sciur          松鼠         F=3     basic   
   zizel          松鼠ᶻ        F=1     pejvo   
 
+【症】 2件
+  simptom        症          F=6     pejvo   
+  sindrom        症ˢᴺ        F=4     pejvo   
+
 【笑】 2件
   rid            笑          F=31    basic   
   komik          笑ᴷ         F=7     basic   
+
+【肖】 2件
+  portret        肖          F=4     basic   
+  sozi           肖ˢ         F=2     pejvo   
 
 【蕉】 2件
   banan          蕉          F=4     basic   
@@ -7434,13 +7360,13 @@
   viŝ            拭          F=16    basic   
   s^vabr         拭ˢ̂        F=3     pejvo   
 
-【色测】 2件
-  kolormetri     色测         F=1     piv     
-  kolorometri    色测ᴷᴼ       F=1     piv     
+【色测ᴹᵀ】 2件
+  kolormetri     色测ᴹᵀ       F=1     piv     
+  kolorometri    色测ᴹᵀᴷᴼ     F=1     piv     
 
-【色计】 2件
-  kolormetr      色计         F=1     piv     
-  kolorometr     色计ᴷᴼ       F=1     piv     
+【色计ᴹ】 2件
+  kolormetr      色计ᴹ        F=1     piv     
+  kolorometr     色计ᴹᴷᴼ      F=1     piv     
 
 【触】 2件
   tuŝ            触          F=40    basic   
@@ -7450,9 +7376,9 @@
   manĝ           食          F=86    basic   
   eklips         食ᴱ         F=16    pejvo   
 
-【食管镜】 2件
-  ezofagoskop    食管镜        F=1     piv     
-  ezofagoskopi   食管镜ᴱᴵ      F=1     piv     
+【食管镜ˢᴷ】 2件
+  ezofagoskop    食管镜ˢᴷ      F=1     piv     
+  ezofagoskopi   食管镜ˢᴷᴱᴵ    F=1     piv     
 
 【辱】 2件
   blasfem        辱          F=5     basic   
@@ -7462,53 +7388,21 @@
   etend          伸          F=14    basic   
   ekstens        伸ᴱᴷ        F=3     piv     伸展
 
+【侵】 2件
+  invad          侵          F=4     pejvo   
+  infest         侵ᴵᶠ        F=3     piv     群がり侵入する・蔓延する
+
 【心医】 2件
   psikiatr       心医         F=1     pejvo   
   psikiatri      心医ᴾᴵ       F=3     pejvo   
-
-【心学家】 2件
-  psikolog       心学家        F=1     piv     
-  kardiolog      心学家ᴷ       F=1     piv     
-
-【心记】 2件
-  kardiograf     心记         F=1     piv     
-  kardiografi    心记ᴷᴵ       F=1     piv     
-
-【振具】 2件
-  vibrator       振具         F=1     piv     
-  oscilator      振具ᴼ        F=1     piv     
-
-【神家】 2件
-  teist          神家         F=1     piv     
-  deist          神家ᴰ        F=1     piv     
-
-【神治】 2件
-  teokrat        神治         F=1     piv     
-  teokrati       神治ᵀᴵ       F=1     piv     
-
-【神主义】 2件
-  teism          神主义        F=1     piv     
-  deism          神主义ᴰ       F=1     piv     
 
 【神经】 2件
   nerv           神经         F=22    basic   
   neŭr           神经ᴺᵁ̆      F=20    sci     
 
-【神经学】 2件
-  nervologi      神经学        F=1     piv     
-  neu^rologi     神经学ᴺᵁ̆     F=1     piv     
-
 【臣】 2件
   ministr        臣          F=33    basic   
   vasal          臣ⱽ         F=2     pejvo   
-
-【震学】 2件
-  sismologi      震学         F=1     piv     
-  seismologi     震学ˢᴱ       F=1     piv     
-
-【震记】 2件
-  sismograf      震记         F=1     piv     
-  seismograf     震记ˢᴱ       F=1     piv     
 
 【逗】 2件
   kom            逗          F=9     basic   
@@ -7521,18 +7415,6 @@
 【垂体】 2件
   hipofiz        垂体         F=3     piv     【解】下垂体
   pituitari      垂体ᴾ        F=1     piv     
-
-【水仙】 2件
-  narcis         水仙         F=4     pejvo   
-  jonkvil        水仙ᴶ        F=1     pejvo   
-
-【水苏】 2件
-  staki          水苏         F=2     piv     【植】イヌゴマ属
-  betonik        水苏ᴮ        F=1     pejvo   
-
-【睡】 2件
-  dorm           睡          F=46    basic   
-  piĵam          睡ᴾ         F=1     basic   
 
 【睡莲】 2件
   nimfe          睡莲         F=2     pejvo   
@@ -7558,18 +7440,6 @@
   politik        政          F=50    basic   
   polit          政ᴾᴼ        F=2     pejvo   
 
-【政学】 2件
-  politologi     政学         F=1     piv     
-  politikologi   政学ᴾᴷ       F=1     piv     
-
-【政学家】 2件
-  politolog      政学家        F=1     piv     
-  politikolog    政学家ᴾᴷ      F=1     piv     
-
-【星学】 2件
-  astronom       星学         F=1     piv     
-  astrologi      星学ᴬᴸ       F=1     piv     
-
 【正视】 2件
   eu^metrop      正视         F=2     piv     【医】正視
   emetrop        正视ᴱᴹ       F=1     piv     
@@ -7577,10 +7447,6 @@
 【精液】 2件
   sperm          精液         F=11    pejvo   
   c^ur           精液ᶜ̂       F=3     piv     精液(俗語)
-
-【声计】 2件
-  sonmetr        声计         F=1     piv     
-  fonometr       声计ᶠ        F=1     piv     
 
 【西】 2件
   okcident       西          F=23    basic   
@@ -7594,13 +7460,17 @@
   vek            醒          F=13    basic   
   sobr           醒ˢ         F=7     basic   
 
-【青植】 2件
-  cianfit        青植         F=1     piv     
-  cianofit       青植ᶜᴼ       F=1     piv     
+【青植ᶠ】 2件
+  cianfit        青植ᶠ        F=1     piv     
+  cianofit       青植ᶠᶜᴼ      F=1     piv     
 
 【税】 2件
   impost         税          F=44    basic   
   akciz          税ᴬ         F=5     pejvo   
+
+【惜】 2件
+  domaĝ          惜          F=5     basic   
+  bedaŭr         惜ᴮ         F=9     basic   
 
 【石南】 2件
   erik           石南         F=3     pejvo   
@@ -7610,6 +7480,10 @@
   asbest         石棉         F=2     pejvo   
   amiant         石棉ᴬᴹ       F=1     pejvo   
 
+【雪松】 2件
+  cedr           雪松         F=4     pejvo   
+  deodar         雪松ᴰ        F=1     piv     
+
 【雪车】 2件
   sled           雪车         F=2     basic   
   lug^           雪车ᴸ        F=2     pejvo   
@@ -7618,13 +7492,9 @@
   precedenc      先例         F=2     pejvo   
   precedent      先例ᴾᵀ       F=1     pejvo   
 
-【千足】 2件
-  kilopod        千足         F=1     piv     
-  skolopendr     千足ˢ        F=1     pejvo   
-
-【栓症】 2件
-  emboloz        栓症         F=1     piv     
-  tromboz        栓症ᵀ        F=1     piv     
+【千】 2件
+  mil            千          F=32    num     
+  kilo           千ᴷᴵ        F=9     pejvo   
 
 【潜】 2件
   plonĝ          潜          F=7     basic   
@@ -7642,13 +7512,9 @@
   gland          腺          F=12    pejvo   
   aden           腺ᴬ         F=10    piv     【解】【医】腺（adeno-、結合形。aden/o=Glan
 
-【腺病】 2件
-  adenpati       腺病         F=1     piv     
-  adenopati      腺病ᴬᴼ       F=1     piv     
-
-【全形】 2件
-  holomorf       全形         F=1     piv     
-  holomorfi      全形ᴴᴵ       F=1     piv     
+【腺ᴬ病ᴾ】 2件
+  adenpati       腺ᴬ病ᴾ       F=1     piv     
+  adenopati      腺ᴬ病ᴾᴬᴼ     F=1     piv     
 
 【相关】 2件
   korelaci       相关         F=3     pejvo   
@@ -7662,6 +7528,10 @@
   gazon          草坪         F=3     pejvo   
   razen          草坪ᴿ        F=1     pejvo   
 
+【藻ᴮ藻ᶠᶜ】 2件
+  bangific       藻ᴮ藻ᶠᶜ      F=1     piv     
+  bangiofic      藻ᴮ藻ᶠᶜᴮᴼ    F=1     piv     
+
 【送】 2件
   send           送          F=41    basic   
   eksped         送ᴱ         F=6     basic   
@@ -7670,10 +7540,6 @@
   ŝajn           像          F=34    basic   
   statu          像ˢ         F=5     basic   
 
-【促】 2件
-  akcel          促          F=15    basic   
-  forc           促ᶠ         F=7     pejvo   
-
 【即】 2件
   tuj            即          F=15    func    
   ekstemporal    即ᴱ         F=2     pejvo   
@@ -7681,10 +7547,6 @@
 【足】 2件
   pied           足          F=81    basic   
   pod            足ᴾᴼ        F=29    sci     
-
-【速计】 2件
-  rapidometr     速计         F=1     piv     
-  takimetr       速计ᵀ        F=1     piv     
 
 【属】 2件
   aparten        属          F=6     basic   
@@ -7710,17 +7572,21 @@
   krur           腿          F=18    basic   
   gamb           腿ᴳ         F=4     basic   
 
-【苔植】 2件
-  brifit         苔植         F=1     piv     
-  briofit        苔植ᴮᴼ       F=1     piv     
-
-【袋鼠】 2件
-  makrop         袋鼠         F=2     pejvo   
-  kanguru        袋鼠ᴷ        F=2     pejvo   
+【苔ᴮ植ᶠ】 2件
+  brifit         苔ᴮ植ᶠ       F=1     piv     
+  briofit        苔ᴮ植ᶠᴮᴼ     F=1     piv     
 
 【托】 2件
   kolb           托          F=2     pejvo   
   korbel         托ᴷᴿ        F=3     pejvo   
+
+【担子菌ᴹᶜ】 2件
+  bazidimicet    担子菌ᴹᶜ      F=1     piv     
+  bazidiomicet   担子菌ᴹᶜᴮᴼ    F=1     piv     
+
+【担子菌ᴹᴵ】 2件
+  bazidimikot    担子菌ᴹᴵ      F=1     piv     
+  bazidiomikot   担子菌ᴹᴵᴮᴼ    F=1     piv     
 
 【探】 2件
   esplor         探          F=30    basic   
@@ -7762,14 +7628,6 @@
   asert          断          F=3     basic   
   intermit       断ᴵ         F=9     pejvo   
 
-【地学】 2件
-  geologi        地学         F=1     piv     
-  topologi       地学ᵀ        F=1     piv     
-
-【地学家】 2件
-  geolog         地学家        F=1     piv     
-  topolog        地学家ᵀ       F=1     piv     
-
 【地籍】 2件
   katastr        地籍         F=3     pejvo   
   kadastr        地籍ᴷᴰ       F=1     pejvo   
@@ -7777,14 +7635,6 @@
 【地鼠】 2件
   talp           地鼠         F=5     pejvo   
   miogal         地鼠ᴹ        F=1     pejvo   
-
-【地测】 2件
-  geometri       地测         F=1     piv     
-  geometr        地测ᴳᴱ       F=1     piv     
-
-【地记】 2件
-  geograf        地记         F=1     piv     
-  topograf       地记ᵀ        F=1     piv     
 
 【地铁】 2件
   metro          地铁         F=3     pejvo   
@@ -7814,10 +7664,6 @@
   kapitel        柱头         F=4     pejvo   
   stigm          柱头ˢ        F=1     pejvo   
 
-【虫杀】 2件
-  insekticid     虫杀         F=1     piv     
-  oksiuricid     虫杀ᴼ        F=1     piv     
-
 【著】 2件
   signifik       著          F=2     piv     【数】有意である
   signifikanc    著ˢᴺ        F=3     piv     【統計】有意性
@@ -7830,9 +7676,9 @@
   likvesk        潮解         F=2     piv     【化】潮解する
   delikvesk      潮解ᴰ        F=1     piv     
 
-【超感】 2件
-  hiperestez     超感         F=1     piv     
-  hiperestezi    超感ᴴᴵ       F=1     piv     
+【超感ᴱ】 2件
+  hiperestez     超感ᴱ        F=1     piv     
+  hiperestezi    超感ᴱᴴᴵ      F=1     piv     
 
 【跳】 2件
   salt           跳          F=47    basic   
@@ -7846,9 +7692,9 @@
   helikopter     直升机        F=1     basic   
   ciklogir       直升机ᶜ       F=1     basic   
 
-【直肠镜】 2件
-  rektumoskop    直肠镜        F=1     piv     
-  rektumoskopi   直肠镜ᴿᴵ      F=1     piv     
+【直肠镜ˢᴷ】 2件
+  rektumoskop    直肠镜ˢᴷ      F=1     piv     
+  rektumoskopi   直肠镜ˢᴷᴿᴵ    F=1     piv     
 
 【痛】 2件
   dolor          痛          F=42    basic   
@@ -7865,10 +7711,6 @@
 【低】 2件
   bas            低          F=7     pejvo   
   depresi        低ᴰ         F=4     pejvo   
-
-【堤】 2件
-  g^et           堤          F=3     pejvo   
-  mole           堤ᴹ         F=1     pejvo   
 
 【底】 2件
   fund           底          F=23    basic   
@@ -7926,13 +7768,13 @@
   azale          杜鹃         F=2     pejvo   
   rododendr      杜鹃ᴿ        F=1     pejvo   
 
+【努】 2件
+  pen            努          F=15    basic   
+  streb          努ˢ         F=3     pejvo   
+
 【度】 2件
   grad           度          F=30    basic   
   skal           度ˢ         F=13    basic   
-
-【土学家】 2件
-  pedolog        土学家        F=1     piv     
-  grundolog      土学家ᴳ       F=1     piv     
 
 【怒】 2件
   koler          怒          F=18    basic   
@@ -7946,29 +7788,9 @@
   ĵet            投          F=67    basic   
   spekul         投ˢ         F=7     pejvo   
 
-【灯】 2件
-  lamp           灯          F=34    basic   
-  lucern         灯ᴸᶜ        F=2     pejvo   
-
 【当】 2件
   deĵor          当          F=13    basic   
   lombard        当ᴸ         F=9     pejvo   
-
-【等形】 2件
-  izomorf        等形         F=1     piv     
-  izomorfi       等形ᴵᴵ       F=1     piv     
-
-【等分】 2件
-  mitoz          等分         F=2     piv     【生】有糸分裂
-  kariokinez     等分ᴷ        F=1     piv     
-
-【糖血】 2件
-  glukemi        糖血         F=1     piv     
-  glukozemi      糖血ᴳᶻ       F=1     piv     
-
-【同形】 2件
-  homomorf       同形         F=1     piv     
-  homomorfi      同形ᴴᴵ       F=1     piv     
 
 【同伦】 2件
   homotop        同伦         F=2     piv     【数】ホモトピー的
@@ -7982,14 +7804,6 @@
   patent         特许         F=11    pejvo   
   koncesi        特许ᴷ        F=6     pejvo   
 
-【毒学】 2件
-  toksologi      毒学         F=1     piv     
-  virusologi     毒学ⱽ        F=1     piv     
-
-【毒学家】 2件
-  toksolog       毒学家        F=1     piv     
-  virusolog      毒学家ⱽ       F=1     piv     
-
 【毒蛇】 2件
   viper          毒蛇         F=1     pejvo   
   vipur          毒蛇ⱽᵁ       F=2     pejvo   
@@ -7998,21 +7812,13 @@
   unik           独          F=7     basic   
   apart          独ᴬ         F=13    basic   
 
-【橡】 2件
-  kverk          橡          F=8     basic   
-  glan           橡ᴳ         F=5     pejvo   
-
-【南】 2件
-  sud            南          F=28    basic   
-  antarkt        南ᴬ         F=5     basic   
+【内ᴱᴰ镜ˢᴷ】 2件
+  endoskop       内ᴱᴰ镜ˢᴷ     F=1     piv     
+  endoskopi      内ᴱᴰ镜ˢᴷᴱᴵ   F=1     piv     
 
 【肉】 2件
   viand          肉          F=21    basic   
   karn           肉ᴷ         F=27    basic   
-
-【尿学】 2件
-  urologi        尿学         F=1     piv     
-  urinologi      尿学ᵁᴺ       F=1     piv     
 
 【尿酸盐】 2件
   urat           尿酸盐        F=2     piv     【化】尿酸塩
@@ -8025,10 +7831,6 @@
 【忍冬】 2件
   kaprifoli      忍冬         F=2     pejvo   
   lonicer        忍冬ᴸ        F=1     pejvo   
-
-【燃】 2件
-  brul           燃          F=73    basic   
-  fuel           燃ᶠ         F=1     pejvo   
 
 【粘】 2件
   muk            粘          F=14    pejvo   
@@ -8046,10 +7848,6 @@
   dors           背          F=33    basic   
   parker         背ᴾ         F=5     pejvo   
 
-【肺炎】 2件
-  pulmit         肺炎         F=1     piv     
-  pneu^monit     肺炎ᴾᴺ       F=1     piv     
-
 【倍】 2件
   obl            倍          F=56    suf     
   ploid          倍ᴾ         F=9     piv     二倍体の(倍数性)
@@ -8066,17 +7864,9 @@
   fototip        拍型         F=1     piv     
   fototipi       拍型ᶠᴵ       F=1     piv     
 
-【柏】 2件
-  cipres         柏          F=2     pejvo   
-  taksus         柏ᵀ         F=1     pejvo   
-
 【白喉】 2件
   difteri        白喉         F=2     pejvo   
   difterit       白喉ᴰᵀ       F=1     pejvo   
-
-【迫】 2件
-  persekut       迫          F=8     basic   
-  opres          迫ᴼ         F=1     piv     
 
 【八】 2件
   ok             八          F=24    num     
@@ -8122,9 +7912,13 @@
   mantel         披          F=13    basic   
   pelerin        披ᴾ         F=1     pejvo   
 
-【皮炎】 2件
-  dermit         皮炎         F=1     piv     
-  dermatit       皮炎ᴰᵀ       F=1     piv     
+【疲】 2件
+  lac            疲          F=16    basic   
+  langvor        疲ᴸᴺ        F=3     pejvo   
+
+【皮ᴰ翅】 2件
+  dermapter      皮ᴰ翅        F=1     piv     
+  dermopter      皮ᴰ翅ᴰᴼ      F=1     piv     
 
 【碑】 2件
   monument       碑          F=4     basic   
@@ -8142,6 +7936,10 @@
   difeomorf      微分同胚       F=2     piv     【数】微分同相性
   difeomorfi     微分同胚ᴰᴵ     F=2     piv     【数】微分同相写像
 
+【微镜ˢᴷ】 2件
+  mikroskop      微镜ˢᴷ       F=1     piv     
+  mikroskopi     微镜ˢᴷᴹᴵ     F=1     piv     
+
 【微风】 2件
   briz           微风         F=2     pejvo   
   zefir          微风ᶻ        F=3     pejvo   
@@ -8158,6 +7956,10 @@
   neces          必          F=18    basic   
   nepr           必ᴺᴾ        F=5     basic   
 
+【百合】 2件
+  lili           百合         F=8     basic   
+  martagon       百合ᴹ        F=1     piv     
+
 【百万】 2件
   milion         百万         F=7     num     
   mega           百万ᴹᴳ       F=9     pejvo   
@@ -8166,9 +7968,13 @@
   timian         百里香        F=2     pejvo   
   serpil         百里香ˢ       F=1     pejvo   
 
+【票】 2件
+  bilet          票          F=23    basic   
+  ĉek            票ᶜ̂        F=10    basic   
+
 【描】 2件
   pentr          描          F=23    basic   
-  piktur         描ᴾᴷ        F=1     piv     
+  desegn         描ᴰ         F=26    basic   
 
 【敏】 2件
   sagac          敏          F=5     basic   
@@ -8197,10 +8003,6 @@
 【舞】 2件
   danc           舞          F=31    basic   
   bal            舞ᴮ         F=6     basic   
-
-【葡】 2件
-  vit            葡          F=5     basic   
-  ampelops       葡ᴬ         F=1     pejvo   
 
 【副】 2件
   adverb         副          F=1     basic   
@@ -8250,9 +8052,9 @@
   juvel          宝          F=9     basic   
   trezor         宝ᵀ         F=5     basic   
 
-【胞学】 2件
-  c^elologi      胞学         F=1     piv     
-  citologi       胞学ᶜ        F=1     piv     
+【放】 2件
+  las            放          F=56    basic   
+  emancip        放ᴱ         F=6     pejvo   
 
 【蓬】 2件
   vil            蓬          F=3     pejvo   
@@ -8326,10 +8128,6 @@
   superstiĉ      迷          F=2     basic   
   zelot          迷ᶻ         F=2     pejvo   
 
-【棉】 2件
-  vat            棉          F=16    basic   
-  koton          棉ᴷ         F=20    basic   
-
 【模】 2件
   model          模          F=14    basic   
   s^ablon        模ˢ̂        F=5     pejvo   
@@ -8346,9 +8144,9 @@
   blind          盲          F=18    basic   
   anopsi         盲ᴬ         F=2     piv     【医】半盲・視野欠損
 
-【木植】 2件
-  magnolifit     木植         F=1     piv     
-  magnoliofit    木植ᴹᴼ       F=1     piv     
+【木ᴹᴳ植ᶠ】 2件
+  magnolifit     木ᴹᴳ植ᶠ      F=1     piv     
+  magnoliofit    木ᴹᴳ植ᶠᴹᴼ    F=1     piv     
 
 【木棉】 2件
   kapok          木棉         F=4     pejvo   
@@ -8358,9 +8156,9 @@
   okul           目          F=67    basic   
   oftalm         目ᴼᶠ        F=8     pejvo   
 
-【目镜】 2件
-  oftalmoskop    目镜         F=1     piv     
-  oftalmoskopi   目镜ᴼᴵ       F=1     piv     
+【目ᴼᶠ镜ˢᴷ】 2件
+  oftalmoskop    目ᴼᶠ镜ˢᴷ     F=1     piv     
+  oftalmoskopi   目ᴼᶠ镜ˢᴷᴼᴵ   F=1     piv     
 
 【役】 2件
   servut         役          F=5     pejvo   
@@ -8414,9 +8212,9 @@
   krem           酪          F=19    basic   
   fromaĝ         酪ᶠ         F=9     basic   
 
-【卵源】 2件
-  ovogoni        卵源         F=1     piv     
-  ovogenez       卵源ᴼᶻ       F=1     piv     
+【梨】 2件
+  pir            梨          F=22    basic   
+  pirus          梨ᴾˢ        F=1     piv     
 
 【率】 2件
   procent        率          F=7     basic   
@@ -8426,13 +8224,13 @@
   alte           立葵         F=2     pejvo   
   alce           立葵ᴬᶜ       F=2     piv     【植】タチアオイ属
 
-【立体声】 2件
-  stereofon      立体声        F=1     piv     
-  stereofoni     立体声ˢᴵ      F=1     piv     
+【立体声ᶠᴼ】 2件
+  stereofon      立体声ᶠᴼ      F=1     piv     
+  stereofoni     立体声ᶠᴼˢᴵ    F=1     piv     
 
-【立体镜】 2件
-  stereoskop     立体镜        F=1     piv     
-  stereoskopi    立体镜ˢᴵ      F=1     piv     
+【立体镜ˢᴷ】 2件
+  stereoskop     立体镜ˢᴷ      F=1     piv     
+  stereoskopi    立体镜ˢᴷˢᴵ    F=1     piv     
 
 【流】 2件
   flu            流          F=85    basic   
@@ -8445,10 +8243,6 @@
 【力】 2件
   potenc         力          F=23    basic   
   dinamik        力ᴰ         F=11    pejvo   
-
-【厘】 2件
-  centi          厘          F=5     pejvo   
-  centimetr      厘ᶜᴹ        F=0     basic   
 
 【累】 2件
   akumul         累          F=9     pejvo   
@@ -8546,10 +8340,6 @@
   boben          圈          F=15    pejvo   
   cirk           圈ᶜ         F=3     pejvo   
 
-【堡】 2件
-  fuort          堡          F=2     pejvo   
-  burg           堡ᴮ         F=2     piv     【史】城塞
-
 【夸】 2件
   fanfaron       夸          F=6     basic   
   bombast        夸ᴮ         F=2     pejvo   
@@ -8574,21 +8364,13 @@
   vast           广          F=31    basic   
   ampleks        广ᴬ         F=14    basic   
 
-【怕】 2件
-  tim            怕          F=44    basic   
-  fob            怕ᶠ         F=2     piv     恐怖症
-
 【扁桃】 2件
   migdal         扁桃         F=10    pejvo   
   tonsil         扁桃ᵀ        F=3     pejvo   
 
-【揉】 2件
-  kned           揉          F=8     basic   
-  tau^z          揉ᵀ         F=7     pejvo   
-
-【无感】 2件
-  anestez        无感         F=1     piv     
-  senestez       无感ˢ        F=1     piv     
+【拱】 2件
+  volb           拱          F=9     pejvo   
+  forniks        拱ᶠ         F=3     pejvo   
 
 【无产】 2件
   prolet         无产         F=6     basic   
@@ -8602,13 +8384,13 @@
   naved          梭          F=6     pejvo   
   navet          梭ᴺᵀ        F=1     pejvo   
 
+【棍】 2件
+  klab           棍          F=6     pejvo   
+  madz           棍ᴹ         F=2     piv     【史】鎚矛
+
 【椒】 2件
   pipr           椒          F=12    basic   
   piper          椒ᴾᴱ        F=1     piv     
-
-【榕】 2件
-  fikus          榕          F=2     piv     【植】イチジク属
-  sikomor        榕ˢ         F=1     pejvo   
 
 【榴】 2件
   granat         榴          F=4     pejvo   
@@ -8618,25 +8400,13 @@
   kornic         檐          F=4     pejvo   
   vizier         檐ⱽ         F=3     pejvo   
 
-【毫】 2件
-  mili           毫          F=6     pejvo   
-  milimetr       毫ᴹᴹ        F=0     basic   
+【气ᴳ计ᴹ】 2件
+  gasmetr        气ᴳ计ᴹ       F=1     piv     
+  gasometr       气ᴳ计ᴹᴳᴼ     F=1     piv     
 
 【气管】 2件
   trake          气管         F=6     pejvo   
   trah^e         气管ᵀᴴ̂      F=3     pejvo   
-
-【气管炎】 2件
-  trah^eit       气管炎        F=1     piv     
-  trakeit        气管炎ᵀᴷ      F=1     piv     
-
-【气管切】 2件
-  trah^eotomi    气管切        F=1     piv     
-  trakeotomi     气管切ᵀᴷ      F=1     piv     
-
-【气生】 2件
-  aerobi         气生         F=1     piv     
-  gasogen        气生ᴳ        F=1     piv     
 
 【淤】 2件
   aluvi          淤          F=4     pejvo   
@@ -8662,6 +8432,10 @@
   sau^r          爬虫         F=4     piv     【動】トカゲ類
   reptili        爬虫ᴿ        F=1     pejvo   
 
+【猜】 2件
+  diven          猜          F=25    basic   
+  konjekt        猜ᴷ         F=5     basic   
+
 【猴桃】 2件
   kiv            猴桃         F=3     pejvo   
   aktinidi       猴桃ᴬ        F=2     piv     【植】マタタビ属
@@ -8674,10 +8448,6 @@
   klap           瓣          F=25    pejvo   
   petal          瓣ᴾ         F=14    pejvo   
 
-【硅盐】 2件
-  siliciat       硅盐         F=8     piv     【鉱】ケイ酸塩
-  silikat        硅盐ˢᴷ       F=1     piv     
-
 【碎】 2件
   frakas         碎          F=7     basic   
   fragment       碎ᶠᴳ        F=4     pejvo   
@@ -8686,9 +8456,17 @@
   fenestr        窗          F=35    basic   
   giĉet          窗ᴳ         F=1     basic   
 
+【簧】 2件
+  risort         簧          F=17    pejvo   
+  anc^           簧ᴬ         F=2     pejvo   
+
 【粮】 2件
   proviant       粮          F=6     pejvo   
   viktuali       粮ⱽ         F=1     piv     
+
+【网】 2件
+  ret            网          F=64    basic   
+  retikul        网ᴿᴷ        F=3     piv     
 
 【翅】 2件
   pter           翅          F=18    sci     【動】翼・ひれ(ナガスクジラ属)
@@ -8714,17 +8492,17 @@
   embri          胚          F=13    pejvo   
   blast          胚ᴮ         F=10    piv     【生】胚・胚葉
 
-【胚源】 2件
-  embrigenez     胚源         F=1     piv     
-  embriogenez    胚源ᴱᴼ       F=1     piv     
+【胚源ᴳ】 2件
+  embrigenez     胚源ᴳ        F=1     piv     
+  embriogenez    胚源ᴳᴱᴼ      F=1     piv     
 
-【胚植】 2件
-  embrifit       胚植         F=1     piv     
-  embriofit      胚植ᴱᴼ       F=1     piv     
+【胚植ᶠ】 2件
+  embrifit       胚植ᶠ        F=1     piv     
+  embriofit      胚植ᶠᴱᴼ      F=1     piv     
 
-【胚切】 2件
-  embritomi      胚切         F=1     piv     
-  embriotomi     胚切ᴱᴼ       F=1     piv     
+【胚切ᵀᴹ】 2件
+  embritomi      胚切ᵀᴹ       F=1     piv     
+  embriotomi     胚切ᵀᴹᴱᴼ     F=1     piv     
 
 【胖】 2件
   obez           胖          F=3     pejvo   
@@ -8737,6 +8515,10 @@
 【臀】 2件
   pug            臀          F=8     pejvo   
   grop           臀ᴳ         F=4     piv     【動】尻
+
+【苹】 2件
+  pom            苹          F=33    basic   
+  malus          苹ᴹ         F=1     piv     
 
 【蝗】 2件
   akrid          蝗          F=3     basic   
@@ -8758,10 +8540,6 @@
   acet           醋          F=7     pejvo   
   vinagr         醋ⱽ         F=10    pejvo   
 
-【醋栗】 2件
-  rib            醋栗         F=11    basic   
-  gros           醋栗ᴳ        F=4     pejvo   
-
 【霍乱】 2件
   h^oler         霍乱         F=5     pejvo   
   kolera         霍乱ᴷ        F=1     pejvo   
@@ -8782,37 +8560,25 @@
   mjel           髓          F=7     pejvo   
   medol          髓ᴹᴰ        F=12    pejvo   
 
-【髓炎】 2件
-  mjelit         髓炎         F=1     piv     
-  medolit        髓炎ᴹᴰ       F=1     piv     
-
-【德】 2件
-  virt           德          F=11    basic   
-  moral          德ᴹ         F=22    basic   
-
-【炫】 2件
-  parad          炫          F=8     pejvo   
-  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
+【髓ᴹᴰ病ᴾ】 2件
+  medolpati      髓ᴹᴰ病ᴾ      F=1     piv     
+  medolopati     髓ᴹᴰ病ᴾᴹᴼ    F=1     piv     
 
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
 
-【举】 2件
-  lev            举          F=44    basic   
-  kondut         举ᴷ         F=9     basic   
+【丝分】 2件
+  mitoz          丝分         F=2     piv     【生】有糸分裂
+  kariokinez     丝分ᴷ        F=1     piv     
 
 【义】 2件
   justic         义          F=9     pejvo   
   deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
 
-【乐家】 2件
-  optimist       乐家         F=1     piv     
-  hedonist       乐家ᴴ        F=1     piv     
-
-【乐主义】 2件
-  optimism       乐主义        F=1     piv     
-  hedonism       乐主义ᴴ       F=1     piv     
+【举】 2件
+  lev            举          F=44    basic   
+  kondut         举ᴷ         F=9     basic   
 
 【书】 2件
   libr           书          F=93    basic   
@@ -8862,10 +8628,6 @@
   agr            农          F=14    pejvo   
   agrikultur     农ᴬᴷ        F=5     pejvo   
 
-【农学】 2件
-  agronom        农学         F=1     piv     
-  agronomi       农学ᴬᴵ       F=1     piv     
-
 【冻】 2件
   krio           冻          F=5     piv     【理】寒冷・低温
   kongel         冻ᴷᴺ        F=2     piv     冷凍する
@@ -8886,9 +8648,9 @@
   kart           卡          F=41    basic   
   slip           卡ˢ         F=1     pejvo   
 
-【卤化】 2件
-  bromid         卤化         F=1     piv     
-  halogenid      卤化ᴴ        F=1     piv     
+【压ᵀ计ᴹ】 2件
+  tensimetr      压ᵀ计ᴹ       F=1     piv     
+  tensiometr     压ᵀ计ᴹᵀᴼ     F=1     piv     
 
 【厕】 2件
   latrin         厕          F=1     pejvo   
@@ -8918,6 +8680,10 @@
   inspir         启          F=6     basic   
   revelaci       启ᴿ         F=4     pejvo   
 
+【哑】 2件
+  mut            哑          F=10    basic   
+  raŭk           哑ᴿ         F=4     basic   
+
 【哼】 2件
   ronk           哼          F=3     basic   
   grunt          哼ᴳ         F=2     pejvo   
@@ -8934,14 +8700,6 @@
   hurl           嚎          F=3     pejvo   
   ulul           嚎ᵁ         F=3     pejvo   
 
-【囊炎】 2件
-  bursit         囊炎         F=1     piv     
-  foliklit       囊炎ᶠ        F=1     piv     
-
-【囊菌】 2件
-  askomicet      囊菌         F=1     piv     
-  askomikot      囊菌ᴬᴷ       F=1     piv     
-
 【囤】 2件
   stapl          囤          F=4     pejvo   
   akapar         囤ᴬ         F=3     pejvo   
@@ -8949,10 +8707,6 @@
 【园】 2件
   ĝarden         园          F=39    basic   
   park           园ᴾ         F=19    basic   
-
-【围心】 2件
-  perikard       围心         F=1     piv     
-  perikardi      围心ᴾᴵ       F=1     piv     
 
 【圣餐】 2件
   komuni         圣餐         F=4     pejvo   
@@ -8986,10 +8740,6 @@
   seren          宁          F=9     basic   
   prefer         宁ᴾ         F=10    basic   
 
-【宫】 2件
-  palac          宫          F=7     basic   
-  uter           宫ᵁ         F=16    pejvo   
-
 【寻】 2件
   serĉ           寻          F=22    basic   
   klaft          寻ᴷ         F=2     pejvo   
@@ -9002,10 +8752,6 @@
   kurten         帘          F=14    basic   
   persien        帘ᴾ         F=1     pejvo   
 
-【异形】 2件
-  alotrop        异形         F=3     piv     【化】同素体の・同素形の
-  alomorf        异形ᴬᴹ       F=1     piv     
-
 【张】 2件
   toni           张          F=8     piv     【生】緊張(筋緊張)
   tonus          张ᵀˢ        F=1     piv     
@@ -9013,6 +8759,18 @@
 【归】 2件
   atribu         归          F=3     pejvo   
   atribut        归ᴬᵀ        F=1     pejvo   
+
+【德】 2件
+  virt           德          F=11    basic   
+  moral          德ᴹ         F=22    basic   
+
+【忧】 2件
+  angor          忧          F=5     pejvo   
+  anksi          忧ᴬᴷ        F=2     piv     【医】不安
+
+【怀】 2件
+  sin            怀          F=24    basic   
+  nostalgi       怀ᴺ         F=2     pejvo   
 
 【恼】 2件
   irit           恼          F=3     basic   
@@ -9086,17 +8844,21 @@
   fusil          枪          F=4     pejvo   
   pistol         枪ᴾ         F=6     pejvo   
 
+【枫】 2件
+  acer           枫          F=4     pejvo   
+  negund         枫ᴺ         F=1     piv     
+
 【柜】 2件
   ŝrank          柜          F=20    basic   
   komod          柜ᴷ         F=1     pejvo   
 
+【柠】 2件
+  limon          柠          F=3     pejvo   
+  citron         柠ᶜ         F=12    pejvo   
+
 【栅】 2件
   krad           栅          F=20    basic   
   hurd           栅ᴴ         F=3     pejvo   
-
-【树学】 2件
-  arbologi       树学         F=1     piv     
-  dendrologi     树学ᴰ        F=1     piv     
 
 【桦】 2件
   betul          桦          F=2     basic   
@@ -9122,14 +8884,6 @@
   nitr           氮          F=19    sci     
   azot           氮ᴬ         F=3     pejvo   
 
-【氮盐】 2件
-  nitrat         氮盐         F=1     piv     
-  nitrit         氮盐ᴺᴵ       F=1     piv     
-
-【氯盐】 2件
-  klorat         氯盐         F=1     piv     
-  klorit         氯盐ᴷᴵ       F=1     piv     
-
 【污】 2件
   makul          污          F=18    basic   
   polu           污ᴾ         F=23    sci     
@@ -9146,9 +8900,9 @@
   ŝmir           涂          F=19    basic   
   stuk           涂ˢ         F=7     pejvo   
 
-【渗计】 2件
-  osmozmetr      渗计         F=1     piv     
-  osmozometr     渗计ᴼᴼ       F=1     piv     
+【渗计ᴹ】 2件
+  osmozmetr      渗计ᴹ        F=1     piv     
+  osmozometr     渗计ᴹᴼᴼ      F=1     piv     
 
 【满】 2件
   plen           满          F=151   basic   
@@ -9158,9 +8912,17 @@
   plag^          滩          F=3     pejvo   
   strand         滩ˢ         F=1     pejvo   
 
+【灭】 2件
+  esting         灭          F=14    basic   
+  eksterm        灭ᴱᴷ        F=9     pejvo   
+
 【灵】 2件
   spirit         灵          F=23    basic   
   spiritual      灵ˢᴸ        F=2     pejvo   
+
+【炫】 2件
+  parad          炫          F=8     pejvo   
+  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
 
 【炼】 2件
   kupel          炼          F=3     piv     【化】灰吹きする
@@ -9190,25 +8952,13 @@
   ĉas            猎          F=44    basic   
   pred           猎ᴾ         F=5     pejvo   
 
-【电解】 2件
-  elektrolit     电解         F=1     piv     
-  elektroliz     电解ᴱᶻ       F=1     piv     
+【玫】 2件
+  roz            玫          F=35    basic   
+  eglanteri      玫ᴱ         F=1     piv     
 
 【电型】 2件
   elektrotip     电型         F=1     piv     
   elektrotipi    电型ᴱᴵ       F=1     piv     
-
-【电疗】 2件
-  faradiz        电疗         F=2     pejvo   
-  galvanoterapi  电疗ᴳ        F=1     piv     
-
-【电计】 2件
-  elektrometr    电计         F=1     piv     
-  galvanometr    电计ᴳ        F=1     piv     
-
-【电镜】 2件
-  elektroskop    电镜         F=1     piv     
-  galvanoskop    电镜ᴳ        F=1     piv     
 
 【疗】 2件
   terapi         疗          F=55    sci     
@@ -9238,10 +8988,6 @@
   alun           矾          F=5     pejvo   
   vitriol        矾ⱽ         F=7     pejvo   
 
-【矿化】 2件
-  arsenid        矿化         F=1     piv     
-  selenid        矿化ˢ        F=1     piv     
-
 【码】 2件
   kod            码          F=27    basic   
   jard           码ᴶ         F=2     pejvo   
@@ -9249,10 +8995,6 @@
 【砖】 2件
   brik           砖          F=15    basic   
   adob           砖ᴬ         F=1     pejvo   
-
-【磷盐】 2件
-  fosfat         磷盐         F=1     piv     
-  fosfit         磷盐ᶠᴵ       F=1     piv     
 
 【离】 2件
   for            离          F=200   func    
@@ -9281,10 +9023,6 @@
 【笔】 2件
   penik          笔          F=9     basic   
   krajon         笔ᴷ         F=15    basic   
-
-【红胞】 2件
-  eritrocit      红胞         F=3     pejvo   【医】赤血球
-  hemati         红胞ᴴ        F=1     pejvo   
 
 【红树】 2件
   mangl          红树         F=2     pejvo   
@@ -9317,10 +9055,6 @@
 【经济】 2件
   ekonomi        经济         F=33    basic   
   ekonomik       经济ᴱᴷ       F=5     basic   
-
-【经爱】 2件
-  bibliofil      经爱         F=1     piv     
-  bibliofili     经爱ᴮᴵ       F=1     piv     
 
 【结核】 2件
   ftiz           结核         F=4     pejvo   
@@ -9358,17 +9092,9 @@
   border         缘          F=3     pejvo   
   afin           缘ᴬ         F=4     piv     類縁・親和
 
-【缝】 2件
-  kudr           缝          F=27    basic   
-  steb           缝ˢ         F=5     pejvo   
-
 【罚】 2件
   pun            罚          F=28    basic   
   penal          罚ᴾᴸ        F=3     pejvo   
-
-【肠炎】 2件
-  enterit        肠炎         F=1     piv     
-  ileit          肠炎ᴵ        F=1     piv     
 
 【肾】 2件
   ren            肾          F=10    basic   
@@ -9402,14 +9128,6 @@
   art            艺          F=81    basic   
   meti           艺ᴹ         F=11    basic   
 
-【节炎】 2件
-  artrit         节炎         F=1     piv     
-  gangliit       节炎ᴳ        F=1     piv     
-
-【苇】 2件
-  kan            苇          F=14    pejvo   
-  fragmit        苇ᶠ         F=1     pejvo   
-
 【茧】 2件
   kal            茧          F=5     basic   
   kokon          茧ᴷᴷ        F=3     pejvo   
@@ -9438,10 +9156,6 @@
   muŝ            蝇          F=20    basic   
   sirfed         蝇ˢ         F=1     pejvo   
 
-【裤】 2件
-  pantalon       裤          F=12    basic   
-  kalson         裤ᴷ         F=7     basic   
-
 【计】 2件
   statistik      计          F=9     basic   
   termometr      计ᵀ         F=0     basic   
@@ -9453,10 +9167,6 @@
 【训】 2件
   trejn          训          F=11    basic   
   instrukci      训ᴵ         F=6     pejvo   
-
-【讽】 2件
-  karikatur      讽          F=4     basic   
-  sarkasm        讽ˢ         F=2     pejvo   
 
 【设】 2件
   supoz          设          F=14    basic   
@@ -9510,9 +9220,9 @@
   diskret        谨          F=6     pejvo   
   skrupul        谨ˢ         F=5     pejvo   
 
-【谱镜】 2件
-  spektroskop    谱镜         F=1     piv     
-  spektroskopi   谱镜ˢᴵ       F=1     piv     
+【谱镜ˢᴷ】 2件
+  spektroskop    谱镜ˢᴷ       F=1     piv     
+  spektroskopi   谱镜ˢᴷˢᴵ     F=1     piv     
 
 【贡】 2件
   kontribu       贡          F=5     basic   
@@ -9578,10 +9288,6 @@
   kartilag       软骨         F=3     pejvo   
   kondr          软骨ᴷᴺ       F=4     piv     【解】軟骨
 
-【轴】 2件
-  aks            轴          F=18    basic   
-  s^aft          轴ˢ̂        F=5     pejvo   
-
 【较】 2件
   kompar         较          F=14    basic   
   komparativ     较ᴷᵀ        F=4     pejvo   
@@ -9597,10 +9303,6 @@
 【还】 2件
   plu            还          F=21    func    
   ankoraŭ        还ᴬ         F=4     func    
-
-【远声】 2件
-  telefon        远声         F=1     piv     
-  telefoni       远声ᵀᴵ       F=1     piv     
 
 【递归】 2件
   rikur          递归         F=3     piv     【情報】再帰
@@ -9630,10 +9332,6 @@
   fer            铁          F=66    basic   
   fero           铁ᶠᴼ        F=4     pejvo   
 
-【铅盐】 2件
-  plumbat        铅盐         F=1     piv     
-  plumbit        铅盐ᴾᴵ       F=1     piv     
-
 【银】 2件
   arĝent         银          F=10    basic   
   bank           银ᴮ         F=34    basic   
@@ -9662,10 +9360,6 @@
   akr            锐          F=26    basic   
   akut           锐ᴬᵀ        F=9     pejvo   
 
-【锡盐】 2件
-  stanat         锡盐         F=1     piv     
-  stanit         锡盐ˢᴵ       F=1     piv     
-
 【锣】 2件
   tamtam         锣          F=2     pejvo   
   gong           锣ᴳ         F=1     pejvo   
@@ -9682,9 +9376,9 @@
   divan          长椅         F=2     pejvo   
   kanap          长椅ᴷ        F=2     pejvo   
 
-【闪镜】 2件
-  stroboskop     闪镜         F=1     piv     
-  stroboskopi    闪镜ˢᴵ       F=1     piv     
+【闪ˢ镜ˢᴷ】 2件
+  stroboskop     闪ˢ镜ˢᴷ      F=1     piv     
+  stroboskopi    闪ˢ镜ˢᴷˢᴵ    F=1     piv     
 
 【问】 2件
   demand         问          F=26    basic   
@@ -9750,6 +9444,10 @@
   ekzorc         驱魔         F=4     pejvo   
   ekzorciz       驱魔ᴱᶻ       F=1     pejvo   
 
+【驴】 2件
+  azen           驴          F=9     basic   
+  kiang          驴ᴷ         F=1     piv     
+
 【驼】 2件
   kamel          驼          F=11    basic   
   alpak          驼ᴬ         F=1     pejvo   
@@ -9758,25 +9456,13 @@
   rajd           骑          F=24    basic   
   kavaleri       骑ᴷ         F=2     pejvo   
 
-【鱼学家】 2件
-  ih^tiolog      鱼学家        F=1     piv     
-  iktiolog       鱼学家ᴵᴷ      F=1     piv     
-
 【鱼龙】 2件
   iktiosau^r     鱼龙         F=2     pejvo   
   ih^tiosau^r    鱼龙ᴵᴴ̂      F=1     pejvo   
 
-【鲨】 2件
-  ŝark           鲨          F=5     basic   
-  skval          鲨ˢ         F=1     pejvo   
-
 【鳞】 2件
   skvam          鳞          F=13    pejvo   
   lodikl         鳞ᴸ         F=1     pejvo   
-
-【鸡】 2件
-  kok            鸡          F=28    basic   
-  galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
 
 【鸥】 2件
   mev            鸥          F=3     basic   
@@ -9790,7 +9476,7 @@
   kazuar         鹤鸵         F=2     pejvo   
   kasuar         鹤鸵ᴷˢ       F=1     pejvo   
 
-【龙骨】 2件
-  kil            龙骨         F=5     pejvo   
-  karen          龙骨ᴷᴿ       F=5     pejvo   
+【齿】 2件
+  dent           齿          F=95    basic   
+  dental         齿ᴰᴸ        F=3     pejvo   
 

@@ -1,0 +1,298 @@
+{
+  "approval": "2026-11-27　オウシュウナラ、キクラゲ属、サッカー、ネグンドカエデ、レモンの実\nrobur　木ᴿᴮ → 橡ᴿ。オウシュウナラ（Quercus robur）を、ナラ・カシ類 kverk＝橡、ドングリ glan＝橡ᴳ と同じ字で覚える。中国基準で4→15画。種小名と語根の綴りが一致する。\naŭrikulari　菌ᴬᵁ̆ → 木耳。PIVは子実体の耳の形を説明し、同義語に orelfungo を挙げる。木は典型的な生育場所、耳は形を示す。中国語名「木耳」と日本語の「木耳（キクラゲ）」にも通じ、11→10画。\nfutbal　球ᶠ → 足球。主に足を使う球技で、英語 football の語構成と中国語「足球」に対応する。11→18画。既存の一語根 futbal/o、複合の pied/pilk/o、uson/a futbal/o（アメリカンフットボール）の分解と語釈を保つ。新版の無印「足球」は独立語根を優先する。\nnegund　木ᴺᴳ → 枫ᴺ。ネグンドカエデ（Acer negundo）に、属の acer＝枫 と共通の一字を用いる。日本語の名称・学名とも対応し、4→8画。無印「枫」は従来どおり acer に属する。\ncitron　果ᶜ → 柠ᶜ。6月に一般的な「果」にまとめた後、10月に limon＝柠、limonad＝柠水 を採用した。PIVは citron をレモンの実、limon をその木とする。新版でも無印「柠」の所有者に limon を明示指定して、果実と木を識別する。8→9画。学習者辞書に残る「シトロン」も含め、語釈と citron/prem/il/o などの分解を維持する。\nhorde＝麦ᴴ と tritik＝麦 を維持。旧表記 木ᴿᴮ・菌ᴬᵁ̆・球ᶠ・木ᴺᴳ・果ᶜ の識別子位置を予約する。新版の木耳o・足球oは独立語根を優先し、固定旧版は従来の複合読みを保つ。PIV2020.html の該当見出しは101582・9643・37002・80609・18176行、limon は70218行。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-27",
+  "changes": [
+    {
+      "root": "robur",
+      "old_k": "木",
+      "new_k": "橡",
+      "old_disp": "木ᴿᴮ",
+      "new_disp": "橡ᴿ",
+      "old_row": {
+        "root": "robur",
+        "kanji": "木",
+        "id": "rb",
+        "id_super": "ᴿᴮ",
+        "disp": "木ᴿᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "robur",
+        "kanji": "橡",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "橡ᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "橡"
+      },
+      "new_id": "r",
+      "k_changed": true
+    },
+    {
+      "root": "au^rikulari",
+      "old_k": "菌",
+      "new_k": "木耳",
+      "old_disp": "菌ᴬᵁ̆",
+      "new_disp": "木耳",
+      "old_row": {
+        "root": "au^rikulari",
+        "kanji": "菌",
+        "id": "aŭ",
+        "id_super": "ᴬᵁ̆",
+        "disp": "菌ᴬᵁ̆",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "au^rikulari",
+        "kanji": "木耳",
+        "id": "",
+        "id_super": "",
+        "disp": "木耳",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木耳"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "futbal",
+      "old_k": "球",
+      "new_k": "足球",
+      "old_disp": "球ᶠ",
+      "new_disp": "足球",
+      "old_row": {
+        "root": "futbal",
+        "kanji": "球",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "球ᶠ",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "球"
+      },
+      "new_row": {
+        "root": "futbal",
+        "kanji": "足球",
+        "id": "",
+        "id_super": "",
+        "disp": "足球",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "足球"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "negund",
+      "old_k": "木",
+      "new_k": "枫",
+      "old_disp": "木ᴺᴳ",
+      "new_disp": "枫ᴺ",
+      "old_row": {
+        "root": "negund",
+        "kanji": "木",
+        "id": "ng",
+        "id_super": "ᴺᴳ",
+        "disp": "木ᴺᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "negund",
+        "kanji": "枫",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "枫ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "枫"
+      },
+      "new_id": "n",
+      "k_changed": true
+    },
+    {
+      "root": "citron",
+      "old_k": "果",
+      "new_k": "柠",
+      "old_disp": "果ᶜ",
+      "new_disp": "柠ᶜ",
+      "old_row": {
+        "root": "citron",
+        "kanji": "果",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "果ᶜ",
+        "band": "pejvo",
+        "F": "12",
+        "groupkey": "果"
+      },
+      "new_row": {
+        "root": "citron",
+        "kanji": "柠",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "柠ᶜ",
+        "band": "pejvo",
+        "F": "12",
+        "groupkey": "柠"
+      },
+      "new_id": "c",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "robur": {
+      "root": "robur",
+      "k": "橡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "5",
+      "E": "0.3333",
+      "D": "15",
+      "P": "0.707"
+    },
+    "au^rikulari": {
+      "root": "au^rikulari",
+      "k": "木耳",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "10",
+      "E": "1",
+      "D": "10",
+      "P": "0.007"
+    },
+    "futbal": {
+      "root": "futbal",
+      "k": "足球",
+      "band": "basic",
+      "br": "0",
+      "F": "6",
+      "st": "18",
+      "lat": "6",
+      "E": "0.3333",
+      "D": "18",
+      "P": "-0.246"
+    },
+    "negund": {
+      "root": "negund",
+      "k": "枫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "6",
+      "E": "0.75",
+      "D": "8",
+      "P": "-0.118"
+    },
+    "citron": {
+      "root": "citron",
+      "k": "柠",
+      "band": "pejvo",
+      "br": "1",
+      "F": "12",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "-1.865"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "robur": "piv",
+    "au^rikulari": "piv",
+    "futbal": "content",
+    "negund": "piv",
+    "citron": "pejvo"
+  },
+  "explicit_keep": {},
+  "verification_controls": {
+    "limon": "柠",
+    "limonad": "柠水",
+    "kverk": "橡",
+    "glan": "橡ᴳ",
+    "acer": "枫",
+    "lign": "木",
+    "orel": "耳",
+    "pied": "足",
+    "pilk": "球",
+    "horde": "麦ᴴ",
+    "tritik": "麦",
+    "fung": "菌",
+    "frukt": "果",
+    "strob": "松ˢ",
+    "hif": "菌丝"
+  },
+  "base_owners": {
+    "柠": "limon"
+  },
+  "retired_identifiers": {
+    "robur": {
+      "k": "木",
+      "id": "rb",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "au^rikulari": {
+      "k": "菌",
+      "id": "aŭ",
+      "band": "piv",
+      "F": 1,
+      "P": 0.134
+    },
+    "futbal": {
+      "k": "球",
+      "id": "f",
+      "band": "basic",
+      "F": 6,
+      "P": -1.009
+    },
+    "negund": {
+      "k": "木",
+      "id": "ng",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "citron": {
+      "k": "果",
+      "id": "c",
+      "band": "pejvo",
+      "F": 12,
+      "P": -1.99
+    }
+  },
+  "reverse_compatibility": {
+    "木ᴿᴮ": "robur",
+    "菌ᴬᵁ̆": "au^rikulari",
+    "球ᶠ": "futbal",
+    "木ᴺᴳ": "negund",
+    "果ᶜ": "citron"
+  }
+}

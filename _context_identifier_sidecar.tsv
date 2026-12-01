@@ -1,0 +1,41 @@
+sense_key	segment	canonical_segment	kanji	id	id_super	disp	rule_id	position	head_regex	gloss_regex	note
+end.endo	end	end	内	en	ᴱᴺ	内ᴱᴺ	endo_prefix	first	^end/osmoz(?:/|$)		endo-osmosis の end-=内方。義務接尾辞 -end- と別。
+fag.phago	fag	fag	吞	fg	ᶠᴳ	吞ᶠᴳ	phago_combining	any	^(?:bakteri/o/fag/o|fag/o/cit(?:/|$)|antrop/o/fag(?:/|$)|makro/fag(?:/|$))		-phago-/-phage=貪食。ブナ fag/o と別。
+sial.saliva	sial	sial	唾	si	ˢᴵ	唾ˢᴵ	sialo_combining	first	^sial/.+/	(?i)saliv	複合語内の sial-=唾液。地質 SiAl と別。
+rink.beak	rink	rink	嘴	r	ᴿ	嘴ᴿ	rhyncho_combining	nonfirst	^ornit/o/rink(?:/|$)		ornithorhynchus の -rhynch-=嘴。
+uri.uria	uri	ur	尿	ur	ᵁᴿ	尿ᵁᴿ	uria_suffix	nonfirst			非語頭 -uria=尿症。同系結合形 ur- と同一alias。鳥 Uria と別。
+citr.citrus	citr	citr	柑	ci	ᶜᴵ	柑ᶜᴵ	citro_chemical	any		【化】	化学語中の citr-=柑橘。弦楽器 citr/o と別。
+met.methoxy	met	met	甲	me	ᴹᴱ	甲ᴹᴱ	methoxy_prefix	any	(?:^met/$|(?:^|/)met/oksi(?:/|$))		methoxy/meth- の met-=メチル基。単独の化学接頭辞見出し met/ を含み、動詞 met/i と別。
+om.tumor	om	om	瘤	om	ᴼᴹ	瘤ᴼᴹ	oma_suffix	nonfirst		(?i)Tumor|腫|瘤|Neoplasm|Angiomo|granulom|papilom	医学 -oma=腫瘍。腫瘍名を参照する派生と接尾辞見出し -om/ を含み、電気単位 om/o と別。
+lip.lipid	lip	lip	脂	li	ᴸᴵ	脂ᴸᴵ	lipo_combining	first	^lip/(?:o|om|oid)/		科学結合形 lipo-=脂肪。唇 lip/o と別。
+organ.organize	organ	organizaci	组	or	ᴼᴿ	组ᴼᴿ	organize_stem	any	(?:^|/)organ/iz(?:/|$)		CSV2890で裁定済みだった organiz=组を、接頭複合を含む現行 organ/iz 分節へ復元。器官 organ/o=器とは別。
+desinfekt.remove	des	des	消	ds	ᴰˢ	消ᴰˢ	desinfekt_restore	first	^des/infekt(?:/|$)		旧whole-root desinfekt=消毒を現行分節へ復元する語限定の消。
+desinfekt.poison	infekt	infekt	毒	i	ᴵ	毒ᴵ	desinfekt_restore	nonfirst	^des/infekt(?:/|$)		旧whole-root desinfekt=消毒を現行分節へ復元する語限定の毒。一般 infekt=染は維持。
+induktanc.electric	indukt	indukt	电	i	ᴵ	电ᴵ	inductance_restore	any	(?:^|/)indukt/anc(?:/|$)		旧whole-root induktanc=电感を接頭複合を含む現行分節へ復元する電気文脈。
+induktanc.sense	anc	anc	感	a	ᴬ	感ᴬ	inductance_restore	nonfirst	(?:^|/)indukt/anc(?:/|$)		旧whole-root induktanc=电感を接頭複合を含む現行分節へ復元する接尾断片。
+trinitr.nitro	nitr	nitr	硝	n	ᴺ	硝ᴺ	trinitro_restore	nonfirst	^tri/nitr(?:/|$)		旧whole-root trinitr=三硝を復元。一般 nitr=氮と別のnitro基文脈。
+retorik.rhetoric	retor	retor	修	rt	ᴿᵀ	修ᴿᵀ	rhetoric_restore	first	^retor/ik(?:/|$)		旧whole-root retorik=修辞を現行分節へ復元する修。
+retorik.diction	ik	ik	辞	i	ᴵ	辞ᴵ	rhetoric_restore	nonfirst	^retor/ik(?:/|$)		旧whole-root retorik=修辞を現行分節へ復元する辞。一般-ik断片は維持。
+avangard.guard	gard	gard	卫	gr	ᴳᴿ	卫ᴳᴿ	avantgarde_restore	nonfirst	^avan/gard(?:/|$)		旧whole-root avangard=前卫を復元。avan=前は既存割当を使用。
+efedrin.ephedra	efedr	efedr	麻黄			麻黄	ephedrine_restore	any	(?:^|/)efedr/in(?:/|$)		旧whole-root efedrin=麻黄碱を接頭複合を含む現行分節へ復元する薬名文脈。
+efedrin.alkaloid	in	in	碱	i	ᴵ	碱ᴵ	ephedrine_restore	nonfirst	(?:^|/)efedr/in(?:/|$)		旧whole-root efedrin=麻黄碱を接頭複合を含め復元。女性接尾-inとは別。
+stimulin.hormone	in	in	素	i	ᴵ	素ᴵ	stimulin_restore	nonfirst	(?:^|/)stimul/in(?:/|$)		旧whole-root stimulin=激素を接頭複合を含め復元。stimul=激は既存割当を使用。
+celuloz.fiber	celul	celul	纤	c	ᶜ	纤ᶜ	cellulose_restore	any	(?:^|/)celul/oz(?:/|$)		旧whole-root celuloz=纤素を現行分節へ復元。一般 celul=胞と別。
+celuloz.substance	oz	oz	素	o	ᴼ	素ᴼ	cellulose_restore	nonfirst	(?:^|/)celul/oz(?:/|$)		旧whole-root celuloz=纤素を復元。病症・糖・富のoz文脈とは別。
+varianc.square	vari	vari	方	v	ⱽ	方ⱽ	variance_restore	any	(?:^|/)vari/anc(?:/|$)		旧whole-root varianc=方差を接頭複合を含む現行分節へ復元する方。
+varianc.difference	anc	anc	差	an	ᴬᴺ	差ᴬᴺ	variance_restore	nonfirst	(?:^|/)vari/anc(?:/|$)		旧whole-root varianc=方差を接頭複合を含む現行分節へ復元する差。
+civiliz.teach	civil	civiliz	教	c	ᶜ	教ᶜ	civilize_restore	any	(?:^|/)civil/iz(?:/|$)		CSV2890で裁定済みだった旧civiliz=教を接頭複合を含む現行分節へ復元。civil単独=民は維持。
+dekrement.decrease	de	dekrement	减	dk	ᴰᴷ	减ᴰᴷ	decrement_restore	first	^de/krement(?:/|$)		旧whole-root dekrement=减を現行分節へ復元。krement=变と組み合わせて减/变。
+himen.membrane	himen	himen	膜	h	ᴴ	膜ᴴ	hymeno_combining	first	^himen/o/(?:pter|micet)(?:/|$)		Hymenoptera/Hymenomycetes の hymen-=膜。処女膜 himen/o と別。
+nau^t.naut	nau^t	nau^t	航	na	ᴺᴬ	航ᴺᴬ	naut_suffix	nonfirst			非語頭 -naut-=航海者。nau^t/o と別。
+cer.horn	cer	cer	角	c	ᶜ	角ᶜ	cero_horn	any	^rin/o/cer(?:/|$)		rhinoceros の -cer-=角。
+hipo.horse	hipo	hipo	马	h	ᴴ	马ᴴ	hippo_prefix	first	^hipo/(?:drom|kas\^tan|kastan|potam|grif)(?:/|$)		hippo-=馬。hypo-=亜と別。
+et.ethoxy	et	etil	乙			乙	ethoxy_prefix	first	^(?:et/$|et/oksi(?:/|$))		etil/ethyl の結合形。単独の化学接頭辞見出し et/ を含む同一形態系alias。
+mes.meso	mes	mez	中			中	meso_prefix	first	^mes/enter(?:/|$)		meso- の過細分解形。mez と同一形態系alias。
+meso.middle	meso	mez	中			中	meso_prefix	first	^meso(?:/|$)		meso-=中。mez と同一形態系alias。
+kastan.variant	kastan	kas^tan	栗			栗	kastan_variant	any	^hipo/kastan(?:/|$)		kas^tan のPIV綴り変種。
+tuj.plant	tuj	tuj	侧柏			侧柏	tuja_plant	any	^tuj/o$	【植】	植物 Thuja。副詞 tuj=即 と別。
+tuj.chemical	tuj	tuj	侧柏			侧柏	tuja_chemical	first	^tuj/(?:an|ol|on)/o$		Thuja由来の化学名。副詞 tuj=即 と別。
+log.allure	log	log	诱	l	ᴸ	诱ᴸ	log_allure	first	^log/o$	魅力|魅惑|誘惑	誘惑義の独立見出し。-log（学者）および海事義と別。
+log.nautical_meter	log	log	计	l	ᴸ	计ᴸ	log_nautical_meter	first	^log/o$	【海】.*測程器	船速を測る測程器の log。-log（学者）と別。
+log.logbook	log	log	记	l	ᴸ	记ᴸ	log_logbook	first	^log/libr/o$	【海】	航海日誌の log=記録。-log（学者）と別。

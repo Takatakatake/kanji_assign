@@ -140,6 +140,21 @@ KNOWN = {'蛾','气学家','气学','气计','高计','高测','脉炎','菌学'
          '胃炎','乐主义','乐家','肠炎','色计','神经学','振具','渗计','速计',
          '咏','旋','架','梗','相关','硫','胖'}
 
+# 2026-10-17: carry exactly the five historical owners after internal-ID
+# group migration. Require the same owner AND only former group members;
+# never erase superscripts to classify arbitrary new groups as ratified.
+# Evidence: mirror_identifier_sync_20261017/root_priority_review.json.
+MIRROR_RATIFIED = {
+    '气ᴳ计ᴹ': ('gasmetr', ['aerometr', 'atmometr', 'gasmetr', 'gasometr']),
+    '渗计ᴹ': ('osmozmetr', ['osmozmetr', 'osmozometr']),
+    '胚源ᴳ': ('embrigenez', ['embrigenez', 'embriogenez']),
+    '色计ᴹ': ('kolormetr', ['kolormetr', 'kolorometr']),
+    '苔ᴮ植ᶠ': ('brifit', ['brifit', 'briofit']),
+}
+def inherited_mirror_ratification(gk, base_root, members):
+    rec = MIRROR_RATIFIED.get(gk)
+    return bool(rec and base_root == rec[0] and {r['root'] for r in members} <= set(rec[1]))
+
 # tier0内部の「機能形態素base(prep/suf/pref/correl/num/func) vs CSV2890 basic内容語衛星」= §5/§6確定機能層。
 # 従来 tier() は basic/suf/pref を一律tier0に潰すため 0<0=false でこのカテゴリを検出できなかった(盲点)。
 # 2026-07-20 第24回で全47群を精査=全て方針§5/§6の確定機能形態素割当(mal反/ig使/ist家/uj器/il具/ec性/
@@ -173,6 +188,7 @@ for gk, members in groups.items():
     if viol:
         if base['root'] in ovr: cls = 'base_override'
         elif gk in KNOWN:       cls = 'ratified'
+        elif inherited_mirror_ratification(gk, base['root'], members): cls = 'ratified'
         else:                   cls = 'NEW'
         reversals.append((gk, base['root'], bt, viol, cls))
 

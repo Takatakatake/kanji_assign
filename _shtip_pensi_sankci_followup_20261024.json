@@ -1,0 +1,178 @@
+{
+  "approval": "2026-10-24 user explicitly adopts ŝtip=木块, pensi=年金 and sankci=裁ˢ, and authorizes application-wide implementation, validation and Cloud rollout. 木块 expresses a short thick wooden block without requiring roundness; 年金 identifies the payment rather than elder care; 裁 covers authorization/judgment and sanctions, while detailed meanings stay in annotations. Preserve all other assignments, identifiers, correct decompositions, original glosses and fixed legacy assets.",
+  "changes": [
+    {
+      "root": "ŝtip",
+      "old_k": "圆木",
+      "new_k": "木块",
+      "old_disp": "圆木",
+      "new_disp": "木块",
+      "old_row": {
+        "root": "ŝtip",
+        "kanji": "圆木",
+        "id": "",
+        "id_super": "",
+        "disp": "圆木",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "圆木"
+      },
+      "new_row": {
+        "root": "ŝtip",
+        "kanji": "木块",
+        "id": "",
+        "id_super": "",
+        "disp": "木块",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "木块"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "pensi",
+      "old_k": "养老",
+      "new_k": "年金",
+      "old_disp": "养老",
+      "new_disp": "年金",
+      "old_row": {
+        "root": "pensi",
+        "kanji": "养老",
+        "id": "",
+        "id_super": "",
+        "disp": "养老",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "养老"
+      },
+      "new_row": {
+        "root": "pensi",
+        "kanji": "年金",
+        "id": "",
+        "id_super": "",
+        "disp": "年金",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "年金"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "sankci",
+      "old_k": "制裁",
+      "new_k": "裁",
+      "old_disp": "制裁",
+      "new_disp": "裁ˢ",
+      "old_row": {
+        "root": "sankci",
+        "kanji": "制裁",
+        "id": "",
+        "id_super": "",
+        "disp": "制裁",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "制裁"
+      },
+      "new_row": {
+        "root": "sankci",
+        "kanji": "裁",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "裁ˢ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "裁"
+      },
+      "new_id": "s",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "ŝtip": {
+      "root": "ŝtip",
+      "k": "木块",
+      "band": "basic",
+      "br": "0",
+      "F": "9",
+      "st": "11",
+      "lat": "4",
+      "E": "0.364",
+      "D": "11",
+      "P": "-1.312"
+    },
+    "pensi": {
+      "root": "pensi",
+      "k": "年金",
+      "band": "basic",
+      "br": "0",
+      "F": "8",
+      "st": "14",
+      "lat": "5",
+      "E": "0.357",
+      "D": "14",
+      "P": "-0.904"
+    },
+    "sankci": {
+      "root": "sankci",
+      "k": "裁",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "12",
+      "lat": "6",
+      "E": "0.500",
+      "D": "12",
+      "P": "-0.336"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3"
+  },
+  "assignment_roots": [
+    "ŝtip",
+    "pensi",
+    "sankci"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "tajl": "裁",
+    "tajlor": "裁ᵀᴿ",
+    "arbitraci": "裁ᴬ",
+    "pens": "思",
+    "pension": "宿",
+    "anksi": "忧ᴬᴷ",
+    "irigaci": "水渠",
+    "tandem": "串联",
+    "angor": "忧",
+    "grapol": "串",
+    "benzo": "安息香",
+    "trepan": "钻颅",
+    "grifel": "石笔",
+    "brav": "勇ᴮ",
+    "frivol": "轻浮",
+    "animal": "兽ᴬ",
+    "tril": "颤音",
+    "sfinks": "人面狮",
+    "alcion": "鸟ᴬᴸ",
+    "alced": "鸟ᴬᴰ",
+    "mikrobiologi": "微生ᴮᴼ学ᴸᴳ",
+    "mikrob": "微生物",
+    "diafragm": "隔膜"
+  }
+}

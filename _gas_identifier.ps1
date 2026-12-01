@@ -1,5 +1,7 @@
 ﻿$ErrorActionPreference='Stop'
 $dir=$PSScriptRoot
+& python -B -X utf8 "$dir\_audit_mirror_identifier_sync.py" --inputs-only
+if($LASTEXITCODE -ne 0){throw 'Approved mirror identifiers drifted; regeneration stopped before writing'}
 # GAS「識別子付与・最終完全版」忠実移植。C(優先順位)=band_rank*1000+P(層を優先、層内はP)。閾値1.0で文字数優先。
 $BR=@{ 'basic'=0;'suf'=0;'pref'=0;'prep'=0;'correl'=0;'num'=0;'func'=0;'pejvo'=1;'sci'=1;'elem'=1;'cal'=1;'rel'=1;'piv'=2;'proper'=2 }
 # ★_p_work.csv の `br` 列は【死列】。実効値は常にこの $BR を band から引き直したもので、
@@ -22,8 +24,56 @@ $rows=Import-Csv "$dir\_p_work.csv" -Encoding UTF8 | ForEach-Object {
   $rk=if($BR.ContainsKey($_.band)){$BR[$_.band]}else{1}
   [pscustomobject]@{ root=$_.root; k=$_.k; band=$_.band; F=[int]$_.F; P=[double]$_.P; C=($rk*1000.0 + [double]$_.P); L=(EoLetters (ToUni $_.root)); len=(($_.root -replace '\^','').Length) }
 }
+# Track the groups in the active assignment table before inserting historical seats.
+$liveBareOwners=[Collections.Generic.Dictionary[string,int]]::new([StringComparer]::Ordinal)
+foreach($row in $rows){ $liveBareOwners[[string]$row.k]=0 }
+# Older labels remain available to reverse conversion. Reinsert their former
+# candidates at the original input positions for GAS ordering; emit only live rows.
+$retired=@{klementin=@{k='木';id='kle';band='piv';F=4;P=-1.884}}
+$reservedSuffixes=@{}
+$fixedIds=@{}
+# Existing identifiers remain reserved for backwards reading. A compound never owns a bare group.
+$independent=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_independent_singletons_followup_20261123.json') | ConvertFrom-Json
+foreach($root in $independent.singletons){
+  $former=$independent.changes.$root.old
+  $reservedSuffixes[$former.groupkey]=@($former.id)
+}
+foreach($file in @('_six_assignments_followup_20261121.json', '_unci_fenikopter_followup_20261123.json', '_polen_otari_pakiderm_followup_20261123.json', '_impertinent_supermarkt_marine_followup_20261123.json', '_universitat_boac_karibu_followup_20261123.json', '_apotek_followup_20261124.json', '_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json', '_kari_karton_kanin_tanka_tenis_followup_20261124.json', '_antarkt_followup_20261125.json', '_strob_miceli_bradip_followup_20261125.json', '_robur_auriculari_futbal_negund_citron_followup_20261127.json', '_dafodil_pumili_labrusk_kontralt_followup_20261128.json', '_aplaud_satelit_licen_followup_20261128.json', '_bibliotek_followup_20261128.json', '_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json', '_malus_kolibr_unau_mebl_followup_20261128.json', '_gosipi_kupres_desmod_stakis_legend_followup_20261128.json', '_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json', '_karcin_ekv_pecaj_elektrod_followup_20261129.json', '_teleskop_pumik_and_nine_followup_20261129.json', '_centimetr_mikoriz_ding_followup_20261129.json', '_rose_bat_and_six_followup_20261129.json', '_instinkt_sfing_and_nine_followup_20261129.json', '_mushroom_assignments_followup_20261201.json')){
+  $approval=Get-Content -Raw -Encoding UTF8 (Join-Path $dir $file) | ConvertFrom-Json
+  # Preserve approved suffixes when migrating established roots into a shared group.
+  if($approval.fixed_identifier_group){
+    $group=[string]$approval.fixed_identifier_group
+    $ids=[Collections.Generic.Dictionary[string,string]]::new([StringComparer]::Ordinal)
+    foreach($change in $approval.changes){
+      if($change.new_k -ceq $group -and $change.new_id){
+        $ids.Add([string]$change.root,[string]$change.new_id)
+      }
+    }
+    $fixedIds.Add($group,$ids)
+  }
+  foreach($entry in $approval.retired_identifiers.PSObject.Properties){
+    $retired[$entry.Name]=$entry.Value
+  }
+  if($approval.reserved_component_identifiers){
+    foreach($entry in $approval.reserved_component_identifiers.PSObject.Properties){
+      # Keep the historical multi-root group stable. Singleton compound reservations are superseded.
+      if($entry.Value -notcontains ''){
+        $reservedSuffixes[$entry.Name]=@($reservedSuffixes[$entry.Name] | Where-Object { $null -ne $_ }) + @($entry.Value)
+      }
+    }
+  }
+}
+$rows=@(foreach($row in $rows){
+  if($retired.ContainsKey($row.root)){
+    $former=$retired[$row.root]
+    [pscustomobject]@{root=$row.root;k=$former.k;band=$former.band;F=$former.F;P=$former.P;C=($BR[$former.band]*1000.0+$former.P);L=$row.L;len=$row.len;retiredId=$former.id}
+  }
+  $row
+})
 $out=New-Object System.Collections.ArrayList
 foreach($grp in ($rows | Group-Object k)){
+  # A group with only retired rows has no live output or owner.
+  if(-not $liveBareOwners.ContainsKey([string]$grp.Name)){ continue }
   $G=@($grp.Group)
   if($G.Count -eq 1){ $null=$out.Add([pscustomobject]@{root=$G[0].root;k=$G[0].k;id='';band=$G[0].band;F=$G[0].F}); continue }
   # --- 安定挿入ソート(GAS比較器: pd<=1.0なら文字数, それ以外C) ---
@@ -41,7 +91,18 @@ foreach($grp in ($rows | Group-Object k)){
   $proc=@(); for($si=0;$si -lt $a.Count;$si++){ $L=$a[$si].L; $ah=AfterHead $L; $proc += [pscustomobject]@{ row=$a[$si]; sortedIndex=$si; head=$L[0]; cons=$ah.cons; all=$ah.all; id=$null } }
   # --- 頭文字でグループ化(出現順保持) ---
   $headOrder=New-Object System.Collections.ArrayList; $headGroups=@{}
-  foreach($p in $proc){ if(-not $headGroups.ContainsKey($p.head)){ $headGroups[$p.head]=New-Object System.Collections.ArrayList; [void]$headOrder.Add($p.head) }; [void]$headGroups[$p.head].Add($p) }
+  $groupIds=$fixedIds[$grp.Name]
+  $claimedIds=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+  foreach($p in $proc){
+    if($groupIds -and $groupIds.ContainsKey($p.row.root)){
+      $id=$groupIds[$p.row.root]
+      if($p.sortedIndex -eq 0 -or $reservedSuffixes[$grp.Name] -contains $id -or -not $claimedIds.Add($id)){
+        throw "Conflicting approved identifier: $($grp.Name) $($p.row.root) $id"
+      }
+      $p.id=$id
+      continue
+    }
+    if(-not $headGroups.ContainsKey($p.head)){ $headGroups[$p.head]=New-Object System.Collections.ArrayList; [void]$headOrder.Add($p.head) }; [void]$headGroups[$p.head].Add($p) }
   # --- 識別子安定化(2026-07-11): 同頭文字群内で新規(P>=5=隙間充填)は既存(P<5)に識別子を譲る(既存上付きの互換保持)。基本形(sortedIndex0)は先頭固定=base選定(C順)は不変。安定並べ替え(class内はC順保持)。
   foreach($h in $headOrder){ $lst=@($headGroups[$h]); if($lst.Count -le 1){ continue }
     $baseM=@(); $exist=@(); $newM=@()
@@ -49,14 +110,24 @@ foreach($grp in ($rows | Group-Object k)){
     $re=New-Object System.Collections.ArrayList; foreach($p in (@($baseM)+@($exist)+@($newM))){ [void]$re.Add($p) }
     $headGroups[$h]=$re }
   $used=New-Object System.Collections.Generic.HashSet[string]
+  # Component sequences in older texts can already occupy whole-root spellings.
+  foreach($id in $claimedIds){ [void]$used.Add($id) }
+  foreach($reservedId in $reservedSuffixes[$grp.Name]){ [void]$used.Add($reservedId) }
   foreach($h in $headOrder){ $shr=$headGroups[$h]
     if($shr.Count -eq 1){ $p=$shr[0]; $idf=if($p.sortedIndex -eq 0){''}else{$h}
+      # A component spelling may occupy the single initial. Use the existing GAS consonant-first order.
+      if($idf -and $used.Contains($idf)){
+        foreach($letter in (@($p.cons)+@($p.all))){
+          $componentId="$h$letter"
+          if(-not $used.Contains($componentId)){ $idf=$componentId; break }
+        }
+      }
       if($idf -and $used.Contains($idf)){ throw ("[識別子=数字禁止] 単独頭文字群の頭文字idが衝突: 漢字="+$grp.Name+" 語根="+$p.row.root+" id="+$idf+" — 設計上到達不能。到達したら要調査(数字添字は絶対に付与しない=エラー停止)") }
       $p.id=$idf; if($idf){[void]$used.Add($idf)} }
     else { $seenC=@{}; $seenA=@{}
       foreach($p in $shr){ $idf=''
         if($p.sortedIndex -eq 0){ $idf='' }
-        elseif($p -eq $shr[0]){ $idf=$h }
+        elseif($p -eq $shr[0] -and -not $claimedIds.Contains($h)){ $idf=$h }
         else { $cd=FirstDivergent $p.cons $seenC
           if($cd){ $idf="$h$cd" } else { $ad=FirstDivergent $p.all $seenA
             if($ad){ $idf="$h$ad" } else { $fa=if($p.all.Count -gt 0){$p.all[0]}elseif($p.cons.Count -gt 0){$p.cons[0]}else{''}; $idf="$h$fa" } }   # 頭文字共有→必ず付す(青 ao→ao)
@@ -70,7 +141,22 @@ foreach($grp in ($rows | Group-Object k)){
         $p.id=$idf; if($idf){[void]$used.Add($idf)}
         UpdateSeen $p.cons $seenC; UpdateSeen $p.all $seenA } }
   }
-  foreach($p in $proc){ $null=$out.Add([pscustomobject]@{root=$p.row.root;k=$p.row.k;id=$p.id;band=$p.row.band;F=$p.row.F}) }
+  foreach($p in $proc){
+    if($p.row.PSObject.Properties['retiredId']){
+      if($p.id -cne $p.row.retiredId){throw "Retired identifier drift: $($p.row.root) $($p.row.k) / $($p.row.retiredId)"}
+      continue
+    }
+    $null=$out.Add([pscustomobject]@{root=$p.row.root;k=$p.row.k;id=$p.id;band=$p.row.band;F=$p.row.F}) }
+}
+# The unmarked display always belongs to exactly one independent root in every live group.
+# Check emitted rows after retired rows have been removed, before touching the output file.
+foreach($assigned in $out){
+  $key=[string]$assigned.k
+  if(-not $liveBareOwners.ContainsKey($key)){ throw "Identifier output has no active group: $key" }
+  if([string]::IsNullOrEmpty([string]$assigned.id)){ $liveBareOwners[$key]++ }
+}
+foreach($entry in $liveBareOwners.GetEnumerator()){
+  if($entry.Value -ne 1){ throw "Expected exactly one unmarked live root: $($entry.Key) ($($entry.Value) owners)" }
 }
 $out | Export-Csv "$dir\_gas_identifier_out.csv" -Encoding UTF8 -NoTypeInformation
 $dup=0; $out|Group-Object k|ForEach-Object{ ($_.Group|Group-Object id|Where-Object{$_.Count -gt 1 -and $_.Name -ne ''})|ForEach-Object{$dup++} }

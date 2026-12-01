@@ -1,0 +1,304 @@
+{
+  "approval": "2026年11月28日採用。gosipi（ワタ属 Gossypium）は綿花を産する植物として、vat＝棉、koton＝棉ᴷ と棉を共用する。kupres（Cupressus、イトスギ属）は同じ属を表す cipres＝柏 と柏を共用する。desmod（Desmodus、チスイコウモリ属）は vespert＝蝠 と蝠を共用する。stakis は PIV で staki と同義のイヌゴマ属。7月12日にシソ科の草として草を選んだ経緯を踏まえ、今回、属を示す水苏を同義語と共用する。水にはシソに似て水辺に生えるという命名上の役割があり、苏単独の紫蘇とも区別できる。無印は従来どおり staki とし、stakis に ˢˢ を用いる。staki/oz/o＝水苏/糖ᴼ/o の構成も保つ。legend（伝説）はラテン語 legenda「読まれるべきもの」に由来するため、leg＝读 と end＝须 の構造が字面に現れる 读须 を用いる。独立語根 legend の伝説義と分解を保持し、組み立てた leg＋end〈読むべき〉と同じ字面になることを理由に独立語根へ識別子を付けない。5件とも旧位置を予約し、旧表記からの復元を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-28",
+  "changes": [
+    {
+      "root": "gosipi",
+      "old_k": "草",
+      "new_k": "棉",
+      "old_disp": "草ᴳˢ",
+      "new_disp": "棉ᴳ",
+      "old_row": {
+        "root": "gosipi",
+        "kanji": "草",
+        "id": "gs",
+        "id_super": "ᴳˢ",
+        "disp": "草ᴳˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "gosipi",
+        "kanji": "棉",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "棉ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "棉"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "kupres",
+      "old_k": "木",
+      "new_k": "柏",
+      "old_disp": "木ᴷˢ",
+      "new_disp": "柏ᴷ",
+      "old_row": {
+        "root": "kupres",
+        "kanji": "木",
+        "id": "ks",
+        "id_super": "ᴷˢ",
+        "disp": "木ᴷˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kupres",
+        "kanji": "柏",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "柏ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柏"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "desmod",
+      "old_k": "兽",
+      "new_k": "蝠",
+      "old_disp": "兽ᴰˢ",
+      "new_disp": "蝠ᴰ",
+      "old_row": {
+        "root": "desmod",
+        "kanji": "兽",
+        "id": "ds",
+        "id_super": "ᴰˢ",
+        "disp": "兽ᴰˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "desmod",
+        "kanji": "蝠",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "蝠ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝠"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "stakis",
+      "old_k": "草",
+      "new_k": "水苏",
+      "old_disp": "草ˢᵀᴬ",
+      "new_disp": "水苏ˢˢ",
+      "old_row": {
+        "root": "stakis",
+        "kanji": "草",
+        "id": "sta",
+        "id_super": "ˢᵀᴬ",
+        "disp": "草ˢᵀᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "stakis",
+        "kanji": "水苏",
+        "id": "ss",
+        "id_super": "ˢˢ",
+        "disp": "水苏ˢˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水苏"
+      },
+      "new_id": "ss",
+      "k_changed": true
+    },
+    {
+      "root": "legend",
+      "old_k": "传",
+      "new_k": "读须",
+      "old_disp": "传ᴸ",
+      "new_disp": "读须",
+      "old_row": {
+        "root": "legend",
+        "kanji": "传",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "传ᴸ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "传"
+      },
+      "new_row": {
+        "root": "legend",
+        "kanji": "读须",
+        "id": "",
+        "id_super": "",
+        "disp": "读须",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "读须"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "gosipi": {
+      "root": "gosipi",
+      "k": "棉",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "6",
+      "E": "0.5",
+      "D": "12",
+      "P": "0.357"
+    },
+    "kupres": {
+      "root": "kupres",
+      "k": "柏",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "0.007"
+    },
+    "desmod": {
+      "root": "desmod",
+      "k": "蝠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "6",
+      "E": "0.4",
+      "D": "15",
+      "P": "0.687"
+    },
+    "stakis": {
+      "root": "stakis",
+      "k": "水苏",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "5"
+    },
+    "legend": {
+      "root": "legend",
+      "k": "读须",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "19",
+      "lat": "6",
+      "E": "0.3158",
+      "D": "19",
+      "P": "0.196"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "gosipi": "piv",
+    "kupres": "piv",
+    "desmod": "piv",
+    "stakis": "piv",
+    "legend": "content"
+  },
+  "explicit_keep": {
+    "staki": "水苏"
+  },
+  "verification_controls": {
+    "staki": "水苏",
+    "stakioz": "水苏糖ᴼ",
+    "betonik": "水苏ᴮ",
+    "vat": "棉",
+    "koton": "棉ᴷ",
+    "cipres": "柏",
+    "taksus": "柏ᵀ",
+    "vespert": "蝠",
+    "filostom": "蝠ᶠ",
+    "vespertilion": "蝠ⱽᴸ",
+    "leg": "读",
+    "end": "须",
+    "komunik": "传",
+    "transmisi": "传ᵀ",
+    "genetik": "遗传"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "gosipi": {
+      "k": "草",
+      "id": "gs",
+      "band": "piv",
+      "F": 1,
+      "P": 0.007
+    },
+    "kupres": {
+      "k": "木",
+      "id": "ks",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "desmod": {
+      "k": "兽",
+      "id": "ds",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "stakis": {
+      "k": "草",
+      "id": "sta",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "legend": {
+      "k": "传",
+      "id": "l",
+      "band": "basic",
+      "F": 4,
+      "P": -1.309
+    }
+  },
+  "reverse_compatibility": {
+    "草ᴳˢ": "gosipi",
+    "木ᴷˢ": "kupres",
+    "兽ᴰˢ": "desmod",
+    "草ˢᵀᴬ": "stakis",
+    "传ᴸ": "legend"
+  }
+}

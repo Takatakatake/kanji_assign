@@ -1,0 +1,168 @@
+{
+  "approval": "Explicit user adoption rekrut=新兵. PIV head rekrut/o denotes a soldier just beginning service; the canonical list HTML retains its existing military new recruit and figurative new member gloss. Existing bundled learning annotations JA 徴募, ZH 征募 and KO 징집 are a separate source and remain unchanged in this adoption. 征募 foregrounds recruitment action; 新 identifies a new entrant and 兵 the soldier. The nominal reading and existing rekrut/ig decomposition align without changing source segmentation. This is semantic alignment, not stroke or character-inventory reduction: 20→20 base strokes, 2207 character types unchanged. 新10→11 and 兵6→7 allocated roots; 征5→4 and 募3→2. These are allocation counts, not text frequency. Priority band pejvo, F=8 and P=-0.287 remain unchanged; original identifier generators assign no outer identifier and leave all 10468 other rows unchanged. New current inverse key 新兵→rekrut must be added while retaining 征募→rekrut. The current decomposition of 新兵o into novsoldato becomes rekruto; this known compositional ambiguity is documented rather than claimed lossless. Fixed legacy assignments, identifiers, data and reverse behavior remain unchanged. No other reviewed candidate, especially hidrid or pipet, is adopted. All 43 older ledgers remain byte-identical. Canonical verification is separate from app runtime and Cloud verification.",
+  "recorded_at": "2026-11-15T08:53:49.460106+09:00",
+  "changes": [
+    {
+      "root": "rekrut",
+      "old_k": "征募",
+      "new_k": "新兵",
+      "old_disp": "征募",
+      "new_disp": "新兵",
+      "old_row": {
+        "root": "rekrut",
+        "kanji": "征募",
+        "id": "",
+        "id_super": "",
+        "disp": "征募",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "征募"
+      },
+      "new_row": {
+        "root": "rekrut",
+        "kanji": "新兵",
+        "id": "",
+        "id_super": "",
+        "disp": "新兵",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "新兵"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "rekrut": {
+      "root": "rekrut",
+      "k": "新兵",
+      "band": "pejvo",
+      "br": "1",
+      "F": "8",
+      "st": "20",
+      "lat": "6",
+      "E": "0.300",
+      "D": "20",
+      "P": "-0.287"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_admir_followup_20261113.json": "cfd33fefd88a4d942b826abe8ec8ace41cd12f2a0960812b1197ddb6902eea06",
+    "_adopted_followup_20261101.json": "3605678a92617ffef405136fc02da97d5a55ffde6a8e1ca2caa18578050d4fc6",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_beton_followup_20261114.json": "f55efeb757bc4c482d4d8f5fd3bb7e7d939da4d598174258b823a03041838cf7",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_ego_followup_20261115.json": "8330ece766116bd93c72a91102125377bc1c327c3054d50753086962b506fe76",
+    "_eufori_sofism_followup_20261102.json": "4df5389078d0a7be1905bb9bf4fbfe96992703def4373af12d4701a849264b16",
+    "_five_assignments_followup_20261107.json": "8f65d8fba95cd26130a17273e613b0d817b1093ed396c3352d54312cc84b1589",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_four_assignments_followup_20261106.json": "7c6293b079a44b687aaa80f08c3c25f2317c5b056efd04f825a00a62885fd460",
+    "_frog_followup_20261107.json": "69716f1f83e7803e37f97a79eaa956c65339cde18db5c2c9eba65baaf394df11",
+    "_fuz_followup_20261029.json": "d7d9f1355887a032f691db3e17d6754c77e128691008141b7686b36a1de2b8d7",
+    "_gajn_sor_followup_20261114.json": "5001a2648d004e07b5fc942a7750c03a7fa9b2e908b464f50999ab632d2b94ac",
+    "_hibisk_followup_20261102.json": "30a85970dac38f43edbbf5e37134bcee9cb7d0a7c468183bf351178bf7f7e83f",
+    "_infest_followup_20261107.json": "d6decb126677066f6618b8593d4509781604f1a82502fdd75a4fd50ddf03db9f",
+    "_inteligent_followup_20261113.json": "2b2e88695638846b09a26e263936b11203d0a1709860a4f01281aed5692ac12a",
+    "_inund_followup_20261113.json": "e87394c59289453c5537d9d81709fcc0003e9151797aa572d5a7b433af3a548d",
+    "_invit_followup_20261111.json": "b543fff9f0d3a77470afc758583ae541634066905ce3f1516b8b13db2499d3ba",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_ligatur_followup_20261031.json": "a290751f80ea0731b8b00305909b43c76aef6d137c1b879214fb48015d53d300",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_masag_pauz_followup_20261114.json": "d51da7d1385d1f1bb9d1cea632c571a00ba1a52302108d8fb5fecf1e23fa8bee",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_mitoz_followup_20261108.json": "d688bd996795e8bb92ed789309bb53de5ce47c523fe377b0a515da5d195942cd",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_sakristi_sambuk_svarm_followup_20261114.json": "83d425eaa5ecbb943e275ecee755340e8bffdd4d07f283fbeedfc980e17c2af1",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_spekulativ_followup_20261108.json": "6b3284f38e6cc3d4437bfa47e5d563bf0407c1f1ee0bad99af0667c4026ef777",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_three_assignments_followup_20261107.json": "ced926c816140f51dd558a07294532c5e6c18447dad50478fe54644a82f22085",
+    "_three_shared_assignments_followup_20261107.json": "158a84db1913a26e361a7aa5b235d3752f1f38f49f4c2f1182e7fd410e978c64",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_vermicel_pivot_followup_20261112.json": "7ceb192065b2a701b4d0c5d1b2ed68e0ea530ffe58e7b986a9f991a38107d18f"
+  },
+  "assignment_roots": [
+    "rekrut"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "hidrid": "氢化",
+    "pipet": "移液",
+    "varb": "募",
+    "nov": "新",
+    "soldat": "兵"
+  },
+  "expected_master_classification": {
+    "rekrut": "pejvo"
+  },
+  "user_adoption_date": "2026-11-15",
+  "implementation_identifier": "rekrut-20261115",
+  "character_policy": {
+    "old_types": 2207,
+    "new_types": 2207,
+    "removed": [],
+    "added": [],
+    "strokes": {
+      "rekrut": [
+        20,
+        20
+      ]
+    },
+    "shared_root_counts": {
+      "征": [
+        5,
+        4
+      ],
+      "募": [
+        3,
+        2
+      ],
+      "新": [
+        10,
+        11
+      ],
+      "兵": [
+        6,
+        7
+      ]
+    }
+  },
+  "reverse_compatibility": {
+    "old_complete_keys": {
+      "征募": "rekrut"
+    },
+    "new_complete_keys": {
+      "新兵": "rekrut"
+    },
+    "compositional_ambiguity": {
+      "新兵o": {
+        "before": "novsoldato",
+        "after": "rekruto"
+      }
+    },
+    "fixed_legacy_unchanged": true
+  },
+  "sources": {
+    "piv": "PIV2020.html original lines 99490-99495; rekrut/o, rekruti marked evitinda, rekrutigi",
+    "revo": "https://reta-vortaro.de/revo/art/rekrut.html",
+    "review": "C:/Users/yt/Documents/Codex/assignment_review_20261115"
+  },
+  "identifier_algorithm": "Unchanged _gas_identifier.ps1 and _make_sidecar.ps1; full reproduction before and after, no manual identifier override"
+}

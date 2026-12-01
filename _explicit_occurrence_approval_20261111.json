@@ -1,0 +1,23 @@
+{
+  "approval_date": "2026-11-11",
+  "sense_key": "nefrit.mineral",
+  "default_root": "nefrit",
+  "default_disp": "肾ᴺ炎ᵀ",
+  "mineral_disp": "软玉ᴺ",
+  "bare_preserved": "软玉=mol+gem",
+  "selection": "explicit_occurrence",
+  "edition": "current",
+  "core_root_count": 10469,
+  "generation": "Exact current GAS allocation body + existing ToSuper helper on a reserved separate-sense group",
+  "source_original_piv_lines": {
+    "nephritis": 80515,
+    "mineral": 80532
+  },
+  "files": {
+    "_explicit_occurrence_senses.tsv": "2184103210a8fe249fe9c3c1912632f6f03d0762da6041e8fd8e1aae49f1acae",
+    "_explicit_occurrence_reserved.tsv": "de46145d83e0b5a9ed21e6326b5773d87e053a5127c9ee566c718c892c82738c",
+    "_explicit_occurrence_identifier_sidecar.tsv": "794f207949300d92a0eb8ac305b60bd98f59ca78ab5d46194e361c9f565231d6",
+    "_explicit_occurrence_senses.json": "109b04c5a0b7ebd3cd26ac919cd3447e61eca38c21977a6f12957e3020eac4fc",
+    "_build_explicit_occurrence_senses.ps1": "e9f86b0317be70b98c8e8c6376105cd23969fe41ed465c09a4a113192003d1f1"
+  }
+}

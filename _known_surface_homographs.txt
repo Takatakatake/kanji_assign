@@ -229,4 +229,46 @@
 学術版	香草o	# lavend/o / spic/herb/o
 学術版	马栗o	# c^eval/kas^tan/o / hipokas^tan/o
 学術版	鸟足o	# ornitopod/o / bird/pied/o
-学術版	鼻炎o	# naz/katar/o / rinit/o
+学術版	鼻炎o	# koriz/o / naz/katar/o
+
+# 2026-10-20 本人採用aŭtomat=自动に伴う同義表面。原注釈mem/mov/a=au^tomata。監査は下記の二見出しだけを許可し、第三の語根は検出する。
+学習者版	自动a	# au^tomat/a / mem/mov/a
+学術版	自动a	# au^tomat/a / mem/mov/a
+
+# 2026-10-25 本人採用karen=船底に伴う共有表面。karen/oと既存s^ip/fund/oの二見出しだけを許容し、第三または置換された見出しは監査で検出する。
+学習者版	船底o	# karen/o / s^ip/fund/o
+学術版	船底o	# karen/o / s^ip/fund/o
+
+# 2026-11-07 本人採用frog=轨叉と表記共用許容方針。実在のrel/fork/o【鉄】分岐点(L33640)とfrog/o(L48058)だけを許容し、第三/置換見出しは検出。分解・識別子は変更しない。
+学習者版	轨叉o	# rel/fork/o / frog/o
+学術版	轨叉o	# rel/fork/o / frog/o
+
+# 2026-11-23　独立語根と既存の複合読みとの同形。監査では次の組合せだけを認める。
+学習者版	原兽o	# pra/best/o / tripanosom/o
+学習者版	海狮o	# mar/leon/o / otari/o
+学習者版	神主义o	# deism/o / di/ism/o
+学習者版	神家o	# deist/o / di/ist/o
+学術版	原兽o	# pra/best/o / tripanosom/o
+学術版	海狮o	# mar/leon/o / otari/o
+学術版	神主义o	# deism/o / di/ism/o
+学術版	神家o	# deist/o / di/ist/o
+学術版	十二面ᴱo	# dek/du/edr/o / dodekaedr/o
+
+# 2026-11-23　海象の無印は rosmar。複合語 mar/elefant との同形を認める。
+学習者版	海象o	# mar/elefant/o / rosmar/o
+学術版	海象o	# mar/elefant/o / rosmar/o
+
+# 2026-11-24　独立語根の鼻炎と、従来の鼻カタルの複合を共用する。
+学習者版	鼻炎o	# koriz/o / naz/katar/o
+
+# 2026-11-24　テニスと ret＋pilk（バレーボール）の二つの既存見出しが同じ表面形を取る。
+学習者版	网球o	# ret/pilk/o / tenis/o
+学術版	网球o	# ret/pilk/o / tenis/o
+
+# 2026-11-27　futbal と同義の pied/pilk はそれぞれの分解を保つ。以下の二見出しだけの表面共有を認める。
+学習者版	足球o	# futbal/o / pied/pilk/o
+学習者版	足球家o	# futbal/ist/o / pied/pilk/ist/o
+学習者版	足球所o	# futbal/ej/o / pied/pilk/ej/o
+学術版	足球o	# futbal/o / pied/pilk/o
+学術版	足球家o	# futbal/ist/o / pied/pilk/ist/o
+学術版	足球所o	# futbal/ej/o / pied/pilk/ej/o

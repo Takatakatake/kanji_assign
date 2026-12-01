@@ -1,0 +1,95 @@
+{
+  "approval": "2026-10-17 explicit user adoption observatori=观台; majest=庄严 and subtil=精细 explicitly retained",
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5"
+  },
+  "changes": [
+    {
+      "root": "observatori",
+      "before": "天文台",
+      "after": "观台",
+      "old_k": "天文台",
+      "old_disp": "天文台",
+      "new_k": "观台",
+      "new_disp": "观台",
+      "old_row": {
+        "root": "observatori",
+        "kanji": "天文台",
+        "id": "",
+        "id_super": "",
+        "disp": "天文台",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "天文台"
+      },
+      "new_row": {
+        "root": "observatori",
+        "kanji": "观台",
+        "id": "",
+        "id_super": "",
+        "disp": "观台",
+        "band": "pejvo",
+        "F": 4,
+        "groupkey": "观台"
+      },
+      "metadata": {
+        "old": "天文台",
+        "new": "观台",
+        "new_disp": "观台",
+        "st": 11,
+        "old_st": 13,
+        "E": "1.000",
+        "D": 11,
+        "P": "-0.809",
+        "band": "pejvo",
+        "F": 4,
+        "lat": 11,
+        "old_P": "-0.563"
+      },
+      "evidence": "2026-10-17 ユーザー承認1語根。現行GAS/sidecarの全件再現後に1根試算。"
+    }
+  ],
+  "proof_updates": [
+    {
+      "root": "meteologi",
+      "old": {
+        "line": 25190,
+        "learner_rendered_head": "meteo/logi/a observatori/o⟦气ᴹ/学ᴸᴳ/a 天文台/o⟧",
+        "academic_rendered_head": "meteologi/a observatori/o⟦气ᴹ学ᴸᴳ/a 天文台/o⟧"
+      },
+      "new": {
+        "line": 25190,
+        "learner_rendered_head": "meteo/logi/a observatori/o⟦气ᴹ/学ᴸᴳ/a 观台/o⟧",
+        "academic_rendered_head": "meteologi/a observatori/o⟦气ᴹ学ᴸᴳ/a 观台/o⟧"
+      }
+    },
+    {
+      "root": "meteorologi",
+      "old": {
+        "line": 25200,
+        "learner_rendered_head": "meteor/o/logi/a observatori/o⟦气ᴹᴿ/o/学ᴸᴳ/a 天文台/o⟧",
+        "academic_rendered_head": "meteorologi/a observatori/o⟦气ᴹᴿ学ᴸᴳ/a 天文台/o⟧"
+      },
+      "new": {
+        "line": 25200,
+        "learner_rendered_head": "meteor/o/logi/a observatori/o⟦气ᴹᴿ/o/学ᴸᴳ/a 观台/o⟧",
+        "academic_rendered_head": "meteorologi/a observatori/o⟦气ᴹᴿ学ᴸᴳ/a 观台/o⟧"
+      }
+    }
+  ],
+  "expected_priority_rows": {
+    "observatori": {
+      "root": "observatori",
+      "k": "观台",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "11",
+      "lat": "11",
+      "E": "1.000",
+      "D": "11",
+      "P": "-0.809"
+    }
+  }
+}

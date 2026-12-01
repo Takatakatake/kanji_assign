@@ -1,0 +1,152 @@
+root	kanji	scope	current_band	candidate_band	first_pejvo	first_piv	Unified_Level	F_current	F_observed	decision	evidence	note
+april	四月	band_review	cal	basic	2195		3.77	3	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+aŭgust	八月	band_review	cal	basic	2782		3.77	2	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+oktobr	十月	band_review	cal	basic	28281		3.77	1	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+vendred	金	band_review	cal	basic	42914		3.77	4	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+januar	一月	band_review	cal	basic	16178		3.77	1	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+mard	火	band_review	cal	basic	24370		3.77	4	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+dimanĉ	日	band_review	cal	basic	5706		3.77	5	5	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+novembr	十一月	band_review	cal	basic	27853		3.77	1	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+decembr	十二月	band_review	cal	basic	5950		3.77	2	2	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+ĵaŭd	木	band_review	cal	basic	16482		3.77	3	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+mart	三月	band_review	cal	basic	24493		3.77	3	2	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+sabat	土	band_review	cal	basic	5731		3.77	5	5	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+septembr	九月	band_review	cal	basic	36276		3.77	2	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+merkred	水	band_review	cal	basic	5052		3.77	4	4	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+maj	五月	band_review	cal	basic	22916		3.77	8	6	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+juli	七月	band_review	cal	basic	16383		3.77	4	2	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+februar	二月	band_review	cal	basic	10648		3.77	1	1	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+juni	六月	band_review	cal	basic	16403		3.77	3	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+lund	月	band_review	cal	basic	22743		3.77	3	3	keep_current	CSV2890 exact; Unified=3.77	暦語は中心義を奪わない派生扱いとする仕様書の明示例。CSV一致でもcalを維持。
+efektiv	实	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行両版にexact分節がなく、旧whole-rootの利用先が消滅。
+akompan	伴	band_review	pejvo	basic	780	44615	5.83	9	9	apply_band	CSV2890 Unified=5.83; first_PEJVO=780; first_PIV=44615; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+aprob	赞	band_review	pejvo	basic	2201	57524	5.83	9	9	apply_band	CSV2890 Unified=5.83; first_PEJVO=2201; first_PIV=57524; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+organiz	组	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行exact successor organizaci→组とorgan/iz文脈へ割当意図を復元（root additions/context台帳参照）。
+plur	多	band_review	pejvo	basic	30849	57396	5.83	57	57	apply_band	CSV2890 Unified=5.83; first_PEJVO=30849; first_PIV=57396; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+ju	越	band_review	pejvo	basic	16323		6.83	3	3	apply_band	CSV2890 Unified=6.83; first_PEJVO=16323; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+civiliz	教	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去。civil/izには旧裁定の教をcontext復元し、exact successor civilizaciは語釈どおり文明へ再裁定。
+budh	佛	band_review	basic	pejvo	327			13	10	keep_current	first_PEJVO=327; learner/academic compared	CSV2890のBudho（大文字固有形）と同じ仏教語幹。case-sensitive照合の取りこぼしなのでbasicを維持。
+filozofi	哲	F0+band_review	basic	inactive				4	0	remove_stale	exact segment: learner=0; academic=0	現行はfilozof/iとして分節され、旧whole-root filozofiは両版0。
+karakteriz	特	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はkarakter/izとして分節され、旧whole-root karakterizは両版0。
+objektiv	客	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はobjekt/ivとして分節され、旧whole-root objektivは両版0。
+subjektiv	主	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はsubjekt/ivとして分節され、旧whole-root subjektivは両版0。
+obstakl	障	band_review	pejvo	basic	28088		8.90	3	3	apply_band	CSV2890 Unified=8.90; first_PEJVO=28088; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+bonvol	愿	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はbon/volとして分節され、旧whole-root bonvolは両版0。
+egoist	己	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はego/istとして分節され、旧whole-root egoistは両版0。
+grumbl	诉	band_review	pejvo	basic	13482		8.90	5	5	apply_band	CSV2890 Unified=8.90; first_PEJVO=13482; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+kirurgi	外科	band_review	basic	piv		59243		6	1	apply_band	first_PIV=59243; learner/academic compared	exact分節kirurgiはPIVのpsik/o/kirurgi/oだけ。CSV/PEJVOの外科語根は別のkirurgで保持される。
+kolektiv	集	F0+band_review	basic	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	現行はkolekt/ivとして分節され、旧whole-root kolektivは両版0。
+graf	记	band_review	sci	basic	2842	46509	7.00	123	123	unresolved	CSV2890 Unified=7.00; first_PEJVO=2842; first_PIV=46509; learner/academic compared	仕様書で高頻度学術結合形grafのtier0昇格は未決。CSV語fotografi/telegrafoとの意味整合だけで確定しない。
+grafi	志	band_review	sci	basic	2831	44562	8.90	94	94	unresolved	CSV2890 Unified=8.90; first_PEJVO=2831; first_PIV=44562; learner/academic compared	geografio/ortografio由来のCSV候補だが、高頻度学術結合形のtier0昇格方針が未決。whole-root側はbasic。
+skop	镜	band_review	sci	basic	2630	46077	8.79	89	90	unresolved	CSV2890 Unified=8.79; first_PEJVO=2630; first_PIV=46077; learner/academic compared	仕様書で高頻度学術結合形skopのtier0昇格は未決。teleskopo由来だけで確定しない。
+gastr	胃	band_review	sci	basic	9738	47304	8.79	22	23	keep_current	CSV2890 Unified=8.79; first_PEJVO=9738; first_PIV=47304; learner/academic compared	CSVのgastronomioは別のwhole-root gastronomi（basic）で保持。胃結合形gastrは学術tier1を維持。
+sekc	切	band_review	sci	basic	6495	60863	9.00	20	20	apply_band	CSV2890 Unified=9.00; first_PEJVO=6495; first_PIV=60863; learner/academic compared	CSV2890の独立見出しsekciと字「切」が直接一致し、結合形の重複証拠ではない。
+bio	生	band_review	sci	basic	1998	44453	8.79	44	45	keep_current	CSV2890 Unified=8.79; first_PEJVO=1998; first_PIV=44453; learner/academic compared	CSVのbiologioは別のwhole-root biologi（basic）でも保持。仕様書にbio(sci)をtier1のままにする確定例がある。
+psik	心	band_review	sci	basic	1475	53034	8.90	37	37	keep_current	CSV2890 Unified=8.90; first_PEJVO=1475; first_PIV=53034; learner/academic compared	CSVのpsikologioは別のwhole-root psikologi（basic）で保持。心・精神結合形psikは学術tier1を維持。
+uran	天王星	F0+band_review	elem	inactive				1	0	remove_stale	exact segment: learner=0; academic=0	現行辞書はurani（元素）と大文字Uran（天王星）。小文字uranというexact分節は両版にない。
+dia	通	band_review	pejvo	basic	6677	46679	8.90	21	24	apply_band	CSV2890 Unified=8.90; first_PEJVO=6677; first_PIV=46679; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+mobil	挂饰	band_review	pejvo	basic	2862	45513	8.40	14	14	keep_current	CSV2890 Unified=8.40; first_PEJVO=2862; first_PIV=45513; learner/academic compared	現行字「挂饰」はPIVのモビール義。CSV候補はaŭt/o/mobil/oの可動義で、homonym sepでは「动」に分岐済み。掛飾義をbasicへ上げない。
+eko	境	band_review	pejvo	basic	8269	58131	8.79	13	14	apply_band	CSV2890 Unified=8.79; first_PEJVO=8269; first_PIV=58131; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+bibli	经	band_review	basic	pejvo	3628	45807		11	8	keep_current	first_PEJVO=3628; first_PIV=45807; learner/academic compared	CSV2890のBiblio（大文字固有形）と同じ聖書語幹。case-sensitive照合の取りこぼしなのでbasicを維持。
+ve	哀	band_review	pejvo	basic	14075	56741	8.79	11	11	apply_band	CSV2890 Unified=8.79; first_PEJVO=14075; first_PIV=56741; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+neni	无	band_review	basic	pejvo	27222	52385		10	9	keep_current	first_PEJVO=27222; first_PIV=52385; learner/academic compared	CSV2890にnenia/neniam/nenio/neniu等があり、相関詞幹として保護対象。whole-head照合だけでは幹を拾えない。
+ego	吾	band_review	pejvo	basic	8151		9.00	9	9	apply_band	CSV2890 Unified=9.00; first_PEJVO=8151; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+kilo	千	band_review	pejvo	basic	17807	50277	6.00	9	20	apply_band	CSV2890 Unified=6.00; first_PEJVO=17807; first_PIV=50277; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+orto	直	band_review	pejvo	basic	28817	52827	8.90	9	9	apply_band	CSV2890 Unified=8.90; first_PEJVO=28817; first_PIV=52827; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+toni	张	band_review	piv	pejvo	2740	56261		8	9	apply_band	first_PEJVO=2740; first_PIV=56261; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+arog	傲	band_review	pejvo	basic	2442	45317	8.79	7	7	apply_band	CSV2890 Unified=8.79; first_PEJVO=2442; first_PIV=45317; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+neo	新	band_review	pejvo	basic	27251	52391	8.79	7	7	apply_band	CSV2890 Unified=8.79; first_PEJVO=27251; first_PIV=52391; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+desinfekt	消毒	F0+band_review	pejvo	inactive				6	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行des/infektへ消/毒をword-scoped contextとして復元。
+meh^an	械	band_review	pejvo	basic	24813	51835	8.00	6	6	apply_band	CSV2890 Unified=8.00; first_PEJVO=24813; first_PIV=51835; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+mili	粟	band_review	pejvo	basic	25438		8.00	6	7	keep_current	CSV2890 Unified=8.00; first_PEJVO=25438; learner/academic compared	現行字「粟」はPEJVOの雑穀義。CSV候補milimetroのSI milli-はhomonym sepで「毫」に分岐済み。雑穀義をbasicへ上げない。
+goni	角	band_review	piv	pejvo	19896	48464		5	10	keep_current	first_PEJVO=19896; first_PIV=48464; learner/academic compared	現行字「角」は角度goni。PEJVO側kosm/o/goni/o等の-gony（生成）はsepで「源」に分岐済みなので、角度義を昇格しない。
+centi	厘	band_review	pejvo	basic	4809	46233	9.00	5	6	apply_band	CSV2890 Unified=9.00; first_PEJVO=4809; first_PIV=46233; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+deven	源	F0+band_review	pejvo	inactive				4	0	remove_stale	exact segment: learner=0; academic=0	現行はde/venとして分節され、旧whole-root devenは両版0。
+femin	女	band_review	pejvo	basic	10713	47669	8.79	4	4	apply_band	CSV2890 Unified=8.79; first_PEJVO=10713; first_PIV=47669; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+rezistanc	抗	F0+band_review	pejvo	inactive				4	0	remove_stale	exact segment: learner=0; academic=0	現行はrezist/ancとして分節され、旧whole-root rezistancは両版0。
+ho	喂	band_review	pejvo	basic	14043		5.67	4	4	apply_band	CSV2890 Unified=5.67; first_PEJVO=14043; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+krement	变	band_review	piv	pejvo	6190	50904		4	6	apply_band	first_PEJVO=6190; first_PIV=50904; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+anatomi	剖	F0+band_review	pejvo	inactive				4	0	remove_stale	exact segment: learner=0; academic=0	現行はanatom/iとして分節され、旧whole-root anatomiは両版0。
+retorik	修辞	F0+band_review	pejvo	inactive				4	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行retor/ikへ修/辞をword-scoped contextとして復元。
+ha	啊	band_review	pejvo	basic	13803		5.67	4	2	apply_band	CSV2890 Unified=5.67; first_PEJVO=13803; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+altitud	高	band_review	pejvo	piv		44129		3	3	apply_band	first_PIV=44129; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+transmutaci	变	F0+band_review	pejvo	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	現行はtrans/mutaciとして分節され、旧whole-root transmutaciは両版0。
+induktanc	电感	F0+band_review	pejvo	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、接頭複合を含むindukt/ancへ电/感をword-scoped contextとして復元。
+trinitr	三硝	F0+band_review	piv	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行tri/nitrへ既存三+文脈硝として旧三硝を復元。
+psikiatri	心医	F0+band_review	pejvo	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	現行はpsikiatr/iとして分節され、旧whole-root psikiatriは両版0。
+pedagogi	教	F0+band_review	pejvo	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	現行はpedagog/iとして分節され、旧whole-root pedagogiは両版0。
+signifikanc	著	F0+band_review	piv	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	現行はsignifik/ancとして分節され、旧whole-root signifikancは両版0。
+arki	首	band_review	piv	pejvo	2385	45288		3	4	apply_band	first_PEJVO=2385; first_PIV=45288; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+nu	嘿	band_review	pejvo	basic	27897		1.77	3	2	apply_band	CSV2890 Unified=1.77; first_PEJVO=27897; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+avangard	前卫	F0+band_review	pejvo	inactive				3	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行avan/gardへ既存前+文脈卫として旧前卫を復元。
+trigon	三角	band_review	piv	pejvo	41363	56405		2	5	apply_band	first_PEJVO=41363; first_PIV=56405; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+ekto	外	band_review	piv	pejvo	8622	47085		2	5	apply_band	first_PEJVO=8622; first_PIV=47085; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+efedrin	麻黄碱	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、接頭複合を含むefedr/inへ麻黄/碱をword-scoped contextとして復元。
+stimulin	激素	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、接頭複合を含むstimul/inへ既存激+文脈素として旧激素を復元。
+celuloz	纤素	F0+band_review	pejvo	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去。現行celul/ozへ纤/素をcontext復元し、学術版whole-root後継hemicelulozへ半纤素を追加。
+dekrement	减	F0+band_review	pejvo	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、現行de/krementへ文脈减+既存变として旧中心義を復元。
+dietik	节	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	現行はdiet/ikとして分節され、旧whole-root dietikは両版0。
+kladik	支学	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	現行はklad/ikとして分節され、旧whole-root kladikは両版0。
+igx	成	F0+band_review	pejvo	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧x-system表記の残骸。現行分節はH-systemのig^で、igx exactは両版0。
+filozof	哲	band_review	pejvo	basic	11045		8.79	2	6	apply_band	CSV2890 Unified=8.79; first_PEJVO=11045; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+metodik	法	F0+band_review	pejvo	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	現行はmetod/ikとして分節され、旧whole-root metodikは両版0。
+pre	前	band_review	piv	pejvo	31754	53751		2	3	apply_band	first_PEJVO=31754; first_PIV=53751; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+kapacitanc	容	F0+band_review	pejvo	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	現行はkapacit/ancとして分節され、旧whole-root kapacitancは両版0。
+nj	女	band_review	pejvo	basic	2959		7.33	2	3	apply_band	CSV2890 Unified=7.33; first_PEJVO=2959; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+ekt	外	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	現行の外側結合形はekto。旧root ektは両版exact 0で、substring一致はadjekt等の無関係語。
+varianc	方差	F0+band_review	piv	inactive				2	0	remove_stale	exact segment: learner=0; academic=0	旧綴りは除去し、接頭複合を含むvari/ancへ方/差をword-scoped contextとして復元。
+anchov	鱼	F0+band_review	pejvo	inactive				0	0	remove_stale	exact segment: learner=0; academic=0	旧綴りの重複。現行H-system分節はanc^ovで、そちらがPEJVOに2件ある。
+citron	果	band_review	pejvo	basic	5122	58916	7.90	12	12	apply_band	CSV2890 Unified=7.90; first_PEJVO=5122; first_PIV=58916; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+bri	苔	band_review	piv	pejvo	4351	46050		1	4	apply_band	first_PEJVO=4351; first_PIV=46050; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+violon	琴	band_review	pejvo	basic	1069		8.90	5	5	apply_band	CSV2890 Unified=8.90; first_PEJVO=1069; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+bronz	青铜	band_review	pejvo	basic	4403		8.90	1	8	apply_band	CSV2890 Unified=8.90; first_PEJVO=4403; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+bari	金	band_review	piv	pejvo	3289			3	3	apply_band	first_PEJVO=3289; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+ro	木	band_review	piv	pejvo	7654	52151		2	6	keep_current	first_PEJVO=7654; first_PIV=52151; learner/academic compared	現行字「木」はPIVのro/o（ウルシ科植物）義。PEJVOヒットはd-ro/n-ro/s-roの略号と文字名roで別義。
+strikn	木	band_review	piv	pejvo	38127	55500		1	2	apply_band	first_PEJVO=38127; first_PIV=55500; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+uri	鸟	band_review	piv	pejvo	1035	44478		1	9	keep_current	first_PEJVO=1035; first_PIV=44478; learner/academic compared	現行字「鸟」はPIVのUria鳥属。PEJVOヒットalbumin/uri/o等の尿症接尾要素は別義で、鳥義を昇格しない。
+trap	草	band_review	piv	pejvo	41202	62231		3	2	keep_current	first_PEJVO=41202; first_PIV=62231; learner/academic compared	現行字「草」はPIVのTrapa植物属。PEJVOのtrap/an/oはトラピスト修道会で別義。
+drom	道	band_review	piv	pejvo	416	46935		1	3	apply_band	first_PEJVO=416; first_PIV=46935; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+potam	河	band_review	piv	pejvo	14422			1	1	apply_band	first_PEJVO=14422; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+gaster	胃	band_review	sci	piv		48230		1	1	apply_band	first_PIV=48230; learner/academic compared	exact分節はPIV部の学習者版gaster/o/micet/ojだけで、学術版はgasteromicet/oj。現行sciを支えるPEJVO見出しはない。
+nomenklatur	命名	band_review	piv	pejvo	27713	52498		1	2	apply_band	first_PEJVO=27713; first_PIV=52498; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+cigar	烟	band_review	pejvo	basic	4988	46304	9.00	1	9	apply_band	CSV2890 Unified=9.00; first_PEJVO=4988; first_PIV=46304; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+gitar	琴	band_review	pejvo	basic	3327		8.79	1	5	apply_band	CSV2890 Unified=8.79; first_PEJVO=3327; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+taksi	车	band_review	pejvo	basic	21992	61061	8.79	1	5	apply_band	CSV2890 Unified=8.79; first_PEJVO=21992; first_PIV=61061; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+mekan	械	band_review	pejvo	basic	24826		8.40	1	1	apply_band	CSV2890 Unified=8.40; first_PEJVO=24826; learner/academic compared	CSV2890見出しの分節と現在字の意味が一致し、別義・版差による偽昇格を認めない。
+h^eloni	龟	band_review	pejvo	piv		49223		1	1	apply_band	first_PIV=49223; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+afis	虫	band_review	pejvo	piv		44543		1	1	apply_band	first_PIV=44543; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+alsin	草	band_review	piv	pejvo	1309			1	1	apply_band	first_PEJVO=1309; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+amiant	石棉	band_review	pejvo	piv		44918		1	1	apply_band	first_PIV=44918; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+anastrof	倒	band_review	pejvo	piv		44996		1	1	apply_band	first_PIV=44996; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+aprec	赏	band_review	pejvo	piv		45192		1	1	apply_band	first_PIV=45192; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+armori	徽	band_review	pejvo	piv		45316		1	1	apply_band	first_PIV=45316; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+bandolier	带	band_review	pejvo	piv		45636		1	1	apply_band	first_PIV=45636; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+born	夹	band_review	pejvo	piv		45979		1	1	apply_band	first_PIV=45979; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+disel	柴油	band_review	pejvo	piv		46815		1	1	apply_band	first_PIV=46815; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+espoz	展	band_review	pejvo	piv		47423		1	1	apply_band	first_PIV=47423; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+glucini	金	band_review	pejvo	piv		48411		1	1	apply_band	first_PIV=48411; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+gveril	游击	band_review	pejvo	piv		48613		1	1	apply_band	first_PIV=48613; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+hemati	红胞	band_review	pejvo	piv		48831		1	1	apply_band	first_PIV=48831; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+hipnoz	催眠	band_review	pejvo	piv		49014		1	1	apply_band	first_PIV=49014; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+indium	金	band_review	pejvo	piv		49379		1	1	apply_band	first_PIV=49379; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+kadastr	地籍	band_review	pejvo	piv		49768		1	1	apply_band	first_PIV=49768; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+kolera	霍乱	band_review	pejvo	piv		50528		1	1	apply_band	first_PIV=50528; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+kolesterin	胆醇	band_review	pejvo	piv		50531		1	1	apply_band	first_PIV=50531; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+konsistenc	贯	band_review	pejvo	piv		50711		1	1	apply_band	first_PIV=50711; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+levkoj	草	band_review	piv	pejvo	21950			1	1	apply_band	first_PEJVO=21950; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+meten	亚甲	band_review	pejvo	piv		51925		1	1	apply_band	first_PIV=51925; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+precedent	先例	band_review	pejvo	piv		53752		1	1	apply_band	first_PIV=53752; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+ramfast	巨嘴鸟	band_review	pejvo	piv		54160		1	1	apply_band	first_PIV=54160; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+rau^f	架	band_review	pejvo	piv		54187		1	1	apply_band	first_PIV=54187; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+tinn	鱼	band_review	pejvo	piv		56172		1	1	apply_band	first_PIV=56172; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+urli	腮	band_review	pejvo	piv		56622		1	1	apply_band	first_PIV=56622; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+venere	性病	band_review	pejvo	piv		56772		1	1	apply_band	first_PIV=56772; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+bedeli	脂	band_review	pejvo	piv		45734		1	1	apply_band	first_PIV=45734; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+jaspis	玉	band_review	pejvo	piv		49638		1	1	apply_band	first_PIV=49638; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+karbamid	尿素	band_review	pejvo	piv		50024		1	1	apply_band	first_PIV=50024; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+konkir	克	band_review	pejvo	piv		50689		1	1	apply_band	first_PIV=50689; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+metropoliten	地铁	band_review	pejvo	piv		51962		1	1	apply_band	first_PIV=51962; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+proteid	蛋白	band_review	pejvo	piv		53933		1	1	apply_band	first_PIV=53933; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+psor	癣	band_review	pejvo	piv		53994		1	1	apply_band	first_PIV=53994; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
+zoster	草	band_review	piv	pejvo	44092			1	1	apply_band	first_PEJVO=44092; learner/academic compared	44104行以前のexact分節と現在字の意味が一致し、PIV由来義との同綴衝突もない。
+kaŭpoks	痘	band_review	pejvo	piv		50205		1	1	apply_band	first_PIV=50205; learner/academic compared	44104行以前にexact分節がなく、最初の実在分節はPIV部。現在字の意味とも一致。
