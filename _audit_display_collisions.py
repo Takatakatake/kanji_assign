@@ -90,6 +90,41 @@ if os.path.exists(SURF_BASELINE):
             p = line.split('\t')
             if len(p) >= 2:
                 known_surf.add((p[0], p[1]))
+# 2026-10-20: the approved automatic root shares its visible form only
+# with the existing same-meaning mem/mov/a. Do not whitelist a third head.
+APPROVED_SURFACE_HEADS = {
+    ('学習者版', '足球o'): {'futbal/o', 'pied/pilk/o'},
+    ('学習者版', '足球家o'): {'futbal/ist/o', 'pied/pilk/ist/o'},
+    ('学習者版', '足球所o'): {'futbal/ej/o', 'pied/pilk/ej/o'},
+    ('学術版', '足球o'): {'futbal/o', 'pied/pilk/o'},
+    ('学術版', '足球家o'): {'futbal/ist/o', 'pied/pilk/ist/o'},
+    ('学術版', '足球所o'): {'futbal/ej/o', 'pied/pilk/ej/o'},
+    ('学習者版', '网球o'): {'ret/pilk/o', 'tenis/o'},
+    ('学術版', '网球o'): {'ret/pilk/o', 'tenis/o'},
+    ('学習者版', '鼻炎o'): {'koriz/o', 'naz/katar/o'},
+    ('学術版', '鼻炎o'): {'koriz/o', 'naz/katar/o'},
+    ('学習者版', '海象o'): {'mar/elefant/o', 'rosmar/o'},
+    ('学術版', '海象o'): {'mar/elefant/o', 'rosmar/o'},
+    # Whole roots and their existing compound readings may share an unmarked spelling.
+    ('学習者版', '原兽o'): {'pra/best/o', 'tripanosom/o'},
+    ('学習者版', '海狮o'): {'mar/leon/o', 'otari/o'},
+    ('学習者版', '神主义o'): {'deism/o', 'di/ism/o'},
+    ('学習者版', '神家o'): {'deist/o', 'di/ist/o'},
+    ('学術版', '原兽o'): {'pra/best/o', 'tripanosom/o'},
+    ('学術版', '海狮o'): {'mar/leon/o', 'otari/o'},
+    ('学術版', '神主义o'): {'deism/o', 'di/ism/o'},
+    ('学術版', '神家o'): {'deist/o', 'di/ist/o'},
+    ('学術版', '十二面ᴱo'): {'dek/du/edr/o', 'dodekaedr/o'},
+    ('学習者版','自动a'): {'au^tomat/a','mem/mov/a'},
+    ('学術版','自动a'): {'au^tomat/a','mem/mov/a'},
+    # 2026-10-25: preserve the approved root and the existing decomposed word.
+    # Exactly these two heads may share this surface; do not admit a third.
+    ('学習者版','船底o'): {'karen/o','s^ip/fund/o'},
+    ('学術版','船底o'): {'karen/o','s^ip/fund/o'},
+    # 2026-11-07: only this adopted rail-component root and existing compound.
+    ('学習者版','轨叉o'): {'rel/fork/o','frog/o'},
+    ('学術版','轨叉o'): {'rel/fork/o','frog/o'},
+}
 new_surf_total = 0
 surf_counts = {}
 gen_lines = []
@@ -109,7 +144,13 @@ for ed, path in INJ:
         d[surf].setdefault(morphkey(head), (head, n, gloss[:50]))
     groups = {k: v for k, v in d.items() if len(v) >= 2}
     surf_counts[ed] = len(groups)
-    new = [(k, v) for k, v in sorted(groups.items()) if (ed, k) not in known_surf]
+    new = [
+        (k, v) for k, v in sorted(groups.items())
+        if (ed, k) not in known_surf or (
+            (ed, k) in APPROVED_SURFACE_HEADS
+            and {head for head, _, _ in v.values()} != APPROVED_SURFACE_HEADS[ed, k]
+        )
+    ]
     new_surf_total += len(new)
     for k, v in new:
         lines_out.append("    ★新規の表面同形(%s): 「%s」" % (ed, k))

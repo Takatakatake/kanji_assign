@@ -1,0 +1,196 @@
+{
+  "approval": "2026-11-14 explicit user adoption: masaĝ=揉ᴹ and paŭz=停ᴾ, following the documented two-candidate comparison. masaĝi denotes massage, including pressing, rubbing and kneading body tissue; 揉 conveys kneading/rubbing and shares an existing character with kned and taŭz. These roots are not declared synonymous. paŭzo is a short interruption of an activity; paŭzi is defined by original PIV as halti momente dum agado. 停 expresses stopping or interruption and shares with halt, kape, suspend, stop and armistic. Rest/recovery nuances are retained in source annotations rather than changing segmentation. Current 摩 and 歇 are semantically valid. The adoption is character sharing and simpler inventory, not correction of a proven mistranslation. 揉 increases from two to three root rows; 停 from five to six. Exclusive 摩 and 歇 disappear, reducing current Han inventory from 2213 to 2211 without adding a new character. Simplified base strokes decrease 摩15→揉12 and 歇13→停11; superscript identifiers are excluded from these stroke counts. The unchanged original priority and identifier algorithms assign 揉ᴹ and 停ᴾ. Bare 揉 stays kned, 揉ᵀ stays taŭz; bare 停 stays halt and existing 停 identifiers remain unchanged. masaĝ remains basic/F=3 and paŭz basic/F=9. F is the dictionary-headword-derived priority input, not observed prose frequency. Only these two of 10469 root rows change. Original dictionary meanings, annotations, segmentation and markers remain unchanged. Fixed legacy stays 摩=masaĝ and 歇=paŭz; current uses 揉ᴹ=masaĝ and 停ᴾ=paŭz. Old complete keys 摩 and 歇 have no competing current owner and may safely remain compatibility aliases in the reverse app. No third intermediate edition is introduced. All earlier accepted mappings, including inteligent=智ᴵᴳ, inund=洪, diluv=洪ᴰ and pivot=轴ᴾ/piruet=旋ᴾ, remain unchanged. No historical decision ledger is rewritten.",
+  "changes": [
+    {
+      "root": "masaĝ",
+      "old_k": "摩",
+      "new_k": "揉",
+      "old_disp": "摩",
+      "new_disp": "揉ᴹ",
+      "old_row": {
+        "root": "masaĝ",
+        "kanji": "摩",
+        "id": "",
+        "id_super": "",
+        "disp": "摩",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "摩"
+      },
+      "new_row": {
+        "root": "masaĝ",
+        "kanji": "揉",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "揉ᴹ",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "揉"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "paŭz",
+      "old_k": "歇",
+      "new_k": "停",
+      "old_disp": "歇",
+      "new_disp": "停ᴾ",
+      "old_row": {
+        "root": "paŭz",
+        "kanji": "歇",
+        "id": "",
+        "id_super": "",
+        "disp": "歇",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "歇"
+      },
+      "new_row": {
+        "root": "paŭz",
+        "kanji": "停",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "停ᴾ",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "停"
+      },
+      "new_id": "p",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "masaĝ": {
+      "root": "masaĝ",
+      "k": "揉",
+      "band": "basic",
+      "br": "0",
+      "F": "3",
+      "st": "12",
+      "lat": "5",
+      "E": "0.417",
+      "D": "12",
+      "P": "-0.311"
+    },
+    "paŭz": {
+      "root": "paŭz",
+      "k": "停",
+      "band": "basic",
+      "br": "0",
+      "F": "9",
+      "st": "11",
+      "lat": "4",
+      "E": "0.364",
+      "D": "11",
+      "P": "-1.312"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_admir_followup_20261113.json": "cfd33fefd88a4d942b826abe8ec8ace41cd12f2a0960812b1197ddb6902eea06",
+    "_adopted_followup_20261101.json": "3605678a92617ffef405136fc02da97d5a55ffde6a8e1ca2caa18578050d4fc6",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_eufori_sofism_followup_20261102.json": "4df5389078d0a7be1905bb9bf4fbfe96992703def4373af12d4701a849264b16",
+    "_five_assignments_followup_20261107.json": "8f65d8fba95cd26130a17273e613b0d817b1093ed396c3352d54312cc84b1589",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_four_assignments_followup_20261106.json": "7c6293b079a44b687aaa80f08c3c25f2317c5b056efd04f825a00a62885fd460",
+    "_frog_followup_20261107.json": "69716f1f83e7803e37f97a79eaa956c65339cde18db5c2c9eba65baaf394df11",
+    "_fuz_followup_20261029.json": "d7d9f1355887a032f691db3e17d6754c77e128691008141b7686b36a1de2b8d7",
+    "_hibisk_followup_20261102.json": "30a85970dac38f43edbbf5e37134bcee9cb7d0a7c468183bf351178bf7f7e83f",
+    "_infest_followup_20261107.json": "d6decb126677066f6618b8593d4509781604f1a82502fdd75a4fd50ddf03db9f",
+    "_inteligent_followup_20261113.json": "2b2e88695638846b09a26e263936b11203d0a1709860a4f01281aed5692ac12a",
+    "_inund_followup_20261113.json": "e87394c59289453c5537d9d81709fcc0003e9151797aa572d5a7b433af3a548d",
+    "_invit_followup_20261111.json": "b543fff9f0d3a77470afc758583ae541634066905ce3f1516b8b13db2499d3ba",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_ligatur_followup_20261031.json": "a290751f80ea0731b8b00305909b43c76aef6d137c1b879214fb48015d53d300",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_mitoz_followup_20261108.json": "d688bd996795e8bb92ed789309bb53de5ce47c523fe377b0a515da5d195942cd",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_spekulativ_followup_20261108.json": "6b3284f38e6cc3d4437bfa47e5d563bf0407c1f1ee0bad99af0667c4026ef777",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_three_assignments_followup_20261107.json": "ced926c816140f51dd558a07294532c5e6c18447dad50478fe54644a82f22085",
+    "_three_shared_assignments_followup_20261107.json": "158a84db1913a26e361a7aa5b235d3752f1f38f49f4c2f1182e7fd410e978c64",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_vermicel_pivot_followup_20261112.json": "7ceb192065b2a701b4d0c5d1b2ed68e0ea530ffe58e7b986a9f991a38107d18f"
+  },
+  "assignment_roots": [
+    "masaĝ",
+    "paŭz"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "kned": "揉",
+    "tau^z": "揉ᵀ",
+    "halt": "停",
+    "kape": "停ᴷ",
+    "suspend": "停ˢ",
+    "stop": "停ˢᵀ",
+    "armistic": "停战",
+    "hurl": "嚎",
+    "ulul": "嚎ᵁ",
+    "timpan": "鼓室",
+    "kompromis": "妥协",
+    "inteligent": "智ᴵᴳ",
+    "inund": "洪",
+    "diluv": "洪ᴰ",
+    "admir": "赏",
+    "aprez": "赏ᴬᴾ",
+    "pivot": "轴ᴾ",
+    "piruet": "旋ᴾ",
+    "invit": "招",
+    "nefrit": "肾ᴺ炎ᵀ",
+    "mol": "软",
+    "gem": "玉"
+  },
+  "expected_master_classification": {
+    "masaĝ": "content",
+    "paŭz": "content"
+  },
+  "original_piv_source": {
+    "path": "エスペラント辞書徹底語根分解_20260630\\PIV2020.html",
+    "sha256": "a0fefa927e1d72da9aa62aa3f3dec0e1ea04e67f1ab1f940b38a71e9daa3f6cc"
+  },
+  "character_policy": {
+    "old_types": 2213,
+    "new_types": 2211,
+    "removed": [
+      "摩",
+      "歇"
+    ],
+    "added": [],
+    "strokes_masaĝ": [
+      15,
+      12
+    ],
+    "strokes_paŭz": [
+      13,
+      11
+    ],
+    "shared_root_count_揉": [
+      2,
+      3
+    ],
+    "shared_root_count_停": [
+      5,
+      6
+    ]
+  },
+  "identifier_algorithm": "Unchanged _gas_identifier.ps1 and _make_sidecar.ps1; reproduce all 10469 before and after; no manual override"
+}

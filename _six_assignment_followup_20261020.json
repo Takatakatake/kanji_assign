@@ -1,0 +1,297 @@
+{
+  "approval": "2026-10-20 explicit bedaŭr=惜ᴮ, raŭk=哑ᴿ, buf=蟆, lofi=蟆鱼, aŭtomat=自动, aŭtomaci=自动ᴬᶜ adoption. Preserve all original senses and decomposition; gelaten=明胶 and ŝakal=胡狼 maintained, mikrob/diafragm unadopted.",
+  "changes": [
+    {
+      "root": "bedaŭr",
+      "old_k": "憾",
+      "new_k": "惜",
+      "old_disp": "憾",
+      "new_disp": "惜ᴮ",
+      "old_row": {
+        "root": "bedaŭr",
+        "kanji": "憾",
+        "id": "",
+        "id_super": "",
+        "disp": "憾",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "憾"
+      },
+      "new_row": {
+        "root": "bedaŭr",
+        "kanji": "惜",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "惜ᴮ",
+        "band": "basic",
+        "F": "9",
+        "groupkey": "惜"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "raŭk",
+      "old_k": "沙哑",
+      "new_k": "哑",
+      "old_disp": "沙哑",
+      "new_disp": "哑ᴿ",
+      "old_row": {
+        "root": "raŭk",
+        "kanji": "沙哑",
+        "id": "",
+        "id_super": "",
+        "disp": "沙哑",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "沙哑"
+      },
+      "new_row": {
+        "root": "raŭk",
+        "kanji": "哑",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "哑ᴿ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "哑"
+      },
+      "new_id": "r",
+      "k_changed": true
+    },
+    {
+      "root": "buf",
+      "old_k": "蛤蟆",
+      "new_k": "蟆",
+      "old_disp": "蛤蟆",
+      "new_disp": "蟆",
+      "old_row": {
+        "root": "buf",
+        "kanji": "蛤蟆",
+        "id": "",
+        "id_super": "",
+        "disp": "蛤蟆",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "蛤蟆"
+      },
+      "new_row": {
+        "root": "buf",
+        "kanji": "蟆",
+        "id": "",
+        "id_super": "",
+        "disp": "蟆",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "蟆"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "lofi",
+      "old_k": "蛤蟆鱼",
+      "new_k": "蟆鱼",
+      "old_disp": "蛤蟆鱼",
+      "new_disp": "蟆鱼",
+      "old_row": {
+        "root": "lofi",
+        "kanji": "蛤蟆鱼",
+        "id": "",
+        "id_super": "",
+        "disp": "蛤蟆鱼",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "蛤蟆鱼"
+      },
+      "new_row": {
+        "root": "lofi",
+        "kanji": "蟆鱼",
+        "id": "",
+        "id_super": "",
+        "disp": "蟆鱼",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "蟆鱼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "aŭtomat",
+      "old_k": "动",
+      "new_k": "自动",
+      "old_disp": "动ᴬ",
+      "new_disp": "自动",
+      "old_row": {
+        "root": "aŭtomat",
+        "kanji": "动",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "动ᴬ",
+        "band": "basic",
+        "F": "18",
+        "groupkey": "动"
+      },
+      "new_row": {
+        "root": "aŭtomat",
+        "kanji": "自动",
+        "id": "",
+        "id_super": "",
+        "disp": "自动",
+        "band": "basic",
+        "F": "18",
+        "groupkey": "自动"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "au^tomaci",
+      "old_k": "动",
+      "new_k": "自动",
+      "old_disp": "动ᴬᶜ",
+      "new_disp": "自动ᴬᶜ",
+      "old_row": {
+        "root": "au^tomaci",
+        "kanji": "动",
+        "id": "ac",
+        "id_super": "ᴬᶜ",
+        "disp": "动ᴬᶜ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "动"
+      },
+      "new_row": {
+        "root": "au^tomaci",
+        "kanji": "自动",
+        "id": "ac",
+        "id_super": "ᴬᶜ",
+        "disp": "自动ᴬᶜ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "自动"
+      },
+      "new_id": "ac",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "bedaŭr": {
+      "root": "bedaŭr",
+      "k": "惜",
+      "band": "basic",
+      "br": "0",
+      "F": "9",
+      "st": "11",
+      "lat": "6",
+      "E": "0.545",
+      "D": "11",
+      "P": "-1.366"
+    },
+    "raŭk": {
+      "root": "raŭk",
+      "k": "哑",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "9",
+      "lat": "4",
+      "E": "0.444",
+      "D": "9",
+      "P": "-0.843"
+    },
+    "buf": {
+      "root": "buf",
+      "k": "蟆",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "16",
+      "lat": "3",
+      "E": "0.188",
+      "D": "16",
+      "P": "0.445"
+    },
+    "lofi": {
+      "root": "lofi",
+      "k": "蟆鱼",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "24",
+      "lat": "4",
+      "E": "0.167",
+      "D": "24",
+      "P": "0.964"
+    },
+    "aŭtomat": {
+      "root": "aŭtomat",
+      "k": "自动",
+      "band": "basic",
+      "br": "0",
+      "F": "18",
+      "st": "12",
+      "lat": "7",
+      "E": "0.583",
+      "D": "12",
+      "P": "-1.919"
+    },
+    "au^tomaci": {
+      "root": "au^tomaci",
+      "k": "自动",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "12",
+      "lat": "8",
+      "E": "0.667",
+      "D": "12",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d"
+  },
+  "assignment_roots": [
+    "au^tomaci",
+    "aŭtomat",
+    "bedaŭr",
+    "buf",
+    "lofi",
+    "raŭk"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "proof_updates": [
+    {
+      "root": "telefon",
+      "old": {
+        "line": 2856,
+        "learner_rendered_head": "au^tomat/a tele/fon/o⟦动ᴬ/a 远/声ᶠᴼ/o⟧",
+        "academic_rendered_head": "au^tomat/a telefon/o⟦动ᴬ/a 远声ᶠᴼ/o⟧"
+      },
+      "new": {
+        "line": 2856,
+        "learner_rendered_head": "au^tomat/a tele/fon/o⟦自动/a 远/声ᶠᴼ/o⟧",
+        "academic_rendered_head": "au^tomat/a telefon/o⟦自动/a 远声ᶠᴼ/o⟧"
+      }
+    }
+  ],
+  "display_reassignment": {},
+  "explicit_keep": {
+    "gelaten": "明胶",
+    "ŝakal": "胡狼",
+    "mikrob": "细菌",
+    "diafragm": "光圈",
+    "kanajl": "恶棍",
+    "jun": "幼",
+    "kreml": "城堡"
+  }
+}

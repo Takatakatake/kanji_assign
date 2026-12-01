@@ -1,0 +1,8 @@
+# Keep the assignment files used in release checks identical in Windows and Linux checkouts.
+/_*.json -text
+/_explicit_occurrence*.tsv -text
+/_build_explicit_occurrence_senses.ps1 -text
+/_identifier_sidecar.tsv -text
+/_gas_identifier_out.csv -text
+/kanji.html -text
+/words.html -text

@@ -1,0 +1,670 @@
+{
+  "approval": "2026-10-18 explicit user adoption: entire existing spermat family including botanical uses shares 精子; add spermatozo=精子; retain sperm/ĉur=精液; preserve original boundaries and semantic glosses. Prior deferral remains historical.",
+  "changes": [
+    {
+      "root": "spermat",
+      "before": "精ˢ",
+      "after": "精子",
+      "old_k": "精",
+      "old_disp": "精ˢ",
+      "new_k": "精子",
+      "new_disp": "精子",
+      "old_row": {
+        "root": "spermat",
+        "kanji": "精",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "精ˢ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "精"
+      },
+      "new_row": {
+        "root": "spermat",
+        "kanji": "精子",
+        "id": "",
+        "id_super": "",
+        "disp": "精子",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "精子"
+      },
+      "metadata": {
+        "old": "精",
+        "new": "精子",
+        "st": 17,
+        "old_st": 14,
+        "E": "0.412",
+        "D": 17,
+        "P": "0.478",
+        "band": "piv",
+        "F": "2",
+        "lat": 7,
+        "identifier_only": false,
+        "is_new": false,
+        "new_disp": "精子"
+      },
+      "is_new": false
+    },
+    {
+      "root": "spermati",
+      "before": "精ˢᴵ",
+      "after": "精子ˢᴵ",
+      "old_k": "精",
+      "old_disp": "精ˢᴵ",
+      "new_k": "精子",
+      "new_disp": "精子ˢᴵ",
+      "old_row": {
+        "root": "spermati",
+        "kanji": "精",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "精ˢᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "精"
+      },
+      "new_row": {
+        "root": "spermati",
+        "kanji": "精子",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "精子ˢᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "精子"
+      },
+      "metadata": {
+        "old": "精",
+        "new": "精子",
+        "st": 17,
+        "old_st": 14,
+        "E": "0.471",
+        "D": 17,
+        "P": "0.46",
+        "band": "piv",
+        "F": "2",
+        "lat": 8,
+        "identifier_only": false,
+        "is_new": false,
+        "new_disp": "精子ˢᴵ"
+      },
+      "is_new": false
+    },
+    {
+      "root": "spermatocit",
+      "before": "精ˢ胞ᶜᴵ",
+      "after": "精子胞ᶜᴵ",
+      "old_k": "精ˢ胞ᶜᴵ",
+      "old_disp": "精ˢ胞ᶜᴵ",
+      "new_k": "精子胞ᶜᴵ",
+      "new_disp": "精子胞ᶜᴵ",
+      "old_row": {
+        "root": "spermatocit",
+        "kanji": "精ˢ胞ᶜᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "精ˢ胞ᶜᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精ˢ胞ᶜᴵ"
+      },
+      "new_row": {
+        "root": "spermatocit",
+        "kanji": "精子胞ᶜᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "精子胞ᶜᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精子胞ᶜᴵ"
+      },
+      "metadata": {
+        "old": "精ˢ胞ᶜᴵ",
+        "new": "精子胞ᶜᴵ",
+        "old_st": 2,
+        "st": 2,
+        "E": "1",
+        "D": "2",
+        "P": "5",
+        "band": "piv",
+        "F": "1",
+        "lat": 11,
+        "identifier_only": false,
+        "is_new": false,
+        "mirror": true,
+        "new_disp": "精子胞ᶜᴵ"
+      },
+      "is_new": false
+    },
+    {
+      "root": "spermatofit",
+      "before": "精ˢ植ᶠ",
+      "after": "精子植ᶠ",
+      "old_k": "精ˢ植ᶠ",
+      "old_disp": "精ˢ植ᶠ",
+      "new_k": "精子植ᶠ",
+      "new_disp": "精子植ᶠ",
+      "old_row": {
+        "root": "spermatofit",
+        "kanji": "精ˢ植ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "精ˢ植ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精ˢ植ᶠ"
+      },
+      "new_row": {
+        "root": "spermatofit",
+        "kanji": "精子植ᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "精子植ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精子植ᶠ"
+      },
+      "metadata": {
+        "old": "精ˢ植ᶠ",
+        "new": "精子植ᶠ",
+        "old_st": 2,
+        "st": 2,
+        "E": "1",
+        "D": "2",
+        "P": "5",
+        "band": "piv",
+        "F": "1",
+        "lat": 11,
+        "identifier_only": false,
+        "is_new": false,
+        "mirror": true,
+        "new_disp": "精子植ᶠ"
+      },
+      "is_new": false
+    },
+    {
+      "root": "spermatogenez",
+      "before": "精ˢ源ᴳ",
+      "after": "精子源ᴳ",
+      "old_k": "精ˢ源ᴳ",
+      "old_disp": "精ˢ源ᴳ",
+      "new_k": "精子源ᴳ",
+      "new_disp": "精子源ᴳ",
+      "old_row": {
+        "root": "spermatogenez",
+        "kanji": "精ˢ源ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "精ˢ源ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精ˢ源ᴳ"
+      },
+      "new_row": {
+        "root": "spermatogenez",
+        "kanji": "精子源ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "精子源ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精子源ᴳ"
+      },
+      "metadata": {
+        "old": "精ˢ源ᴳ",
+        "new": "精子源ᴳ",
+        "old_st": 2,
+        "st": 2,
+        "E": "1",
+        "D": "2",
+        "P": "5",
+        "band": "piv",
+        "F": "1",
+        "lat": 13,
+        "identifier_only": false,
+        "is_new": false,
+        "mirror": true,
+        "new_disp": "精子源ᴳ"
+      },
+      "is_new": false
+    },
+    {
+      "root": "spermatozo",
+      "before": null,
+      "after": "精子ˢᶻ",
+      "old_k": null,
+      "old_disp": null,
+      "new_k": "精子",
+      "new_disp": "精子ˢᶻ",
+      "old_row": null,
+      "new_row": {
+        "root": "spermatozo",
+        "kanji": "精子",
+        "id": "sz",
+        "id_super": "ˢᶻ",
+        "disp": "精子ˢᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "精子"
+      },
+      "metadata": {
+        "old": null,
+        "new": "精子",
+        "old_st": null,
+        "st": 17,
+        "E": "0.588",
+        "D": 17,
+        "P": "5",
+        "band": "piv",
+        "F": "1",
+        "lat": 10,
+        "identifier_only": false,
+        "is_new": true,
+        "new_disp": "精子ˢᶻ"
+      },
+      "is_new": true
+    },
+    {
+      "root": "silf",
+      "before": "精ˢᴸ",
+      "after": "精ˢ",
+      "old_k": "精",
+      "old_disp": "精ˢᴸ",
+      "new_k": "精",
+      "new_disp": "精ˢ",
+      "old_row": {
+        "root": "silf",
+        "kanji": "精",
+        "id": "sl",
+        "id_super": "ˢᴸ",
+        "disp": "精ˢᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "精"
+      },
+      "new_row": {
+        "root": "silf",
+        "kanji": "精",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "精ˢ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "精"
+      },
+      "metadata": {
+        "old": "精",
+        "new": "精",
+        "old_st": 14,
+        "st": 14,
+        "E": "0.2857",
+        "D": "14",
+        "P": "5",
+        "band": "pejvo",
+        "F": "1",
+        "lat": 4,
+        "identifier_only": true,
+        "is_new": false,
+        "new_disp": "精ˢ"
+      },
+      "is_new": false
+    }
+  ],
+  "mirror_updates": [
+    {
+      "root": "spermatocit",
+      "old": {
+        "root": "spermatocit",
+        "old_k": "精胞",
+        "old_disp": "精胞",
+        "new_k": "精ˢ胞ᶜᴵ",
+        "new_disp": "精ˢ胞ᶜᴵ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55293,
+            "learner_rendered_head": "spermat/o/cit/o⟦精ˢ/o/胞ᶜᴵ/o⟧",
+            "academic_rendered_head": "spermatocit/o⟦精ˢ胞ᶜᴵ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "spermatocit",
+        "old_k": "精胞",
+        "old_disp": "精胞",
+        "new_k": "精子胞ᶜᴵ",
+        "new_disp": "精子胞ᶜᴵ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55293,
+            "learner_rendered_head": "spermat/o/cit/o⟦精子/o/胞ᶜᴵ/o⟧",
+            "academic_rendered_head": "spermatocit/o⟦精子胞ᶜᴵ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "spermatofit",
+      "old": {
+        "root": "spermatofit",
+        "old_k": "精植",
+        "old_disp": "精植",
+        "new_k": "精ˢ植ᶠ",
+        "new_disp": "精ˢ植ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55294,
+            "learner_rendered_head": "spermat/o/fit/oj⟦精ˢ/o/植ᶠ/oj⟧",
+            "academic_rendered_head": "spermatofit/oj⟦精ˢ植ᶠ/oj⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "spermatofit",
+        "old_k": "精植",
+        "old_disp": "精植",
+        "new_k": "精子植ᶠ",
+        "new_disp": "精子植ᶠ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55294,
+            "learner_rendered_head": "spermat/o/fit/oj⟦精子/o/植ᶠ/oj⟧",
+            "academic_rendered_head": "spermatofit/oj⟦精子植ᶠ/oj⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "spermatogenez",
+      "old": {
+        "root": "spermatogenez",
+        "old_k": "精源",
+        "old_disp": "精源",
+        "new_k": "精ˢ源ᴳ",
+        "new_disp": "精ˢ源ᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55295,
+            "learner_rendered_head": "spermat/o/genez/o⟦精ˢ/o/源ᴳ/o⟧",
+            "academic_rendered_head": "spermatogenez/o⟦精ˢ源ᴳ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "spermatogenez",
+        "old_k": "精源",
+        "old_disp": "精源",
+        "new_k": "精子源ᴳ",
+        "new_disp": "精子源ᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 55295,
+            "learner_rendered_head": "spermat/o/genez/o⟦精子/o/源ᴳ/o⟧",
+            "academic_rendered_head": "spermatogenez/o⟦精子源ᴳ/o⟧"
+          }
+        ]
+      }
+    }
+  ],
+  "other_proof_updates": [],
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5"
+  },
+  "expected_priority_rows": {
+    "spermat": {
+      "root": "spermat",
+      "k": "精子",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "17",
+      "lat": "7",
+      "E": "0.412",
+      "D": "17",
+      "P": "0.478"
+    },
+    "spermati": {
+      "root": "spermati",
+      "k": "精子",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "17",
+      "lat": "8",
+      "E": "0.471",
+      "D": "17",
+      "P": "0.46"
+    },
+    "spermatocit": {
+      "root": "spermatocit",
+      "k": "精子胞ᶜᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "spermatofit": {
+      "root": "spermatofit",
+      "k": "精子植ᶠ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "spermatogenez": {
+      "root": "spermatogenez",
+      "k": "精子源ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "13",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "spermatozo": {
+      "root": "spermatozo",
+      "k": "精子",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "10",
+      "E": "0.588",
+      "D": "17",
+      "P": "5"
+    },
+    "silf": {
+      "root": "silf",
+      "k": "精",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "4",
+      "E": "0.2857",
+      "D": "14",
+      "P": "5"
+    }
+  },
+  "new_root_addition_sha256": "25aa4669c37f1bfa6d8ce96f9754cf1208b0a8ab144995093af3511e880e0f59",
+  "new_roots": [
+    "spermatozo"
+  ],
+  "identifier_only_roots": [
+    "silf"
+  ],
+  "explicit_keep": {
+    "sperm": "精液",
+    "c^ur": "精液ᶜ̂",
+    "satir": "讽",
+    "karikatur": "讽ᴷ",
+    "sarkasm": "讽ˢᴿ",
+    "greft": "嫁接",
+    "dot": "嫁妆",
+    "konfisk": "没收",
+    "monark": "君主"
+  },
+  "existing_addition_ledger_sync": [
+    {
+      "root": "organizaci",
+      "before": {
+        "root": "organizaci",
+        "kanji": "组",
+        "band": "piv",
+        "F": "1",
+        "st": "8",
+        "lat": "10",
+        "E": "1.25",
+        "D": "8",
+        "source_root": "organiz",
+        "evidence": "learner+academic:52787",
+        "note": "旧whole-root organiz=组が分節更新で消えたため、現行exact rootへ中心義を復元。",
+        "P_override": ""
+      },
+      "after": {
+        "root": "organizaci",
+        "kanji": "器化",
+        "band": "piv",
+        "F": "1",
+        "st": "20",
+        "lat": "10",
+        "E": "0.5",
+        "D": "20",
+        "source_root": "organiz",
+        "evidence": "learner+academic:52787;current-canonical:64fd7e9;sync:2026-10-18",
+        "note": "2026-10-18再生成阻害の反映漏れ是正。既採用の現正本表示・優先値へ同期。旧理由: 旧whole-root organiz=组が分節更新で消えたため、現行exact rootへ中心義を復元。",
+        "P_override": "5"
+      },
+      "canonical_priority_row": {
+        "root": "organizaci",
+        "k": "器化",
+        "band": "piv",
+        "br": "2",
+        "F": "1",
+        "st": "20",
+        "lat": "10",
+        "E": "0.5",
+        "D": "20",
+        "P": "5"
+      }
+    },
+    {
+      "root": "civilizaci",
+      "before": {
+        "root": "civilizaci",
+        "kanji": "文明",
+        "band": "pejvo",
+        "F": "5",
+        "st": "12",
+        "lat": "10",
+        "E": "0.833",
+        "D": "12",
+        "source_root": "civiliz",
+        "evidence": "academic:5150,8143,15435,22913,46397",
+        "note": "語釈が全件「文明」。旧civiliz=教の機械移植でなく中心義を再裁定。",
+        "P_override": ""
+      },
+      "after": {
+        "root": "civilizaci",
+        "kanji": "民ᶜ化态ᴬ",
+        "band": "pejvo",
+        "F": "1",
+        "st": "17",
+        "lat": "10",
+        "E": "0.588",
+        "D": "17",
+        "source_root": "civiliz",
+        "evidence": "academic:5150,8143,15435,22913,46397;current-canonical:64fd7e9;sync:2026-10-18",
+        "note": "2026-10-18再生成阻害の反映漏れ是正。既採用の現正本表示・優先値へ同期。旧理由: 語釈が全件「文明」。旧civiliz=教の機械移植でなく中心義を再裁定。",
+        "P_override": "5"
+      },
+      "canonical_priority_row": {
+        "root": "civilizaci",
+        "k": "民ᶜ化态ᴬ",
+        "band": "pejvo",
+        "br": "1",
+        "F": "1",
+        "st": "17",
+        "lat": "10",
+        "E": "0.588",
+        "D": "17",
+        "P": "5"
+      }
+    },
+    {
+      "root": "hemiceluloz",
+      "before": {
+        "root": "hemiceluloz",
+        "kanji": "半纤素",
+        "band": "piv",
+        "F": "1",
+        "st": "21",
+        "lat": "11",
+        "E": "0.524",
+        "D": "21",
+        "source_root": "celuloz",
+        "evidence": "academic:48838",
+        "note": "学習者版hemi/celul/ozと旧celuloz=纤素に対応するwhole-root後継。",
+        "P_override": ""
+      },
+      "after": {
+        "root": "hemiceluloz",
+        "kanji": "半胞ᶜ糖ᴼ",
+        "band": "piv",
+        "F": "1",
+        "st": "30",
+        "lat": "11",
+        "E": "0.3667",
+        "D": "30",
+        "source_root": "celuloz",
+        "evidence": "academic:48838;current-canonical:64fd7e9;sync:2026-10-18",
+        "note": "2026-10-18再生成阻害の反映漏れ是正。既採用の現正本表示・優先値へ同期。旧理由: 学習者版hemi/celul/ozと旧celuloz=纤素に対応するwhole-root後継。",
+        "P_override": "5"
+      },
+      "canonical_priority_row": {
+        "root": "hemiceluloz",
+        "k": "半胞ᶜ糖ᴼ",
+        "band": "piv",
+        "br": "2",
+        "F": "1",
+        "st": "30",
+        "lat": "11",
+        "E": "0.3667",
+        "D": "30",
+        "P": "5"
+      }
+    }
+  ]
+}

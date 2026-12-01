@@ -1,0 +1,504 @@
+{
+  "approval": "2026年11月29日、バラ属 Rosa rubiginosa の eglanteri に玫ᴱ、ネコ科の ocelot に猫ᴼ、カスザメ属 Squatina の skvaten に鲨ˢᵀを採用。コルシカマツ Pinus nigra subsp. laricio の larici は松ᴸ、オオコウモリ属 Pteropus の pterop は蝠ᴾᵀ。カンガルー科の小型種を指す valabi は、育児嚢を連想できる袋鼠ⱽを採用し、makrop＝袋鼠・kanguru＝袋鼠ᴷと共用する。切手収集を意味する同義の filatel と filateli は、それぞれ集邮と集邮ᶠᴵを採用。「集」は収集、「邮」は切手を示す。skvaten・pteropを新たに加わる語根の優先順位5とし、skval＝鲨ˢ・pipistrel＝蝠ᴾを維持。8つの旧表記を予約する。学習者版と学術版の filatel/ist/o、filateli/o、pteropod の既存の分解と注釈を保持する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-29",
+  "changes": [
+    {
+      "root": "eglanteri",
+      "old_k": "草",
+      "new_k": "玫",
+      "old_disp": "草ᴱᴬ",
+      "new_disp": "玫ᴱ",
+      "old_row": {
+        "root": "eglanteri",
+        "kanji": "草",
+        "id": "ea",
+        "id_super": "ᴱᴬ",
+        "disp": "草ᴱᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "eglanteri",
+        "kanji": "玫",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "玫ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "玫"
+      },
+      "new_id": "e",
+      "k_changed": true
+    },
+    {
+      "root": "ocelot",
+      "old_k": "兽",
+      "new_k": "猫",
+      "old_disp": "兽ᴼᶜ",
+      "new_disp": "猫ᴼ",
+      "old_row": {
+        "root": "ocelot",
+        "kanji": "兽",
+        "id": "oc",
+        "id_super": "ᴼᶜ",
+        "disp": "兽ᴼᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "ocelot",
+        "kanji": "猫",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "猫ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猫"
+      },
+      "new_id": "o",
+      "k_changed": true
+    },
+    {
+      "root": "skvaten",
+      "old_k": "鱼",
+      "new_k": "鲨",
+      "old_disp": "鱼ˢⱽ",
+      "new_disp": "鲨ˢᵀ",
+      "old_row": {
+        "root": "skvaten",
+        "kanji": "鱼",
+        "id": "sv",
+        "id_super": "ˢⱽ",
+        "disp": "鱼ˢⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "skvaten",
+        "kanji": "鲨",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "鲨ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鲨"
+      },
+      "new_id": "st",
+      "k_changed": true
+    },
+    {
+      "root": "larici",
+      "old_k": "木",
+      "new_k": "松",
+      "old_disp": "木ᴸᴿ",
+      "new_disp": "松ᴸ",
+      "old_row": {
+        "root": "larici",
+        "kanji": "木",
+        "id": "lr",
+        "id_super": "ᴸᴿ",
+        "disp": "木ᴸᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "larici",
+        "kanji": "松",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "松ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "松"
+      },
+      "new_id": "l",
+      "k_changed": true
+    },
+    {
+      "root": "pterop",
+      "old_k": "兽",
+      "new_k": "蝠",
+      "old_disp": "兽ᴾᵀ",
+      "new_disp": "蝠ᴾᵀ",
+      "old_row": {
+        "root": "pterop",
+        "kanji": "兽",
+        "id": "pt",
+        "id_super": "ᴾᵀ",
+        "disp": "兽ᴾᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "pterop",
+        "kanji": "蝠",
+        "id": "pt",
+        "id_super": "ᴾᵀ",
+        "disp": "蝠ᴾᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝠"
+      },
+      "new_id": "pt",
+      "k_changed": true
+    },
+    {
+      "root": "valabi",
+      "old_k": "兽",
+      "new_k": "袋鼠",
+      "old_disp": "兽ⱽᴸ",
+      "new_disp": "袋鼠ⱽ",
+      "old_row": {
+        "root": "valabi",
+        "kanji": "兽",
+        "id": "vl",
+        "id_super": "ⱽᴸ",
+        "disp": "兽ⱽᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "valabi",
+        "kanji": "袋鼠",
+        "id": "v",
+        "id_super": "ⱽ",
+        "disp": "袋鼠ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "袋鼠"
+      },
+      "new_id": "v",
+      "k_changed": true
+    },
+    {
+      "root": "filatel",
+      "old_k": "邮",
+      "new_k": "集邮",
+      "old_disp": "邮ᶠ",
+      "new_disp": "集邮",
+      "old_row": {
+        "root": "filatel",
+        "kanji": "邮",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "邮ᶠ",
+        "band": "basic",
+        "F": "2",
+        "groupkey": "邮"
+      },
+      "new_row": {
+        "root": "filatel",
+        "kanji": "集邮",
+        "id": "",
+        "id_super": "",
+        "disp": "集邮",
+        "band": "basic",
+        "F": "2",
+        "groupkey": "集邮"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "filateli",
+      "old_k": "邮",
+      "new_k": "集邮",
+      "old_disp": "邮ᶠᴵ",
+      "new_disp": "集邮ᶠᴵ",
+      "old_row": {
+        "root": "filateli",
+        "kanji": "邮",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "邮ᶠᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "邮"
+      },
+      "new_row": {
+        "root": "filateli",
+        "kanji": "集邮",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "集邮ᶠᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "集邮"
+      },
+      "new_id": "fi",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "eglanteri": {
+      "root": "eglanteri",
+      "k": "玫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "9",
+      "E": "1.125",
+      "D": "8",
+      "P": "-0.231"
+    },
+    "ocelot": {
+      "root": "ocelot",
+      "k": "猫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "skvaten": {
+      "root": "skvaten",
+      "k": "鲨",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "7",
+      "E": "0.4667",
+      "D": "15",
+      "P": "5"
+    },
+    "larici": {
+      "root": "larici",
+      "k": "松",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "6",
+      "E": "0.75",
+      "D": "8",
+      "P": "-0.118"
+    },
+    "pterop": {
+      "root": "pterop",
+      "k": "蝠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "6",
+      "E": "0.4",
+      "D": "15",
+      "P": "5"
+    },
+    "valabi": {
+      "root": "valabi",
+      "k": "袋鼠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "6",
+      "E": "0.25",
+      "D": "24",
+      "P": "1.632"
+    },
+    "filatel": {
+      "root": "filatel",
+      "k": "集邮",
+      "band": "basic",
+      "br": "0",
+      "F": "2",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "0.691"
+    },
+    "filateli": {
+      "root": "filateli",
+      "k": "集邮",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "19",
+      "lat": "8",
+      "E": "0.4211",
+      "D": "19",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "eglanteri": "piv",
+    "ocelot": "piv",
+    "skvaten": "piv",
+    "larici": "piv",
+    "pterop": "piv",
+    "valabi": "piv",
+    "filatel": "content",
+    "filateli": "pejvo"
+  },
+  "explicit_keep": {
+    "skval": "鲨ˢ",
+    "pipistrel": "蝠ᴾ"
+  },
+  "verification_controls": {
+    "roz": "玫",
+    "kat": "猫",
+    "ŝark": "鲨",
+    "skval": "鲨ˢ",
+    "pin": "松",
+    "larik": "落松",
+    "vespert": "蝠",
+    "pipistrel": "蝠ᴾ",
+    "pteropod": "翅足ᴾᴼ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "poŝt": "邮"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "eglanteri": {
+      "k": "草",
+      "id": "ea",
+      "band": "piv",
+      "F": 1,
+      "P": -0.093
+    },
+    "ocelot": {
+      "k": "兽",
+      "id": "oc",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "skvaten": {
+      "k": "鱼",
+      "id": "sv",
+      "band": "piv",
+      "F": 1,
+      "P": -0.156
+    },
+    "larici": {
+      "k": "木",
+      "id": "lr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "pterop": {
+      "k": "兽",
+      "id": "pt",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "valabi": {
+      "k": "兽",
+      "id": "vl",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "filatel": {
+      "k": "邮",
+      "id": "f",
+      "band": "basic",
+      "F": 2,
+      "P": -0.699
+    },
+    "filateli": {
+      "k": "邮",
+      "id": "fi",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "reverse_compatibility": {
+    "草ᴱᴬ": "eglanteri",
+    "兽ᴼᶜ": "ocelot",
+    "鱼ˢⱽ": "skvaten",
+    "木ᴸᴿ": "larici",
+    "兽ᴾᵀ": "pterop",
+    "兽ⱽᴸ": "valabi",
+    "邮ᶠ": "filatel",
+    "邮ᶠᴵ": "filateli"
+  },
+  "assignment_roots": [
+    "eglanteri",
+    "ocelot",
+    "skvaten",
+    "larici",
+    "pterop",
+    "valabi",
+    "filatel",
+    "filateli"
+  ],
+  "linked_roots": [],
+  "preserved_decompositions": {
+    "学習者版": {
+      "eglanterio": "eglanteri/o",
+      "oceloto": "ocelot/o",
+      "skvateno": "skvaten/o",
+      "laricio": "larici/o",
+      "pteropo": "pterop/o",
+      "valabio": "valabi/o",
+      "filatelo": "filatel/o",
+      "filatelio": "filateli/o",
+      "filatelisto": "filatel/ist/o"
+    },
+    "学術版": {
+      "eglanterio": "eglanteri/o",
+      "oceloto": "ocelot/o",
+      "skvateno": "skvaten/o",
+      "laricio": "larici/o",
+      "pteropo": "pterop/o",
+      "valabio": "valabi/o",
+      "filatelo": "filatel/o",
+      "filatelio": "filateli/o",
+      "filatelisto": "filatel/ist/o"
+    }
+  },
+  "identifier_priority": {
+    "skvaten": {
+      "priority": 5,
+      "existing_slot": "鲨ˢ",
+      "existing_owner": "skval"
+    },
+    "pterop": {
+      "priority": 5,
+      "existing_slot": "蝠ᴾ",
+      "existing_owner": "pipistrel"
+    }
+  }
+}

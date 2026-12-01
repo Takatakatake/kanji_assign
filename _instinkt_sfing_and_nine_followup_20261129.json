@@ -1,0 +1,659 @@
+{
+  "approval": "2026年11月29日の採用11語根。dioskore＝薯ᴰ。ヤマノイモ属のつる植物を表す。日本語の自然薯、中国語の薯蓣属から仲間を思い出せ、食用部の ignam＝薯ᴵ とも結び付く。 sfing＝蛾ˢ。スズメガ属と近縁のガを示す。「天」は既成名「天蛾」以外では形態を連想しにくいので、「蛾」を共用する。従前の mote＝蛾 を優先して ˢ を付ける。化学義とその注釈は引き継ぐ。 akeronti＝蛾ᴬ。メンガタスズメ属を一字の「蛾」で示す。属名の主綴りに最短の ᴬ を渡す。 aĥeronti＝蛾ᴬᴴ̂。同じ属の異綴りを「蛾」とし、特徴的な ĥ を含む ᴬᴴ̂ で区別する。 atropos＝蛾ᴬᵀ。メンガタスズメ属の一種 Acherontia atropos を「蛾」で表し、主綴りの属名と ᴬᵀ で区別する。 instinkt＝本能。「本」は生まれつき、「能」は備わる力を示す。日中の名称「本能」で、生物の生得的な行動や内的衝動を特定できる。文書の副本を意味する duplikat も保持する。 piĵam＝睡衣。「睡」は使用目的、「衣」は衣服を示す。中国語の寝間着の名称でパジャマを覚えられ、上下二部という細部は元の注釈に保つ。 molekul＝分子。物質を構成する分子の名称を日中共通の二字で表し、「分」の一般的な意味から区別する。 martagon＝百合ᴹ。Lilium martagon はユリ属の一種。lili＝百合 と字面を共用してユリを連想できる。 tine＝蛾ᵀ。小型のガの一属 Tinea を「蛾」で示す。mote と字面を共用し、属を示す語根を ᵀ で読み分ける。 hospital＝医院。「医」は医療、「院」は患者が治療を受ける施設を示す。中国語名「医院」で場所の意味も示せる。 これまでの旧11表記の逆変換を継承し、旧識別子9件を予約。apostol＝使ᴬᴾ と planed＝星ᴾ の維持を確認。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-29",
+  "changes": [
+    {
+      "root": "dioskore",
+      "old_k": "草",
+      "new_k": "薯",
+      "old_disp": "草ᴰᴿ",
+      "new_disp": "薯ᴰ",
+      "old_row": {
+        "root": "dioskore",
+        "kanji": "草",
+        "id": "dr",
+        "id_super": "ᴰᴿ",
+        "disp": "草ᴰᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "dioskore",
+        "kanji": "薯",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "薯ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "薯"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "sfing",
+      "old_k": "天蛾",
+      "new_k": "蛾",
+      "old_disp": "天蛾",
+      "new_disp": "蛾ˢ",
+      "old_row": {
+        "root": "sfing",
+        "kanji": "天蛾",
+        "id": "",
+        "id_super": "",
+        "disp": "天蛾",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "天蛾"
+      },
+      "new_row": {
+        "root": "sfing",
+        "kanji": "蛾",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "蛾ˢ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "蛾"
+      },
+      "new_id": "s",
+      "k_changed": true
+    },
+    {
+      "root": "akeronti",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᴬᴵ",
+      "new_disp": "蛾ᴬ",
+      "old_row": {
+        "root": "akeronti",
+        "kanji": "虫",
+        "id": "ai",
+        "id_super": "ᴬᴵ",
+        "disp": "虫ᴬᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "akeronti",
+        "kanji": "蛾",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "蛾ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "a",
+      "k_changed": true
+    },
+    {
+      "root": "ah^eronti",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᴬᴴ̂",
+      "new_disp": "蛾ᴬᴴ̂",
+      "old_row": {
+        "root": "ah^eronti",
+        "kanji": "虫",
+        "id": "aĥ",
+        "id_super": "ᴬᴴ̂",
+        "disp": "虫ᴬᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "ah^eronti",
+        "kanji": "蛾",
+        "id": "aĥ",
+        "id_super": "ᴬᴴ̂",
+        "disp": "蛾ᴬᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "aĥ",
+      "k_changed": true
+    },
+    {
+      "root": "atropos",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᴬᴾ",
+      "new_disp": "蛾ᴬᵀ",
+      "old_row": {
+        "root": "atropos",
+        "kanji": "虫",
+        "id": "ap",
+        "id_super": "ᴬᴾ",
+        "disp": "虫ᴬᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "atropos",
+        "kanji": "蛾",
+        "id": "at",
+        "id_super": "ᴬᵀ",
+        "disp": "蛾ᴬᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "at",
+      "k_changed": true
+    },
+    {
+      "root": "instinkt",
+      "old_k": "本",
+      "new_k": "本能",
+      "old_disp": "本",
+      "new_disp": "本能",
+      "old_row": {
+        "root": "instinkt",
+        "kanji": "本",
+        "id": "",
+        "id_super": "",
+        "disp": "本",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "本"
+      },
+      "new_row": {
+        "root": "instinkt",
+        "kanji": "本能",
+        "id": "",
+        "id_super": "",
+        "disp": "本能",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "本能"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "piĵam",
+      "old_k": "睡",
+      "new_k": "睡衣",
+      "old_disp": "睡ᴾ",
+      "new_disp": "睡衣",
+      "old_row": {
+        "root": "piĵam",
+        "kanji": "睡",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "睡ᴾ",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "睡"
+      },
+      "new_row": {
+        "root": "piĵam",
+        "kanji": "睡衣",
+        "id": "",
+        "id_super": "",
+        "disp": "睡衣",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "睡衣"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "molekul",
+      "old_k": "分",
+      "new_k": "分子",
+      "old_disp": "分ᴹᴸ",
+      "new_disp": "分子",
+      "old_row": {
+        "root": "molekul",
+        "kanji": "分",
+        "id": "ml",
+        "id_super": "ᴹᴸ",
+        "disp": "分ᴹᴸ",
+        "band": "basic",
+        "F": "12",
+        "groupkey": "分"
+      },
+      "new_row": {
+        "root": "molekul",
+        "kanji": "分子",
+        "id": "",
+        "id_super": "",
+        "disp": "分子",
+        "band": "basic",
+        "F": "12",
+        "groupkey": "分子"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "martagon",
+      "old_k": "草",
+      "new_k": "百合",
+      "old_disp": "草ᴹᴳ",
+      "new_disp": "百合ᴹ",
+      "old_row": {
+        "root": "martagon",
+        "kanji": "草",
+        "id": "mg",
+        "id_super": "ᴹᴳ",
+        "disp": "草ᴹᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "martagon",
+        "kanji": "百合",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "百合ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "百合"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "tine",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᵀ",
+      "new_disp": "蛾ᵀ",
+      "old_row": {
+        "root": "tine",
+        "kanji": "虫",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "虫ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "tine",
+        "kanji": "蛾",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "蛾ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "hospital",
+      "old_k": "医",
+      "new_k": "医院",
+      "old_disp": "医ᴴ",
+      "new_disp": "医院",
+      "old_row": {
+        "root": "hospital",
+        "kanji": "医",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "医ᴴ",
+        "band": "basic",
+        "F": "11",
+        "groupkey": "医"
+      },
+      "new_row": {
+        "root": "hospital",
+        "kanji": "医院",
+        "id": "",
+        "id_super": "",
+        "disp": "医院",
+        "band": "basic",
+        "F": "11",
+        "groupkey": "医院"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "dioskore": {
+      "root": "dioskore",
+      "k": "薯",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "0.757"
+    },
+    "sfing": {
+      "root": "sfing",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "0.086"
+    },
+    "akeronti": {
+      "root": "akeronti",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "0.422"
+    },
+    "ah^eronti": {
+      "root": "ah^eronti",
+      "k": "蛾",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "5"
+    },
+    "atropos": {
+      "root": "atropos",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "7",
+      "E": "0.5385",
+      "D": "13",
+      "P": "5"
+    },
+    "instinkt": {
+      "root": "instinkt",
+      "k": "本能",
+      "band": "basic",
+      "br": "0",
+      "F": "10",
+      "st": "15",
+      "lat": "8",
+      "E": "0.5333",
+      "D": "15",
+      "P": "-1.058"
+    },
+    "piĵam": {
+      "root": "piĵam",
+      "k": "睡衣",
+      "band": "basic",
+      "br": "0",
+      "F": "1",
+      "st": "19",
+      "lat": "5",
+      "E": "0.2632",
+      "D": "19",
+      "P": "1.128"
+    },
+    "molekul": {
+      "root": "molekul",
+      "k": "分子",
+      "band": "basic",
+      "br": "0",
+      "F": "12",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-2.165"
+    },
+    "martagon": {
+      "root": "martagon",
+      "k": "百合",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "8",
+      "E": "0.6667",
+      "D": "12",
+      "P": "0.307"
+    },
+    "tine": {
+      "root": "tine",
+      "k": "蛾",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "13",
+      "lat": "4",
+      "E": "0.3077",
+      "D": "13",
+      "P": "0.515"
+    },
+    "hospital": {
+      "root": "hospital",
+      "k": "医院",
+      "band": "basic",
+      "br": "0",
+      "F": "11",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "-1.035"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "dioskore": "piv",
+    "sfing": "content",
+    "akeronti": "piv",
+    "ah^eronti": "piv",
+    "atropos": "piv",
+    "instinkt": "content",
+    "piĵam": "content",
+    "molekul": "content",
+    "martagon": "piv",
+    "tine": "pejvo",
+    "hospital": "content"
+  },
+  "explicit_keep": {
+    "mote": "蛾",
+    "apostol": "使ᴬᴾ",
+    "planed": "星ᴾ"
+  },
+  "verification_controls": {
+    "mote": "蛾",
+    "bombiks": "蛾ᴮ",
+    "hermini": "蛾ᴴ",
+    "lili": "百合",
+    "maniok": "薯",
+    "ignam": "薯ᴵ",
+    "sfinglipid": "天蛾脂ᴸᴾ",
+    "apostol": "使ᴬᴾ",
+    "planed": "星ᴾ",
+    "duplikat": "副本"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "dioskore": {
+      "k": "草",
+      "id": "dr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    },
+    "akeronti": {
+      "k": "虫",
+      "id": "ai",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "ah^eronti": {
+      "k": "虫",
+      "id": "aĥ",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "atropos": {
+      "k": "虫",
+      "id": "ap",
+      "band": "piv",
+      "F": 1,
+      "P": -0.443
+    },
+    "piĵam": {
+      "k": "睡",
+      "id": "p",
+      "band": "basic",
+      "F": 1,
+      "P": 0.491
+    },
+    "molekul": {
+      "k": "分",
+      "id": "ml",
+      "band": "basic",
+      "F": 12,
+      "P": -2.69
+    },
+    "martagon": {
+      "k": "草",
+      "id": "mg",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    },
+    "tine": {
+      "k": "虫",
+      "id": "t",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.293
+    },
+    "hospital": {
+      "k": "医",
+      "id": "h",
+      "band": "basic",
+      "F": 11,
+      "P": -2.128
+    }
+  },
+  "reverse_compatibility": {
+    "草ᴰᴿ": "dioskore",
+    "天蛾": "sfing",
+    "虫ᴬᴵ": "akeronti",
+    "虫ᴬᴴ̂": "ah^eronti",
+    "虫ᴬᴾ": "atropos",
+    "本": "instinkt",
+    "睡ᴾ": "piĵam",
+    "分ᴹᴸ": "molekul",
+    "草ᴹᴳ": "martagon",
+    "虫ᵀ": "tine",
+    "医ᴴ": "hospital"
+  },
+  "assignment_roots": [
+    "dioskore",
+    "sfing",
+    "akeronti",
+    "ah^eronti",
+    "atropos",
+    "instinkt",
+    "piĵam",
+    "molekul",
+    "martagon",
+    "tine",
+    "hospital"
+  ],
+  "linked_roots": [],
+  "preserved_decompositions": {
+    "学習者版": {
+      "sfingedoj": "sfing/ed/oj",
+      "sfingolipido": "sfing/o/lipid/o",
+      "sfinglipido": "sfing/lipid/o",
+      "dioskoreo": "dioskore/o"
+    },
+    "学術版": {
+      "sfingedoj": "sfing/ed/oj",
+      "sfingolipido": "sfing/o/lipid/o",
+      "sfinglipido": "sfinglipid/o",
+      "dioskoreo": "dioskore/o"
+    }
+  },
+  "identifier_priority": {
+    "akeronti": "メンガタスズメの主綴りで属名のため、異綴りと種名より短いᴬを優先。",
+    "atropos": "順位5でakerontiの後に割り当て、ᴬᵀ。",
+    "ah^eronti": "既存の順位5。固有文字ĥの識別子を含むᴬᴴ̂。",
+    "mote": "従前の無印を継承。"
+  },
+  "rationale_by_root": {
+    "dioskore": "ヤマノイモ属のつる植物を表す。日本語の自然薯、中国語の薯蓣属から仲間を思い出せ、食用部の ignam＝薯ᴵ とも結び付く。",
+    "sfing": "スズメガ属と近縁のガを示す。「天」は既成名「天蛾」以外では形態を連想しにくいので、「蛾」を共用する。従前の mote＝蛾 を優先して ˢ を付ける。化学義とその注釈は引き継ぐ。",
+    "akeronti": "メンガタスズメ属を一字の「蛾」で示す。属名の主綴りに最短の ᴬ を渡す。",
+    "ah^eronti": "同じ属の異綴りを「蛾」とし、特徴的な ĥ を含む ᴬᴴ̂ で区別する。",
+    "atropos": "メンガタスズメ属の一種 Acherontia atropos を「蛾」で表し、主綴りの属名と ᴬᵀ で区別する。",
+    "instinkt": "「本」は生まれつき、「能」は備わる力を示す。日中の名称「本能」で、生物の生得的な行動や内的衝動を特定できる。文書の副本を意味する duplikat も保持する。",
+    "piĵam": "「睡」は使用目的、「衣」は衣服を示す。中国語の寝間着の名称でパジャマを覚えられ、上下二部という細部は元の注釈に保つ。",
+    "molekul": "物質を構成する分子の名称を日中共通の二字で表し、「分」の一般的な意味から区別する。",
+    "martagon": "Lilium martagon はユリ属の一種。lili＝百合 と字面を共用してユリを連想できる。",
+    "tine": "小型のガの一属 Tinea を「蛾」で示す。mote と字面を共用し、属を示す語根を ᵀ で読み分ける。",
+    "hospital": "「医」は医療、「院」は患者が治療を受ける施設を示す。中国語名「医院」で場所の意味も示せる。"
+  },
+  "legacy_readings": {
+    "本o": "instinkto",
+    "天蛾o": "sfingo"
+  },
+  "other_proof_updates": [
+    {
+      "root": "sfinglipid",
+      "old": {
+        "line": 54930,
+        "learner_rendered_head": "sfing/lipid/o⟦天蛾/脂ᴸᴾ/o⟧",
+        "academic_rendered_head": "sfinglipid/o⟦天蛾脂ᴸᴾ/o⟧"
+      },
+      "new": {
+        "line": 54930,
+        "learner_rendered_head": "sfing/lipid/o⟦蛾ˢ/脂ᴸᴾ/o⟧",
+        "academic_rendered_head": "sfinglipid/o⟦天蛾脂ᴸᴾ/o⟧"
+      }
+    }
+  ]
+}

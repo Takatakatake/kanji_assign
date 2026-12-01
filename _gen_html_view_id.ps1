@@ -1,4 +1,10 @@
 ﻿# 割当結果の閲覧用HTML(識別子付き版): 漢字に§9識別子(上付き)を反映。基底字でグループ化。
+param(
+  [string]$OutputPath,
+  [switch]$NoSnapshot
+)
+# -OutputPath はプレビュー用。指定した1ファイルだけを書き、日付snapshotは作らない。
+# 正本だけ更新する場合は -NoSnapshot を指定する。
 $ErrorActionPreference = 'Stop'
 $dir=$PSScriptRoot
 $dict = "$dir\20_PEJVO語彙リスト_原本・生成版_2024-2026\世界语全部单词_大约44100个(原pejvo.txt)_学習者版_utf8_20260416.txt"
@@ -13,14 +19,8 @@ foreach($f in @("通用规范汉字表_一级3500字_画数.tsv","通用规范�
     $p = $_ -split "`t"; if($p.Count -ge 4){ $c=$p[1].Trim(); if($c){ $stroke[$c]=[int]$p[3].Trim() } }
   }
 }
-# === 識別子サイドカー: root → id_super(上付き) / id(プレーン) ===
-$idsup=@{}; $idplain=@{}
-Import-Csv "$dir\_identifier_sidecar.tsv" -Encoding UTF8 -Delimiter "`t" | ForEach-Object {
-  $rt=$_.root; if(-not $rt){ return }
-  $is=[string]$_.id_super; $ip=[string]$_.id
-  $idsup[$rt]=$is; $idplain[$rt]=$ip
-  $h=ToHsys $rt; if(-not $idsup.ContainsKey($h)){ $idsup[$h]=$is; $idplain[$h]=$ip }
-}
+# 識別子は後段でsidecar各行から直接取得する。
+# 大小文字を区別しないhashtableを挟むと leandr / Leandr のIDが混同される。
 # === 辞書スキャン: word2root + repGloss ===
 $csvPath = "$dir\30_重要語彙CSV_日中対照_2890語\2890 Gravaj Esperantaj Vortoj kun Signifoj en la Japana, Ĉina.csv"
 $endStrip = '(oj|aj|ojn|ajn|on|an|en|as|is|os|us|o|a|e|i|u|j|n)$'
@@ -57,33 +57,91 @@ if(Test-Path $csvPath){
 }
 $ovr=@{}
 if(Test-Path "$dir\_gloss_override.tsv"){ Get-Content "$dir\_gloss_override.tsv" -Encoding UTF8 | ForEach-Object { $p=$_ -split "`t"; if($p.Count -ge 2 -and $p[0]){ $ovr[$p[0].Trim()]=$p[1].Trim() } } }
+# 学術版からの補完は表示用の承認済み目録だけに限定する。
+# 既存の非空語義や、今回対象外の空欄約1800件には影響させない。
+$academicRoots=@{}
+$reviewedAllowed=[System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
+foreach($line in (Get-Content "$dir\_html_academic_gloss_roots.txt" -Encoding UTF8)){
+  $root=$line.Trim()
+  if(-not $root -or $root.StartsWith('#')){ continue }
+  $academicRoots[(ToHsys $root)]=$true
+  if($root -cnotin @('metakarp','metakarpe')){ $null=$reviewedAllowed.Add($root) }
+}
+foreach($root in @('nj','ĉar','ŝton','mal','re','logi','fraj','pterig','uter')){ $null=$reviewedAllowed.Add($root) }
+$sidecarRows=@(Import-Csv "$dir\_identifier_sidecar.tsv" -Encoding UTF8 -Delimiter "`t")
+$knownRoots=[System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
+foreach($row in $sidecarRows){ $null=$knownRoots.Add([string]$row.root) }
+# 原資料を確認した表示専用語義だけを最優先にする。旧override全体の順位は変えない。
+$reviewedGloss=[System.Collections.Generic.Dictionary[string,string]]::new([System.StringComparer]::Ordinal)
+$reviewedPath="$dir\_html_reviewed_glosses.tsv"
+if((Get-Content $reviewedPath -Encoding UTF8 -TotalCount 1) -cne "root`tgloss`tsource"){ throw '表示専用語義表の列はroot/gloss/sourceでなければならない' }
+foreach($row in (Import-Csv $reviewedPath -Encoding UTF8 -Delimiter "`t")){
+  $root=[string]$row.root; $gloss=[string]$row.gloss
+  if(-not $root -or -not $knownRoots.Contains($root)){ throw "表示専用語義表の未知root: $root" }
+  if(-not $reviewedAllowed.Contains($root)){ throw "表示専用語義表の承認範囲外root: $root" }
+  if($reviewedGloss.ContainsKey($root)){ throw "表示専用語義表の重複root: $root" }
+  if(-not ($gloss -replace '【[^】]*】','').Trim() -or -not $row.source){ throw "表示専用語義表の語義または根拠が空: $root" }
+  $reviewedGloss.Add($root,$gloss)
+}
+$academicGloss=@{}; $academicBest=@{}
+$academicDict = "$dir\20_PEJVO語彙リスト_原本・生成版_2024-2026\世界语全部单词_大约44100个(原pejvo.txt)_学術版_utf8_20260416.txt"
+foreach($line in (Get-Content $academicDict -Encoding UTF8)){
+  $ci=$line.IndexOf(':'); if($ci -lt 1){ continue }
+  $head=$line.Substring(0,$ci)
+  # root/o 等の単独見出しのみ。複合語全体の訳を一成分に流用しない。
+  if($head -match '\s'){ continue }
+  $segs=@($head -split '/'); $root=ToHsys $segs[0]
+  if(-not $academicRoots.ContainsKey($root)){ continue }
+  if(@($segs | Select-Object -Skip 1 | Where-Object { $_ -and $_ -notmatch $endingRe }).Count -gt 0){ continue }
+  $gl=($line.Substring($ci+1) -replace '^\{[^}]*\}','' -replace '##.*$','').Trim()
+  if(-not $gl){ continue }
+  $body=($gl -replace '^(【[^】]*】|《[^》]*》)+','').Trim()
+  $isRef=if($body -match '^(=|Mll |&gt;|→|>>)'){1}else{0}
+  $jpS=if($body -match $jpRe){0}else{1}
+  $last=$segs[-1]; $ep=if($endPri.ContainsKey($last)){$endPri[$last]}else{4}
+  $score=$jpS*100000 + $isRef*10000 + $ep*100
+  if(-not $academicBest.ContainsKey($root) -or $score -lt $academicBest[$root]){
+    $academicBest[$root]=$score; $academicGloss[$root]=$gl
+  }
+}
 $rows = New-Object System.Collections.ArrayList
 $withId=0
-Import-Csv "$dir\_identifier_sidecar.tsv" -Encoding UTF8 -Delimiter "`t" | ForEach-Object {
+$sidecarRows | ForEach-Object {
   $root=$_.root; $kanji=$_.kanji; $band=$_.band; $f=[int]$_.F
   if($kanji -eq '未対応' -or -not $kanji){ return }
-  $st=0; $ok=$true
-  foreach($ch in $kanji.ToCharArray()){ if([int][char]$ch -lt 128){continue}; if($stroke.ContainsKey([string]$ch)){ $st+=$stroke[[string]$ch] } else { $ok=$false } }
+  $st=0
+  # §9の上付き識別子とその字上符は漢字の画数へ含めない。
+  # 非ASCII文字を一律に捨てると、画数字表にない本当の漢字まで隠れるので明示列挙する。
+  foreach($ch in $kanji.ToCharArray()){
+    if([int][char]$ch -lt 128 -or 'ᴬᴮᶜᴰᴱᶠᴳᴴᴵᴶᴷᴸᴹᴺᴼᴾᴿˢᵀᵁⱽᶻ̂̆'.Contains([string]$ch)){ continue }
+    if($stroke.ContainsKey([string]$ch)){ $st+=$stroke[[string]$ch] }
+    else { throw "画数未登録の文字: root=$root character=$ch U+$('{0:X4}' -f [int][char]$ch)" }
+  }
   $rh=ToHsys $root
-  $isup = if($idsup.ContainsKey($root)){$idsup[$root]} elseif($idsup.ContainsKey($rh)){$idsup[$rh]} else {''}
-  $iplain = if($idplain.ContainsKey($root)){$idplain[$root]} elseif($idplain.ContainsKey($rh)){$idplain[$rh]} else {''}
+  $isup = [string]$_.id_super
+  $iplain = [string]$_.id
   if($isup){ $withId++ }
   $dictG = if($repGloss.ContainsKey($rh)){$repGloss[$rh]} elseif($repGloss.ContainsKey($root)){$repGloss[$root]} else {''}
   $dctClean = $dictG -replace '【[^】]*】','' -replace '《[^》]*》','' -replace '##.*$','' -replace '\([^)]*\)','' -replace '（[^）]*）',''
   $jpN=([regex]::Matches($dctClean,'[぀-ヿ一-龥]')).Count; $latN=([regex]::Matches($dctClean,'[A-Za-z]')).Count
   $dictHasJp = ($dictG -ne '') -and ($jpN -ge 2) -and ($jpN*3 -ge $latN)
-  $g=''
+  $g=''; $keepFullGloss=$false
   if($csvJp.ContainsKey($root) -and $csvJp[$root]){ $g=$csvJp[$root] }
   elseif($ovr.ContainsKey($root) -and $ovr[$root]){ $g=$ovr[$root] }   # curated override は自動辞書語義より優先(固有名同綴の語義混入を是正。2026-06-22)
   elseif($dictHasJp){ $g=$dictG }
   elseif($dictG){ $g=$dictG }
-  $g = ($g -replace '##.*$','').Trim()
-  $g = $g -replace '\s*(&gt;&gt;|>>|Vd |><)[^,，;；、。]*',''
-  $g = $g -replace '[,，、]\s*=\s*[^、。,，;；]*$',''
-  $g = ($g -replace '[,，、；;]+$','').Trim()
-  if(-not $g){ $g = ($repGloss[$rh] -replace '##.*$','').Trim() }
-  if($g.Length -gt 44){ $cut=$g.Substring(0,44); $m=[regex]::Match($cut,'^.{18,44}?[、；;，,]'); if($m.Success){ $g=$m.Value.TrimEnd([char[]]@('、','；',';','，',',')) } else { $g=$cut } }
-  $null=$rows.Add([pscustomobject]@{ r=$root; k=$kanji; i=$isup; ip=$iplain; b=$band; f=$f; s=$(if($ok){$st}else{0}); g=$g })
+  elseif($academicGloss.ContainsKey($rh)){ $g=$academicGloss[$rh]; $keepFullGloss=$true }
+  # 新補完は原定義全文と参照先を残す。旧44文字切断/参照削除は今回対象外の表示だけに維持する。
+  if(-not $keepFullGloss){
+    $g = ($g -replace '##.*$','').Trim()
+    $g = $g -replace '\s*(&gt;&gt;|>>|Vd |><)[^,，;；、。]*',''
+    $g = $g -replace '[,，、]\s*=\s*[^、。,，;；]*$',''
+    $g = ($g -replace '[,，、；;]+$','').Trim()
+    if(-not $g){ $g = ($repGloss[$rh] -replace '##.*$','').Trim() }
+    if($g.Length -gt 44){ $cut=$g.Substring(0,44); $m=[regex]::Match($cut,'^.{18,44}?[、；;，,]'); if($m.Success){ $g=$m.Value.TrimEnd([char[]]@('、','；',';','，',',')) } else { $g=$cut } }
+  }
+  if($reviewedGloss.ContainsKey($root)){ $g=$reviewedGloss[$root] }
+  $null=$rows.Add([pscustomobject]@{ r=$root; k=$kanji; i=$isup; ip=$iplain; b=$band; f=$f; s=$st; g=$g })
 }
 $json = ($rows | ConvertTo-Json -Compress)
 $total = $rows.Count
@@ -106,14 +164,14 @@ $tpl = @'
  td.k{font-size:22px;font-family:"KaiTi","SimSun",serif;white-space:nowrap}
  td.k .ids{color:#cf222e;font-weight:700;font-size:0.62em;margin-left:1px}
  td.n{text-align:right;color:#57606a;font-variant-numeric:tabular-nums}
- td.g{color:#3b434b;font-size:12px;max-width:520px}
+ td.g{color:#3b434b;font-size:12px;max-width:520px;overflow-wrap:anywhere}
  .badge{color:#fff;padding:1px 7px;border-radius:10px;font-size:11px}
  #groups{padding:8px 16px;display:none}
  .grp{display:inline-block;background:#fff;border:1px solid #d0d7de;border-radius:6px;padding:4px 8px;margin:3px;font-size:12px}
  .grp .gk{font-size:18px;font-family:"KaiTi",serif;margin-right:6px;color:#cf222e}.grp .gc{color:#57606a}
  .grp .gi{color:#cf222e;font-weight:700}
 </style></head><body>
-<header><h1>エスペラント語根 → 漢字 割当ビュー(§9識別子付き・語義付き)</h1><div class="stats" id="hstats"></div><div style="margin-top:4px"><a href="words.html" style="color:#79c0ff;font-size:12px;text-decoration:none">▸ 複合語ビュー(全注入語49k)へ</a></div></header>
+<header><h1>エスペラント語根 → 漢字 割当ビュー(§9識別子付き・語義付き)</h1><div class="stats" id="hstats"></div><div style="margin-top:4px"><a href="words.html" style="color:#79c0ff;font-size:12px;text-decoration:none">▸ 複合語ビュー(全注入語)へ</a></div></header>
 <div class="controls">
  <input id="q" placeholder="検索 (語根・漢字・識別子・語義)"/>
  <select id="bf"><option value="">全バンド</option><option>basic</option><option>pejvo</option><option>piv</option><option>func</option><option>suf</option><option>pref</option><option>correl</option><option>prep</option><option>sci</option><option>elem</option><option>num</option><option>cal</option><option>proper</option></select>
@@ -159,8 +217,12 @@ render();
 $html = $tpl.Replace('DATAJSON',$json)
 $utf8bom = New-Object System.Text.UTF8Encoding($true)
 # 公開ページ(正本)= kanji.html。日付付きスナップショット(漢字割当ビュー_yyyyMMdd.html)も同時生成。
-$outMain  = "$dir\kanji.html"
+$outMain = if($OutputPath){ [System.IO.Path]::GetFullPath($OutputPath) }else{ "$dir\kanji.html" }
 $outDated = "$dir\漢字割当ビュー_$(Get-Date -Format 'yyyyMMdd').html"
 [System.IO.File]::WriteAllText($outMain,  $html, $utf8bom)
-[System.IO.File]::WriteAllText($outDated, $html, $utf8bom)
-Write-Host "生成: $outMain + $outDated ($total 行 / 識別子付き $withId 件)"
+if(-not $NoSnapshot -and -not $OutputPath){
+  [System.IO.File]::WriteAllText($outDated, $html, $utf8bom)
+  Write-Host "生成: $outMain + $outDated ($total 行 / 識別子付き $withId 件)"
+}else{
+  Write-Host "生成: $outMain ($total 行 / 識別子付き $withId 件; snapshotなし)"
+}

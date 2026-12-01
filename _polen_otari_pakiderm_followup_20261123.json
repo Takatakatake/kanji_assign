@@ -1,0 +1,528 @@
+{
+  "approval": "2026-11-23　花粉・オタリア・厚皮動物の漢字割当\npolen　粉ᴾᴺ → 花粉ᴾᴸ。PIVの花の受精を担う粉という中心義を日中共通の「花粉」で示す。「花」で小麦粉などと区別する。既存の flor＋farun（花粉）・pulvor（粉ᴾ）・pudr（粉ᴾᴰ）・旧 polen（粉ᴾᴺ）から作る読みを予約し、polen の最初の後続子音 l により ᴾᴸ を得る。花粉学者・花粉学・花粉症は同じ内側識別子を使う。学習者版 polen/o/log/o・polen/o/logi/o・polen/oz/o、学術版の独立語根など各版の綴り・分解を尊重する。\notari　兽ᴼ → 海狮ᴼ。オタリア属は南米のアシカ科哺乳類。「海狮」でアシカを想起し、既存の注釈で属を特定する。海狮o は marleono に残す。\npakiderm　兽ᴾᴷ → 厚皮ᴾᴷ。厚い皮膚をもつ哺乳類を集めた旧分類。ギリシャ語の「厚い」と「皮膚」、また PIV の同義語 dikhaŭtuloj の両方に対応する。エスペラントの pak「包む」とは別であり既存の分解を保つ。厚皮o は dikhaŭto、厚皮ᴾo は dikpelto に残す。\n旧「粉ᴾᴺ」「兽ᴼ」「兽ᴾᴷ」の識別子位置を予約する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-23",
+  "changes": [
+    {
+      "root": "polen",
+      "old_k": "粉",
+      "new_k": "花粉",
+      "old_disp": "粉ᴾᴺ",
+      "new_disp": "花粉ᴾᴸ",
+      "old_row": {
+        "root": "polen",
+        "kanji": "粉",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "粉ᴾᴺ",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "粉"
+      },
+      "new_row": {
+        "root": "polen",
+        "kanji": "花粉",
+        "id": "pl",
+        "id_super": "ᴾᴸ",
+        "disp": "花粉ᴾᴸ",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "花粉"
+      },
+      "new_id": "pl",
+      "k_changed": true
+    },
+    {
+      "root": "otari",
+      "old_k": "兽",
+      "new_k": "海狮",
+      "old_disp": "兽ᴼ",
+      "new_disp": "海狮ᴼ",
+      "old_row": {
+        "root": "otari",
+        "kanji": "兽",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "兽ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "otari",
+        "kanji": "海狮",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "海狮ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海狮"
+      },
+      "new_id": "o",
+      "k_changed": true
+    },
+    {
+      "root": "pakiderm",
+      "old_k": "兽",
+      "new_k": "厚皮",
+      "old_disp": "兽ᴾᴷ",
+      "new_disp": "厚皮ᴾᴷ",
+      "old_row": {
+        "root": "pakiderm",
+        "kanji": "兽",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "兽ᴾᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "pakiderm",
+        "kanji": "厚皮",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "厚皮ᴾᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "厚皮"
+      },
+      "new_id": "pk",
+      "k_changed": true
+    },
+    {
+      "root": "polenolog",
+      "old_k": "粉ᴾᴺ学家",
+      "new_k": "花粉ᴾᴸ学家",
+      "old_disp": "粉ᴾᴺ学家",
+      "new_disp": "花粉ᴾᴸ学家",
+      "old_row": {
+        "root": "polenolog",
+        "kanji": "粉ᴾᴺ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "粉ᴾᴺ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "粉ᴾᴺ学家"
+      },
+      "new_row": {
+        "root": "polenolog",
+        "kanji": "花粉ᴾᴸ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ学家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "polenologi",
+      "old_k": "粉ᴾᴺ学ᴸᴳ",
+      "new_k": "花粉ᴾᴸ学ᴸᴳ",
+      "old_disp": "粉ᴾᴺ学ᴸᴳ",
+      "new_disp": "花粉ᴾᴸ学ᴸᴳ",
+      "old_row": {
+        "root": "polenologi",
+        "kanji": "粉ᴾᴺ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "粉ᴾᴺ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "粉ᴾᴺ学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "polenologi",
+        "kanji": "花粉ᴾᴸ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "polenoz",
+      "old_k": "粉ᴾᴺ症ᴼ",
+      "new_k": "花粉ᴾᴸ症ᴼ",
+      "old_disp": "粉ᴾᴺ症ᴼ",
+      "new_disp": "花粉ᴾᴸ症ᴼ",
+      "old_row": {
+        "root": "polenoz",
+        "kanji": "粉ᴾᴺ症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "粉ᴾᴺ症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "粉ᴾᴺ症ᴼ"
+      },
+      "new_row": {
+        "root": "polenoz",
+        "kanji": "花粉ᴾᴸ症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "花粉ᴾᴸ症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花粉ᴾᴸ症ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "polen",
+    "otari",
+    "pakiderm",
+    "polenolog",
+    "polenologi",
+    "polenoz"
+  ],
+  "identifier_only_roots": [],
+  "new_roots": [],
+  "expected_priority_rows": {
+    "polen": {
+      "root": "polen",
+      "k": "花粉",
+      "band": "pejvo",
+      "br": "1",
+      "F": "10",
+      "st": "17",
+      "lat": "5",
+      "E": "0.2941",
+      "D": "17",
+      "P": "-0.786"
+    },
+    "otari": {
+      "root": "otari",
+      "k": "海狮",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "19",
+      "lat": "5",
+      "E": "0.2632",
+      "D": "19",
+      "P": "1.128"
+    },
+    "pakiderm": {
+      "root": "pakiderm",
+      "k": "厚皮",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "5"
+    },
+    "polenolog": {
+      "root": "polenolog",
+      "k": "花粉ᴾᴸ学家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "9",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "polenologi": {
+      "root": "polenologi",
+      "k": "花粉ᴾᴸ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "polenoz": {
+      "root": "polenoz",
+      "k": "花粉ᴾᴸ症ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_admir_followup_20261113.json": "cfd33fefd88a4d942b826abe8ec8ace41cd12f2a0960812b1197ddb6902eea06",
+    "_adopted_followup_20261101.json": "3605678a92617ffef405136fc02da97d5a55ffde6a8e1ca2caa18578050d4fc6",
+    "_aline_ekvator_followup_20261118.json": "4b2ffb56489e59dce4aaef1f54a0c67d73d0e835e867ff8b448f0386031f8817",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_beton_followup_20261114.json": "f55efeb757bc4c482d4d8f5fd3bb7e7d939da4d598174258b823a03041838cf7",
+    "_desegn_piktur_followup_20261116.json": "7ff428d2e7f130818bb1548bcd71611bdfa65b4f31fa500704e1670f41cc111e",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_duk_followup_20261120.json": "63f6b43aaf5669a4371fd44e3de420ee9b52b714e919c45628e9cbf2b7e58f5c",
+    "_ego_followup_20261115.json": "8330ece766116bd93c72a91102125377bc1c327c3054d50753086962b506fe76",
+    "_eufori_sofism_followup_20261102.json": "4df5389078d0a7be1905bb9bf4fbfe96992703def4373af12d4701a849264b16",
+    "_five_assignments_followup_20261107.json": "8f65d8fba95cd26130a17273e613b0d817b1093ed396c3352d54312cc84b1589",
+    "_flan_followup_20261118.json": "b4e4a849bdb23617504d12f1db2a87d7a1820dca95b8c20a03cc955014cb6fc1",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_four_assignments_followup_20261106.json": "7c6293b079a44b687aaa80f08c3c25f2317c5b056efd04f825a00a62885fd460",
+    "_frog_followup_20261107.json": "69716f1f83e7803e37f97a79eaa956c65339cde18db5c2c9eba65baaf394df11",
+    "_fuz_followup_20261029.json": "d7d9f1355887a032f691db3e17d6754c77e128691008141b7686b36a1de2b8d7",
+    "_gajn_sor_followup_20261114.json": "5001a2648d004e07b5fc942a7750c03a7fa9b2e908b464f50999ab632d2b94ac",
+    "_grenat_followup_20261115.json": "efe8ab4a3ffab7c7e36342af575dbdc96aa5293870de971a0c8155e9085b3a14",
+    "_halofit_deodar_followup_20261120.json": "d21f9b907aa9691fd431e161aaec39a68e707ff9d97ebc48979c187c74405bbf",
+    "_hektar_dig_followup_20261120.json": "b6aaf7f66b9806b490b42fe599e6302e581ab6b1a84374fadabb8b0b755a0d8c",
+    "_hibisk_followup_20261102.json": "30a85970dac38f43edbbf5e37134bcee9cb7d0a7c468183bf351178bf7f7e83f",
+    "_infest_followup_20261107.json": "d6decb126677066f6618b8593d4509781604f1a82502fdd75a4fd50ddf03db9f",
+    "_inteligent_followup_20261113.json": "2b2e88695638846b09a26e263936b11203d0a1709860a4f01281aed5692ac12a",
+    "_inund_followup_20261113.json": "e87394c59289453c5537d9d81709fcc0003e9151797aa572d5a7b433af3a548d",
+    "_invit_followup_20261111.json": "b543fff9f0d3a77470afc758583ae541634066905ce3f1516b8b13db2499d3ba",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_kvorum_followup_20261115.json": "bfa250100b6a33939c31f0b96abc95cd0eddcb57a8f1ba1848f5c7e12c557518",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_ligatur_followup_20261031.json": "a290751f80ea0731b8b00305909b43c76aef6d137c1b879214fb48015d53d300",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_masag_pauz_followup_20261114.json": "d51da7d1385d1f1bb9d1cea632c571a00ba1a52302108d8fb5fecf1e23fa8bee",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_mitoz_followup_20261108.json": "d688bd996795e8bb92ed789309bb53de5ce47c523fe377b0a515da5d195942cd",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_rekrut_followup_20261115.json": "20aedea5736554c0ea31c66b606585dfb76cd4782952fb5d5470f769ea01fb7f",
+    "_sakristi_sambuk_svarm_followup_20261114.json": "83d425eaa5ecbb943e275ecee755340e8bffdd4d07f283fbeedfc980e17c2af1",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_saum_ampol_followup_20261115.json": "b4c2f06ab15b2b550a6928ca501bfa22315bdec814cd86b1b45df41df48c6ffc",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_six_assignments_followup_20261121.json": "bfdb212de9c02961c83c57c8bee7bf91fa90501f3d4f4bbb2416c92c90ea97c4",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_spekulativ_followup_20261108.json": "6b3284f38e6cc3d4437bfa47e5d563bf0407c1f1ee0bad99af0667c4026ef777",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_three_assignments_followup_20261107.json": "ced926c816140f51dd558a07294532c5e6c18447dad50478fe54644a82f22085",
+    "_three_shared_assignments_followup_20261107.json": "158a84db1913a26e361a7aa5b235d3752f1f38f49f4c2f1182e7fd410e978c64",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_unci_fenikopter_followup_20261123.json": "c24583bcd9756b548d42ae49693e33c4d09139ef75c40fcd63246003c86c4a83",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_vermicel_pivot_followup_20261112.json": "7ceb192065b2a701b4d0c5d1b2ed68e0ea530ffe58e7b986a9f991a38107d18f",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "polen": "pejvo",
+    "otari": "pejvo",
+    "pakiderm": "content",
+    "polenolog": "piv",
+    "polenologi": "piv",
+    "polenoz": "piv"
+  },
+  "explicit_keep": {
+    "unci": "豹ᵁ",
+    "fenikopter": "火烈鸟ᶠᴱ",
+    "flameng": "火烈鸟",
+    "flor": "花",
+    "farun": "粉",
+    "pulvor": "粉ᴾ",
+    "pudr": "粉ᴾᴰ",
+    "mar": "海",
+    "leon": "狮",
+    "dik": "厚",
+    "haŭt": "皮",
+    "pelt": "皮ᴾ"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "polen": {
+      "k": "粉",
+      "id": "pn",
+      "band": "pejvo",
+      "F": 10,
+      "P": -1.548
+    },
+    "otari": {
+      "k": "兽",
+      "id": "o",
+      "band": "pejvo",
+      "F": 1,
+      "P": 0.271
+    },
+    "pakiderm": {
+      "k": "兽",
+      "id": "pk",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "reserved_component_identifiers": {
+    "花粉": [
+      "",
+      "p",
+      "pd",
+      "pn"
+    ],
+    "海狮": [
+      ""
+    ],
+    "厚皮": [
+      "",
+      "b",
+      "d",
+      "dt",
+      "f",
+      "k",
+      "p",
+      "t"
+    ]
+  },
+  "reverse_compatibility": {
+    "粉ᴾᴺ": "polen",
+    "兽ᴼ": "otari",
+    "兽ᴾᴷ": "pakiderm",
+    "粉ᴾᴺ学家": "polenolog",
+    "粉ᴾᴺ学ᴸᴳ": "polenologi",
+    "粉ᴾᴺ症ᴼ": "polenoz"
+  },
+  "protected_compounds": {
+    "花粉o": "florfaruno",
+    "花粉ᴾo": "florpulvoro",
+    "花粉ᴾᴰo": "florpudro",
+    "花粉ᴾᴺo": "florpoleno",
+    "海狮o": "marleono",
+    "厚皮o": "dikhaŭto",
+    "厚皮者oj": "dikhaŭtuloj",
+    "厚皮ᴾo": "dikpelto"
+  },
+  "sources": {
+    "polen": "PIV2020.html:92707-92714",
+    "otari": "PIV2020.html:85372-85374",
+    "pakiderm": "PIV2020.html:85914-85915; https://www.cnrtl.fr/etymologie/pachyderme"
+  },
+  "reasons": {
+    "polen": "花に由来する粉を明示する日中共通名称。複合読みを守るため子音 l を採用。",
+    "otari": "アシカ類を指す海狮で具体化する。既存の説明が南米の属を区別する。",
+    "pakiderm": "旧分類の特徴と元の語構成の「厚い＋皮膚」に対応する。"
+  },
+  "mirror_updates": [
+    {
+      "old": {
+        "root": "polenolog",
+        "old_k": "粉学家",
+        "old_disp": "粉学家",
+        "new_k": "粉ᴾᴺ学家",
+        "new_disp": "粉ᴾᴺ学家",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 53640,
+            "learner_rendered_head": "polen/o/log/o⟦粉ᴾᴺ/o/学家/o⟧",
+            "academic_rendered_head": "polenolog/o⟦粉ᴾᴺ学家/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "polenolog",
+        "old_k": "粉学家",
+        "old_disp": "粉学家",
+        "new_k": "花粉ᴾᴸ学家",
+        "new_disp": "花粉ᴾᴸ学家",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 53640,
+            "learner_rendered_head": "polen/o/log/o⟦花粉ᴾᴸ/o/学家/o⟧",
+            "academic_rendered_head": "polenolog/o⟦花粉ᴾᴸ学家/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "old": {
+        "root": "polenologi",
+        "old_k": "粉学",
+        "old_disp": "粉学",
+        "new_k": "粉ᴾᴺ学ᴸᴳ",
+        "new_disp": "粉ᴾᴺ学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 53641,
+            "learner_rendered_head": "polen/o/logi/o⟦粉ᴾᴺ/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "polenologi/o⟦粉ᴾᴺ学ᴸᴳ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "polenologi",
+        "old_k": "粉学",
+        "old_disp": "粉学",
+        "new_k": "花粉ᴾᴸ学ᴸᴳ",
+        "new_disp": "花粉ᴾᴸ学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 53641,
+            "learner_rendered_head": "polen/o/logi/o⟦花粉ᴾᴸ/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "polenologi/o⟦花粉ᴾᴸ学ᴸᴳ/o⟧"
+          }
+        ]
+      }
+    },
+    {
+      "old": {
+        "root": "polenoz",
+        "old_k": "粉症",
+        "old_disp": "粉症",
+        "new_k": "粉ᴾᴺ症ᴼ",
+        "new_disp": "粉ᴾᴺ症ᴼ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 31032,
+            "learner_rendered_head": "polen/oz/o⟦粉ᴾᴺ/症ᴼ/o⟧",
+            "academic_rendered_head": "polenoz/o⟦粉ᴾᴺ症ᴼ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "polenoz",
+        "old_k": "粉症",
+        "old_disp": "粉症",
+        "new_k": "花粉ᴾᴸ症ᴼ",
+        "new_disp": "花粉ᴾᴸ症ᴼ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 31032,
+            "learner_rendered_head": "polen/oz/o⟦花粉ᴾᴸ/症ᴼ/o⟧",
+            "academic_rendered_head": "polenoz/o⟦花粉ᴾᴸ症ᴼ/o⟧"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "approval": "2026-10-18 explicit greft=移植 and dot=妆 adoption; existing algorithm generates tualet=妆ᵀ. Retain marriage-property/endowment and botanical/medical graft meanings in annotations. Preserve all dictionary boundaries and previous decisions.",
+  "changes": [
+    {
+      "root": "greft",
+      "before": "嫁接",
+      "after": "移植",
+      "old_k": "嫁接",
+      "old_disp": "嫁接",
+      "new_k": "移植",
+      "new_disp": "移植",
+      "old_row": {
+        "root": "greft",
+        "kanji": "嫁接",
+        "id": "",
+        "id_super": "",
+        "disp": "嫁接",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "嫁接"
+      },
+      "new_row": {
+        "root": "greft",
+        "kanji": "移植",
+        "id": "",
+        "id_super": "",
+        "disp": "移植",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "移植"
+      },
+      "metadata": {
+        "old": "嫁接",
+        "new": "移植",
+        "new_disp": "移植",
+        "st": 23,
+        "old_st": 24,
+        "E": "0.217",
+        "D": 23,
+        "P": "-0.163",
+        "band": "pejvo",
+        "F": 10,
+        "lat": 5,
+        "old_P": "-0.06",
+        "identifier_only": false,
+        "is_new": false
+      },
+      "is_new": false
+    },
+    {
+      "root": "dot",
+      "before": "嫁妆",
+      "after": "妆",
+      "old_k": "嫁妆",
+      "old_disp": "嫁妆",
+      "new_k": "妆",
+      "new_disp": "妆",
+      "old_row": {
+        "root": "dot",
+        "kanji": "嫁妆",
+        "id": "",
+        "id_super": "",
+        "disp": "嫁妆",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "嫁妆"
+      },
+      "new_row": {
+        "root": "dot",
+        "kanji": "妆",
+        "id": "",
+        "id_super": "",
+        "disp": "妆",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "妆"
+      },
+      "metadata": {
+        "old": "嫁妆",
+        "new": "妆",
+        "new_disp": "妆",
+        "st": 6,
+        "old_st": 19,
+        "E": "0.500",
+        "D": 6,
+        "P": "-1.948",
+        "band": "basic",
+        "F": 10,
+        "lat": 3,
+        "old_P": "-0.545",
+        "identifier_only": false,
+        "is_new": false
+      },
+      "is_new": false
+    },
+    {
+      "root": "tualet",
+      "before": "妆",
+      "after": "妆ᵀ",
+      "old_k": "妆",
+      "old_disp": "妆",
+      "new_k": "妆",
+      "new_disp": "妆ᵀ",
+      "old_row": {
+        "root": "tualet",
+        "kanji": "妆",
+        "id": "",
+        "id_super": "",
+        "disp": "妆",
+        "band": "basic",
+        "F": "15",
+        "groupkey": "妆"
+      },
+      "new_row": {
+        "root": "tualet",
+        "kanji": "妆",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "妆ᵀ",
+        "band": "basic",
+        "F": "15",
+        "groupkey": "妆"
+      },
+      "metadata": {
+        "old": "妆",
+        "new": "妆",
+        "new_disp": "妆ᵀ",
+        "st": 6,
+        "old_st": 6,
+        "E": "1",
+        "D": "6",
+        "P": "-2.473",
+        "band": "basic",
+        "F": 15,
+        "lat": 6,
+        "old_P": "-2.473",
+        "identifier_only": true,
+        "is_new": false
+      },
+      "is_new": false
+    }
+  ],
+  "expected_priority_rows": {
+    "dot": {
+      "root": "dot",
+      "k": "妆",
+      "band": "basic",
+      "br": "0",
+      "F": "10",
+      "st": "6",
+      "lat": "3",
+      "E": "0.500",
+      "D": "6",
+      "P": "-1.948"
+    },
+    "greft": {
+      "root": "greft",
+      "k": "移植",
+      "band": "pejvo",
+      "br": "1",
+      "F": "10",
+      "st": "23",
+      "lat": "5",
+      "E": "0.217",
+      "D": "23",
+      "P": "-0.163"
+    },
+    "tualet": {
+      "root": "tualet",
+      "k": "妆",
+      "band": "basic",
+      "br": "0",
+      "F": "15",
+      "st": "6",
+      "lat": "6",
+      "E": "1",
+      "D": "6",
+      "P": "-2.473"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd"
+  },
+  "explicit_keep": {
+    "satir": "讽",
+    "karikatur": "讽ᴷ",
+    "sarkasm": "讽ˢᴿ",
+    "sperm": "精液",
+    "c^ur": "精液ᶜ̂",
+    "spermat": "精子",
+    "spermati": "精子ˢᴵ",
+    "spermatozo": "精子ˢᶻ",
+    "spermatocit": "精子胞ᶜᴵ",
+    "spermatofit": "精子植ᶠ",
+    "spermatogenez": "精子源ᴳ",
+    "silf": "精ˢ",
+    "konfisk": "没收",
+    "monark": "君主",
+    "monarki": "君主ᴹᴵ",
+    "monarh^": "君主ᴹᴴ̂",
+    "monarh^i": "君主ᴹᴼ",
+    "koincid": "巧合",
+    "prism": "棱镜",
+    "konkord": "和合",
+    "majest": "庄严",
+    "subtil": "精细",
+    "hangar": "棚库",
+    "kontest": "异议",
+    "cisticerk": "囊尾虫",
+    "kruc": "十字",
+    "pland": "足底",
+    "oval": "椭圆",
+    "elips": "椭圆ᴱ",
+    "turment": "虐",
+    "tortur": "虐ᵀᵀ",
+    "sutur": "缝ˢᴿ",
+    "fraj": "卵ᶠ"
+  },
+  "assignment_roots": [
+    "greft",
+    "dot"
+  ],
+  "identifier_only_roots": [
+    "tualet"
+  ],
+  "new_roots": [],
+  "proof_updates": [],
+  "display_reassignment": [
+    {
+      "display": "妆",
+      "old_root": "tualet",
+      "new_root": "dot"
+    }
+  ]
+}

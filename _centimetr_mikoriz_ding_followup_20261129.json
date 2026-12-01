@@ -1,0 +1,228 @@
+{
+  "approval": "2026年11月29日、centimetr＝厘米、mikoriz＝菌根、ding＝犬ᴰᴺを採用。centimetr は100分の1メートルで、centi＝厘 と metr＝米 の順で読める。学習者版 centi/metr/o と学術版 centimetr/o を保ち、独立指定でも同じ字面を使う。mikoriz は菌と植物の根の共生で、学術語の myco- は菌、ギリシャ語 rhíza は根を指す。「菌根」に両方の意味がある。独立語根 riz＝米ᴿ と区別し、見出しは mikoriz/o とする。ding はオーストラリアの野生犬ディンゴ。hund＝犬、dog＝犬ᴰ と同じ字を使い、旧来の読みを維持できる空き識別子ᴰᴺを割り当てる。pneŭmoni＝肺ᴾᴵ の注釈は肺炎。ギリシャ語の状態を表す -ía に対応して漢字は肺にとどめる。炎症を表す it をもつ pneŭmonit＝肺ᴾᴺ炎ᵀ も維持。旧表記の厘ᶜᴹ・菌ᴹᶻ・兽ᴰを逆変換用に予約する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-29",
+  "changes": [
+    {
+      "root": "centimetr",
+      "old_k": "厘",
+      "new_k": "厘米",
+      "old_disp": "厘ᶜᴹ",
+      "new_disp": "厘米",
+      "old_row": {
+        "root": "centimetr",
+        "kanji": "厘",
+        "id": "cm",
+        "id_super": "ᶜᴹ",
+        "disp": "厘ᶜᴹ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "厘"
+      },
+      "new_row": {
+        "root": "centimetr",
+        "kanji": "厘米",
+        "id": "",
+        "id_super": "",
+        "disp": "厘米",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "厘米"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mikoriz",
+      "old_k": "菌",
+      "new_k": "菌根",
+      "old_disp": "菌ᴹᶻ",
+      "new_disp": "菌根",
+      "old_row": {
+        "root": "mikoriz",
+        "kanji": "菌",
+        "id": "mz",
+        "id_super": "ᴹᶻ",
+        "disp": "菌ᴹᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "mikoriz",
+        "kanji": "菌根",
+        "id": "",
+        "id_super": "",
+        "disp": "菌根",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌根"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ding",
+      "old_k": "兽",
+      "new_k": "犬",
+      "old_disp": "兽ᴰ",
+      "new_disp": "犬ᴰᴺ",
+      "old_row": {
+        "root": "ding",
+        "kanji": "兽",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "兽ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "ding",
+        "kanji": "犬",
+        "id": "dn",
+        "id_super": "ᴰᴺ",
+        "disp": "犬ᴰᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "犬"
+      },
+      "new_id": "dn",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "centimetr": {
+      "root": "centimetr",
+      "k": "厘米",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "15",
+      "lat": "9",
+      "E": "0.6",
+      "D": "15",
+      "P": "1.320"
+    },
+    "mikoriz": {
+      "root": "mikoriz",
+      "k": "菌根",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "7",
+      "E": "0.3333",
+      "D": "21",
+      "P": "1.307"
+    },
+    "ding": {
+      "root": "ding",
+      "k": "犬",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-0.593"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "centimetr": "content",
+    "mikoriz": "piv",
+    "ding": "piv"
+  },
+  "explicit_keep": {
+    "pneu^moni": "肺ᴾᴵ",
+    "pneu^monit": "肺ᴾᴺ炎ᵀ"
+  },
+  "verification_controls": {
+    "pneu^moni": "肺ᴾᴵ",
+    "pneu^monit": "肺ᴾᴺ炎ᵀ",
+    "pneu^mon": "肺ᴾᴺ",
+    "centi": "厘",
+    "metr": "米",
+    "kilometr": "千ᴷᴵ米",
+    "milimetr": "毫米",
+    "miko": "菌ᴹ",
+    "radik": "根",
+    "riz": "米ᴿ",
+    "hund": "犬",
+    "dog": "犬ᴰ"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "centimetr": {
+      "k": "厘",
+      "id": "cm",
+      "band": "basic",
+      "F": 0,
+      "P": 0.6
+    },
+    "mikoriz": {
+      "k": "菌",
+      "id": "mz",
+      "band": "piv",
+      "F": 1,
+      "P": 0.216
+    },
+    "ding": {
+      "k": "兽",
+      "id": "d",
+      "band": "piv",
+      "F": 1,
+      "P": 0.298
+    }
+  },
+  "reverse_compatibility": {
+    "厘ᶜᴹ": "centimetr",
+    "菌ᴹᶻ": "mikoriz",
+    "兽ᴰ": "ding"
+  },
+  "assignment_roots": [
+    "centimetr",
+    "mikoriz",
+    "ding"
+  ],
+  "linked_roots": [],
+  "preserved_decompositions": {
+    "学習者版": {
+      "centimetro": "centi/metr/o",
+      "mikorizo": "mikoriz/o",
+      "dingo": "ding/o",
+      "pneŭmonio": "pneu^mon/i/o",
+      "pneŭmonito": "pneu^mon/it/o"
+    },
+    "学術版": {
+      "centimetro": "centimetr/o",
+      "mikorizo": "mikoriz/o",
+      "dingo": "ding/o",
+      "pneŭmonio": "pneu^moni/o",
+      "pneŭmonito": "pneu^monit/o"
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "approval": "2026-10-17 explicit user approval: nostalgi=怀ᴺ, onk=瘤ᴼ, fortres=堡ᶠᴿ; onkogen/onkologi mirror synchronization; koincid=巧合 retained; satir/sperm/ĉur unapproved",
+  "changes": [
+    {
+      "root": "fortres",
+      "before": "堡垒",
+      "after": "堡ᶠᴿ",
+      "old_k": "堡垒",
+      "old_disp": "堡垒",
+      "new_k": "堡",
+      "new_disp": "堡ᶠᴿ",
+      "old_row": {
+        "root": "fortres",
+        "kanji": "堡垒",
+        "id": "",
+        "id_super": "",
+        "disp": "堡垒",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "堡垒"
+      },
+      "new_row": {
+        "root": "fortres",
+        "kanji": "堡",
+        "id": "fr",
+        "id_super": "ᶠᴿ",
+        "disp": "堡ᶠᴿ",
+        "band": "pejvo",
+        "F": 1,
+        "groupkey": "堡"
+      },
+      "metadata": {
+        "old": "堡垒",
+        "new": "堡",
+        "st": 12,
+        "old_st": 21,
+        "stored_old_st": 21,
+        "E": "0.583",
+        "D": 12,
+        "P": "5",
+        "band": "pejvo",
+        "F": 1,
+        "lat": 7,
+        "old_P": "5",
+        "identifier_only": false,
+        "preserved_P5_sentinel": true,
+        "new_disp": "堡ᶠᴿ"
+      }
+    },
+    {
+      "root": "onk",
+      "before": "肿瘤",
+      "after": "瘤ᴼ",
+      "old_k": "肿瘤",
+      "old_disp": "肿瘤",
+      "new_k": "瘤",
+      "new_disp": "瘤ᴼ",
+      "old_row": {
+        "root": "onk",
+        "kanji": "肿瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "肿瘤",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "肿瘤"
+      },
+      "new_row": {
+        "root": "onk",
+        "kanji": "瘤",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "瘤ᴼ",
+        "band": "piv",
+        "F": 3,
+        "groupkey": "瘤"
+      },
+      "metadata": {
+        "old": "肿瘤",
+        "new": "瘤",
+        "st": 15,
+        "old_st": 23,
+        "stored_old_st": 23,
+        "E": "0.200",
+        "D": 15,
+        "P": "0.054",
+        "band": "piv",
+        "F": 3,
+        "lat": 3,
+        "old_P": "0.875",
+        "identifier_only": false,
+        "preserved_P5_sentinel": false,
+        "new_disp": "瘤ᴼ"
+      }
+    },
+    {
+      "root": "onkologi",
+      "before": "肿瘤学ᴸᴳ",
+      "after": "瘤ᴼ学ᴸᴳ",
+      "old_k": "肿瘤学ᴸᴳ",
+      "old_disp": "肿瘤学ᴸᴳ",
+      "new_k": "瘤ᴼ学ᴸᴳ",
+      "new_disp": "瘤ᴼ学ᴸᴳ",
+      "old_row": {
+        "root": "onkologi",
+        "kanji": "肿瘤学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "肿瘤学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "肿瘤学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "onkologi",
+        "kanji": "瘤ᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "瘤ᴼ学ᴸᴳ",
+        "band": "piv",
+        "F": 1,
+        "groupkey": "瘤ᴼ学ᴸᴳ"
+      },
+      "metadata": {
+        "old": "肿瘤学ᴸᴳ",
+        "new": "瘤ᴼ学ᴸᴳ",
+        "st": 23,
+        "old_st": 31,
+        "stored_old_st": 3,
+        "E": "0.348",
+        "D": 23,
+        "P": "5",
+        "band": "piv",
+        "F": 1,
+        "lat": 8,
+        "old_P": "5",
+        "identifier_only": false,
+        "preserved_P5_sentinel": true,
+        "new_disp": "瘤ᴼ学ᴸᴳ"
+      }
+    },
+    {
+      "root": "onkogen",
+      "before": "肿瘤生ᴳ",
+      "after": "瘤ᴼ生ᴳ",
+      "old_k": "肿瘤生ᴳ",
+      "old_disp": "肿瘤生ᴳ",
+      "new_k": "瘤ᴼ生ᴳ",
+      "new_disp": "瘤ᴼ生ᴳ",
+      "old_row": {
+        "root": "onkogen",
+        "kanji": "肿瘤生ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "肿瘤生ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "肿瘤生ᴳ"
+      },
+      "new_row": {
+        "root": "onkogen",
+        "kanji": "瘤ᴼ生ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "瘤ᴼ生ᴳ",
+        "band": "piv",
+        "F": 1,
+        "groupkey": "瘤ᴼ生ᴳ"
+      },
+      "metadata": {
+        "old": "肿瘤生ᴳ",
+        "new": "瘤ᴼ生ᴳ",
+        "st": 20,
+        "old_st": 28,
+        "stored_old_st": 3,
+        "E": "0.350",
+        "D": 20,
+        "P": "5",
+        "band": "piv",
+        "F": 1,
+        "lat": 7,
+        "old_P": "5",
+        "identifier_only": false,
+        "preserved_P5_sentinel": true,
+        "new_disp": "瘤ᴼ生ᴳ"
+      }
+    },
+    {
+      "root": "nostalgi",
+      "before": "怀旧",
+      "after": "怀ᴺ",
+      "old_k": "怀旧",
+      "old_disp": "怀旧",
+      "new_k": "怀",
+      "new_disp": "怀ᴺ",
+      "old_row": {
+        "root": "nostalgi",
+        "kanji": "怀旧",
+        "id": "",
+        "id_super": "",
+        "disp": "怀旧",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "怀旧"
+      },
+      "new_row": {
+        "root": "nostalgi",
+        "kanji": "怀",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "怀ᴺ",
+        "band": "pejvo",
+        "F": 2,
+        "groupkey": "怀"
+      },
+      "metadata": {
+        "old": "怀旧",
+        "new": "怀",
+        "st": 7,
+        "old_st": 12,
+        "stored_old_st": 12,
+        "E": "1.143",
+        "D": 7,
+        "P": "-0.741",
+        "band": "pejvo",
+        "F": 2,
+        "lat": 8,
+        "old_P": "-0.099",
+        "identifier_only": false,
+        "preserved_P5_sentinel": false,
+        "new_disp": "怀ᴺ"
+      }
+    }
+  ],
+  "historical_manifest": "_mirror_identifier_sync_20261017.json",
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d"
+  },
+  "mirror_updates": [
+    {
+      "root": "onkogen",
+      "old": {
+        "root": "onkogen",
+        "old_k": "肿瘤生",
+        "old_disp": "肿瘤生",
+        "new_k": "肿瘤生ᴳ",
+        "new_disp": "肿瘤生ᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52744,
+            "learner_rendered_head": "onk/o/gen/a⟦肿瘤/o/生ᴳ/a⟧",
+            "academic_rendered_head": "onkogen/a⟦肿瘤生ᴳ/a⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "onkogen",
+        "old_k": "肿瘤生",
+        "old_disp": "肿瘤生",
+        "new_k": "瘤ᴼ生ᴳ",
+        "new_disp": "瘤ᴼ生ᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52744,
+            "learner_rendered_head": "onk/o/gen/a⟦瘤ᴼ/o/生ᴳ/a⟧",
+            "academic_rendered_head": "onkogen/a⟦瘤ᴼ生ᴳ/a⟧"
+          }
+        ]
+      }
+    },
+    {
+      "root": "onkologi",
+      "old": {
+        "root": "onkologi",
+        "old_k": "肿瘤学",
+        "old_disp": "肿瘤学",
+        "new_k": "肿瘤学ᴸᴳ",
+        "new_disp": "肿瘤学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52745,
+            "learner_rendered_head": "onk/o/logi/o⟦肿瘤/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "onkologi/o⟦肿瘤学ᴸᴳ/o⟧"
+          }
+        ]
+      },
+      "new": {
+        "root": "onkologi",
+        "old_k": "肿瘤学",
+        "old_disp": "肿瘤学",
+        "new_k": "瘤ᴼ学ᴸᴳ",
+        "new_disp": "瘤ᴼ学ᴸᴳ",
+        "new_id": "",
+        "classification": "identifier_only_candidate",
+        "k_changed": true,
+        "proof": [
+          {
+            "line": 52745,
+            "learner_rendered_head": "onk/o/logi/o⟦瘤ᴼ/o/学ᴸᴳ/o⟧",
+            "academic_rendered_head": "onkologi/o⟦瘤ᴼ学ᴸᴳ/o⟧"
+          }
+        ]
+      }
+    }
+  ],
+  "other_proof_updates": [],
+  "expected_priority_rows": {
+    "fortres": {
+      "root": "fortres",
+      "k": "堡",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "12",
+      "lat": "7",
+      "E": "0.583",
+      "D": "12",
+      "P": "5"
+    },
+    "onk": {
+      "root": "onk",
+      "k": "瘤",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "15",
+      "lat": "3",
+      "E": "0.200",
+      "D": "15",
+      "P": "0.054"
+    },
+    "onkologi": {
+      "root": "onkologi",
+      "k": "瘤ᴼ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "23",
+      "lat": "8",
+      "E": "0.348",
+      "D": "23",
+      "P": "5"
+    },
+    "onkogen": {
+      "root": "onkogen",
+      "k": "瘤ᴼ生ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "7",
+      "E": "0.350",
+      "D": "20",
+      "P": "5"
+    },
+    "nostalgi": {
+      "root": "nostalgi",
+      "k": "怀",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "7",
+      "lat": "8",
+      "E": "1.143",
+      "D": "7",
+      "P": "-0.741"
+    }
+  },
+  "unpublished_context_reservation": {
+    "status": "PASS",
+    "approval_scope": "Parent authorized integrity repair for adopted onk=瘤ᴼ; unpublished om.tumor reservation only",
+    "file": "_context_identifier_sidecar.tsv",
+    "before_sha256": "88a539c0af0977c99b08b42a38019f18e278215301a895bea628ebb57a3fcdb0",
+    "after_sha256": "aa8b96cbef372d77f83868906eca8d4a06453e688cb67f34bc94ee47b413bf08",
+    "rows": 40,
+    "changes": [
+      {
+        "line": 9,
+        "old_row": {
+          "sense_key": "om.tumor",
+          "segment": "om",
+          "canonical_segment": "om",
+          "kanji": "瘤",
+          "id": "o",
+          "id_super": "ᴼ",
+          "disp": "瘤ᴼ",
+          "rule_id": "oma_suffix",
+          "position": "nonfirst",
+          "head_regex": "",
+          "gloss_regex": "(?i)Tumor|腫|瘤|Neoplasm|Angiomo|granulom|papilom",
+          "note": "医学 -oma=腫瘍。腫瘍名を参照する派生と接尾辞見出し -om/ を含み、電気単位 om/o と別。"
+        },
+        "new_row": {
+          "sense_key": "om.tumor",
+          "segment": "om",
+          "canonical_segment": "om",
+          "kanji": "瘤",
+          "id": "om",
+          "id_super": "ᴼᴹ",
+          "disp": "瘤ᴼᴹ",
+          "rule_id": "oma_suffix",
+          "position": "nonfirst",
+          "head_regex": "",
+          "gloss_regex": "(?i)Tumor|腫|瘤|Neoplasm|Angiomo|granulom|papilom",
+          "note": "医学 -oma=腫瘍。腫瘍名を参照する派生と接尾辞見出し -om/ を含み、電気単位 om/o と別。"
+        },
+        "changed_fields": [
+          "id",
+          "id_super",
+          "disp"
+        ]
+      }
+    ],
+    "baseline_delivered_瘤ᴼ_occurrences": {
+      "漢字注入_学習者版_20260620.txt": 0,
+      "漢字注入_学術版_20260620.txt": 0,
+      "_漢字割当エクスポート_学習者版_20260723.tsv": 0,
+      "_漢字割当エクスポート_学術版_20260723.tsv": 0,
+      "_漢字割当エクスポート_逆引き表_20260727.tsv": 0,
+      "kanji.html": 0,
+      "words.html": 0
+    },
+    "baseline_code_consumers": [
+      "_audit_output_identifier_integrity.ps1"
+    ],
+    "no_context_sidecar_generator_exists": true,
+    "active_injection_does_not_read_this_table": true,
+    "runtime_output_and_reverse_keys_changed": false,
+    "reason": "The o identifier reservation for om.tumor was never emitted by the current injector; existing om output remains bare 瘤 or Latin. Extend the unpublished reserved identifier to full om, preserving the adopted onk identifier and all other rows. No new collision is ignored."
+  }
+}

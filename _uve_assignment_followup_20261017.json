@@ -1,0 +1,157 @@
+{
+  "approval": "2026-10-17 explicit user adoption uve=葡膜 and uveit=葡膜炎ᵀ; internal medical it=炎ᵀ and P5 preserved",
+  "historical_manifest": "_mirror_identifier_sync_20261017.json",
+  "historical_sha256": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+  "changes": [
+    {
+      "root": "uve",
+      "before": "葡萄膜",
+      "after": "葡膜",
+      "old_k": "葡萄膜",
+      "old_disp": "葡萄膜",
+      "new_k": "葡膜",
+      "new_disp": "葡膜",
+      "old_row": {
+        "root": "uve",
+        "kanji": "葡萄膜",
+        "id": "",
+        "id_super": "",
+        "disp": "葡萄膜",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "葡萄膜"
+      },
+      "new_row": {
+        "root": "uve",
+        "kanji": "葡膜",
+        "id": "",
+        "id_super": "",
+        "disp": "葡膜",
+        "band": "piv",
+        "F": 2,
+        "groupkey": "葡膜"
+      },
+      "metadata": {
+        "old": "葡萄膜",
+        "new": "葡膜",
+        "new_disp": "葡膜",
+        "st": 26,
+        "old_st": 37,
+        "E": "0.115",
+        "D": 26,
+        "P": "1.467",
+        "band": "piv",
+        "F": 2,
+        "lat": 3,
+        "old_P": "2.577",
+        "P5_preserved": false
+      },
+      "evidence": "2026-10-17 ユーザー承認2語根。現行GAS/sidecarの全件再現後に2根同時試算。"
+    },
+    {
+      "root": "uveit",
+      "before": "葡萄膜炎ᵀ",
+      "after": "葡膜炎ᵀ",
+      "old_k": "葡萄膜炎ᵀ",
+      "old_disp": "葡萄膜炎ᵀ",
+      "new_k": "葡膜炎ᵀ",
+      "new_disp": "葡膜炎ᵀ",
+      "old_row": {
+        "root": "uveit",
+        "kanji": "葡萄膜炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "葡萄膜炎ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "葡萄膜炎ᵀ"
+      },
+      "new_row": {
+        "root": "uveit",
+        "kanji": "葡膜炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "葡膜炎ᵀ",
+        "band": "piv",
+        "F": 1,
+        "groupkey": "葡膜炎ᵀ"
+      },
+      "metadata": {
+        "old": "葡萄膜炎ᵀ",
+        "new": "葡膜炎ᵀ",
+        "new_disp": "葡膜炎ᵀ",
+        "st": 34,
+        "old_st": 4,
+        "E": "0.147",
+        "D": 34,
+        "P": "5",
+        "band": "piv",
+        "F": 1,
+        "lat": 5,
+        "old_P": "5",
+        "P5_preserved": true
+      },
+      "evidence": "2026-10-17 ユーザー承認2語根。現行GAS/sidecarの全件再現後に2根同時試算。"
+    }
+  ],
+  "old_mirror_record": {
+    "root": "uveit",
+    "old_k": "葡萄膜炎",
+    "old_disp": "葡萄膜炎",
+    "new_k": "葡萄膜炎ᵀ",
+    "new_disp": "葡萄膜炎ᵀ",
+    "new_id": "",
+    "classification": "identifier_only_candidate",
+    "k_changed": true,
+    "proof": [
+      {
+        "line": 56669,
+        "learner_rendered_head": "uve/it/o⟦葡萄膜/炎ᵀ/o⟧",
+        "academic_rendered_head": "uveit/o⟦葡萄膜炎ᵀ/o⟧"
+      }
+    ]
+  },
+  "new_mirror_record": {
+    "root": "uveit",
+    "old_k": "葡萄膜炎",
+    "old_disp": "葡萄膜炎",
+    "new_k": "葡膜炎ᵀ",
+    "new_disp": "葡膜炎ᵀ",
+    "new_id": "",
+    "classification": "identifier_only_candidate",
+    "k_changed": true,
+    "proof": [
+      {
+        "line": 56669,
+        "learner_rendered_head": "uve/it/o⟦葡膜/炎ᵀ/o⟧",
+        "academic_rendered_head": "uveit/o⟦葡膜炎ᵀ/o⟧"
+      }
+    ]
+  },
+  "expected_priority_rows": {
+    "uve": {
+      "root": "uve",
+      "k": "葡膜",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "26",
+      "lat": "3",
+      "E": "0.115",
+      "D": "26",
+      "P": "1.467"
+    },
+    "uveit": {
+      "root": "uveit",
+      "k": "葡膜炎ᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "34",
+      "lat": "5",
+      "E": "0.147",
+      "D": "34",
+      "P": "5"
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "approval": "2026年11月28日採用。aplaŭd＝拍手。拍は手を打つ動作、手はその動作に使うものを示し、日中共通の名称で賛意・喝采を覚えられる。比喩的な称賛の語義は注釈に残す。satelit＝卫星。星で天体、卫で中心の天体に付き従う関係を示し、天然衛星・人工衛星や衛星都市を既成名から識別できる。licen＝蝶ᴸᶜ。PIVのLycaenaと近縁属は小型の昼行性のチョウであり、虫から蝶に具体化する。無印のpapili＝蝶、先に割り当てたlepidopter＝蝶ᴸを優先し、licenを蝶グループの後順位に置く。kand＝糖ᴷᴰは維持。短い4文字の語根に漢字一字で収まり、結晶化した砂糖と糖衣を掛ける動詞の両方を連想できる。旧表記の鼓ᴬ・星ˢᵀ・虫ᴸᶜに対応する識別子の位置を予約し、逆変換の互換性を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-28",
+  "changes": [
+    {
+      "root": "aplaŭd",
+      "old_k": "鼓",
+      "new_k": "拍手",
+      "old_disp": "鼓ᴬ",
+      "new_disp": "拍手",
+      "old_row": {
+        "root": "aplaŭd",
+        "kanji": "鼓",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "鼓ᴬ",
+        "band": "basic",
+        "F": "5",
+        "groupkey": "鼓"
+      },
+      "new_row": {
+        "root": "aplaŭd",
+        "kanji": "拍手",
+        "id": "",
+        "id_super": "",
+        "disp": "拍手",
+        "band": "basic",
+        "F": "5",
+        "groupkey": "拍手"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "satelit",
+      "old_k": "星",
+      "new_k": "卫星",
+      "old_disp": "星ˢᵀ",
+      "new_disp": "卫星",
+      "old_row": {
+        "root": "satelit",
+        "kanji": "星",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "星ˢᵀ",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "星"
+      },
+      "new_row": {
+        "root": "satelit",
+        "kanji": "卫星",
+        "id": "",
+        "id_super": "",
+        "disp": "卫星",
+        "band": "basic",
+        "F": "10",
+        "groupkey": "卫星"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "licen",
+      "old_k": "虫",
+      "new_k": "蝶",
+      "old_disp": "虫ᴸᶜ",
+      "new_disp": "蝶ᴸᶜ",
+      "old_row": {
+        "root": "licen",
+        "kanji": "虫",
+        "id": "lc",
+        "id_super": "ᴸᶜ",
+        "disp": "虫ᴸᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "licen",
+        "kanji": "蝶",
+        "id": "lc",
+        "id_super": "ᴸᶜ",
+        "disp": "蝶ᴸᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝶"
+      },
+      "new_id": "lc",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "aplaŭd": {
+      "root": "aplaŭd",
+      "k": "拍手",
+      "band": "basic",
+      "br": "0",
+      "F": "5",
+      "st": "12",
+      "lat": "6",
+      "E": "0.5",
+      "D": "12",
+      "P": "-0.742"
+    },
+    "satelit": {
+      "root": "satelit",
+      "k": "卫星",
+      "band": "basic",
+      "br": "0",
+      "F": "10",
+      "st": "12",
+      "lat": "7",
+      "E": "0.5833",
+      "D": "12",
+      "P": "-1.373"
+    },
+    "licen": {
+      "root": "licen",
+      "k": "蝶",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "5",
+      "E": "0.3333",
+      "D": "15",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "aplaŭd": "content",
+    "satelit": "content",
+    "licen": "piv"
+  },
+  "explicit_keep": {
+    "kand": "糖ᴷᴰ",
+    "lepidopter": "蝶ᴸ"
+  },
+  "verification_controls": {
+    "kand": "糖ᴷᴰ",
+    "lepidopter": "蝶ᴸ",
+    "papili": "蝶",
+    "papilion": "蝶ᴾᴺ",
+    "pierid": "蝶ᴾᴿ",
+    "pieris": "蝶ᴾˢ",
+    "fot": "拍",
+    "man": "手",
+    "tambur": "鼓",
+    "gvardi": "卫",
+    "stel": "星",
+    "insekt": "虫",
+    "suker": "糖"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "aplaŭd": {
+      "k": "鼓",
+      "id": "a",
+      "band": "basic",
+      "F": 5,
+      "P": -0.63
+    },
+    "satelit": {
+      "k": "星",
+      "id": "st",
+      "band": "basic",
+      "F": 10,
+      "P": -1.731
+    },
+    "licen": {
+      "k": "虫",
+      "id": "lc",
+      "band": "piv",
+      "F": 1,
+      "P": -0.343
+    }
+  },
+  "reverse_compatibility": {
+    "鼓ᴬ": "aplaŭd",
+    "星ˢᵀ": "satelit",
+    "虫ᴸᶜ": "licen"
+  },
+  "proof_update": {
+    "root": "meteologi",
+    "old": {
+      "line": 25192,
+      "learner_rendered_head": "meteo/logi/a satelit/o⟦气ᴹ/学ᴸᴳ/a 星ˢᵀ/o⟧",
+      "academic_rendered_head": "meteologi/a satelit/o⟦气ᴹ学ᴸᴳ/a 星ˢᵀ/o⟧"
+    },
+    "new": {
+      "line": 25192,
+      "learner_rendered_head": "meteo/logi/a satelit/o⟦气ᴹ/学ᴸᴳ/a 卫星/o⟧",
+      "academic_rendered_head": "meteologi/a satelit/o⟦气ᴹ学ᴸᴳ/a 卫星/o⟧"
+    }
+  }
+}

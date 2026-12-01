@@ -1,0 +1,88 @@
+{
+  "approval": "2026-11-25　antarkt　南ᴬ → 反ᴬ极ᴬ\n『PIV 2020』の Antarkt/o は南極大陸、Arkt/o は北極地方を指す。南北の極点を表す複合 sud/polus/o・nord/polus/o とは読み分ける。仏学士院辞典 antarctique の語源説明に従い、Arkt/o の反対側という成り立ちを示す。「反ᴬ」は antonim＝反ᴬ名ᴼ の先例、「极ᴬ」は arkt の実際の表記である。\n見出しの語根分解 antarkt/o を維持し、二つの上付き字を漢字本体の内部に含める。一般の ant＝在、anti＝抗ᴬ、mal＝反、南の sud＝南、極の polus＝极ᴾ を保つ。南ᴬ は旧文章の逆変換用に予約する。漢字本体は9画から11画。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-25",
+  "changes": [
+    {
+      "root": "antarkt",
+      "old_k": "南",
+      "new_k": "反ᴬ极ᴬ",
+      "old_disp": "南ᴬ",
+      "new_disp": "反ᴬ极ᴬ",
+      "old_row": {
+        "root": "antarkt",
+        "kanji": "南",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "南ᴬ",
+        "band": "basic",
+        "F": "5",
+        "groupkey": "南"
+      },
+      "new_row": {
+        "root": "antarkt",
+        "kanji": "反ᴬ极ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ极ᴬ",
+        "band": "basic",
+        "F": "5",
+        "groupkey": "反ᴬ极ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "antarkt": {
+      "root": "antarkt",
+      "k": "反ᴬ极ᴬ",
+      "band": "basic",
+      "br": "0",
+      "F": "5",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "-0.883"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "antarkt": "content"
+  },
+  "explicit_keep": {},
+  "verification_controls": {
+    "arkt": "极ᴬ",
+    "nord": "北",
+    "sud": "南",
+    "polus": "极ᴾ",
+    "ekstrem": "极",
+    "mal": "反",
+    "ant": "在",
+    "anti": "抗ᴬ",
+    "antonim": "反ᴬ名ᴼ"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "antarkt": {
+      "k": "南",
+      "id": "a",
+      "band": "basic",
+      "F": 5,
+      "P": -1.125
+    }
+  },
+  "reverse_compatibility": {
+    "南ᴬ": "antarkt"
+  }
+}

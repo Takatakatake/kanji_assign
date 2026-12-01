@@ -1,0 +1,85 @@
+{
+  "approval": "2026-11-24　apotek を「药店」に改訂\napotek　药ᴬ → 药店。apoteko は薬を調製・販売する施設で、薬や薬剤そのものとは区別する。「药」は医薬品、「店」はそれを扱う店を表し、中国語の既成語「药店」から薬局を思い出しやすい。medikament＝药、butik＝店と既存の漢字を共用する。漢字本体は9画から17画、使用字種の増減は0。\n独立語根で「药店」を使うのは apotek だけなので無印とする。旧表記「药ᴬ」はこの語根へ戻すため予約し、同じ字で始まる長い「药ᴬᴺ」（anter）と区別する。固定旧版、既存の語義・分解を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-24",
+  "changes": [
+    {
+      "root": "apotek",
+      "old_k": "药",
+      "new_k": "药店",
+      "old_disp": "药ᴬ",
+      "new_disp": "药店",
+      "old_row": {
+        "root": "apotek",
+        "kanji": "药",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "药ᴬ",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "药"
+      },
+      "new_row": {
+        "root": "apotek",
+        "kanji": "药店",
+        "id": "",
+        "id_super": "",
+        "disp": "药店",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "药店"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "apotek": {
+      "root": "apotek",
+      "k": "药店",
+      "band": "basic",
+      "br": "0",
+      "F": "3",
+      "st": "17",
+      "lat": "6",
+      "E": "0.3529",
+      "D": "17",
+      "P": "0.208"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "apotek": "content"
+  },
+  "explicit_keep": {},
+  "verification_controls": {
+    "medikament": "药",
+    "butik": "店",
+    "anter": "药ᴬᴺ",
+    "nandu": "鸟ᴺ",
+    "hikori": "木ᴴᴷ",
+    "universitat": "大学",
+    "boac": "驯鹿ᴮ",
+    "karibu": "驯鹿ᴷ",
+    "rangifer": "驯鹿"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "apotek": {
+      "k": "药",
+      "id": "a",
+      "band": "basic",
+      "F": 3,
+      "P": -0.686
+    }
+  },
+  "reverse_compatibility": {
+    "药ᴬ": "apotek"
+  }
+}

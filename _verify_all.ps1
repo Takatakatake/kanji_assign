@@ -174,6 +174,22 @@ foreach($ln in ($ls -split "`r?`n")){ if($ln -match '^\[O\]' -or $ln -match '^\s
 if($ls -notmatch '\[O\]'){ Say "[O] 版間ラテン維持: 実行不可(要 python + _audit_latin_sentinel_crossversion.py)"; $fail=1 }
 elseif($ls -match '!!'){ $fail=1 }
 
+# --- MIRROR. Approved internal identifiers and decomposition reservations ---
+$mirrorAudit = & python -B -X utf8 "$dir\_audit_mirror_identifier_sync.py" *>&1 | Out-String
+$mirrorExit = $LASTEXITCODE
+foreach($ln in ($mirrorAudit -split "`r?`n")){ if($ln -match '^\[MIRROR\]'){ Say $ln } }
+if($mirrorExit -ne 0 -or $mirrorAudit -notmatch '\[MIRROR\] PASS'){ $fail=1; Say '[MIRROR] approved mirror synchronization failed' }
+
+# --- HTML. 閲覧用HTMLの全件同期（2026-10-17） ---
+# TSV export の同期だけではHTMLへの反映漏れを検出できない。
+# 一時出力先で生成結果と照合し、正本・識別子・注入辞書は書き換えない。
+$htmlAudit = & python "$dir\_audit_html_sync.py" *>&1 | Out-String
+$htmlAuditExit = $LASTEXITCODE
+foreach($ln in ($htmlAudit -split "`r?`n")){ if($ln -match '^\[HTML\]'){ Say $ln } }
+if($htmlAuditExit -ne 0 -or $htmlAudit -notmatch '\[HTML\] PASS'){
+    $fail=1; Say "[HTML] 要対応: 閲覧HTMLの同期・語義・画数を確認（正本や識別子を再計算しない）"
+}
+
 # --- 総括 ---
 $verdict='全PASS(健全・同期も最新)'
 if($fail -ne 0){ $verdict='要対応(ハード違反あり)' } elseif($drift -ne 0){ $verdict='不変条件PASSだが WSL再同期推奨' } elseif($newInc -ne '0' -and $newInc -ne '?'){ $verdict='不変条件PASSだが 新規偽分解不整合の点検推奨' }

@@ -1,0 +1,276 @@
+{
+  "approval": "2026-11-23　独立語根5件の漢字割り当てを改訂\nimpertinent　放肆 → 无礼。「礼を欠く・無礼な」に対応し、漢字本体は21画から9画。supermarkt　市ˢ → 超市。日常中国語のスーパーマーケットの呼び名を採用し、一般の市と区別する。いずれも同じ本体を使う他の独立語根はない。\nmanat　兽ᴹᴬ → 海牛、dugong　兽ᴰᴳ → 海牛ᴰ。マナティーとジュゴンという海牛目の動物を同じ二字で想起でき、属の違いは注釈と独立語根同士の識別子で示す。rosmar　海豹ᴿ → 海象。牙の目立つセイウチを中国語の動物名で表し、アザラシの fok＝海豹 と区別する。\n複合語の連結表記には不足分を補う識別子を設けない。新版の無印「海牛」は manat、「海象」は rosmar と読む。固定旧版は従来どおり。旧表記は平文の復元用に残す。gink は木ᴳᴷを維持する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-23",
+  "changes": [
+    {
+      "root": "impertinent",
+      "old_k": "放肆",
+      "new_k": "无礼",
+      "old_disp": "放肆",
+      "new_disp": "无礼",
+      "old_row": {
+        "root": "impertinent",
+        "kanji": "放肆",
+        "id": "",
+        "id_super": "",
+        "disp": "放肆",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "放肆"
+      },
+      "new_row": {
+        "root": "impertinent",
+        "kanji": "无礼",
+        "id": "",
+        "id_super": "",
+        "disp": "无礼",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "无礼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "supermarkt",
+      "old_k": "市",
+      "new_k": "超市",
+      "old_disp": "市ˢ",
+      "new_disp": "超市",
+      "old_row": {
+        "root": "supermarkt",
+        "kanji": "市",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "市ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "市"
+      },
+      "new_row": {
+        "root": "supermarkt",
+        "kanji": "超市",
+        "id": "",
+        "id_super": "",
+        "disp": "超市",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超市"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "manat",
+      "old_k": "兽",
+      "new_k": "海牛",
+      "old_disp": "兽ᴹᴬ",
+      "new_disp": "海牛",
+      "old_row": {
+        "root": "manat",
+        "kanji": "兽",
+        "id": "ma",
+        "id_super": "ᴹᴬ",
+        "disp": "兽ᴹᴬ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "manat",
+        "kanji": "海牛",
+        "id": "",
+        "id_super": "",
+        "disp": "海牛",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海牛"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dugong",
+      "old_k": "兽",
+      "new_k": "海牛",
+      "old_disp": "兽ᴰᴳ",
+      "new_disp": "海牛ᴰ",
+      "old_row": {
+        "root": "dugong",
+        "kanji": "兽",
+        "id": "dg",
+        "id_super": "ᴰᴳ",
+        "disp": "兽ᴰᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "dugong",
+        "kanji": "海牛",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "海牛ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "海牛"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "rosmar",
+      "old_k": "海豹",
+      "new_k": "海象",
+      "old_disp": "海豹ᴿ",
+      "new_disp": "海象",
+      "old_row": {
+        "root": "rosmar",
+        "kanji": "海豹",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "海豹ᴿ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海豹"
+      },
+      "new_row": {
+        "root": "rosmar",
+        "kanji": "海象",
+        "id": "",
+        "id_super": "",
+        "disp": "海象",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "海象"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "impertinent": {
+      "root": "impertinent",
+      "k": "无礼",
+      "band": "pejvo",
+      "br": "1",
+      "F": "6",
+      "st": "9",
+      "lat": "11",
+      "E": "1.2222",
+      "D": "9",
+      "P": "-1.413"
+    },
+    "supermarkt": {
+      "root": "supermarkt",
+      "k": "超市",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "10",
+      "E": "0.5882",
+      "D": "17",
+      "P": "5"
+    },
+    "manat": {
+      "root": "manat",
+      "k": "海牛",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "5",
+      "E": "0.3571",
+      "D": "14",
+      "P": "5"
+    },
+    "dugong": {
+      "root": "dugong",
+      "k": "海牛",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "6",
+      "E": "0.4286",
+      "D": "14",
+      "P": "0.578"
+    },
+    "rosmar": {
+      "root": "rosmar",
+      "k": "海象",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "21",
+      "lat": "6",
+      "E": "0.2857",
+      "D": "21",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "impertinent": "pejvo",
+    "supermarkt": "piv",
+    "manat": "content",
+    "dugong": "piv",
+    "rosmar": "content"
+  },
+  "explicit_keep": {
+    "gink": "木ᴳᴷ",
+    "fok": "海豹",
+    "flor": "花",
+    "merkat": "市ᴹ",
+    "urb": "市",
+    "bov": "牛",
+    "elefant": "象",
+    "mar": "海"
+  },
+  "base_owners": {
+    "海牛": "manat"
+  },
+  "retired_identifiers": {
+    "supermarkt": {
+      "k": "市",
+      "id": "s",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "manat": {
+      "k": "兽",
+      "id": "ma",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "dugong": {
+      "k": "兽",
+      "id": "dg",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "rosmar": {
+      "k": "海豹",
+      "id": "r",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "reverse_compatibility": {
+    "放肆": "impertinent",
+    "市ˢ": "supermarkt",
+    "兽ᴹᴬ": "manat",
+    "兽ᴰᴳ": "dugong",
+    "海豹ᴿ": "rosmar"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "approval": "2026-11-13 explicit user adoption: inund=洪 and linked diluv=洪ᴰ, including the current bare 洪 inverse ownership change from diluv to inund. inund means covering land or other things with overflowing water; diluv refers primarily to the Biblical deluge and figuratively a great flood. The existing dictionary explicitly relates diluvo to inundego. The existing 淹 is a valid direct expression of covering/submerging in water, so this is adopted semantic sharing and character reduction, not correction of a proven mistranslation. Before this adoption 洪 appears only in diluv and 淹 only in inund: these are root-assignment counts, not prose frequency. 洪 rises from one to two root rows and 淹 disappears, lowering the current inventory from 2214 to 2213. Base strokes for inund decrease from eleven to nine. inund remains basic/F=3 and diluv pejvo/F=2; F is a dictionary-headword-derived genericity measure, not a natural corpus token frequency. The unchanged priority/identifier algorithm assigns bare 洪 to inund and 洪ᴰ to diluv; no manual identifier override. Only these two of 10469 root rows change. All source annotations, glossary meanings and correct learner/scholar segmentation remain unchanged. inteligent=智ᴵᴳ and all existing 智 group owners remain as adopted. Fixed pre-revision legacy remains 洪=diluv and 淹=inund. Current 洪 means inund, 洪ᴰ means diluv. Old-current bare 洪 cannot safely be retained as an alias for diluv because it collides with the current assignment. Old complete key 淹 can safely remain an inverse alias for inund. No extra intermediate edition is introduced. The earlier explicit hold for inund/diluv recorded in _inteligent_followup_20261113.json is superseded only for these two roots by this new approval; the earlier ledger itself remains byte-identical.",
+  "changes": [
+    {
+      "root": "inund",
+      "old_k": "淹",
+      "new_k": "洪",
+      "old_disp": "淹",
+      "new_disp": "洪",
+      "old_row": {
+        "root": "inund",
+        "kanji": "淹",
+        "id": "",
+        "id_super": "",
+        "disp": "淹",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "淹"
+      },
+      "new_row": {
+        "root": "inund",
+        "kanji": "洪",
+        "id": "",
+        "id_super": "",
+        "disp": "洪",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "洪"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "diluv",
+      "old_k": "洪",
+      "new_k": "洪",
+      "old_disp": "洪",
+      "new_disp": "洪ᴰ",
+      "old_row": {
+        "root": "diluv",
+        "kanji": "洪",
+        "id": "",
+        "id_super": "",
+        "disp": "洪",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "洪"
+      },
+      "new_row": {
+        "root": "diluv",
+        "kanji": "洪",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "洪ᴰ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "洪"
+      },
+      "new_id": "d",
+      "k_changed": false
+    }
+  ],
+  "expected_priority_rows": {
+    "inund": {
+      "root": "inund",
+      "k": "洪",
+      "band": "basic",
+      "br": "0",
+      "F": "3",
+      "st": "9",
+      "lat": "5",
+      "E": "0.556",
+      "D": "9",
+      "P": "-0.653"
+    },
+    "diluv": {
+      "root": "diluv",
+      "k": "洪",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "9",
+      "lat": "5",
+      "E": "0.556",
+      "D": "9",
+      "P": "-0.365"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_admir_followup_20261113.json": "cfd33fefd88a4d942b826abe8ec8ace41cd12f2a0960812b1197ddb6902eea06",
+    "_adopted_followup_20261101.json": "3605678a92617ffef405136fc02da97d5a55ffde6a8e1ca2caa18578050d4fc6",
+    "_anksi_assignment_followup_20261024.json": "2bac53ada14ca8af561dc169e8214d6a7bb6092c10397faed40799816c28d2d3",
+    "_armatur_reeds_followup_20261025.json": "0da34ee440ba0f3c11c627973c93265b7250cfbb9e311d398b658e8320b8791d",
+    "_dot_greft_assignment_followup_20261018.json": "1c508e45d677b6d92e85775e37f53bd4635bd4e45ed8bc38210c4c9e69f89e2d",
+    "_eufori_sofism_followup_20261102.json": "4df5389078d0a7be1905bb9bf4fbfe96992703def4373af12d4701a849264b16",
+    "_five_assignments_followup_20261107.json": "8f65d8fba95cd26130a17273e613b0d817b1093ed396c3352d54312cc84b1589",
+    "_four_assignments_followup_20261025.json": "cd99055cf9ae4ce4af57ea416c3c844c19cd86929dd6ad9865d9c3499824aba7",
+    "_four_assignments_followup_20261106.json": "7c6293b079a44b687aaa80f08c3c25f2317c5b056efd04f825a00a62885fd460",
+    "_frog_followup_20261107.json": "69716f1f83e7803e37f97a79eaa956c65339cde18db5c2c9eba65baaf394df11",
+    "_fuz_followup_20261029.json": "d7d9f1355887a032f691db3e17d6754c77e128691008141b7686b36a1de2b8d7",
+    "_hibisk_followup_20261102.json": "30a85970dac38f43edbbf5e37134bcee9cb7d0a7c468183bf351178bf7f7e83f",
+    "_infest_followup_20261107.json": "d6decb126677066f6618b8593d4509781604f1a82502fdd75a4fd50ddf03db9f",
+    "_inteligent_followup_20261113.json": "2b2e88695638846b09a26e263936b11203d0a1709860a4f01281aed5692ac12a",
+    "_invit_followup_20261111.json": "b543fff9f0d3a77470afc758583ae541634066905ce3f1516b8b13db2499d3ba",
+    "_klarion_followup_20261026.json": "a56ebf0830951fb24441689743d7c2dd74cccee81dc43c3d6564265f349512a7",
+    "_letargi_followup_20261025.json": "f6d6116eb01413d90904fc547146aed9be6b9b85bfeaf7616fc0fcd5ac24efe6",
+    "_ligatur_followup_20261031.json": "a290751f80ea0731b8b00305909b43c76aef6d137c1b879214fb48015d53d300",
+    "_madz_tribord_followup_20261025.json": "fefb6120ca190135aea8e71a6eb5afb11fcc94fb54f4f4d353d1f0f3f099f62a",
+    "_mikrob_diafragm_followup_20261020.json": "d265c306fc9e2789b9cf0bbf16bdd8fbb02fcd0b15081bf3fd2571ccd521c4d5",
+    "_mitoz_followup_20261108.json": "d688bd996795e8bb92ed789309bb53de5ce47c523fe377b0a515da5d195942cd",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_satir_assignment_followup_20261017.json": "28d82c2edd43afcb0b060189ee6044cbe5cebe2854aafb5bbf9e5e84f50ca6f5",
+    "_shmalc_sfeg_followup_20261025.json": "a06a0c99cdb7db70a9b586ed6ec7c3c0d62ad6f98e94180841e1c29acc8a2347",
+    "_shtip_pensi_sankci_followup_20261024.json": "0d054b2885ecefa1e347b0235c922fc7a803cbbe28324cd464d5a33040610a67",
+    "_six_assignment_followup_20261020.json": "dba3dc1a1a4320d078fba2985742064dd45d4b6efba410ea6891f7a73cfa5f97",
+    "_sozi_fobi_followup_20261026.json": "c751ab30c8792c75a80f0bf294c8b3fd9a710df085e07be885fa38c686b274a5",
+    "_spekulativ_followup_20261108.json": "6b3284f38e6cc3d4437bfa47e5d563bf0407c1f1ee0bad99af0667c4026ef777",
+    "_sperm_distinction_followup_20261018.json": "92121f3fe3e740f7e09c23898b02ff465a57c21db755e3300747db07b71f50dd",
+    "_stal_followup_20261026.json": "31aa25399f724b1afe2f16dc624a35a7a5f27fb3ec99f02749c0d2cf6c2d403a",
+    "_three_assignments_followup_20261107.json": "ced926c816140f51dd558a07294532c5e6c18447dad50478fe54644a82f22085",
+    "_three_shared_assignments_followup_20261107.json": "158a84db1913a26e361a7aa5b235d3752f1f38f49f4c2f1182e7fd410e978c64",
+    "_tril_sfinks_alcion_followup_20261021.json": "c21ff3cfc030c0180f435947719b6cc0dcabdba169b5364670a70529080e7631",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_vermicel_pivot_followup_20261112.json": "7ceb192065b2a701b4d0c5d1b2ed68e0ea530ffe58e7b986a9f991a38107d18f"
+  },
+  "assignment_roots": [
+    "inund"
+  ],
+  "identifier_only_roots": [
+    "diluv"
+  ],
+  "new_roots": [],
+  "mirror_updates": [],
+  "other_proof_updates": [],
+  "display_reassignment": {
+    "洪": {
+      "old_root": "diluv",
+      "new_root": "inund"
+    }
+  },
+  "explicit_keep": {
+    "inteligent": "智ᴵᴳ",
+    "saĝ": "智",
+    "sprit": "智ˢᴾ",
+    "intelekt": "智ᴵ",
+    "teozof": "神智",
+    "admir": "赏",
+    "aprez": "赏ᴬᴾ",
+    "arorut": "葛",
+    "vermic^el": "细面",
+    "pivot": "轴ᴾ",
+    "piruet": "旋ᴾ",
+    "s^utr": "百叶窗",
+    "invit": "招",
+    "nefrit": "肾ᴺ炎ᵀ",
+    "mol": "软",
+    "gem": "玉"
+  },
+  "supersedes_prior_keep": {
+    "_inteligent_followup_20261113.json": {
+      "inund": "淹",
+      "diluv": "洪"
+    }
+  },
+  "expected_master_classification": {
+    "inund": "content",
+    "diluv": "content"
+  },
+  "original_piv_source": {
+    "path": "エスペラント辞書徹底語根分解_20260630\\PIV2020.html",
+    "sha256": "a0fefa927e1d72da9aa62aa3f3dec0e1ea04e67f1ab1f940b38a71e9daa3f6cc"
+  },
+  "character_policy": {
+    "old_types": 2214,
+    "new_types": 2213,
+    "removed": [
+      "淹"
+    ],
+    "added": [],
+    "strokes_inund": [
+      11,
+      9
+    ],
+    "shared_root_count_洪": [
+      1,
+      2
+    ]
+  },
+  "identifier_algorithm": "Unchanged _gas_identifier.ps1 and _make_sidecar.ps1; reproduce all10469 before and after; no manual override"
+}

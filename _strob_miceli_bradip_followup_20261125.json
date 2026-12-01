@@ -1,0 +1,187 @@
+{
+  "approval": "2026-11-25　マツ、菌糸体、ナマケモノの3語根\nstrob　木ˢᵀ → 松ˢ。PIV の strob/o はストローブマツ（Pinus strobus）である。樹木一般から属するマツの「松」へ絞り、pin＝松、mug＝松ᴹ と並べる。これにより、同じ木偏を手掛かりにでき、識別子も一文字分短くなる。松を表す strob/o と、ストロボスコープの見出し strobo/skop/o（闪ˢ/镜ˢᴷ/o）の分解と読みを区別する。\nmiceli　菌ᴹᴱ → 菌丝体。菌糸が絡み合って構成する菌類の栄養体を指す。中国語の「菌丝体」と日本語の「菌糸体」に通じ、hif＝菌丝（一本の菌糸）との関係は「体」の一字で読み分けられる。以前の初見確認では比較案を挙げなかったが、菌糸とその集合体を区別する利点を今回は重視した。\nbradip　兽ᴮᴿ → 树懒ᴮ。PIV が掲げる Bradypus 属のミユビナマケモノを、中国語の動物名「树懒」で示す。ナマケモノを表す小文字の ake/o と共用し、従来の無印 树懒 は ake に残す。7月25日の9語根一括採用では未割当の補填として 兽 を採用した。今回は森林にすむ動物の具体名と同義語との共用を選んだ。固有名 Akeo の別義を保つ。\n旧表記 木ˢᵀ（strob）、菌ᴹᴱ（miceli）、兽ᴮᴿ（bradip）の位置を予約する。原典 PIV2020.html の該当箇所は strob 112172行、miceli 76392行、bradip 14754行、ake 2214・2218行。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-25",
+  "changes": [
+    {
+      "root": "strob",
+      "old_k": "木",
+      "new_k": "松",
+      "old_disp": "木ˢᵀ",
+      "new_disp": "松ˢ",
+      "old_row": {
+        "root": "strob",
+        "kanji": "木",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "木ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "strob",
+        "kanji": "松",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "松ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "松"
+      },
+      "new_id": "s",
+      "k_changed": true
+    },
+    {
+      "root": "miceli",
+      "old_k": "菌",
+      "new_k": "菌丝体",
+      "old_disp": "菌ᴹᴱ",
+      "new_disp": "菌丝体",
+      "old_row": {
+        "root": "miceli",
+        "kanji": "菌",
+        "id": "me",
+        "id_super": "ᴹᴱ",
+        "disp": "菌ᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "miceli",
+        "kanji": "菌丝体",
+        "id": "",
+        "id_super": "",
+        "disp": "菌丝体",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌丝体"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "bradip",
+      "old_k": "兽",
+      "new_k": "树懒",
+      "old_disp": "兽ᴮᴿ",
+      "new_disp": "树懒ᴮ",
+      "old_row": {
+        "root": "bradip",
+        "kanji": "兽",
+        "id": "br",
+        "id_super": "ᴮᴿ",
+        "disp": "兽ᴮᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "bradip",
+        "kanji": "树懒",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "树懒ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "树懒"
+      },
+      "new_id": "b",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "strob": {
+      "root": "strob",
+      "k": "松",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.081"
+    },
+    "miceli": {
+      "root": "miceli",
+      "k": "菌丝体",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "23",
+      "lat": "6",
+      "E": "0.2609",
+      "D": "23",
+      "P": "1.529"
+    },
+    "bradip": {
+      "root": "bradip",
+      "k": "树懒",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "25",
+      "lat": "6",
+      "E": "0.24",
+      "D": "25",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "strob": "piv",
+    "miceli": "piv",
+    "bradip": "piv"
+  },
+  "explicit_keep": {},
+  "verification_controls": {
+    "pin": "松",
+    "mug": "松ᴹ",
+    "hif": "菌丝",
+    "fung": "菌",
+    "ake": "树懒",
+    "arb": "树",
+    "antarkt": "反ᴬ极ᴬ"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "strob": {
+      "k": "木",
+      "id": "st",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "miceli": {
+      "k": "菌",
+      "id": "me",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "bradip": {
+      "k": "兽",
+      "id": "br",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "reverse_compatibility": {
+    "木ˢᵀ": "strob",
+    "菌ᴹᴱ": "miceli",
+    "兽ᴮᴿ": "bradip"
+  }
+}

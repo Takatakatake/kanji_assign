@@ -1,0 +1,282 @@
+{
+  "approval": "2026-11-24　虫歯・板紙・犬歯・短歌・テニスの5語根\nkari　蛀牙 → 虫牙。中国語の既成名「虫牙」は日本語の「虫歯」にも通じ、歯の手掛かりを保つ。漢字本体は15画から10画になり、「蛀」は今回の5件で唯一使用がなくなる字である。PIV が含む骨の病変の意味も引き続き語義の範囲とする。\nkarton　板ᴷ → 纸板。厚く硬い紙を「纸」（材質）と「板」（形状・硬さ）で示す。中国語は纸板、日本語は板紙。kart＋on（カードの対格）や poŝt＋kart＋on の分解とは区別する。\nkanin　齿ᴷ → 犬齿。切歯と前臼歯の間にある哺乳類の犬歯を日中で通じる名で示し、canine との語形の関係も想起できる。字面が重なる複合 hund＋dent は識別子の理由とせず、新版の平文「犬齿」は独立語根 kanin を優先する。\ntanka　歌ᵀ → 短歌。五・七・五・七・七の日本の歌体であり、借用元の名称から対象を特定できる。和歌 uta＝歌、戦車 tank とその語尾の区別を保つ。\ntenis　网ᵀ → 网球。中国語の競技名を用い、ネットと球の両方を示す。ten＋is（持っていた）の動詞過去形を保ち、競技 teniso とその複合に適用する。\n現行の旧識別子4件の位置を予約し、旧表記5件の読みを保持する。北極・南極は今回の採用範囲外である。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-11-24",
+  "changes": [
+    {
+      "root": "kari",
+      "old_k": "蛀牙",
+      "new_k": "虫牙",
+      "old_disp": "蛀牙",
+      "new_disp": "虫牙",
+      "old_row": {
+        "root": "kari",
+        "kanji": "蛀牙",
+        "id": "",
+        "id_super": "",
+        "disp": "蛀牙",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "蛀牙"
+      },
+      "new_row": {
+        "root": "kari",
+        "kanji": "虫牙",
+        "id": "",
+        "id_super": "",
+        "disp": "虫牙",
+        "band": "pejvo",
+        "F": "8",
+        "groupkey": "虫牙"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "karton",
+      "old_k": "板",
+      "new_k": "纸板",
+      "old_disp": "板ᴷ",
+      "new_disp": "纸板",
+      "old_row": {
+        "root": "karton",
+        "kanji": "板",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "板ᴷ",
+        "band": "basic",
+        "F": "13",
+        "groupkey": "板"
+      },
+      "new_row": {
+        "root": "karton",
+        "kanji": "纸板",
+        "id": "",
+        "id_super": "",
+        "disp": "纸板",
+        "band": "basic",
+        "F": "13",
+        "groupkey": "纸板"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kanin",
+      "old_k": "齿",
+      "new_k": "犬齿",
+      "old_disp": "齿ᴷ",
+      "new_disp": "犬齿",
+      "old_row": {
+        "root": "kanin",
+        "kanji": "齿",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "齿ᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "齿"
+      },
+      "new_row": {
+        "root": "kanin",
+        "kanji": "犬齿",
+        "id": "",
+        "id_super": "",
+        "disp": "犬齿",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "犬齿"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tanka",
+      "old_k": "歌",
+      "new_k": "短歌",
+      "old_disp": "歌ᵀ",
+      "new_disp": "短歌",
+      "old_row": {
+        "root": "tanka",
+        "kanji": "歌",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "歌ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "歌"
+      },
+      "new_row": {
+        "root": "tanka",
+        "kanji": "短歌",
+        "id": "",
+        "id_super": "",
+        "disp": "短歌",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "短歌"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tenis",
+      "old_k": "网",
+      "new_k": "网球",
+      "old_disp": "网ᵀ",
+      "new_disp": "网球",
+      "old_row": {
+        "root": "tenis",
+        "kanji": "网",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "网ᵀ",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "网"
+      },
+      "new_row": {
+        "root": "tenis",
+        "kanji": "网球",
+        "id": "",
+        "id_super": "",
+        "disp": "网球",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "网球"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "kari": {
+      "root": "kari",
+      "k": "虫牙",
+      "band": "pejvo",
+      "br": "1",
+      "F": "8",
+      "st": "10",
+      "lat": "4",
+      "E": "0.4",
+      "D": "10",
+      "P": "-1.317"
+    },
+    "karton": {
+      "root": "karton",
+      "k": "纸板",
+      "band": "basic",
+      "br": "0",
+      "F": "13",
+      "st": "15",
+      "lat": "6",
+      "E": "0.4",
+      "D": "15",
+      "P": "-1.259"
+    },
+    "kanin": {
+      "root": "kanin",
+      "k": "犬齿",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "12",
+      "lat": "5",
+      "E": "0.4167",
+      "D": "12",
+      "P": "5"
+    },
+    "tanka": {
+      "root": "tanka",
+      "k": "短歌",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "26",
+      "lat": "5",
+      "E": "0.1923",
+      "D": "26",
+      "P": "5"
+    },
+    "tenis": {
+      "root": "tenis",
+      "k": "网球",
+      "band": "basic",
+      "br": "0",
+      "F": "8",
+      "st": "17",
+      "lat": "5",
+      "E": "0.2941",
+      "D": "17",
+      "P": "-0.585"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "kari": "pejvo",
+    "karton": "content",
+    "kanin": "pejvo",
+    "tanka": "pejvo",
+    "tenis": "content"
+  },
+  "explicit_keep": {},
+  "verification_controls": {
+    "arkt": "极ᴬ",
+    "antarkt": "南ᴬ",
+    "paper": "纸",
+    "plank": "板",
+    "dent": "齿",
+    "hund": "犬",
+    "uta": "歌",
+    "ret": "网",
+    "pilk": "球",
+    "kart": "卡",
+    "ten": "持"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "karton": {
+      "k": "板",
+      "id": "k",
+      "band": "basic",
+      "F": 13,
+      "P": -2.064
+    },
+    "kanin": {
+      "k": "齿",
+      "id": "k",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "tanka": {
+      "k": "歌",
+      "id": "t",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "tenis": {
+      "k": "网",
+      "id": "t",
+      "band": "basic",
+      "F": 8,
+      "P": -1.847
+    }
+  },
+  "reverse_compatibility": {
+    "蛀牙": "kari",
+    "板ᴷ": "karton",
+    "齿ᴷ": "kanin",
+    "歌ᵀ": "tanka",
+    "网ᵀ": "tenis"
+  }
+}

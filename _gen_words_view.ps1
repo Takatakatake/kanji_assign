@@ -1,5 +1,10 @@
 ﻿# 複合語(全注入語)の閲覧用HTML: 学習者版注入辞書から ⟦漢字⟧ 付き見出しを抽出し検索ビューアを生成。
 # 出力: words.html(公開正本) + 複合語ビュー_yyyyMMdd.html(日付スナップショット)
+param(
+  [string]$OutputPath,
+  [switch]$NoSnapshot
+)
+# -OutputPath は指定したプレビュー1ファイルのみ。正本だけ更新する場合は -NoSnapshot。
 $ErrorActionPreference = 'Stop'
 $dir=$PSScriptRoot
 $inj = "$dir\漢字注入_学習者版_20260620.txt"
@@ -94,8 +99,12 @@ render();
 
 $html = $tpl.Replace('DATAJSON',$json)
 $utf8bom = New-Object System.Text.UTF8Encoding($true)
-$outMain  = "$dir\words.html"
+$outMain = if($OutputPath){ [System.IO.Path]::GetFullPath($OutputPath) }else{ "$dir\words.html" }
 $outDated = "$dir\複合語ビュー_$(Get-Date -Format 'yyyyMMdd').html"
 [System.IO.File]::WriteAllText($outMain,  $html, $utf8bom)
-[System.IO.File]::WriteAllText($outDated, $html, $utf8bom)
-Write-Host "生成: $outMain + $outDated ($n 複合語)"
+if(-not $NoSnapshot -and -not $OutputPath){
+  [System.IO.File]::WriteAllText($outDated, $html, $utf8bom)
+  Write-Host "生成: $outMain + $outDated ($n 複合語)"
+}else{
+  Write-Host "生成: $outMain ($n 複合語; snapshotなし)"
+}

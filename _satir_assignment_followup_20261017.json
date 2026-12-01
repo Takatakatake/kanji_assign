@@ -1,0 +1,208 @@
+{
+  "approval": "2026-10-17 explicit satir=讽 approval; existing algorithm generates karikatur=讽ᴷ and sarkasm=讽ˢᴿ. Preserve all other assignments, old profile semantics and previous decisions.",
+  "changes": [
+    {
+      "root": "satir",
+      "before": "讽刺",
+      "after": "讽",
+      "old_k": "讽刺",
+      "old_disp": "讽刺",
+      "new_k": "讽",
+      "new_disp": "讽",
+      "old_row": {
+        "root": "satir",
+        "kanji": "讽刺",
+        "id": "",
+        "id_super": "",
+        "disp": "讽刺",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "讽刺"
+      },
+      "new_row": {
+        "root": "satir",
+        "kanji": "讽",
+        "id": "",
+        "id_super": "",
+        "disp": "讽",
+        "band": "basic",
+        "F": 4,
+        "groupkey": "讽"
+      },
+      "metadata": {
+        "old": "讽刺",
+        "new": "讽",
+        "st": 6,
+        "old_st": 14,
+        "E": "0.833",
+        "D": 6,
+        "P": "-1.259",
+        "band": "basic",
+        "F": 4,
+        "lat": 5,
+        "old_P": "-0.317",
+        "identifier_only": false,
+        "new_disp": "讽"
+      }
+    },
+    {
+      "root": "karikatur",
+      "before": "讽",
+      "after": "讽ᴷ",
+      "old_k": "讽",
+      "old_disp": "讽",
+      "new_k": "讽",
+      "new_disp": "讽ᴷ",
+      "old_row": {
+        "root": "karikatur",
+        "kanji": "讽",
+        "id": "",
+        "id_super": "",
+        "disp": "讽",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "讽"
+      },
+      "new_row": {
+        "root": "karikatur",
+        "kanji": "讽",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "讽ᴷ",
+        "band": "basic",
+        "F": 4,
+        "groupkey": "讽"
+      },
+      "metadata": {
+        "old": "讽",
+        "new": "讽",
+        "st": 6,
+        "old_st": 6,
+        "E": "1.5",
+        "D": "6",
+        "P": "-1.459",
+        "band": "basic",
+        "F": 4,
+        "lat": 9,
+        "old_P": "-1.459",
+        "identifier_only": true,
+        "new_disp": "讽ᴷ"
+      }
+    },
+    {
+      "root": "sarkasm",
+      "before": "讽ˢ",
+      "after": "讽ˢᴿ",
+      "old_k": "讽",
+      "old_disp": "讽ˢ",
+      "new_k": "讽",
+      "new_disp": "讽ˢᴿ",
+      "old_row": {
+        "root": "sarkasm",
+        "kanji": "讽",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "讽ˢ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "讽"
+      },
+      "new_row": {
+        "root": "sarkasm",
+        "kanji": "讽",
+        "id": "sr",
+        "id_super": "ˢᴿ",
+        "disp": "讽ˢᴿ",
+        "band": "pejvo",
+        "F": 2,
+        "groupkey": "讽"
+      },
+      "metadata": {
+        "old": "讽",
+        "new": "讽",
+        "st": 6,
+        "old_st": 6,
+        "E": "1.167",
+        "D": "6",
+        "P": "-0.849",
+        "band": "pejvo",
+        "F": 2,
+        "lat": 7,
+        "old_P": "-0.849",
+        "identifier_only": true,
+        "new_disp": "讽ˢᴿ"
+      }
+    }
+  ],
+  "expected_priority_rows": {
+    "satir": {
+      "root": "satir",
+      "k": "讽",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "6",
+      "lat": "5",
+      "E": "0.833",
+      "D": "6",
+      "P": "-1.259"
+    },
+    "sarkasm": {
+      "root": "sarkasm",
+      "k": "讽",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "6",
+      "lat": "7",
+      "E": "1.167",
+      "D": "6",
+      "P": "-0.849"
+    },
+    "karikatur": {
+      "root": "karikatur",
+      "k": "讽",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "6",
+      "lat": "9",
+      "E": "1.5",
+      "D": "6",
+      "P": "-1.459"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d",
+    "_uve_assignment_followup_20261017.json": "27c5d6619b174c05e012204ff38a69f6c1661a30e1d57f804d0219c9c54a88d5",
+    "_observatori_assignment_followup_20261017.json": "7326af41bee79af5da4cb0400a16130ee2c52d7e3c4dcbe57dc4fe0fe05ea67d",
+    "_nostalgi_onk_fortres_assignment_followup_20261017.json": "2ce81a24ac786fda1ba8210e4e987b522b1de7dcf51d54685b983d796266196d"
+  },
+  "explicit_keeps": {
+    "konfisk": "没收",
+    "monark": "君主",
+    "monarki": "君主ᴹᴵ",
+    "monarh^": "君主ᴹᴴ̂",
+    "monarh^i": "君主ᴹᴼ",
+    "sperm": "精液",
+    "c^ur": "精液ᶜ̂",
+    "spermat": "精ˢ",
+    "spermati": "精ˢᴵ",
+    "greft": "嫁接",
+    "dot": "嫁妆",
+    "koincid": "巧合",
+    "nostalgi": "怀ᴺ",
+    "onk": "瘤ᴼ",
+    "fortres": "堡ᶠᴿ",
+    "sutur": "缝ˢᴿ",
+    "fraj": "卵ᶠ",
+    "prism": "棱镜"
+  },
+  "assignment_roots": [
+    "satir"
+  ],
+  "identifier_only_roots": [
+    "karikatur",
+    "sarkasm"
+  ]
+}
