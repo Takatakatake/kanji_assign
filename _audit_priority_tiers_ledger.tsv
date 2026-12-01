@@ -14,7 +14,7 @@ groupkey	base	base_tier	高優先メンバー(逆転相手)	分類
 哲	filozof	1=PEJVO	filozofi(t0=CSV2890)	base_override
 喂	ho	1=PEJVO	he(t0=CSV2890)	base_override
 拍型	fototip	2=PIV	fototipi(t1=PEJVO)	ratified
-旋	gir	2=PIV	spiral(t1=PEJVO);rotaci(t1=PEJVO);turb(t1=PEJVO);giro(t1=PEJVO);ciklon(t1=PEJVO);piruet(t1=PEJVO)	ratified
+旋	gir	2=PIV	spiral(t1=PEJVO);rotaci(t1=PEJVO);turb(t1=PEJVO);giro(t1=PEJVO);piruet(t1=PEJVO)	ratified
 架	rak	2=PIV	trus(t1=PEJVO);stabl(t1=PEJVO);c^arpent(t1=PEJVO);skafald(t1=PEJVO);c^asi(t1=PEJVO)	ratified
 梗	infarkt	2=PIV	pedunkl(t1=PEJVO)	ratified
 榕	fikus	2=PIV	sikomor(t1=PEJVO)	base_override
@@ -138,7 +138,7 @@ anonim	1833	无ᴬ名ᴼ	True
 antagonism	1856	敌ᴬᴺ主义	True
 antagonist	1858	敌ᴬᴺ家	True
 antibiotik	1998	抗ᴬ生ᴮᴼ布ᵀᴷ	True
-anticiklon	1999	抗ᴬ旋ᶜ	True
+anticiklon	1999	抗ᴬ气旋	True
 antifon	2003	抗ᴬ声ᶠᴼ	True
 antifraz	2004	抗ᴬ句	True
 antigen	2005	抗ᴬ原ᴳ	True
@@ -533,7 +533,7 @@ kosmonau^t	19902	宇航ᴺᴬ	True
 kosmos	19911	菊	False
 koturn	19964	鸟	False
 kraniometri	20038	颅测ᴹᵀ	True
-kriptomeri	20205	木	False
+kriptomeri	20205	杉	False
 kristalografi	20225	晶志ᴳ	True
 kristalograf	20227	晶记ᴳ	True
 krokus	20290	花	False
