@@ -372,7 +372,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 255件
+【木】 253件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -523,7 +523,6 @@
   kacur          木ᴷᶜ        F=1     piv     
   kebrac^        木ᴷᶜ̂       F=1     piv     
   kad            木ᴷᴰ        F=1     piv     
-  kubeb          木ᴷᴱ        F=1     piv     
   kenomel        木ᴷᴱᴺ       F=1     piv     
   kofe           木ᴷᶠ        F=1     piv     
   kanang         木ᴷᴳ        F=1     piv     
@@ -540,7 +539,6 @@
   kopaifer       木ᴷᴼᴾ       F=1     piv     
   kopaiv         木ᴷᴾ        F=1     piv     
   krescenti      木ᴷᴿᴱ       F=1     piv     
-  kriptomeri     木ᴷᴿᴵ       F=1     piv     
   ksiloste       木ᴷˢᴵ       F=1     piv     
   karite         木ᴷᵀ        F=1     piv     
   kus            木ᴷᵁ        F=1     piv     
@@ -629,7 +627,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 140件
+【鸟】 138件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -702,7 +700,6 @@
   hipola         鸟ᴴ         F=1     piv     
   h^aradri       鸟ᴴ̂        F=1     piv     
   himantopod     鸟ᴴᴰ        F=1     piv     
-  haliaet        鸟ᴴᴸ        F=1     piv     
   hematop        鸟ᴴᴹ        F=1     piv     
   himantop       鸟ᴴᴺ        F=1     piv     
   hipsipet       鸟ᴴˢ        F=1     piv     
@@ -715,7 +712,6 @@
   kokotrau^st    鸟ᴷᴷ        F=1     piv     
   kalidr         鸟ᴷᴸ        F=1     piv     
   kormoran       鸟ᴷᴹ        F=1     piv     
-  kairin         鸟ᴷᴺ        F=1     piv     
   kondor         鸟ᴷᴼ        F=1     piv     
   koturn         鸟ᴷᴼᵀ       F=1     piv     
   krek           鸟ᴷᴿ        F=1     piv     
@@ -2319,15 +2315,6 @@
   rektifik       整ᴿᴷ        F=3     pejvo   
   apretur        整ᴬᴿ        F=2     pejvo   
 
-【旋】 7件
-  gir            旋          F=5     pejvo   
-  spiral         旋ˢ         F=14    pejvo   
-  rotaci         旋ᴿ         F=12    pejvo   
-  ciklon         旋ᶜ         F=5     pejvo   
-  turb           旋ᵀ         F=4     pejvo   
-  giro           旋ᴳᴼ        F=2     pejvo   
-  piruet         旋ᴾ         F=2     pejvo   
-
 【代】 7件
   anstataŭ       代          F=12    prep    
   agent          代ᴬᴳ        F=15    basic   
@@ -2694,6 +2681,14 @@
   amput          切ᴬ         F=4     pejvo   
   tangent        切ᵀᴺ        F=3     pejvo   
   inciz          切ᴵ         F=4     piv     切開
+
+【旋】 6件
+  gir            旋          F=5     pejvo   
+  spiral         旋ˢ         F=14    pejvo   
+  rotaci         旋ᴿ         F=12    pejvo   
+  turb           旋ᵀ         F=4     pejvo   
+  giro           旋ᴳᴼ        F=2     pejvo   
+  piruet         旋ᴾ         F=2     pejvo   
 
 【操】 6件
   operaci        操          F=19    basic   
@@ -3773,6 +3768,13 @@
   titol          题ᵀᵀ        F=11    basic   
   tez            题ᵀᶻ        F=6     basic   
   topik          题ᵀᴾ        F=2     piv     論題・主題
+
+【鸭】 5件
+  anas           鸭          F=14    basic   
+  fuligul        鸭ᶠ         F=1     pejvo   
+  klangul        鸭ᴷ         F=1     pejvo   
+  kerkedul       鸭ᴷᴿ        F=1     pejvo   
+  kairin         鸭ᴷᴬ        F=1     piv     
 
 【鹦】 5件
   papag          鹦          F=8     basic   
@@ -4892,12 +4894,6 @@
   frugileg       鸦ᶠ         F=1     pejvo   
   moned          鸦ᴹ         F=1     pejvo   
 
-【鸭】 4件
-  anas           鸭          F=14    basic   
-  fuligul        鸭ᶠ         F=1     pejvo   
-  klangul        鸭ᴷ         F=1     pejvo   
-  kerkedul       鸭ᴷᴿ        F=1     pejvo   
-
 【哀】 3件
   kondolenc      哀          F=4     basic   
   ve             哀ⱽ         F=11    pejvo   
@@ -5432,6 +5428,11 @@
   nombr          数          F=78    basic   
   cifer          数ᶜ         F=25    basic   
   numeral        数ᴺᴿ        F=3     basic   
+
+【杉】 3件
+  abi            杉          F=5     basic   
+  araŭkari       杉ᴬᴿ        F=1     pejvo   
+  kriptomeri     杉ᴷ         F=1     piv     
 
 【性】 3件
   ec             性          F=1190  suf     
@@ -6007,6 +6008,11 @@
   palm           棕          F=22    basic   
   rotang         棕ᴿ         F=1     pejvo   
   arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
+
+【椒】 3件
+  pipr           椒          F=12    basic   
+  kubeb          椒ᴷ         F=1     piv     
+  piper          椒ᴾᴱ        F=1     piv     
 
 【榕】 3件
   fikus          榕          F=2     piv     【植】イチジク属
@@ -7424,10 +7430,6 @@
   daten          数据         F=12    pejvo   
   datum          数据ᴰᴹ       F=5     pejvo   
 
-【杉】 2件
-  abi            杉          F=5     basic   
-  araŭkari       杉ᴬᴿ        F=1     pejvo   
-
 【制服】 2件
   uniform        制服         F=6     basic   
   livre          制服ᴸ        F=2     pejvo   
@@ -8387,10 +8389,6 @@
 【棍】 2件
   klab           棍          F=6     pejvo   
   madz           棍ᴹ         F=2     piv     【史】鎚矛
-
-【椒】 2件
-  pipr           椒          F=12    basic   
-  piper          椒ᴾᴱ        F=1     piv     
 
 【榴】 2件
   granat         榴          F=4     pejvo   

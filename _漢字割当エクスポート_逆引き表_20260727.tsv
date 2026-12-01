@@ -2642,6 +2642,7 @@ kuri疗	kuriterapi	語根表
 小	et	語根表	
 小ᴹ	minuskl	語根表	
 小ᴹᴿ	minor	語根表	
+小事	bagatel	語根表	
 小号	trumpet	語根表	
 小夜曲	serenad	語根表	
 小羊驼	vikun	語根表	
@@ -3393,8 +3394,8 @@ kuri疗	kuriterapi	語根表
 抗ᴬ声ᶠᴼ	antifon	語根表	
 抗ᴬ律ᴺ	antinomi	語根表	
 抗ᴬ情	antipati	語根表	
-抗ᴬ旋ᶜ	anticiklon	語根表	
 抗ᴬ毒ᵀᴺ	antitoksin	語根表	
+抗ᴬ气旋	anticiklon	語根表	
 抗ᴬ生ᴮᴼ布ᵀᴷ	antibiotik	語根表	
 抗ᴬ粒ᴷ	antikorpuskl	語根表	
 抗ᴬ粒ᴾ	antipartikl	語根表	
@@ -3793,7 +3794,6 @@ kuri疗	kuriterapi	語根表
 旋ᴾ	piruet	語根表	
 旋ᴿ	rotaci	語根表	
 旋ᵀ	turb	語根表	
-旋ᶜ	ciklon	語根表	
 旋磁	giromagnet	語根表	
 旋花	kalistegi	語根表	
 旋花ᴷᴺ	konvolvul	語根表	
@@ -4139,7 +4139,6 @@ kuri疗	kuriterapi	語根表
 木ᴷᴬᶻ	kazuaren	語根表	
 木ᴷᴮ	kobe	語根表	
 木ᴷᴰ	kad	語根表	
-木ᴷᴱ	kubeb	語根表	
 木ᴷᴱᴺ	kenomel	語根表	
 木ᴷᴳ	kanang	語根表	
 木ᴷᴵ	koril	語根表	
@@ -4161,7 +4160,6 @@ kuri疗	kuriterapi	語根表
 木ᴷᴿ	kornus	語根表	
 木ᴷᴿᴬ	kratag	語根表	
 木ᴷᴿᴱ	krescenti	語根表	
-木ᴷᴿᴵ	kriptomeri	語根表	
 木ᴷᵀ	karite	語根表	
 木ᴷᵁ	kus	語根表	
 木ᴷᵁ̆	kau^ri	語根表	
@@ -4315,6 +4313,7 @@ kuri疗	kuriterapi	語根表
 杆ᴶ	jard	同綴異義台帳(sep)	
 杉	abi	語根表	
 杉ᴬᴿ	arau^kari	語根表	
+杉ᴷ	kriptomeri	語根表	
 李	prun	語根表	
 李ᴾˢ	prunus	語根表	
 李ᴾᴰ	padus	語根表	
@@ -4688,6 +4687,7 @@ kuri疗	kuriterapi	語根表
 植相	flau^r	語根表	
 椎	vertebr	語根表	
 椒	pipr	語根表	
+椒ᴷ	kubeb	語根表	
 椒ᴾᴱ	piper	語根表	
 椭圆	oval	語根表	
 椭圆ᴱ	elips	語根表	
@@ -4888,6 +4888,7 @@ kuri疗	kuriterapi	語根表
 气学ᴸᴳ	aerologi	語根表	
 气学家	aerolog	語根表	
 气态	aerostat	語根表	
+气旋	ciklon	語根表	
 气测ᴹᵀ	aerometri	語根表	
 气生ᴮᴵ	aerobi	語根表	
 气石ᴸᵀ	aerolit	語根表	
@@ -5163,6 +5164,7 @@ kuri疗	kuriterapi	語根表
 海豚	delfen	語根表	
 海象	rosmar	語根表	
 海豹	fok	語根表	
+海雕	haliaet	語根表	
 浸	tremp	語根表	
 浸ᴵ	infiltr	語根表	
 浸ᴵᴹ	impregn	語根表	
@@ -5753,7 +5755,6 @@ kuri疗	kuriterapi	語根表
 理ᴿ	raci	語根表	
 理ᴿᴺ	racional	語根表	
 理ᵀ	trakt	語根表	
-琐	bagatel	語根表	
 琴	pian	語根表	
 琴ᴳ	gitar	語根表	
 琴ᴴ	harp	語根表	
@@ -10411,7 +10412,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴴˢ	hipsipet	語根表	
 鸟ᴴ̂	h^aradri	語根表	
 鸟ᴴᴰ	himantopod	語根表	
-鸟ᴴᴸ	haliaet	語根表	
 鸟ᴴᴹ	hematop	語根表	
 鸟ᴴᴺ	himantop	語根表	
 鸟ᴵ	ibis	語根表	
@@ -10426,7 +10426,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷᴷ	kokotrau^st	語根表	
 鸟ᴷᴸ	kalidr	語根表	
 鸟ᴷᴹ	kormoran	語根表	
-鸟ᴷᴺ	kairin	語根表	
 鸟ᴷᴼ	kondor	語根表	
 鸟ᴷᴼᵀ	koturn	語根表	
 鸟ᴷᴿ	krek	語根表	
@@ -10536,6 +10535,7 @@ kuri疗	kuriterapi	語根表
 鸦片ᵀ	teba	語根表	
 鸭	anas	語根表	
 鸭ᴷ	klangul	語根表	
+鸭ᴷᴬ	kairin	語根表	
 鸭ᴷᴿ	kerkedul	語根表	
 鸭ᶠ	fuligul	語根表	
 鸵	strut	語根表	
