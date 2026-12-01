@@ -272,3 +272,7 @@
 学術版	足球o	# futbal/o / pied/pilk/o
 学術版	足球家o	# futbal/ist/o / pied/pilk/ist/o
 学術版	足球所o	# futbal/ej/o / pied/pilk/ej/o
+
+# 2026-12-01　ウミワシ属を表す haliaet と同義の mar/agl は、それぞれの分解を保つ。無印「海雕」は独立語根 haliaet が読む。
+学習者版	海雕o	# haliaet/o / mar/agl/o
+学術版	海雕o	# haliaet/o / mar/agl/o

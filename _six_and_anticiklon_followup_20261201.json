@@ -1,0 +1,453 @@
+{
+  "approval": "2026年12月1日、キノコ49語根の次の版で、別途採用済みの6語根と連動1語根を反映する。kriptomeri＝杉ᴷ。スギ属を既存の杉と結び付ける。 kubeb＝椒ᴷ。実際にコショウ属で、椒の字から仲間を連想できる。 bagatel＝小事。取るに足りない事柄が分かり、専用字の琐を減らせる。 ciklon＝气旋。気象のサイクロンに気と旋がそれぞれ寄与する。 kairin＝鸭ᴷᴬ。カモの仲間を鸭で示す。既存のカモの識別子を優先し、新たに加わるkairinをᴷᴬとする。 haliaet＝海雕。ウミワシの既成名そのもので海とワシの両方が伝わる。 anticiklon＝抗ᴬ气旋。ciklonの採用に伴う表記の連動。学習者版のanti/ciklonと学術版のanticiklonの境界は各版に従う。 atom＝子ᴬ、oriz・giĉet・longan・konsciencおよび49件のキノコの表記を継承する。7つの旧表記を保持する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-01",
+  "changes": [
+    {
+      "root": "kriptomeri",
+      "old_k": "木",
+      "new_k": "杉",
+      "old_disp": "木ᴷᴿᴵ",
+      "new_disp": "杉ᴷ",
+      "old_row": {
+        "root": "kriptomeri",
+        "kanji": "木",
+        "id": "kri",
+        "id_super": "ᴷᴿᴵ",
+        "disp": "木ᴷᴿᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kriptomeri",
+        "kanji": "杉",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "杉ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "杉"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "kubeb",
+      "old_k": "木",
+      "new_k": "椒",
+      "old_disp": "木ᴷᴱ",
+      "new_disp": "椒ᴷ",
+      "old_row": {
+        "root": "kubeb",
+        "kanji": "木",
+        "id": "ke",
+        "id_super": "ᴷᴱ",
+        "disp": "木ᴷᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kubeb",
+        "kanji": "椒",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "椒ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "椒"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "bagatel",
+      "old_k": "琐",
+      "new_k": "小事",
+      "old_disp": "琐",
+      "new_disp": "小事",
+      "old_row": {
+        "root": "bagatel",
+        "kanji": "琐",
+        "id": "",
+        "id_super": "",
+        "disp": "琐",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "琐"
+      },
+      "new_row": {
+        "root": "bagatel",
+        "kanji": "小事",
+        "id": "",
+        "id_super": "",
+        "disp": "小事",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "小事"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ciklon",
+      "old_k": "旋",
+      "new_k": "气旋",
+      "old_disp": "旋ᶜ",
+      "new_disp": "气旋",
+      "old_row": {
+        "root": "ciklon",
+        "kanji": "旋",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "旋ᶜ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "旋"
+      },
+      "new_row": {
+        "root": "ciklon",
+        "kanji": "气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "气旋",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "气旋"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kairin",
+      "old_k": "鸟",
+      "new_k": "鸭",
+      "old_disp": "鸟ᴷᴺ",
+      "new_disp": "鸭ᴷᴬ",
+      "old_row": {
+        "root": "kairin",
+        "kanji": "鸟",
+        "id": "kn",
+        "id_super": "ᴷᴺ",
+        "disp": "鸟ᴷᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kairin",
+        "kanji": "鸭",
+        "id": "ka",
+        "id_super": "ᴷᴬ",
+        "disp": "鸭ᴷᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸭"
+      },
+      "new_id": "ka",
+      "k_changed": true
+    },
+    {
+      "root": "haliaet",
+      "old_k": "鸟",
+      "new_k": "海雕",
+      "old_disp": "鸟ᴴᴸ",
+      "new_disp": "海雕",
+      "old_row": {
+        "root": "haliaet",
+        "kanji": "鸟",
+        "id": "hl",
+        "id_super": "ᴴᴸ",
+        "disp": "鸟ᴴᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "haliaet",
+        "kanji": "海雕",
+        "id": "",
+        "id_super": "",
+        "disp": "海雕",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "海雕"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anticiklon",
+      "old_k": "抗ᴬ旋ᶜ",
+      "new_k": "抗ᴬ气旋",
+      "old_disp": "抗ᴬ旋ᶜ",
+      "new_disp": "抗ᴬ气旋",
+      "old_row": {
+        "root": "anticiklon",
+        "kanji": "抗ᴬ旋ᶜ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ旋ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ旋ᶜ"
+      },
+      "new_row": {
+        "root": "anticiklon",
+        "kanji": "抗ᴬ气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ气旋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ气旋"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "kriptomeri": {
+      "root": "kriptomeri",
+      "k": "杉",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "7",
+      "lat": "10",
+      "E": "1.4286",
+      "D": "7",
+      "P": "5"
+    },
+    "kubeb": {
+      "root": "kubeb",
+      "k": "椒",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "5",
+      "E": "0.4167",
+      "D": "12",
+      "P": "0.382"
+    },
+    "bagatel": {
+      "root": "bagatel",
+      "k": "小事",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "-0.700"
+    },
+    "ciklon": {
+      "root": "ciklon",
+      "k": "气旋",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "15",
+      "lat": "6",
+      "E": "0.4",
+      "D": "15",
+      "P": "-0.412"
+    },
+    "kairin": {
+      "root": "kairin",
+      "k": "鸭",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "6",
+      "E": "0.6",
+      "D": "10",
+      "P": "5"
+    },
+    "haliaet": {
+      "root": "haliaet",
+      "k": "海雕",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "26",
+      "lat": "7",
+      "E": "0.2692",
+      "D": "26",
+      "P": "1.826"
+    },
+    "anticiklon": {
+      "root": "anticiklon",
+      "k": "抗ᴬ气旋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "22",
+      "lat": "10",
+      "E": "0.4545",
+      "D": "22",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538",
+    "_instinkt_sfing_and_nine_followup_20261129.json": "da0fae455b57d99cdbe30546f5cbe3487664779acdb6d6336d4cd286900fea5d",
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "kriptomeri": "piv",
+    "kubeb": "piv",
+    "bagatel": "content",
+    "ciklon": "pejvo",
+    "kairin": "piv",
+    "haliaet": "piv",
+    "anticiklon": "piv"
+  },
+  "explicit_keep": {
+    "atom": "子ᴬ",
+    "oriz": "草ᴼᴿ",
+    "giĉet": "窗ᴳ",
+    "longan": "木ᴸᴺ",
+    "konscienc": "良ᴷ",
+    "anas": "鸭",
+    "klangul": "鸭ᴷ",
+    "kerkedul": "鸭ᴷᴿ",
+    "fung": "菌",
+    "agarik": "茸",
+    "macutak": "松茸",
+    "micen": "茸ᴹᴺ"
+  },
+  "verification_controls": {
+    "atom": "子ᴬ",
+    "oriz": "草ᴼᴿ",
+    "giĉet": "窗ᴳ",
+    "longan": "木ᴸᴺ",
+    "konscienc": "良ᴷ",
+    "anas": "鸭",
+    "klangul": "鸭ᴷ",
+    "kerkedul": "鸭ᴷᴿ",
+    "fung": "菌",
+    "agarik": "茸",
+    "macutak": "松茸",
+    "micen": "茸ᴹᴺ"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "kriptomeri": {
+      "k": "木",
+      "id": "kri",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "kubeb": {
+      "k": "木",
+      "id": "ke",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "ciklon": {
+      "k": "旋",
+      "id": "c",
+      "band": "pejvo",
+      "F": 5,
+      "P": -0.855
+    },
+    "kairin": {
+      "k": "鸟",
+      "id": "kn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.553
+    },
+    "haliaet": {
+      "k": "鸟",
+      "id": "hl",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    }
+  },
+  "reverse_compatibility": {
+    "木ᴷᴿᴵ": "kriptomeri",
+    "木ᴷᴱ": "kubeb",
+    "琐": "bagatel",
+    "旋ᶜ": "ciklon",
+    "鸟ᴷᴺ": "kairin",
+    "鸟ᴴᴸ": "haliaet",
+    "抗ᴬ旋ᶜ": "anticiklon"
+  },
+  "assignment_roots": [
+    "kriptomeri",
+    "kubeb",
+    "bagatel",
+    "ciklon",
+    "kairin",
+    "haliaet"
+  ],
+  "linked_roots": [
+    "anticiklon"
+  ],
+  "rationale_by_root": {
+    "kriptomeri": "スギ属を既存の杉と結び付ける。",
+    "kubeb": "実際にコショウ属で、椒の字から仲間を連想できる。",
+    "bagatel": "取るに足りない事柄が分かり、専用字の琐を減らせる。",
+    "ciklon": "気象のサイクロンに気と旋がそれぞれ寄与する。",
+    "kairin": "カモの仲間を鸭で示す。既存のカモの識別子を優先し、新たに加わるkairinをᴷᴬとする。",
+    "haliaet": "ウミワシの既成名そのもので海とワシの両方が伝わる。",
+    "anticiklon": "ciklonの採用に伴う表記の連動。学習者版のanti/ciklonと学術版のanticiklonの境界は各版に従う。"
+  },
+  "mirror_proof_update": {
+    "root": "anticiklon",
+    "old": [
+      {
+        "line": 1999,
+        "learner_rendered_head": "anti/ciklon/o⟦抗ᴬ/旋ᶜ/o⟧",
+        "academic_rendered_head": "anticiklon/o⟦抗ᴬ旋ᶜ/o⟧"
+      },
+      {
+        "line": 25357,
+        "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 抗ᴬ/旋ᶜ/o⟧",
+        "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 抗ᴬ旋ᶜ/o⟧"
+      }
+    ],
+    "new": [
+      {
+        "line": 1999,
+        "learner_rendered_head": "anti/ciklon/o⟦抗ᴬ/气旋/o⟧",
+        "academic_rendered_head": "anticiklon/o⟦抗ᴬ气旋/o⟧"
+      },
+      {
+        "line": 25357,
+        "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 抗ᴬ/气旋/o⟧",
+        "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 抗ᴬ气旋/o⟧"
+      }
+    ]
+  }
+}
