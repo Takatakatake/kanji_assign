@@ -97,7 +97,7 @@ if($rbBad -ne '0' -and $rbBad -ne '?'){ $fail=1; Say "    !! 逆転20群の基�
 
 # --- I. 優先順位 構造監査(CSV2890>PEJVO>PIV を独立ground-truthで検証。_audit_priority_tiers.py v3) ---
 # CSV2890中核語(band-basic=CSV照合由来)がbaseを失う層順違反=hard-fail。同義語逆転/CSV band誤ラベルはadvisory。
-$psOut = & python "$dir\_audit_priority_tiers.py" 2>&1 | Out-String
+$psOut = & python -X utf8 "$dir\_audit_priority_tiers.py" 2>&1 | Out-String
 $psLine = ([regex]::Match($psOut,'PRIORITY_STRUCT:[^\r\n]*')).Value
 $csvCov = ([regex]::Match($psOut,'CSV2890: rows=\d+ matched=\d+\(([\d\.]+)%\)')).Groups[1].Value
 $csvLoss = ([regex]::Match($psOut,'CSV2890_LOSES_BASE=(\d+)')).Groups[1].Value
@@ -109,7 +109,7 @@ if($csvLoss -ne '0' -and $csvLoss -ne '?' -and $csvLoss -ne ''){ $fail=1; Say " 
 # §9契約は【字+識別子→語根】=分節1個の一意復号を保証するが、読者が読むのは『語』。
 # 異なる語が完全に同じ漢字列に描画されていないかは [A]id重複0 でも [E][F] でも捕捉できない。
 # 同一形態素の二重見出し(接辞定義行 -ism- と語根行 ism/o 等)は自動除外し、真の同形異義のみ検査。
-$dc = & python "$dir\_audit_display_collisions.py" *>&1 | Out-String
+$dc = & python -X utf8 "$dir\_audit_display_collisions.py" *>&1 | Out-String
 $dcNew = ([regex]::Match($dc,'\[J\] ★新規合計=(\d+)')).Groups[1].Value
 foreach($ln in ($dc -split "`r?`n")){ if($ln -match '^\[J\] (学習者版|学術版):' -or $ln -match '^\[J\] 表面同形' -or $ln -match '★新規の同形異義' -or $ln -match '★新規の表面同形' -or $ln -match '^\s+L\d'){ Say $ln } }
 if($dcNew -eq ''){ Say "[J] 描画の一意性: 実行不可(要 python + _audit_display_collisions.py)"; $fail=1 }
@@ -119,7 +119,7 @@ elseif($dcNew -ne '0'){ $fail=1; Say ("    !! 新規の同形異義=" + $dcNew +
 # 正本の分解変更で結合形が分割されると、成分が **同綴別語の既存割当をそのまま拾う** ことがある。
 # 2026-07-26 の1日で2回発生(nau^tik→nau^t/ik / ribosom→rib/o/som で rib が【植】醋栗 を拾った)。
 # [A][F][J] はいずれも「今の状態が壊れているか」しか見ず、この露出の瞬間を捕捉できない。
-$ns = & python "$dir\_audit_new_segments.py" *>&1 | Out-String
+$ns = & python -X utf8 "$dir\_audit_new_segments.py" *>&1 | Out-String
 foreach($ln in ($ns -split "`r?`n")){ if($ln -match '^\[K\]' -or $ln -match '★漢字描画された新規分節' -or $ln -match '新規見出し\(要点検\)' -or $ln -match '^\s+※' -or $ln -match '^\s+\(2026'){ Say $ln } }
 if($ns -notmatch '\[K\]'){ Say "[K] 新規露出分節: 実行不可(要 python + _audit_new_segments.py)"; $fail=1 }
 elseif($ns -match '★漢字描画=([1-9]\d*)'){ $fail=1; Say "    !! 漢字描画された新規分節あり → 同綴別語の字を拾っていないか語義照合。確認後 python _audit_new_segments.py --accept" }
@@ -130,7 +130,7 @@ elseif($ns -match '★漢字描画=([1-9]\d*)'){ $fail=1; Say "    !! 漢字描�
 # エクスポートが4時間古かっただけだった(注入を直したらエクスポートも再生成する、という
 # 人間の記憶に頼る運用が実際に破れた)。1行でも食い違えば fail させる。
 # 直し方: python _gen_export.py "コメント"
-$ex = & python "$dir\_audit_export_sync.py" *>&1 | Out-String
+$ex = & python -X utf8 "$dir\_audit_export_sync.py" *>&1 | Out-String
 foreach($ln in ($ex -split "`r?`n")){ if($ln -match '^\[L\]' -or $ln -match '^\s+#\d' -or $ln -match '^\s+\.\.\. 他'){ Say $ln } }
 if($ex -notmatch '\[L\]'){ Say "[L] 配信エクスポート同期: 実行不可(要 python + _audit_export_sync.py)"; $fail=1 }
 elseif($ex -match '★描画が食い違う行|行数不一致|存在しない'){ $fail=1; Say "    !! 配信エクスポートが古い → python _gen_export.py で再生成してからコミット" }
@@ -142,7 +142,7 @@ elseif($ex -match '★描画が食い違う行|行数不一致|存在しない')
 # 「スラッシュを除くと同じ綴りの生きた見出しがあり・その見出しが当該分節を持ち・まだ語リストに無い」
 # ものだけを報告する。基準4=別ルート(化学inline rule)で既に正しく描画されている既知の4件
 # (makro/fag/o=宏ᴹ/吞 は $fagEat、di/met/oksi/fen/ol/o=二/甲/氧 は化学di-/met-のinline ruleが担当)。
-$dk = & python "$dir\_audit_ledger_deadkeys.py" 4 *>&1 | Out-String
+$dk = & python -X utf8 "$dir\_audit_ledger_deadkeys.py" 4 *>&1 | Out-String
 foreach($ln in ($dk -split "`r?`n")){ if($ln -match '^\[M\]' -or $ln -match '^\s+★' -or $ln -match '^\s+!!'){ Say $ln } }
 if($dk -notmatch '\[M\]'){ Say "[M] 台帳死にキー: 実行不可(要 python + _audit_ledger_deadkeys.py)"; $fail=1 }
 elseif($dk -match '!!'){ $fail=1 }
@@ -152,7 +152,7 @@ elseif($dk -match '!!'){ $fail=1 }
 # **sidecar にも台帳にも載らない字**が9種あった(炎ᵀ/盐ᴬ/盐ᴵ/丁戊庚壬癸辛=化学塩・医学-itis・アルキル語幹の
 # 文脈判定で _inject_final.ps1 が直接埋め込む定数)。配布表に載らないのでアプリは逆引き辞書を完成できない。
 # _inline_tokens.tsv に登録して0にした。新しい inline rule が未文書のトークンを持ち込んだらここで気付く。
-$tc = & python "$dir\_audit_token_coverage.py" 0 *>&1 | Out-String
+$tc = & python -X utf8 "$dir\_audit_token_coverage.py" 0 *>&1 | Out-String
 foreach($ln in ($tc -split "`r?`n")){ if($ln -match '^\[N\]' -or $ln -match '^\s+★' -or $ln -match '^\s+!!'){ Say $ln } }
 if($tc -notmatch '\[N\]'){ Say "[N] トークン出典被覆: 実行不可(要 python + _audit_token_coverage.py)"; $fail=1 }
 elseif($tc -match '!!'){ $fail=1 }
@@ -169,7 +169,7 @@ elseif($tc -match '!!'){ $fail=1 }
 # 受理済84件は融合語根の正当な全体割当(urat=尿酸盐/dentin=齿质/penicilin=青霉素/procent=率 等)で、
 # §4.6 が版間の粒度差を明示的に許容し klement(続16 ユーザー裁定A案)の前例どおり揃えない。
 # 直し方: 内容を点検して正当と確認できたら python _audit_latin_sentinel_crossversion.py --accept
-$ls = & python "$dir\_audit_latin_sentinel_crossversion.py" *>&1 | Out-String
+$ls = & python -X utf8 "$dir\_audit_latin_sentinel_crossversion.py" *>&1 | Out-String
 foreach($ln in ($ls -split "`r?`n")){ if($ln -match '^\[O\]' -or $ln -match '^\s+★' -or $ln -match '^\s+!!' -or $ln -match '^\s+\(参考\)'){ Say $ln } }
 if($ls -notmatch '\[O\]'){ Say "[O] 版間ラテン維持: 実行不可(要 python + _audit_latin_sentinel_crossversion.py)"; $fail=1 }
 elseif($ls -match '!!'){ $fail=1 }
@@ -183,7 +183,7 @@ if($mirrorExit -ne 0 -or $mirrorAudit -notmatch '\[MIRROR\] PASS'){ $fail=1; Say
 # --- HTML. 閲覧用HTMLの全件同期（2026-10-17） ---
 # TSV export の同期だけではHTMLへの反映漏れを検出できない。
 # 一時出力先で生成結果と照合し、正本・識別子・注入辞書は書き換えない。
-$htmlAudit = & python "$dir\_audit_html_sync.py" *>&1 | Out-String
+$htmlAudit = & python -X utf8 "$dir\_audit_html_sync.py" *>&1 | Out-String
 $htmlAuditExit = $LASTEXITCODE
 foreach($ln in ($htmlAudit -split "`r?`n")){ if($ln -match '^\[HTML\]'){ Say $ln } }
 if($htmlAuditExit -ne 0 -or $htmlAudit -notmatch '\[HTML\] PASS'){
