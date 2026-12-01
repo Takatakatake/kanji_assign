@@ -2,6 +2,7 @@
 /_*.json -text
 /_explicit_occurrence*.tsv -text
 /_build_explicit_occurrence_senses.ps1 -text
+/_priority_root_additions_20260712.tsv -text
 /_identifier_sidecar.tsv -text
 /_gas_identifier_out.csv -text
 /kanji.html -text
