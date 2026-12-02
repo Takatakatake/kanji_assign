@@ -372,7 +372,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 253件
+【木】 251件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -476,7 +476,6 @@
   duri           木ᴰᵁ        F=1     piv     
   efedr          木ᴱᶠ        F=1     piv     
   eritroksil     木ᴱᴷ        F=1     piv     
-  ele            木ᴱᴸ        F=1     piv     
   empetr         木ᴱᴹ        F=1     piv     
   eritren        木ᴱᴺ        F=1     piv     
   epakrid        木ᴱᴾ        F=1     piv     
@@ -514,7 +513,6 @@
   kvasi          木ᴷᴬ        F=1     piv     
   kalitris       木ᴷᴬᴸ       F=1     piv     
   kalam          木ᴷᴬᴸᴬ      F=1     piv     
-  kamerops       木ᴷᴬᴹ       F=1     piv     
   kameciparis    木ᴷᴬᴹᴱ      F=1     piv     
   karagan        木ᴷᴬᴿ       F=1     piv     
   kaskaril       木ᴷᴬˢᴷ      F=1     piv     
@@ -873,7 +871,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 99件
+【虫】 98件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -947,7 +945,6 @@
   kopris         虫ᴷᴾ        F=1     piv     
   krizomel       虫ᴷᴿ        F=1     piv     
   ksestobi       虫ᴷˢ        F=1     piv     
-  katokal        虫ᴷᵀ        F=1     piv     
   krizop         虫ᴷᶻ        F=1     piv     
   lig^e          虫ᴸᴳ̂       F=1     piv     
   libel          虫ᴸᴸ        F=1     piv     
@@ -1597,25 +1594,6 @@
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
 
-【气】 17件
-  aer            气          F=95    basic   
-  gas            气ᴳ         F=84    basic   
-  odor           气ᴼ         F=26    basic   
-  veter          气ⱽ         F=20    basic   
-  atmosfer       气ᴬᵀ        F=10    basic   
-  meteo          气ᴹ         F=9     pejvo   
-  pneu^matik     气ᴾᴷ        F=4     pejvo   
-  pneu^mat       气ᴾ         F=3     pejvo   
-  argon          气ᴬᴳ        F=1     pejvo   
-  fluor          气ᶠ         F=1     pejvo   
-  heli           气ᴴ         F=1     pejvo   
-  helium         气ᴴᴹ        F=1     pejvo   
-  kripton        气ᴷ         F=1     pejvo   
-  neon           气ᴺ         F=1     pejvo   
-  niton          气ᴺᵀ        F=1     pejvo   
-  radon          气ᴿ         F=1     pejvo   
-  ksenon         气ᴷˢ        F=1     piv     
-
 【蛇】 16件
   serpent        蛇          F=20    basic   
   meandr         蛇ᴹ         F=2     pejvo   
@@ -1633,6 +1611,24 @@
   naj            蛇ᴺ         F=1     piv     
   natrik         蛇ᴺᵀ        F=1     piv     
   tropidonot     蛇ᵀ         F=1     piv     
+
+【气】 16件
+  aer            气          F=95    basic   
+  gas            气ᴳ         F=84    basic   
+  odor           气ᴼ         F=26    basic   
+  atmosfer       气ᴬᵀ        F=10    basic   
+  meteo          气ᴹ         F=9     pejvo   
+  pneu^matik     气ᴾᴷ        F=4     pejvo   
+  pneu^mat       气ᴾ         F=3     pejvo   
+  argon          气ᴬᴳ        F=1     pejvo   
+  fluor          气ᶠ         F=1     pejvo   
+  heli           气ᴴ         F=1     pejvo   
+  helium         气ᴴᴹ        F=1     pejvo   
+  kripton        气ᴷ         F=1     pejvo   
+  neon           气ᴺ         F=1     pejvo   
+  niton          气ᴺᵀ        F=1     pejvo   
+  radon          气ᴿ         F=1     pejvo   
+  ksenon         气ᴷˢ        F=1     piv     
 
 【兰】 15件
   orkid          兰          F=4     pejvo   
@@ -1834,6 +1830,17 @@
   akme           顶ᴬ         F=1     piv     
   kulminaci      顶ᴷᶜ        F=1     piv     
 
+【蛾】 9件
+  mote           蛾          F=3     piv     【動】イガ
+  hermini        蛾ᴴ         F=1     pejvo   
+  tine           蛾ᵀ         F=1     pejvo   
+  sfing          蛾ˢ         F=2     piv     【動】スズメガ
+  akeronti       蛾ᴬ         F=1     piv     
+  ah^eronti      蛾ᴬᴴ̂       F=1     piv     
+  atropos        蛾ᴬᵀ        F=1     piv     
+  bombiks        蛾ᴮ         F=1     piv     
+  katokal        蛾ᴷ         F=1     piv     
+
 【狂】 9件
   mani           狂          F=28    basic   
   frenez         狂ᶠ         F=14    basic   
@@ -2009,16 +2016,6 @@
   kraken         饼ᴷᴷ        F=2     pejvo   
   oblat          饼ᴼ         F=2     pejvo   
   keks           饼ᴷˢ        F=1     pejvo   
-
-【蛾】 8件
-  mote           蛾          F=3     piv     【動】イガ
-  hermini        蛾ᴴ         F=1     pejvo   
-  tine           蛾ᵀ         F=1     pejvo   
-  sfing          蛾ˢ         F=2     piv     【動】スズメガ
-  akeronti       蛾ᴬ         F=1     piv     
-  ah^eronti      蛾ᴬᴴ̂       F=1     piv     
-  atropos        蛾ᴬᵀ        F=1     piv     
-  bombiks        蛾ᴮ         F=1     piv     
 
 【隔】 8件
   izol           隔          F=38    basic   
@@ -4474,6 +4471,12 @@
   arkiv          档ᴬ         F=4     pejvo   
   arh^iv         档ᴬᴴ̂       F=1     pejvo   
 
+【棕】 4件
+  palm           棕          F=22    basic   
+  rotang         棕ᴿ         F=1     pejvo   
+  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
+  kamerops       棕ᴷ         F=1     piv     
+
 【渣】 4件
   feĉ            渣          F=5     basic   
   rekrement      渣ᴿ         F=5     pejvo   
@@ -4611,6 +4614,12 @@
   kontrast       对ᴷˢ        F=8     basic   
   opozici        对ᴼ         F=8     basic   
   jes            对ᴶ         F=7     func    
+
+【层】 4件
+  etaĝ           层          F=16    basic   
+  tavol          层ᵀ         F=22    basic   
+  stratus        层ˢ         F=4     pejvo   
+  stratum        层ˢᴹ        F=1     piv     
 
 【庆】 4件
   fest           庆          F=31    basic   
@@ -6004,11 +6013,6 @@
   eminent        杰ᴱ         F=15    basic   
   prod           杰ᴾ         F=2     piv     【史】勇者(騎士)
 
-【棕】 3件
-  palm           棕          F=22    basic   
-  rotang         棕ᴿ         F=1     pejvo   
-  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
-
 【椒】 3件
   pipr           椒          F=12    basic   
   kubeb          椒ᴷ         F=1     piv     
@@ -6198,11 +6202,6 @@
   larĝ           宽          F=29    basic   
   liberal        宽ᴸᴮ        F=3     basic   
   larg           宽ᴸᴳ        F=2     piv     【海】横風受け・幅広
-
-【层】 3件
-  etaĝ           层          F=16    basic   
-  tavol          层ᵀ         F=22    basic   
-  stratum        层ˢᴹ        F=1     piv     
 
 【开】 3件
   ŝalt           开          F=25    basic   

@@ -1386,7 +1386,7 @@ alt/o/kumulus/o	高/o/积ᴷ/o	altokumuluso	高o积ᴷo
 alt/o/metr/o	高/o/计ᴹ/o	altometro	高o计ᴹo
 alt/o/salt/i	高/o/跳/i	altosalti	高o跳i
 alt/o/salt/o	高/o/跳/o	altosalto	高o跳o
-alt/o/stratus/o	高/o/层云/o	altostratuso	高o层云o
+alt/o/stratus/o	高/o/层ˢ/o	altostratuso	高o层ˢo
 al/tranc^/i	向/切/i	altranc^i	向切i
 alt/rang/a	高/级ᴿ/a	altranga	高级ᴿa
 alt/rang/ul/o	高/级ᴿ/者/o	altrangulo	高级ᴿ者o
@@ -3468,7 +3468,7 @@ bel/art/oj	美/艺/oj	belartoj	美艺oj
 bel/aspekt/a	美/显/a	belaspekta	美显a
 bel/aspekt/i	美/显/i	belaspekti	美显i
 Belau^/o	Belau^/o	Belau^o	Belau^o
-bel/a veter/o	美/a 气ⱽ/o	bela vetero	美a 气ⱽo
+bel/a veter/o	美/a 天气/o	bela vetero	美a 天气o
 bel/e	美/e	bele	美e
 bel/ec/konkurs/o	美/性/竞ᴷˢ/o	beleckonkurso	美性竞ᴷˢo
 bel/ec/o	美/性/o	beleco	美性o
@@ -5106,7 +5106,7 @@ cir/o	膏/o	ciro	膏o
 ciroz/o	硬ᶜ/o	cirozo	硬ᶜo
 cirus/kumulus/o	卷ᶜ/积ᴷ/o	ciruskumuluso	卷ᶜ积ᴷo
 cirus/o	卷ᶜ/o	ciruso	卷ᶜo
-cirus/o/stratus/o	卷ᶜ/o/层云/o	cirusostratuso	卷ᶜo层云o
+cirus/o/stratus/o	卷ᶜ/o/层ˢ/o	cirusostratuso	卷ᶜo层ˢo
 cis	此ᶜ	cis	此ᶜ
 cistern/o	池/o	cisterno	池o
 cistern/o/kamion/o	池/o/车ᴷ/o	cisternokamiono	池o车ᴷo
@@ -6055,7 +6055,7 @@ degel/aj^/o	融/物/o	degelaj^o	融物o
 degel/i	融/i	degeli	融i
 degel/ig/i	融/使/i	degeligi	融使i
 degel/o	融/o	degelo	融o
-degel/veter/o	融/气ⱽ/o	degelvetero	融气ⱽo
+degel/veter/o	融/天气/o	degelvetero	融天气o
 degener/ad/o	退ᴰ/行/o	degenerado	退ᴰ行o
 degener/i	退ᴰ/i	degeneri	退ᴰi
 degener/ig/i	退ᴰ/使/i	degenerigi	退ᴰ使i
@@ -8553,7 +8553,7 @@ ekster/ordinar/a	外ᴱ/普/a	eksterordinara	外ᴱ普a
 ekster/ordinar/a bug^et/o	外ᴱ/普/a 预算/o	eksterordinara bug^eto	外ᴱ普a 预算o
 ekster/ordinar/a kun/ven/o	外ᴱ/普/a 共/来/o	eksterordinara kunveno	外ᴱ普a 共来o
 ekster/ordinar/a spert/o	外ᴱ/普/a 验/o	eksterordinara sperto	外ᴱ普a 验o
-ekster/ordinar/a veter/o	外ᴱ/普/a 气ⱽ/o	eksterordinara vetero	外ᴱ普a 气ⱽo
+ekster/ordinar/a veter/o	外ᴱ/普/a 天气/o	eksterordinara vetero	外ᴱ普a 天气o
 ekster/parti/a	外ᴱ/党/a	eksterpartia	外ᴱ党a
 ekster/pol/i	外ᴱ/插ᴾ/i	eksterpoli	外ᴱ插ᴾi
 ekster/pol/o	外ᴱ/插ᴾ/o	eksterpolo	外ᴱ插ᴾo
@@ -12171,7 +12171,7 @@ fronton/o	山花/o	frontono	山花o
 front/o/pag^/o	前ᶠ/o/页/o	frontopag^o	前ᶠo页o
 front/rad/o	前ᶠ/轮/o	frontrado	前ᶠ轮o
 frost/a	霜/a	frosta	霜a
-frost/a veter/o	霜/a 气ⱽ/o	frosta vetero	霜a 气ⱽo
+frost/a veter/o	霜/a 天气/o	frosta vetero	霜a 天气o
 frost/em/a	霜/倾/a	frostema	霜倾a
 frost/i	霜/i	frosti	霜i
 frost/ig/i	霜/使/i	frostigi	霜使i
@@ -13459,7 +13459,7 @@ griz/a nub/o	灰/a 云/o	griza nubo	灰a 云o
 griz/a substanc/o	灰/a 质ˢ/o	griza substanco	灰a 质ˢo
 griz/a s^im/o	灰/a 霉/o	griza s^imo	灰a 霉o
 griz/a turd/o	灰/a 鸟ᵀ/o	griza turdo	灰a 鸟ᵀo
-griz/a veter/o	灰/a 气ⱽ/o	griza vetero	灰a 气ⱽo
+griz/a veter/o	灰/a 天气/o	griza vetero	灰a 天气o
 griz/ec/o	灰/性/o	grizeco	灰性o
 griz/flav/a	灰/黄/a	grizflava	灰黄a
 griz/har/a	灰/毛/a	grizhara	灰毛a
@@ -14104,7 +14104,7 @@ hel/a c^iel/o	亮/a 天ᶜ̂/o	hela c^ielo	亮a 天ᶜ̂o
 hel/a kolor/o	亮/a 色/o	hela koloro	亮a 色o
 hel/a rug^/o	亮/a 红/o	hela rug^o	亮a 红o
 Helas/o	Helas/o	Helaso	Helaso
-hel/a veter/o	亮/a 气ⱽ/o	hela vetero	亮a 气ⱽo
+hel/a veter/o	亮/a 天气/o	hela vetero	亮a 天气o
 hel/a voc^/o	亮/a 声ⱽ/o	hela voc^o	亮a 声ⱽo
 hel/blu/a	亮/蓝/a	helblua	亮蓝a
 hel/e	亮/e	hele	亮e
@@ -23110,7 +23110,7 @@ mal/bon/a kolesterol/o	反/良/a 胆醇/o	malbona kolesterolo	反良a 胆醇o
 mal/bon/a konjunktur/o	反/良/a 景气/o	malbona konjunkturo	反良a 景气o
 mal/bon/a petol/ad/o	反/良/a 玩ᴾ/行/o	malbona petolado	反良a 玩ᴾ行o
 mal/bon/au^gur/a	反/良/占ᴬ/a	malbonau^gura	反良占ᴬa
-mal/bon/a veter/o	反/良/a 气ⱽ/o	malbona vetero	反良a 气ⱽo
+mal/bon/a veter/o	反/良/a 天气/o	malbona vetero	反良a 天气o
 mal/bon/avid/a	反/良/贪/a	malbonavida	反良贪a
 mal/bon/e	反/良/e	malbone	反良e
 mal/bon/ec/o	反/良/性/o	malboneco	反良性o
@@ -27532,7 +27532,7 @@ nigr/a te/o	黑/a 茶/o	nigra teo	黑a 茶o
 nigr/a tru/o	黑/a 穴/o	nigra truo	黑a 穴o
 nigr/a turd/o	黑/a 鸟ᵀ/o	nigra turdo	黑a 鸟ᵀo
 nigr/a veratr/o	黑/a 草ⱽ/o	nigra veratro	黑a 草ⱽo
-nigr/a veter/o	黑/a 气ⱽ/o	nigra vetero	黑a 气ⱽo
+nigr/a veter/o	黑/a 天气/o	nigra vetero	黑a 天气o
 nigr/e	黑/e	nigre	黑e
 nigr/e/blu/a	黑/e/蓝/a	nigreblua	黑e蓝a
 nigr/e/vid/a	黑/e/见/a	nigrevida	黑e见a
@@ -30913,7 +30913,7 @@ pluv/akv/o	雨/水/o	pluvakvo	雨水o
 pluv/arb/ar/o	雨/树/群/o	pluvarbaro	雨树群o
 pluv/ark/o	雨/弧/o	pluvarko	雨弧o
 pluv/a sezon/o	雨/a 季/o	pluva sezono	雨a 季o
-pluv/a veter/o	雨/a 气ⱽ/o	pluva vetero	雨a 气ⱽo
+pluv/a veter/o	雨/a 天气/o	pluva vetero	雨a 天气o
 pluv/dus^/o	雨/淋/o	pluvdus^o	雨淋o
 pluv/eg/o	雨/巨/o	pluvego	雨巨o
 pluv/el/ten/a	雨/出/持/a	pluveltena	雨出持a
@@ -31731,7 +31731,7 @@ prem/a	压/a	prema	压a
 prem/a atmosfer/o	压/a 气ᴬᵀ/o	prema atmosfero	压a 气ᴬᵀo
 prem/ad/o	压/行/o	premado	压行o
 prem/aj^/o	压/物/o	premaj^o	压物o
-prem/ant/a veter/o	压/在/a 气ⱽ/o	premanta vetero	压在a 气ⱽo
+prem/ant/a veter/o	压/在/a 天气/o	premanta vetero	压在a 天气o
 prem/at/ec/o	压/被/性/o	premateco	压被性o
 prem/buton/o	压/扣/o	prembutono	压扣o
 prem/dev/ig/i	压/应/使/i	premdevigi	压应使i
@@ -38087,8 +38087,8 @@ strat/pur/ig/ist/o	街/纯/使/家/o	stratpurigisto	街纯使家o
 strat/tele/fon/o	街/远/声ᶠᴼ/o	strattelefono	街远声ᶠᴼo
 strat/ul/ac^/o	街/者/劣/o	stratulac^o	街者劣o
 strat/ul/in/o	街/者/女/o	stratulino	街者女o
-stratus/kumulus/o	层云/积ᴷ/o	stratuskumuluso	层云积ᴷo
-stratus/o	层云/o	stratuso	层云o
+stratus/kumulus/o	层ˢ/积ᴷ/o	stratuskumuluso	层ˢ积ᴷo
+stratus/o	层ˢ/o	stratuso	层ˢo
 streb/ad/o	努ˢ/行/o	strebado	努ˢ行o
 streb/i	努ˢ/i	strebi	努ˢi
 streb/o	努ˢ/o	strebo	努ˢo
@@ -43218,14 +43218,14 @@ veteran/a	老/a	veterana	老a
 veteran/o	老/o	veterano	老o
 veterinar/a	兽医/a	veterinara	兽医a
 veterinar/o	兽医/o	veterinaro	兽医o
-veter/inform/oj	气ⱽ/告/oj	veterinformoj	气ⱽ告oj
-veter/kondic^/o	气ⱽ/件/o	veterkondic^o	气ⱽ件o
-veter/map/o	气ⱽ/图/o	vetermapo	气ⱽ图o
-veter/o	气ⱽ/o	vetero	气ⱽo
-veter/prognoz/ist/o	气ⱽ/预测/家/o	veterprognozisto	气ⱽ预测家o
-veter/prognoz/o	气ⱽ/预测/o	veterprognozo	气ⱽ预测o
-veter/satelit/o	气ⱽ/卫星/o	vetersatelito	气ⱽ卫星o
-veter/sent/em/a	气ⱽ/感/倾/a	vetersentema	气ⱽ感倾a
+veter/inform/oj	天气/告/oj	veterinformoj	天气告oj
+veter/kondic^/o	天气/件/o	veterkondic^o	天气件o
+veter/map/o	天气/图/o	vetermapo	天气图o
+veter/o	天气/o	vetero	天气o
+veter/prognoz/ist/o	天气/预测/家/o	veterprognozisto	天气预测家o
+veter/prognoz/o	天气/预测/o	veterprognozo	天气预测o
+veter/satelit/o	天气/卫星/o	vetersatelito	天气卫星o
+veter/sent/em/a	天气/感/倾/a	vetersentema	天气感倾a
 vet/i	赌/i	veti	赌i
 vet/kur/i	赌/跑/i	vetkuri	赌跑i
 vet/kur/o	赌/跑/o	vetkuro	赌跑o
@@ -47129,7 +47129,7 @@ elast/o/mer/o	弹ᴱ/o/链节/o	elastomero	弹ᴱo链节o
 elater/ed/oj	虫ᴱᴸ/科ᴱ/oj	elateredoj	虫ᴱᴸ科ᴱoj
 elateri/in/o	瓜ᴱᴸ/in/o	elateriino	瓜ᴱᴸino
 elatin/o	草ᴱᴺ/o	elatino	草ᴱᴺo
-ele/o	木ᴱᴸ/o	eleo	木ᴱᴸo
+ele/o	油棕/o	eleo	油棕o
 eledon/o	贝ᴱ/o	eledono	贝ᴱo
 elefant/a	象/a	elefanta	象a
 elefant/ed/oj	象/科ᴱ/oj	elefantedoj	象科ᴱoj
@@ -49912,7 +49912,7 @@ kamemel/o	菊ᴷᴱ/o	kamemelo	菊ᴷᴱo
 kamemor/o	草ᴷᴬᴹ/o	kamemoro	草ᴷᴬᴹo
 kamen/a	炉ᴷ/a	kamena	炉ᴷa
 kamen/et/o	炉ᴷ/小/o	kameneto	炉ᴷ小o
-kamerops/o	木ᴷᴬᴹ/o	kameropso	木ᴷᴬᴹo
+kamerops/o	棕ᴷ/o	kameropso	棕ᴷo
 kamfor/a	樟/a	kamfora	樟a
 kamikaz/o	kamikaz/o	kamikazo	kamikazo
 Kamil/o	Kamil/o	Kamilo	Kamilo
@@ -50201,7 +50201,7 @@ katgut/o	肠线/o	katguto	肠线o
 Katilin/o	Katilin/o	Katilino	Katilino
 katlej/o	兰ᴷ/o	katlejo	兰ᴷo
 katoblep/o	katoblep/o	katoblepo	katoblepo
-katokal/o	虫ᴷᵀ/o	katokalo	虫ᴷᵀo
+katokal/o	蛾ᴷ/o	katokalo	蛾ᴷo
 katolik/ar/o	katolik/群/o	katolikaro	katolik群o
 katolik/ec/o	katolik/性/o	katolikeco	katolik性o
 Katon/o	Katon/o	Katono	Katono
@@ -57619,7 +57619,7 @@ sen/au^toritat/a	无/权ᴬ/a	senau^toritata	无权ᴬa
 mal/avar/ec/o	反/吝/性/o	malavareco	反吝性o
 mal/avar/ul/o	反/吝/者/o	malavarulo	反吝者o
 lini/aviad/il/o	线/航/具/o	liniaviadilo	线航具o
-veter/aviad/il/o	气ⱽ/航/具/o	veteraviadilo	气ⱽ航具o
+veter/aviad/il/o	天气/航/具/o	veteraviadilo	天气航具o
 di/azot/o	二ᴰᴵ/氮ᴬ/o	diazoto	二ᴰᴵ氮ᴬo
 di/azot/i	二ᴰᴵ/氮ᴬ/i	diazoti	二ᴰᴵ氮ᴬi
 di/azot/at/o	二ᴰᴵ/氮ᴬ/盐ᴬ/o	diazotato	二ᴰᴵ氮ᴬ盐ᴬo
@@ -57989,7 +57989,7 @@ flor/desegn/a	花/描ᴰ/a	flordesegna	花描ᴰa
 s^ablon/desegn/i	模ˢ̂/描ᴰ/i	s^ablondesegni	模ˢ̂描ᴰi
 ne/determin/ism/a	不/定ᴰᵀ/主义/a	nedeterminisma	不定ᴰᵀ主义a
 anti/detonaci/ant/o	抗ᴬ/轰ᴰ/在/o	antidetonacianto	抗ᴬ轰ᴰ在o
-veter/detru/ig^/i	气ⱽ/毁/成/i	veterdetruig^i	气ⱽ毁成i
+veter/detru/ig^/i	天气/毁/成/i	veterdetruig^i	天气毁成i
 mal/dev/ig/i	反/应/使/i	maldevigi	反应使i
 si/n/dev/ig/ad/o	己/n/应/使/行/o	sindevigado	己n应使行o
 ced/o/dev/o	让/o/应/o	cedodevo	让o应o
