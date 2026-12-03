@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 370件
+【草】 369件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -132,7 +132,6 @@
   bistort        草ᴮᵀ        F=1     piv     
   biskutel       草ᴮᵁ        F=1     piv     
   bazili         草ᴮᶻ        F=1     piv     
-  cimbopogon     草ᶜᴮ        F=1     piv     
   cimicifug      草ᶜᶜ        F=1     piv     
   cinodont       草ᶜᴰ        F=1     piv     
   centrant       草ᶜᴱ        F=1     piv     
@@ -871,7 +870,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 98件
+【虫】 97件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -940,7 +939,6 @@
   karab          虫ᴷᴮ        F=1     piv     
   kokcinel       虫ᴷᶜ        F=1     piv     
   koriks         虫ᴷᴷ        F=1     piv     
-  kalosom        虫ᴷᴸ        F=1     piv     
   kantarid       虫ᴷᴺ        F=1     piv     
   kopris         虫ᴷᴾ        F=1     piv     
   krizomel       虫ᴷᴿ        F=1     piv     
@@ -2047,6 +2045,16 @@
   kalot          冠ᴷᴸ        F=2     piv     【数】球冠
   koronari       冠ᴷᴿ        F=2     piv     【解】冠状動脈(の)
 
+【甲】 8件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  kalosom        甲ᴷᴹ        F=1     piv     
+
 【散】 8件
   dis            散          F=205   pref    
   distr          散ᴰᵀ        F=12    basic   
@@ -2248,15 +2256,6 @@
   megalo         巨ᴹ         F=3     pejvo   
   ciklop         巨ᶜ         F=2     pejvo   
   enorm          巨ᴱᴺ        F=1     pejvo   
-
-【甲】 7件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
 
 【膏】 7件
   cir            膏          F=4     basic   
@@ -3919,12 +3918,6 @@
   pad            径ᴾ         F=2     pejvo   
   radial         径ᴿ         F=2     pejvo   
 
-【系】 4件
-  sistem         系          F=58    basic   
-  fakultat       系ᶠ         F=12    pejvo   
-  genea          系ᴳ         F=4     pejvo   
-  spalir         系ˢᴾ        F=2     pejvo   
-
 【欠】 4件
   ŝuld           欠          F=23    basic   
   debet          欠ᴰ         F=5     basic   
@@ -4416,6 +4409,12 @@
   frid           冷ᶠ         F=15    pejvo   
   algid          冷ᴬ         F=2     piv     【医】低体温
   frigid         冷ᶠᴳ        F=2     piv     【医】不感症
+
+【列】 4件
+  vic            列          F=57    basic   
+  seri           列ˢ         F=15    basic   
+  procesi        列ᴾ         F=9     pejvo   
+  spalir         列ˢᴾ        F=2     pejvo   
 
 【廊】 4件
   koridor        廊          F=3     basic   
@@ -5147,6 +5146,11 @@
   tip            型          F=42    basic   
   muld           型ᴹ         F=9     pejvo   
   matric         型ᴹᵀ        F=1     pejvo   
+
+【系】 3件
+  sistem         系          F=58    basic   
+  fakultat       系ᶠ         F=12    pejvo   
+  genea          系ᴳ         F=4     pejvo   
 
 【警】 3件
   polic          警          F=20    basic   
@@ -5892,11 +5896,6 @@
   donac          礼          F=13    basic   
   ĝentil         礼ᴳ̂        F=12    basic   
   etiket         礼ᴱ         F=3     pejvo   
-
-【列】 3件
-  vic            列          F=57    basic   
-  seri           列ˢ         F=15    basic   
-  procesi        列ᴾ         F=9     pejvo   
 
 【路】 3件
   voj            路          F=132   basic   
@@ -7016,6 +7015,10 @@
 【行】 2件
   ad             行          F=1555  suf     
   andant         行ᴬᴺ        F=2     pejvo   
+
+【香茅】 2件
+  citronel       香茅         F=2     piv     【化】シトロネラール
+  cimbopogon     香茅ᶜᴹ       F=1     piv     
 
 【香柑】 2件
   cedrat         香柑         F=2     pejvo   
