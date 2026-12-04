@@ -870,7 +870,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 97件
+【虫】 94件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -888,7 +888,6 @@
   filokser       虫ᶠᴷ        F=1     pejvo   
   fasciol        虫ᶠˢ        F=1     pejvo   
   geotrup        虫ᴳ         F=1     pejvo   
-  harpal         虫ᴴ         F=1     pejvo   
   iksod          虫ᴵᴰ        F=1     pejvo   
   komatul        虫ᴷᴹ        F=1     pejvo   
   lumbrik        虫ᴸᴮ        F=1     pejvo   
@@ -958,14 +957,12 @@
   oksiur         虫ᴼᴷ        F=1     piv     
   piral          虫ᴾᴿ        F=1     piv     
   simuli         虫ˢ         F=1     piv     
-  spatang        虫ˢᴾ        F=1     piv     
   sarkopt        虫ˢᴿ        F=1     piv     
   sarkopsil      虫ˢˢ        F=1     piv     
   saturni        虫ˢᵀ        F=1     piv     
   trogi          虫ᵀᴳ        F=1     piv     
   tenebri        虫ᵀᴺ        F=1     piv     
   trips          虫ᵀᴿ        F=1     piv     
-  tortrik        虫ᵀᵀ        F=1     piv     
   vukeri         虫ⱽᴷ        F=1     piv     
   zigen          虫ᶻ         F=1     piv     
 
@@ -1768,6 +1765,18 @@
   gak            鸣ᴳ         F=1     piv     
   kuku           鸣ᴷᵁ        F=1     piv     
 
+【蛾】 10件
+  mote           蛾          F=3     piv     【動】イガ
+  hermini        蛾ᴴ         F=1     pejvo   
+  tine           蛾ᵀ         F=1     pejvo   
+  sfing          蛾ˢ         F=2     piv     【動】スズメガ
+  akeronti       蛾ᴬ         F=1     piv     
+  ah^eronti      蛾ᴬᴴ̂       F=1     piv     
+  atropos        蛾ᴬᵀ        F=1     piv     
+  bombiks        蛾ᴮ         F=1     piv     
+  katokal        蛾ᴷ         F=1     piv     
+  tortrik        蛾ᵀᴿ        F=1     piv     
+
 【幻】 10件
   rev            幻          F=20    basic   
   iluzi          幻ᴵ         F=11    basic   
@@ -1828,17 +1837,6 @@
   akme           顶ᴬ         F=1     piv     
   kulminaci      顶ᴷᶜ        F=1     piv     
 
-【蛾】 9件
-  mote           蛾          F=3     piv     【動】イガ
-  hermini        蛾ᴴ         F=1     pejvo   
-  tine           蛾ᵀ         F=1     pejvo   
-  sfing          蛾ˢ         F=2     piv     【動】スズメガ
-  akeronti       蛾ᴬ         F=1     piv     
-  ah^eronti      蛾ᴬᴴ̂       F=1     piv     
-  atropos        蛾ᴬᵀ        F=1     piv     
-  bombiks        蛾ᴮ         F=1     piv     
-  katokal        蛾ᴷ         F=1     piv     
-
 【狂】 9件
   mani           狂          F=28    basic   
   frenez         狂ᶠ         F=14    basic   
@@ -1882,6 +1880,17 @@
   arh^a          古ᴬᴬ        F=1     pejvo   
   arkaik         古ᴬᴵ        F=1     pejvo   
   arh^aik        古ᴬᴷ        F=1     pejvo   
+
+【甲】 9件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  harpal         甲ᴴ         F=1     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  kalosom        甲ᴷᴹ        F=1     piv     
 
 【射】 9件
   paf            射          F=46    basic   
@@ -2044,16 +2053,6 @@
   tiar           冠ᵀ         F=1     pejvo   
   kalot          冠ᴷᴸ        F=2     piv     【数】球冠
   koronari       冠ᴷᴿ        F=2     piv     【解】冠状動脈(の)
-
-【甲】 8件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
-  kalosom        甲ᴷᴹ        F=1     piv     
 
 【散】 8件
   dis            散          F=205   pref    
@@ -4997,6 +4996,11 @@
   modif          改ᴹ         F=7     basic   
   amend          改ᴬ         F=2     pejvo   
 
+【海胆】 3件
+  ekin           海胆         F=4     pejvo   
+  eh^in          海胆ᴱᴴ̂      F=2     piv     【動】ウニ
+  spatang        海胆ˢ        F=1     piv     
+
 【灰】 3件
   griz           灰          F=21    basic   
   cindr          灰ᶜ         F=22    basic   
@@ -6735,10 +6739,6 @@
 【海牛】 2件
   manat          海牛         F=1     pejvo   
   dugong         海牛ᴰ        F=1     piv     
-
-【海胆】 2件
-  ekin           海胆         F=4     pejvo   
-  eh^in          海胆ᴱᴴ̂      F=2     piv     【動】ウニ
 
 【芥】 2件
   mustard        芥          F=4     basic   
