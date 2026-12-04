@@ -870,7 +870,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 94件
+【虫】 88件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -908,20 +908,15 @@
   aleu^rod       虫ᴬᵁ̆       F=1     piv     
   alveolin       虫ᴬⱽ        F=1     piv     
   brah^in        虫ᴮᴴ̂       F=1     piv     
-  blapt          虫ᴮᴾ        F=1     piv     
   brakin         虫ᴮᴿ        F=1     piv     
   bostrik        虫ᴮˢ        F=1     piv     
-  buprest        虫ᴮᵀ        F=1     piv     
   cece           虫ᶜ         F=1     piv     
   c^ik           虫ᶜ̂        F=1     piv     
   cicindel       虫ᶜᶜ        F=1     piv     
   cecidomi       虫ᶜᴰ        F=1     piv     
   cerambik       虫ᶜᴹ        F=1     piv     
   cerkari        虫ᶜᴿ        F=1     piv     
-  cetoni         虫ᶜᵀ        F=1     piv     
-  ditisk         虫ᴰ         F=1     piv     
   difilobotri    虫ᴰᶠ        F=1     piv     
-  dermest        虫ᴰᴿ        F=1     piv     
   drozofil       虫ᴰᶻ        F=1     piv     
   elafr          虫ᴱᶠ        F=1     piv     
   eh^inokok      虫ᴱᴴ̂       F=1     piv     
@@ -940,7 +935,6 @@
   koriks         虫ᴷᴷ        F=1     piv     
   kantarid       虫ᴷᴺ        F=1     piv     
   kopris         虫ᴷᴾ        F=1     piv     
-  krizomel       虫ᴷᴿ        F=1     piv     
   ksestobi       虫ᴷˢ        F=1     piv     
   krizop         虫ᴷᶻ        F=1     piv     
   lig^e          虫ᴸᴳ̂       F=1     piv     
@@ -1374,10 +1368,9 @@
   sezel          伞ˢᶻ        F=1     piv     
   tapsi          伞ᵀ         F=1     piv     
 
-【猴】 32件
+【猴】 30件
   ceb            猴          F=1     piv     
   makak          猴ᴹᴷ        F=1     pejvo   
-  orangutang     猴ᴼᴳ        F=1     pejvo   
   pavian         猴ᴾⱽ        F=1     pejvo   
   resus          猴ᴿ         F=2     piv     【動】アカゲザル
   aot            猴ᴬ         F=1     piv     
@@ -1398,7 +1391,6 @@
   lagotrik       猴ᴸᴳ        F=1     piv     
   magot          猴ᴹ         F=1     piv     
   mandril        猴ᴹᴺ        F=1     piv     
-  orangutan      猴ᴼ         F=1     piv     
   piteci         猴ᴾ         F=1     piv     
   pitek          猴ᴾᴷ        F=1     piv     
   parantrop      猴ᴾᴺ        F=1     piv     
@@ -1642,6 +1634,22 @@
   spirantes      兰ˢ         F=1     piv     
   vanda          兰ⱽ         F=1     piv     
 
+【甲】 14件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  harpal         甲ᴴ         F=1     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  blapt          甲ᴮᴾ        F=1     piv     
+  buprest        甲ᴮᴿ        F=1     piv     
+  cetoni         甲ᶜ         F=1     piv     
+  ditisk         甲ᴰ         F=1     piv     
+  dermest        甲ᴰᴿ        F=1     piv     
+  kalosom        甲ᴷᴹ        F=1     piv     
+
 【菜】 14件
   legom          菜          F=15    basic   
   brasik         菜ᴮ         F=31    basic   
@@ -1880,17 +1888,6 @@
   arh^a          古ᴬᴬ        F=1     pejvo   
   arkaik         古ᴬᴵ        F=1     pejvo   
   arh^aik        古ᴬᴷ        F=1     pejvo   
-
-【甲】 9件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  harpal         甲ᴴ         F=1     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
-  kalosom        甲ᴷᴹ        F=1     piv     
 
 【射】 9件
   paf            射          F=46    basic   
@@ -4486,6 +4483,12 @@
   turism         游ᵀ         F=18    basic   
   ekskurs        游ᴱ         F=7     basic   
   tramp          游ᵀᴹ        F=2     pejvo   
+
+【猩】 4件
+  goril          猩          F=3     pejvo   
+  c^impanz       猩ᶜ̂        F=1     pejvo   
+  orangutang     猩ᴼᴳ        F=1     pejvo   
+  orangutan      猩ᴼ         F=1     piv     
 
 【秧鸡】 4件
   ral            秧鸡         F=2     piv     【動】クイナ
@@ -8439,10 +8442,6 @@
 【猴桃】 2件
   kiv            猴桃         F=3     pejvo   
   aktinidi       猴桃ᴬ        F=2     piv     【植】マタタビ属
-
-【猩】 2件
-  goril          猩          F=3     pejvo   
-  c^impanz       猩ᶜ̂        F=1     pejvo   
 
 【瓣】 2件
   klap           瓣          F=25    pejvo   
