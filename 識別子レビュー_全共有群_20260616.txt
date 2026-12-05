@@ -869,7 +869,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 88件
+【虫】 87件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -934,7 +934,6 @@
   koriks         虫ᴷᴷ        F=1     piv     
   kantarid       虫ᴷᴺ        F=1     piv     
   kopris         虫ᴷᴾ        F=1     piv     
-  ksestobi       虫ᴷˢ        F=1     piv     
   krizop         虫ᴷᶻ        F=1     piv     
   lig^e          虫ᴸᴳ̂       F=1     piv     
   libel          虫ᴸᴸ        F=1     piv     
@@ -1615,6 +1614,23 @@
   radon          气ᴿ         F=1     pejvo   
   ksenon         气ᴷˢ        F=1     piv     
 
+【甲】 15件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  harpal         甲ᴴ         F=1     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  blapt          甲ᴮᴾ        F=1     piv     
+  buprest        甲ᴮᴿ        F=1     piv     
+  cetoni         甲ᶜ         F=1     piv     
+  ditisk         甲ᴰ         F=1     piv     
+  dermest        甲ᴰᴿ        F=1     piv     
+  kalosom        甲ᴷᴹ        F=1     piv     
+  ksestobi       甲ᴷˢ        F=1     piv     
+
 【兰】 15件
   orkid          兰          F=4     pejvo   
   orkide         兰ᴼᴱ        F=2     pejvo   
@@ -1631,22 +1647,6 @@
   oncidi         兰ᴼᴺ        F=1     piv     
   spirantes      兰ˢ         F=1     piv     
   vanda          兰ⱽ         F=1     piv     
-
-【甲】 14件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  harpal         甲ᴴ         F=1     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
-  blapt          甲ᴮᴾ        F=1     piv     
-  buprest        甲ᴮᴿ        F=1     piv     
-  cetoni         甲ᶜ         F=1     piv     
-  ditisk         甲ᴰ         F=1     piv     
-  dermest        甲ᴰᴿ        F=1     piv     
-  kalosom        甲ᴷᴹ        F=1     piv     
 
 【菜】 14件
   legom          菜          F=15    basic   
