@@ -1,0 +1,189 @@
+{
+  "approval": "2026年12月5日、利用者が2語根の採用を確定した。smilodont＝刃齿虎。氷河期の南北アメリカに生きたネコ科のスミロドン属。中国科学院古脊椎動物与古人類研究所が2018年に「刃齿虎（Smilodon）」、2021年に「刃齿虎属（Smilodon）」と明記した。刃は短剣状の形、齿は長い上犬歯、虎は動物全体を思い出す手掛かりであり、歯の名と紛れにくい。虎を含む中国名を用い、現生のトラとの分類差は注釈で読み分ける。語根はsmilodontの一体を保つ。 parlament＝议会。市民の代表が法律・予算などを審議する機関。议は審議、会はそれを担う代表者の集まりを示す。日中共通の名称「議会／议会」で国会と市議会のどちらも表せる。eklezi＝教会と同様に会が組織を示す。既存のeŭroparlament＝欧议と区別して扱う。 panoram＝景ᴾᴺは、景一字から眼前に広がる眺めまで連想できるため維持する。sensitiv＝草ˢⱽは、含羞だけでは初見で植物を思い浮かべにくく、含羞草は長くなるため、植物がすぐ分かる草を維持する。 旧表記「兽ˢᴹ」と「议ᴾᴸ」の位置を予約して復元を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-05",
+  "changes": [
+    {
+      "root": "smilodont",
+      "old_k": "兽",
+      "new_k": "刃齿虎",
+      "old_disp": "兽ˢᴹ",
+      "new_disp": "刃齿虎",
+      "old_row": {
+        "root": "smilodont",
+        "kanji": "兽",
+        "id": "sm",
+        "id_super": "ˢᴹ",
+        "disp": "兽ˢᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "smilodont",
+        "kanji": "刃齿虎",
+        "id": "",
+        "id_super": "",
+        "disp": "刃齿虎",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "刃齿虎"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "parlament",
+      "old_k": "议",
+      "new_k": "议会",
+      "old_disp": "议ᴾᴸ",
+      "new_disp": "议会",
+      "old_row": {
+        "root": "parlament",
+        "kanji": "议",
+        "id": "pl",
+        "id_super": "ᴾᴸ",
+        "disp": "议ᴾᴸ",
+        "band": "basic",
+        "F": "16",
+        "groupkey": "议"
+      },
+      "new_row": {
+        "root": "parlament",
+        "kanji": "议会",
+        "id": "",
+        "id_super": "",
+        "disp": "议会",
+        "band": "basic",
+        "F": "16",
+        "groupkey": "议会"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "smilodont": {
+      "root": "smilodont",
+      "k": "刃齿虎",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "9",
+      "E": "0.4737",
+      "D": "19",
+      "P": "1.065"
+    },
+    "parlament": {
+      "root": "parlament",
+      "k": "议会",
+      "band": "basic",
+      "br": "0",
+      "F": "16",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "-1.979"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_beetles_orangutans_temperament_followup_20261205.json": "aca5373572aa8c4673c3866d83b0efaedc24ac14ec49a0157cbf8edbbaa77bb2",
+    "_kalosom_cimbopogon_spalir_followup_20261203.json": "d4e89e4ff1837cb8aaf991657fead67ad4e9456fdc56eb91a06304d08e44b420",
+    "_veter_and_palms_followup_20261202.json": "3da03d29e9ab40dbd21aeee6f7f8812fa399d7a033537eb03365332ed2b3be92",
+    "_six_and_anticiklon_followup_20261201.json": "a0c1e56d7e672f7f1ef2bf229c25412c96c883cc1bbdcd8f0ae041a11ad4d919",
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538",
+    "_instinkt_sfing_and_nine_followup_20261129.json": "da0fae455b57d99cdbe30546f5cbe3487664779acdb6d6336d4cd286900fea5d",
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "smilodont": "piv",
+    "parlament": "content"
+  },
+  "explicit_keep": {
+    "panoram": "景ᴾᴺ",
+    "sensitiv": "草ˢⱽ"
+  },
+  "verification_controls": {
+    "panoram": "景ᴾᴺ",
+    "sensitiv": "草ˢⱽ",
+    "mimoz": "含羞",
+    "akonit": "草ᴬᴷᴼ",
+    "tigr": "虎",
+    "dent": "齿",
+    "kling": "刃",
+    "konsil": "议",
+    "kongres": "会",
+    "eu^roparlament": "欧议",
+    "eklezi": "教会"
+  },
+  "base_owners": {},
+  "retired_identifiers": {
+    "smilodont": {
+      "k": "兽",
+      "id": "sm",
+      "band": "piv",
+      "F": 1,
+      "P": 0.161
+    },
+    "parlament": {
+      "k": "议",
+      "id": "pl",
+      "band": "basic",
+      "F": 16,
+      "P": -2.873
+    }
+  },
+  "reverse_compatibility": {
+    "兽ˢᴹ": "smilodont",
+    "议ᴾᴸ": "parlament"
+  },
+  "assignment_roots": [
+    "smilodont",
+    "parlament"
+  ],
+  "linked_roots": [],
+  "rationale_by_root": {
+    "smilodont": "氷河期の南北アメリカに生きたネコ科のスミロドン属。中国科学院古脊椎動物与古人類研究所が2018年に「刃齿虎（Smilodon）」、2021年に「刃齿虎属（Smilodon）」と明記した。刃は短剣状の形、齿は長い上犬歯、虎は動物全体を思い出す手掛かりであり、歯の名と紛れにくい。虎を含む中国名を用い、現生のトラとの分類差は注釈で読み分ける。語根はsmilodontの一体を保つ。",
+    "parlament": "市民の代表が法律・予算などを審議する機関。议は審議、会はそれを担う代表者の集まりを示す。日中共通の名称「議会／议会」で国会と市議会のどちらも表せる。eklezi＝教会と同様に会が組織を示す。既存のeŭroparlament＝欧议と区別して扱う。"
+  },
+  "references": {
+    "smilodont": [
+      "PIV2020.html（smilodont 項）",
+      "https://ivpp.cas.cn/xwdt/tpxw/201811/t20181103_5153900.html",
+      "https://ivpp.cas.cn/xwdt/ttyw/202107/t20210728_6149351.html",
+      "https://jmapps.ne.jp/pocket_ibaraki/det.html?data_id=273710"
+    ],
+    "parlament": [
+      "PIV2020.html（parlament 項）",
+      "https://dict.concised.moe.edu.tw/dictView.jsp?ID=40654"
+    ]
+  },
+  "retained_decision": {
+    "panoram": "panoram＝景ᴾᴺは、景一字から眼前に広がる眺めまで連想できるため維持する。",
+    "sensitiv": "sensitiv＝草ˢⱽは、含羞だけでは初見で植物を思い浮かべにくく、含羞草は長くなるため、植物がすぐ分かる草を維持する。"
+  },
+  "under_review": {}
+}
