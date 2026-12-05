@@ -1,0 +1,144 @@
+{
+  "approval": "2026年12月5日、利用者がヌマスギ属の割り当てを確定した。taksodi＝杉ᵀ。PIVの taksodi/o はヌマスギ属 Taxodium。中国名「落羽杉属」と日本名「ヌマスギ属」の双方に杉があり、森林総合研究所は代表種ラクウショウの和名について、スギに似た姿と沼辺の生育地にちなむと説明する。日本のスギ属 Cryptomeria とは別属。木から杉にして指せる範囲を絞り、識別子をᵀᴷからᵀに短縮する。無印の abi＝杉、kriptomeri＝杉ᴷ を保ち、旧 木ᵀᴷ を taksodi 用に予約する。 sensitiv＝草ˢⱽ。オジギソウは「含羞草」とすると26画になり、草と従来の注釈から同定できる。 akonit＝草ᴬᴷᴼ。トリカブト属は「乌头草」と書いても日本語の読み手には分かりにくく、現行の草を選ぶ。 inerci＝惯ᴵ。慣性には物理義に加えて心理的な惰性の意味もある。既存の「惯」と識別子ᴵを維持する。 ksestobi。甲虫であることは確認済み。無印の甲は kiras（鎧）で、変更の採否は保留。 rami。カラムシはアサと別の科である点を重視し、麻を共用する案は保留。 harpun。銛を漁具と知っていれば、3画の叉から用途も連想できる。魚叉案の採否は保留。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-05",
+  "changes": [
+    {
+      "root": "taksodi",
+      "old_k": "木",
+      "new_k": "杉",
+      "old_disp": "木ᵀᴷ",
+      "new_disp": "杉ᵀ",
+      "old_row": {
+        "root": "taksodi",
+        "kanji": "木",
+        "id": "tk",
+        "id_super": "ᵀᴷ",
+        "disp": "木ᵀᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "taksodi",
+        "kanji": "杉",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "杉ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "杉"
+      },
+      "new_id": "t",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "taksodi": {
+      "root": "taksodi",
+      "k": "杉",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_smilodont_parlament_followup_20261205.json": "7f486486e20b68758c997260fc8d32a3a8df8ee0b80b719f2a4ea74bd8e9c7f8",
+    "_kalosom_cimbopogon_spalir_followup_20261203.json": "d4e89e4ff1837cb8aaf991657fead67ad4e9456fdc56eb91a06304d08e44b420",
+    "_veter_and_palms_followup_20261202.json": "3da03d29e9ab40dbd21aeee6f7f8812fa399d7a033537eb03365332ed2b3be92",
+    "_six_and_anticiklon_followup_20261201.json": "a0c1e56d7e672f7f1ef2bf229c25412c96c883cc1bbdcd8f0ae041a11ad4d919",
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538",
+    "_instinkt_sfing_and_nine_followup_20261129.json": "da0fae455b57d99cdbe30546f5cbe3487664779acdb6d6336d4cd286900fea5d",
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "taksodi": "piv"
+  },
+  "explicit_keep": {
+    "sensitiv": "草ˢⱽ",
+    "akonit": "草ᴬᴷᴼ",
+    "inerci": "惯ᴵ"
+  },
+  "verification_controls": {
+    "sensitiv": "草ˢⱽ",
+    "akonit": "草ᴬᴷᴼ",
+    "inerci": "惯ᴵ",
+    "rutin": "惯",
+    "ksestobi": "虫ᴷˢ",
+    "kiras": "甲",
+    "rami": "草ᴿᴹ",
+    "kanab": "麻",
+    "harpun": "叉ᴴ",
+    "fork": "叉",
+    "abi": "杉",
+    "kriptomeri": "杉ᴷ",
+    "araŭkari": "杉ᴬᴿ",
+    "pice": "云杉",
+    "cug": "铁杉"
+  },
+  "base_owners": {
+    "杉": "abi"
+  },
+  "retired_identifiers": {
+    "taksodi": {
+      "k": "木",
+      "id": "tk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    }
+  },
+  "reverse_compatibility": {
+    "木ᵀᴷ": "taksodi"
+  },
+  "assignment_roots": [
+    "taksodi"
+  ],
+  "linked_roots": [],
+  "rationale_by_root": {
+    "taksodi": "PIVの taksodi/o はヌマスギ属 Taxodium。中国名「落羽杉属」と日本名「ヌマスギ属」の双方に杉があり、森林総合研究所は代表種ラクウショウの和名について、スギに似た姿と沼辺の生育地にちなむと説明する。日本のスギ属 Cryptomeria とは別属。木から杉にして指せる範囲を絞り、識別子をᵀᴷからᵀに短縮する。無印の abi＝杉、kriptomeri＝杉ᴷ を保ち、旧 木ᵀᴷ を taksodi 用に予約する。"
+  },
+  "references": {
+    "taksodi": [
+      "PIV2020.html（taksodi/o、115972行）",
+      "https://www.iplant.cn/foc/fam/132353",
+      "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/rakuusyou.html"
+    ]
+  },
+  "retained_decision": {
+    "sensitiv": "オジギソウは「含羞草」とすると26画になり、草と従来の注釈から同定できる。",
+    "akonit": "トリカブト属は「乌头草」と書いても日本語の読み手には分かりにくく、現行の草を選ぶ。",
+    "inerci": "慣性には物理義に加えて心理的な惰性の意味もある。既存の「惯」と識別子ᴵを維持する。"
+  },
+  "under_review": {
+    "ksestobi": "甲虫であることは確認済み。無印の甲は kiras（鎧）で、変更の採否は保留。",
+    "rami": "カラムシはアサと別の科である点を重視し、麻を共用する案は保留。",
+    "harpun": "銛を漁具と知っていれば、3画の叉から用途も連想できる。魚叉案の採否は保留。"
+  }
+}
