@@ -371,7 +371,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 251件
+【木】 250件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -614,7 +614,6 @@
   tamarind       木ᵀᴰ        F=1     piv     
   tipuan         木ᵀᴵ        F=1     piv     
   tujops         木ᵀᴶ        F=1     piv     
-  taksodi        木ᵀᴷ        F=1     piv     
   terminali      木ᵀᴹ        F=1     piv     
   tonk           木ᵀᴺ        F=1     piv     
   telope         木ᵀᴾ        F=1     piv     
@@ -4056,6 +4055,12 @@
   dafodil        水仙ᴰ        F=1     piv     
   tazet          水仙ᵀ        F=1     piv     
 
+【杉】 4件
+  abi            杉          F=5     basic   
+  araŭkari       杉ᴬᴿ        F=1     pejvo   
+  kriptomeri     杉ᴷ         F=1     piv     
+  taksodi        杉ᵀ         F=1     piv     
+
 【星】 4件
   stel           星          F=46    basic   
   astr           星ᴬ         F=17    basic   
@@ -5446,11 +5451,6 @@
   nombr          数          F=78    basic   
   cifer          数ᶜ         F=25    basic   
   numeral        数ᴺᴿ        F=3     basic   
-
-【杉】 3件
-  abi            杉          F=5     basic   
-  araŭkari       杉ᴬᴿ        F=1     pejvo   
-  kriptomeri     杉ᴷ         F=1     piv     
 
 【性】 3件
   ec             性          F=1190  suf     
