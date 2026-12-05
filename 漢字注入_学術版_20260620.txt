@@ -7157,7 +7157,7 @@ dis/send/o/list/o⟦散/送/o/表ᴸ/o⟧:【情】メーリングリスト,=ret
 dis/sigel/i⟦散/印ˢᴳ/i⟧:=malsigeli（開封する）
 dis/solv/i⟦散/解ˢ/i⟧:［他］溶解させる
 dis/solv/ig^/i⟦散/解ˢ/成/i⟧:［自］溶けて四散する
-dis/solv/i parlament/on⟦散/解ˢ/i 议ᴾᴸ/on⟧:議会を解散する
+dis/solv/i parlament/on⟦散/解ˢ/i 议会/on⟧:議会を解散する
 dis/split/i⟦散/片ˢ/i⟧:［他］引き裂く,打ち砕く
 dis/split/ig^/i⟦散/片ˢ/成/i⟧:［自］砕け散る,八つ裂きになる
 dis/star/i⟦散/立/i⟧:［自］散在している,分立している;（髪・羽毛が）逆立っている
@@ -20784,7 +20784,7 @@ kun/viv/o⟦共/活/o⟧:共存,共生
 kun/vojag^/ant/o⟦共/旅/在/o⟧:（旅の）同行者
 kun/vojag^/ont/o⟦共/旅/将/o⟧:（旅の）同行予定者
 kun/vok/i⟦共/呼/i⟧:［他］召集する,呼び集める
-kun/vok/i parlament/on⟦共/呼/i 议ᴾᴸ/on⟧:議会を招集する
+kun/vok/i parlament/on⟦共/呼/i 议会/on⟧:議会を招集する
 kun/vok/o⟦共/呼/o⟧:召集,呼集
 kun/volv/aj^/o⟦共/卷/物/o⟧:巻いた束
 kun/volv/i⟦共/卷/i⟧:［他］一緒に巻く,束ねる
@@ -26590,7 +26590,7 @@ naci/an/ig/i⟦族/员/使/i⟧:［他］【法】帰化させる,=naturalizi
 naci/an/ig^/o⟦族/员/成/o⟧:【法】帰化
 naci/an/o⟦族/员/o⟧:国民（一人）;【聖】異邦人（ユダヤ人以外をさす）
 naci/a park/o⟦族/a 园ᴾ/o⟧:国立公園
-naci/a parlament/o⟦族/a 议ᴾᴸ/o⟧:国会
+naci/a parlament/o⟦族/a 议会/o⟧:国会
 naci/a pensi/o⟦族/a 年金/o⟧:国民年金
 naci/a regn/o⟦族/a 国ᴿ/o⟧:民族国家,=nacia s^tato
 naci/a sport/o⟦族/a 体ˢ/o⟧:国技;国民的スポーツ
@@ -29397,17 +29397,17 @@ park/o⟦园ᴾ/o⟧:{Ｂ}公園;大庭園;狩猟園;集積所,置き場;【軍�
 Park/o:《古》=Parco（運命の女神）
 par/kre/o⟦偶/创/o⟧:【理】対生成（ついせいせい）
 park/um/ej/o⟦园ᴾ/um/所/o⟧:駐車場
-parlament/a⟦议ᴾᴸ/a⟧:議会の,国会の
-parlament/a demokrat/i/a s^tat/o⟦议ᴾᴸ/a 民ᴰᴱ/i/a 国ˢ̂/o⟧:議会制民主主義国家
-parlament/an/o⟦议ᴾᴸ/员/o⟧:議員,国会議員,>>deputito
-parlament/a reg^im/o⟦议ᴾᴸ/a 制/o⟧:議会制
-parlament/a seg^/o⟦议ᴾᴸ/a 椅/o⟧:議席
-parlament/a vic/ministr/o⟦议ᴾᴸ/a 列/臣/o⟧:【政】大臣政務官;政務次官
-parlament/ej/o⟦议ᴾᴸ/所/o⟧:議事堂,国会議事堂
-parlament/estr/o⟦议ᴾᴸ/长ᴱ/o⟧:国会議長
-parlament/ism/o⟦议ᴾᴸ/主义/o⟧:議会政治,議会制度;議会主義
-parlament/ist/o⟦议ᴾᴸ/家/o⟧:議会主義者
-parlament/o⟦议ᴾᴸ/o⟧:{Ｂ}議会,国会;>>Dieto
+parlament/a⟦议会/a⟧:議会の,国会の
+parlament/a demokrat/i/a s^tat/o⟦议会/a 民ᴰᴱ/i/a 国ˢ̂/o⟧:議会制民主主義国家
+parlament/an/o⟦议会/员/o⟧:議員,国会議員,>>deputito
+parlament/a reg^im/o⟦议会/a 制/o⟧:議会制
+parlament/a seg^/o⟦议会/a 椅/o⟧:議席
+parlament/a vic/ministr/o⟦议会/a 列/臣/o⟧:【政】大臣政務官;政務次官
+parlament/ej/o⟦议会/所/o⟧:議事堂,国会議事堂
+parlament/estr/o⟦议会/长ᴱ/o⟧:国会議長
+parlament/ism/o⟦议会/主义/o⟧:議会政治,議会制度;議会主義
+parlament/ist/o⟦议会/家/o⟧:議会主義者
+parlament/o⟦议会/o⟧:{Ｂ}議会,国会;>>Dieto
 Parm/o:【地名】パルマ（イタリア）
 Parnas/o:【地名】パルナッソス山（ギリシア）
 par/o⟦偶/o⟧:{Ｂ}一対（いっつい）,二つ一組のもの,二人組,ペア;つがい,カップル
@@ -42226,7 +42226,7 @@ urb/a legend/o⟦市/a 读须/o⟧:都市伝説
 urb/a magistrat/o⟦市/a 官ᴹ/o⟧:【日】町奉行（まちぶぎょう）【私家版】
 urb/an/o⟦市/员/o⟧:市民,町民
 urb/a park/o⟦市/a 园ᴾ/o⟧:市立公園
-urb/a parlament/o⟦市/a 议ᴾᴸ/o⟧:市議会,市会
+urb/a parlament/o⟦市/a 议会/o⟧:市議会,市会
 urb/eg/o⟦市/巨/o⟧:大都市
 urb/estr/ar/o⟦市/长ᴱ/群/o⟧:市当局;市参事会
 urb/estr/o⟦市/长ᴱ/o⟧:市長
@@ -55169,7 +55169,7 @@ slup/o:【PIV】Unumasta s^ipo, sen busprito.
 smalt/o:【PIV】Speco de vitro, blue kolorita per kobalto.
 smiconit/o:【地質】【PIV】Mineralo el romboedra zinka karbonato, ZnCO 3, sub formo de etaj kristaloj, senkoloraj, flavaj au^ grizaj.
 smilak/o⟦草ˢᴷ/o⟧:【植】【PIV】G. (Genro) (Smilax el smilakacoj) de dioikaj lianoj herbecaj au^ lignecaj, plejparte dornaj, c^irohavaj k grimpaj (kelkaj rampaj), kun malgrandaj floroj en akselaj umbeloj; c^. (c^irkau^) 300 sp-oj (specioj) el la tropikaj k mezvarmaj regionoj; la radiko de pluraj tropikaj sp-oj (specioj) estas medicine uzata.
-smilodont/o⟦兽ˢᴹ/o⟧:【動】【PIV】G. (Genro) (Smilodon) de formortintaj rabobestoj el la fam. (familio) de felisedoj, kun grandaj, sabroformaj kaninoj, kiuj vivis en N Ameriko dum malfrua terciaro k frua kvaternaro; ofte nomata «sabrodenta tigro».
+smilodont/o⟦刃齿虎/o⟧:【動】【PIV】G. (Genro) (Smilodon) de formortintaj rabobestoj el la fam. (familio) de felisedoj, kun grandaj, sabroformaj kaninoj, kiuj vivis en N Ameriko dum malfrua terciaro k frua kvaternaro; ofte nomata «sabrodenta tigro».
 smirg/a⟦砂/a⟧:【PIV】Havanta kovron da smirgo: smirga papero (papero, sur kiu estas algluita tavolo da smirgopulvoro, k uzata por glatigi au^ poluri); (ark. (arkaismo, arkaisme)) smirga s^topilo (de farmaciaj flakonoj).
 snajper/o:【PIV】Kas^ita pafisto: en Sarajevo la serbaj snajperoj pafis al hazarde elektitaj log^antoj.
 snejl/o:【PIV】= gastropodo.

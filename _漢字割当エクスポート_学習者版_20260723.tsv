@@ -7160,7 +7160,7 @@ dis/send/o/list/o	散/送/o/表ᴸ/o	dissendolisto	散送o表ᴸo
 dis/sigel/i	散/印ˢᴳ/i	dissigeli	散印ˢᴳi
 dis/solv/i	散/解ˢ/i	dissolvi	散解ˢi
 dis/solv/ig^/i	散/解ˢ/成/i	dissolvig^i	散解ˢ成i
-dis/solv/i parlament/on	散/解ˢ/i 议ᴾᴸ/on	dissolvi parlamenton	散解ˢi 议ᴾᴸon
+dis/solv/i parlament/on	散/解ˢ/i 议会/on	dissolvi parlamenton	散解ˢi 议会on
 dis/split/i	散/片ˢ/i	disspliti	散片ˢi
 dis/split/ig^/i	散/片ˢ/成/i	dissplitig^i	散片ˢ成i
 dis/star/i	散/立/i	disstari	散立i
@@ -20787,7 +20787,7 @@ kun/viv/o	共/活/o	kunvivo	共活o
 kun/vojag^/ant/o	共/旅/在/o	kunvojag^anto	共旅在o
 kun/vojag^/ont/o	共/旅/将/o	kunvojag^onto	共旅将o
 kun/vok/i	共/呼/i	kunvoki	共呼i
-kun/vok/i parlament/on	共/呼/i 议ᴾᴸ/on	kunvoki parlamenton	共呼i 议ᴾᴸon
+kun/vok/i parlament/on	共/呼/i 议会/on	kunvoki parlamenton	共呼i 议会on
 kun/vok/o	共/呼/o	kunvoko	共呼o
 kun/volv/aj^/o	共/卷/物/o	kunvolvaj^o	共卷物o
 kun/volv/i	共/卷/i	kunvolvi	共卷i
@@ -26593,7 +26593,7 @@ naci/an/ig/i	族/员/使/i	nacianigi	族员使i
 naci/an/ig^/o	族/员/成/o	nacianig^o	族员成o
 naci/an/o	族/员/o	naciano	族员o
 naci/a park/o	族/a 园ᴾ/o	nacia parko	族a 园ᴾo
-naci/a parlament/o	族/a 议ᴾᴸ/o	nacia parlamento	族a 议ᴾᴸo
+naci/a parlament/o	族/a 议会/o	nacia parlamento	族a 议会o
 naci/a pensi/o	族/a 年金/o	nacia pensio	族a 年金o
 naci/a regn/o	族/a 国ᴿ/o	nacia regno	族a 国ᴿo
 naci/a sport/o	族/a 体ˢ/o	nacia sporto	族a 体ˢo
@@ -29400,17 +29400,17 @@ park/o	园ᴾ/o	parko	园ᴾo
 Park/o	Park/o	Parko	Parko
 par/kre/o	偶/创/o	parkreo	偶创o
 park/um/ej/o	园ᴾ/um/所/o	parkumejo	园ᴾum所o
-parlament/a	议ᴾᴸ/a	parlamenta	议ᴾᴸa
-parlament/a demokrat/i/a s^tat/o	议ᴾᴸ/a 民ᴰᴱ/i/a 国ˢ̂/o	parlamenta demokratia s^tato	议ᴾᴸa 民ᴰᴱia 国ˢ̂o
-parlament/an/o	议ᴾᴸ/员/o	parlamentano	议ᴾᴸ员o
-parlament/a reg^im/o	议ᴾᴸ/a 制/o	parlamenta reg^imo	议ᴾᴸa 制o
-parlament/a seg^/o	议ᴾᴸ/a 椅/o	parlamenta seg^o	议ᴾᴸa 椅o
-parlament/a vic/ministr/o	议ᴾᴸ/a 列/臣/o	parlamenta vicministro	议ᴾᴸa 列臣o
-parlament/ej/o	议ᴾᴸ/所/o	parlamentejo	议ᴾᴸ所o
-parlament/estr/o	议ᴾᴸ/长ᴱ/o	parlamentestro	议ᴾᴸ长ᴱo
-parlament/ism/o	议ᴾᴸ/主义/o	parlamentismo	议ᴾᴸ主义o
-parlament/ist/o	议ᴾᴸ/家/o	parlamentisto	议ᴾᴸ家o
-parlament/o	议ᴾᴸ/o	parlamento	议ᴾᴸo
+parlament/a	议会/a	parlamenta	议会a
+parlament/a demokrat/i/a s^tat/o	议会/a 民ᴰᴱ/i/a 国ˢ̂/o	parlamenta demokratia s^tato	议会a 民ᴰᴱia 国ˢ̂o
+parlament/an/o	议会/员/o	parlamentano	议会员o
+parlament/a reg^im/o	议会/a 制/o	parlamenta reg^imo	议会a 制o
+parlament/a seg^/o	议会/a 椅/o	parlamenta seg^o	议会a 椅o
+parlament/a vic/ministr/o	议会/a 列/臣/o	parlamenta vicministro	议会a 列臣o
+parlament/ej/o	议会/所/o	parlamentejo	议会所o
+parlament/estr/o	议会/长ᴱ/o	parlamentestro	议会长ᴱo
+parlament/ism/o	议会/主义/o	parlamentismo	议会主义o
+parlament/ist/o	议会/家/o	parlamentisto	议会家o
+parlament/o	议会/o	parlamento	议会o
 Parm/o	Parm/o	Parmo	Parmo
 Parnas/o	Parnas/o	Parnaso	Parnaso
 par/o	偶/o	paro	偶o
@@ -42229,7 +42229,7 @@ urb/a legend/o	市/a 读须/o	urba legendo	市a 读须o
 urb/a magistrat/o	市/a 官ᴹ/o	urba magistrato	市a 官ᴹo
 urb/an/o	市/员/o	urbano	市员o
 urb/a park/o	市/a 园ᴾ/o	urba parko	市a 园ᴾo
-urb/a parlament/o	市/a 议ᴾᴸ/o	urba parlamento	市a 议ᴾᴸo
+urb/a parlament/o	市/a 议会/o	urba parlamento	市a 议会o
 urb/eg/o	市/巨/o	urbego	市巨o
 urb/estr/ar/o	市/长ᴱ/群/o	urbestraro	市长ᴱ群o
 urb/estr/o	市/长ᴱ/o	urbestro	市长ᴱo
@@ -55167,7 +55167,7 @@ slup/o	slup/o	slupo	slupo
 smalt/o	smalt/o	smalto	smalto
 smiconit/o	smiconit/o	smiconito	smiconito
 smilak/o	草ˢᴷ/o	smilako	草ˢᴷo
-smilodont/o	兽ˢᴹ/o	smilodonto	兽ˢᴹo
+smilodont/o	刃齿虎/o	smilodonto	刃齿虎o
 smirg/a	砂/a	smirga	砂a
 snajper/o	snajper/o	snajpero	snajpero
 snejl/o	snejl/o	snejlo	snejlo

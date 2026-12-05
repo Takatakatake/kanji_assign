@@ -1100,7 +1100,7 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【兽】 59件
+【兽】 58件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1154,7 +1154,6 @@
   orikterop      兽ᴼᵀ        F=1     piv     
   pudu           兽ᴾ         F=1     piv     
   serval         兽ˢ         F=1     piv     
-  smilodont      兽ˢᴹ        F=1     piv     
   tragelaf       兽ᵀᴳ        F=1     piv     
   tamandu        兽ᵀᴹ        F=1     piv     
   viver          兽ⱽ         F=1     piv     
@@ -3684,13 +3683,6 @@
   suplement      补ˢ         F=3     basic   
   aleksin        补ᴬ         F=1     basic   
 
-【议】 5件
-  konsil         议          F=27    basic   
-  parlament      议ᴾᴸ        F=16    basic   
-  propon         议ᴾ         F=13    basic   
-  konsili        议ᴷᴵ        F=10    basic   
-  palavr         议ᴾⱽ        F=2     piv     長い協議
-
 【记】 5件
   memor          记          F=51    basic   
   not            记ᴺ         F=26    basic   
@@ -4801,6 +4793,12 @@
   konfes         认ᴷᶠ        F=12    basic   
   agnosk         认ᴬ         F=3     pejvo   
   kogn           认ᴷᴳ        F=4     piv     認知
+
+【议】 4件
+  konsil         议          F=27    basic   
+  propon         议ᴾ         F=13    basic   
+  konsili        议ᴷᴵ        F=10    basic   
+  palavr         议ᴾⱽ        F=2     piv     長い協議
 
 【评】 4件
   taks           评          F=24    basic   
