@@ -182,7 +182,7 @@ footer a{color:var(--green)}
     <div class="kicker">ESPERANTO × 漢字 &nbsp;PROJEKTO</div>
     <h1>에스페란토 한자화 프로젝트<br>한눈에 보는 앱·도구 가이드</h1>
     <p class="lead">현재 사용할 수 있는 앱·도구와 '무엇을 할 수 있는지'를 사용자 관점에서 정리했습니다.<br><b>이 문서를 읽는 방법:</b> 먼저 빠른 참조표에서 목적에 맞는 도구를 고르고, 필요에 따라 각 도구의 설명과 URL을 확인하시기 바랍니다. 개발자를 위한 구현 세부 사항보다, 사용자가 헤매지 않고 도구를 골라 쓸 수 있도록 하는 설명을 우선했습니다.</p>
-    <div class="date">작성일: 2026-07-05</div>
+    <div class="date">작성일: 2026-12-05</div>
     <div class="quicklinks">
       <a href="kanji.html">어근 한자 할당표 열기</a>
       <a href="#quick">목적별 빠른 참조표 보기</a>
@@ -250,7 +250,7 @@ footer a{color:var(--green)}
         <tr><td class="key">손으로 정성껏 한자화 문장을 쓰고 싶다</td><td><a href="https://takatakatake.github.io/kanji-esperanto-monaco/">kanji-esperanto-monaco</a></td><td>어근을 입력하고 후보에서 한자를 삽입한다</td></tr>
         <tr><td class="key">일반 에스페란토 문장을 일괄로 한자화하고 싶다</td><td><a href="https://esperanto-radiko-cjk-annotator-ko.streamlit.app/">CJK Annotator</a></td><td>주석 루비, 한자 루비, 태그 없는 한자화 문장을 만든다</td></tr>
         <tr><td class="key">완성된 주석 읽을거리를 바로 읽고 싶다</td><td><a href="https://takatakatake.github.io/esperanto_html/vere-aux-fantazie/">《Vere aŭ Fantazie》 어근 주석판</a></td><td>전 46장 전문을 그대로 읽는다(현재 일본어·중국어 주석판)</td></tr>
-        <tr><td class="key">한자화 문장을 되돌려서 확인하고 싶다</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td>한자화 문장을 소문자 에스페란토 표기로 되돌린다</td></tr>
+        <tr><td class="key">한자화 문장을 되돌려서 확인하고 싶다</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">일본어판</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">중국어판</a></td><td>한자화 문장을 소문자 에스페란토 표기로 되돌린다</td></tr>
         <tr><td class="key">단어·예문을 연습하고 싶다</td><td><a href="https://esperanto-quiz-ko.streamlit.app/">esperanto_quiz</a></td><td>한·중·일 대응 단어·예문 4지선다 퀴즈를 푼다</td></tr>
         <tr><td class="key">에스페란토 문장을 음성으로 만들고 싶다</td><td><a href="https://paroligu.streamlit.app/">paroligu</a></td><td>Spomenka 음성으로 WAV/MP3를 만든다</td></tr>
         <tr><td class="key">회의·수업에 자막을 띄우고 싶다</td><td><a href="#tool-transskribo">Ubuntu판 / Windows판 음성 전사</a></td><td>Zoom/Meet 음성을 전사하여 번역이나 자막으로 내보낸다</td></tr>
@@ -366,7 +366,8 @@ footer a{color:var(--green)}
         <li>한자 루비: 한자를 본문으로 하고, 에스페란토 어근을 루비로 표시한다.</li>
         <li>순수 치환: HTML 태그가 없는 한자화 텍스트를 출력한다.</li>
         <li>직접 입력·텍스트 파일 업로드를 지원한다.</li>
-        <li><span class="esp">%...%</span>는 변환하지 않기, <span class="esp">@...@</span>만 변환하기 같은 부분 지정이 가능하다.</li>
+        <li>한자 배정은 신판과 고정 구판 중에서 선택할 수 있다.</li>
+        <li>일반 텍스트는 자동으로 변환되며, <span class="esp">@al@@ven@@ig@i</span>처럼 <span class="esp">@</span>로 어근 경계를 지정할 수 있다. <span class="esp">%...%</span>로 감싼 부분은 원문을 유지한다.</li>
         <li>잘못된 어근 분해를 GUI에서 보정하고, <span class="esp">user_corrections.json</span>으로 저장·복원할 수 있다.</li>
       </ul>
       <div class="links">
@@ -397,13 +398,14 @@ footer a{color:var(--green)}
       <p class="fit"><b>적합한 용도:</b> 한자화 문장의 검증, 원문 복원, 변환 규칙 테스트. 어근 구분 표시가 없기 때문에 복합어에서는 모호성이 남을 수 있습니다.</p>
       <h4>구체적으로 할 수 있는 것</h4>
       <ul>
-        <li>PEJVO/PIV 2026-06-20판, 스니펫용 2열 CSV, 사용자 지정 CSV를 전환하며 쓸 수 있다.</li>
+        <li>신판과 고정 구판 중에서 선택할 수 있다. 이전 글의 읽기를 복원하려면 고정 구판을 선택한다. 스니펫용 2열 CSV와 사용자 지정 CSV도 지원한다.</li>
         <li>위 첨자 식별자를 포함한 한자 표기를 인식할 수 있다.</li>
         <li>한자와 알파벳이 섞인 문장도 처리할 수 있다.</li>
         <li>변환 결과를 텍스트로 다운로드할 수 있다.</li>
       </ul>
       <div class="links">
-        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">역변환기 열기</a>
+        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">일본어판</a>
+        <a class="btn ghost" href="https://hanzized-esperanto-reverter-zh.streamlit.app/">중국어판</a>
         <a class="btn ghost" href="https://github.com/Takatakatake/kanjized-esperanto-reverter">GitHub</a>
       </div>
     </div>
@@ -540,7 +542,7 @@ footer a{color:var(--green)}
         <tr><td class="key">CJK Annotator 일본어</td><td><a href="https://esperanto-radiko-cjk-annotator.streamlit.app/">일본어판 앱</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">위와 같음</a></td></tr>
         <tr><td class="key">CJK Annotator 중국어</td><td><a href="https://esperanto-radiko-cjk-annotator-zh.streamlit.app/">중국어판 앱</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">위와 같음</a></td></tr>
         <tr><td class="key">완성 읽을거리<span class="sub">《Vere aŭ Fantazie》 전 46장</span></td><td><a href="https://takatakatake.github.io/esperanto_html/vere-aux-fantazie/">일본어 어근 루비판</a> / <a href="https://takatakatake.github.io/esperanto_html/vere_aux_fantazie_kun_cxinaj_anotacioj/">중국어 주석판</a></td><td><a href="https://github.com/Takatakatake/esperanto_html">Takatakatake/esperanto_html</a></td></tr>
-        <tr><td class="key">역변환기</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a></td></tr>
+        <tr><td class="key">역변환기</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">일본어판</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">중국어판</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a><br><a href="https://github.com/Takatakatake/hanzized-esperanto-reverter-zh">Takatakatake/hanzized-esperanto-reverter-zh</a></td></tr>
         <tr><td class="key">퀴즈 한국어</td><td><a href="https://esperanto-quiz-ko.streamlit.app/">esperanto-quiz-ko</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">Takatakatake/esperanto_quiz</a></td></tr>
         <tr><td class="key">퀴즈 일본어</td><td><a href="https://esperanto-quiz.streamlit.app/">esperanto-quiz</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">위와 같음</a></td></tr>
         <tr><td class="key">퀴즈 중국어</td><td><a href="https://esperanto-quiz-zh.streamlit.app/">esperanto-quiz-zh</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">위와 같음</a></td></tr>
@@ -560,7 +562,7 @@ footer a{color:var(--green)}
 
 <footer>
   <div class="wrap">
-    에스페란토 한자화 프로젝트 — 한눈에 보는 앱·도구 가이드(작성일 2026-07-05)<br>
+    에스페란토 한자화 프로젝트 — 한눈에 보는 앱·도구 가이드(작성일 2026-12-05)<br>
     <a href="kanji.html">어근 한자 할당표</a> · <a href="words.html">복합어 뷰</a> · <a href="https://github.com/Takatakatake/kanji_assign">GitHub: Takatakatake/kanji_assign</a>
   </div>
 </footer>
