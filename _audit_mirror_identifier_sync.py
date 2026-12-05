@@ -975,7 +975,7 @@ def audit(inputs_only=False,core_only=False):
     assert hashlib.sha256(independent_bytes).hexdigest() == 'c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27', 'Singleton approval changed'
     independent = json.loads(independent_bytes)
     revisions = independent['changes']
-    current_approved = checked_assignment_approval('_beetles_orangutans_temperament_followup_20261205.json', '25e7e70c081decbb7ea228c060c0c9e6f98ca482e7e6614096257ffdcf9049ee')
+    current_approved = checked_assignment_approval('_beetles_orangutans_temperament_followup_20261205.json', 'aca5373572aa8c4673c3866d83b0efaedc24ac14ec49a0157cbf8edbbaa77bb2')
     december_fauna = checked_assignment_approval('_harpal_spatang_tortrik_followup_20261205.json', 'a550e9ee7fd33ebb974d5d349921d3ba77c781096fab957299c9b0e4aea09239')
     three_dec = checked_assignment_approval('_kalosom_cimbopogon_spalir_followup_20261203.json', 'd4e89e4ff1837cb8aaf991657fead67ad4e9456fdc56eb91a06304d08e44b420')
     five_dec = checked_assignment_approval('_veter_and_palms_followup_20261202.json', '3da03d29e9ab40dbd21aeee6f7f8812fa399d7a033537eb03365332ed2b3be92')

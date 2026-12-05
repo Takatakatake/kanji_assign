@@ -182,7 +182,7 @@ footer a{color:var(--green)}
     <div class="kicker">ESPERANTO × 汉字 &nbsp;PROJEKTO</div>
     <h1>世界语汉字化项目<br>应用·工具速览指南</h1>
     <p class="lead">面向用户，我们梳理了当前可用的应用·工具及其「能做什么」。<br><b>本文档的阅读方法：</b> 请先用速查表挑选符合你目的的工具，再按需查看各工具的说明与 URL。相比开发者关心的实现细节，本文档更侧重于帮助用户清楚地了解在什么场景下该用哪个工具。</p>
-    <div class="date">整理日期：2026-07-05</div>
+    <div class="date">整理日期：2026-12-05</div>
     <div class="quicklinks">
       <a href="kanji.html">打开词根汉字分配表</a>
       <a href="#quick">前往目的速查表</a>
@@ -250,7 +250,7 @@ footer a{color:var(--green)}
         <tr><td class="key">想逐字细致地撰写汉字化文本</td><td><a href="https://takatakatake.github.io/kanji-esperanto-monaco/">kanji-esperanto-monaco</a></td><td>输入词根，从候选中插入汉字</td></tr>
         <tr><td class="key">想把普通世界语文本批量汉字化</td><td><a href="https://esperanto-radiko-cjk-annotator-zh.streamlit.app/">CJK Annotator</a></td><td>生成释义旁注、汉字旁注、无标签汉字化文本</td></tr>
         <tr><td class="key">想直接读现成的带注释读物</td><td><a href="https://takatakatake.github.io/esperanto_html/vere_aux_fantazie_kun_cxinaj_anotacioj/">《Vere aŭ Fantazie》中文注释版</a></td><td>全 46 章的词根注释全文，打开即可读</td></tr>
-        <tr><td class="key">想还原汉字化文本并加以核对</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td>将汉字化文本还原为小写世界语写法</td></tr>
+        <tr><td class="key">想还原汉字化文本并加以核对</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">日语版</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中文版</a></td><td>将汉字化文本还原为小写世界语写法</td></tr>
         <tr><td class="key">想练习单词·例句</td><td><a href="https://esperanto-quiz-zh.streamlit.app/">esperanto_quiz</a></td><td>使用日中韩对应的单词·例句四选一测验</td></tr>
         <tr><td class="key">想把世界语文本变成语音</td><td><a href="https://paroligu.streamlit.app/">paroligu</a></td><td>用 Spomenka 语音合成 WAV/MP3</td></tr>
         <tr><td class="key">想在会议·课堂上显示字幕</td><td><a href="#tool-transskribo">Ubuntu 版 / Windows 版 语音转写</a></td><td>将 Zoom/Meet 音频转写，并接入翻译或字幕</td></tr>
@@ -366,7 +366,8 @@ footer a{color:var(--green)}
         <li>汉字旁注：以汉字为正文，将世界语词根作为旁注。</li>
         <li>纯文本替换：输出不含 HTML 标签的汉字化文本。</li>
         <li>支持手动输入·文本文件上传。</li>
-        <li>可进行部分指定，例如不转换 <span class="esp">%...%</span>、只转换 <span class="esp">@...@</span>。</li>
+        <li>汉字分配方案可选新版或固定旧版。</li>
+        <li>一般文本会自动转换。可用 <span class="esp">@al@@ven@@ig@i</span> 这样的写法明确指定词根边界。用 <span class="esp">%...%</span> 括起的部分保留原文。</li>
         <li>可在 GUI 中修正错误的词根分解，并保存为 <span class="esp">user_corrections.json</span> 以供恢复。</li>
       </ul>
       <div class="links">
@@ -397,13 +398,14 @@ footer a{color:var(--green)}
       <p class="fit"><b>适合的用途：</b>汉字化文本的验证、原文还原、转换规则的测试。由于不带词根分隔，复合词可能存在歧义。</p>
       <h4>具体能做什么</h4>
       <ul>
-        <li>可在 PEJVO/PIV 2026-06-20版、片段专用的两列 CSV、自定义 CSV 之间切换。</li>
+        <li>可选择新版或固定旧版。还原旧文本时可选固定旧版，也支持代码片段用的两列 CSV 和自定义 CSV。</li>
         <li>可识别包含上标标识符的汉字写法。</li>
         <li>也支持汉字与字母混排的文本。</li>
         <li>可将转换结果作为文本下载。</li>
       </ul>
       <div class="links">
-        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">打开逆向转换器</a>
+        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">日语版</a>
+        <a class="btn ghost" href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中文版</a>
         <a class="btn ghost" href="https://github.com/Takatakatake/kanjized-esperanto-reverter">GitHub</a>
       </div>
     </div>
@@ -540,7 +542,7 @@ footer a{color:var(--green)}
         <tr><td class="key">CJK Annotator 日语</td><td><a href="https://esperanto-radiko-cjk-annotator.streamlit.app/">日语版应用</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">同上</a></td></tr>
         <tr><td class="key">CJK Annotator 韩语</td><td><a href="https://esperanto-radiko-cjk-annotator-ko.streamlit.app/">한국어版应用</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">同上</a></td></tr>
         <tr><td class="key">现成读物<span class="sub">《Vere aŭ Fantazie》全 46 章</span></td><td><a href="https://takatakatake.github.io/esperanto_html/vere_aux_fantazie_kun_cxinaj_anotacioj/">中文注释版</a> / <a href="https://takatakatake.github.io/esperanto_html/vere-aux-fantazie/">日语旁注版</a></td><td><a href="https://github.com/Takatakatake/esperanto_html">Takatakatake/esperanto_html</a></td></tr>
-        <tr><td class="key">逆向转换器</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a></td></tr>
+        <tr><td class="key">逆向转换器</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">日语版</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中文版</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a><br><a href="https://github.com/Takatakatake/hanzized-esperanto-reverter-zh">Takatakatake/hanzized-esperanto-reverter-zh</a></td></tr>
         <tr><td class="key">测验 中文</td><td><a href="https://esperanto-quiz-zh.streamlit.app/">esperanto-quiz-zh</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">Takatakatake/esperanto_quiz</a></td></tr>
         <tr><td class="key">测验 日语</td><td><a href="https://esperanto-quiz.streamlit.app/">esperanto-quiz</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">同上</a></td></tr>
         <tr><td class="key">测验 韩语</td><td><a href="https://esperanto-quiz-ko.streamlit.app/">esperanto-quiz-ko</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">同上</a></td></tr>
@@ -560,7 +562,7 @@ footer a{color:var(--green)}
 
 <footer>
   <div class="wrap">
-    世界语汉字化项目 — 应用·工具速览指南（整理日期 2026-07-05）<br>
+    世界语汉字化项目 — 应用·工具速览指南（整理日期 2026-12-05）<br>
     <a href="kanji.html">词根汉字分配表</a> ・ <a href="words.html">复合词视图</a> ・ <a href="https://github.com/Takatakatake/kanji_assign">GitHub: Takatakatake/kanji_assign</a>
   </div>
 </footer>

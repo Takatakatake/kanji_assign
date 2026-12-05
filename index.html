@@ -188,7 +188,7 @@ footer a{color:var(--green)}
     <div class="kicker">ESPERANTO × 漢字 &nbsp;PROJEKTO</div>
     <h1>エスペラント漢字化プロジェクト<br>アプリ・ツール早わかりガイド</h1>
     <p class="lead">現在使えるアプリ・ツールと「何ができるか」を、利用者向けに整理しました。<br><b>この文書の読み方:</b> まず早見表で目的に合うツールを選び、必要に応じて各ツールの説明とURLを確認してください。開発者向けの実装詳細よりも、利用者が迷わず使い分けられる説明を優先しています。</p>
-    <div class="date">整理日: 2026-07-05</div>
+    <div class="date">整理日: 2026-12-05</div>
     <div class="quicklinks">
       <a href="kanji.html">語根漢字割当表を開く</a>
       <a href="#quick">目的別早見表へ</a>
@@ -256,7 +256,7 @@ footer a{color:var(--green)}
         <tr><td class="key">手で丁寧に漢字化文を書きたい</td><td><a href="https://takatakatake.github.io/kanji-esperanto-monaco/">kanji-esperanto-monaco</a></td><td>語根を打ち、候補から漢字を挿入する</td></tr>
         <tr><td class="key">普通のエスペラント文を一括で漢字化したい</td><td><a href="https://esperanto-radiko-cjk-annotator.streamlit.app/">CJK Annotator</a></td><td>注釈ルビ、漢字ルビ、タグなし漢字化文を作る</td></tr>
         <tr><td class="key">注釈つきの読み物をすぐ読みたい</td><td><a href="https://takatakatake.github.io/esperanto_html/vere-aux-fantazie/">『Vere aŭ Fantazie』語根ルビ版</a></td><td>全46章の語根ルビ付き全文・対訳版を、そのまま読む</td></tr>
-        <tr><td class="key">漢字化文を元へ戻して確認したい</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td>漢字化文を小文字エスペラント表記へ戻す</td></tr>
+        <tr><td class="key">漢字化文を元へ戻して確認したい</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">日本語版</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中国語版</a></td><td>漢字化文を小文字エスペラント表記へ戻す</td></tr>
         <tr><td class="key">単語・例文を練習したい</td><td><a href="https://esperanto-quiz.streamlit.app/">esperanto_quiz</a></td><td>日中韓対応の単語・例文4択クイズを使う</td></tr>
         <tr><td class="key">エスペラント文を音声にしたい</td><td><a href="https://paroligu.streamlit.app/">paroligu</a></td><td>Spomenka音声でWAV/MP3を作る</td></tr>
         <tr><td class="key">会議・授業に字幕を出したい</td><td><a href="#tool-transskribo">Ubuntu版 / Windows版 文字起こし</a></td><td>Zoom/Meet音声を文字起こしし、翻訳や字幕へ流す</td></tr>
@@ -372,7 +372,8 @@ footer a{color:var(--green)}
         <li>漢字化ルビ: 漢字を本文、エスペラント語根をルビにする。</li>
         <li>純粋置換: HTMLタグなしの漢字化テキストを出す。</li>
         <li>手動入力・テキストファイルアップロードに対応。</li>
-        <li><span class="esp">%...%</span> は変換しない、<span class="esp">@...@</span> だけ変換する、といった部分指定ができる。</li>
+        <li>漢字割り当ては新版と固定旧版から選べる。</li>
+        <li>文字列を通常どおり変換し、<span class="esp">@al@@ven@@ig@i</span> のように <span class="esp">@</span> で語根の境界を明示できます。<span class="esp">%...%</span> で囲んだ部分は原文を保ちます。</li>
         <li>誤った語根分解をGUIで補正し、<span class="esp">user_corrections.json</span>として保存・復元できる。</li>
       </ul>
       <div class="links">
@@ -403,13 +404,14 @@ footer a{color:var(--green)}
       <p class="fit"><b>向いている用途:</b> 漢字化文の検証、元文復元、変換規則のテスト。語根区切りがないため、複合語では曖昧性が残る場合があります。</p>
       <h4>具体的にできること</h4>
       <ul>
-        <li>PEJVO/PIV 2026-06-20版、スニペット用2列CSV、カスタムCSVを切り替えられる。</li>
+        <li>新版と固定旧版を選べる。過去の文章の読みを再現するには固定旧版を選ぶ。スニペット用・カスタムCSVにも対応。</li>
         <li>上付き識別子を含む漢字表記を認識できる。</li>
         <li>漢字とアルファベットが混在した文にも対応。</li>
         <li>変換結果をテキストとしてダウンロードできる。</li>
       </ul>
       <div class="links">
-        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">逆変換器を開く</a>
+        <a class="btn primary" href="https://kanjized-esperanto-reverter.streamlit.app/">日本語版</a>
+        <a class="btn ghost" href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中国語版</a>
         <a class="btn ghost" href="https://github.com/Takatakatake/kanjized-esperanto-reverter">GitHub</a>
       </div>
     </div>
@@ -546,7 +548,7 @@ footer a{color:var(--green)}
         <tr><td class="key">CJK Annotator 中文</td><td><a href="https://esperanto-radiko-cjk-annotator-zh.streamlit.app/">中文版アプリ</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">同上</a></td></tr>
         <tr><td class="key">CJK Annotator 한국어</td><td><a href="https://esperanto-radiko-cjk-annotator-ko.streamlit.app/">한국어판アプリ</a></td><td><a href="https://github.com/Takatakatake/esperanto-radiko-cjk-annotator">同上</a></td></tr>
         <tr><td class="key">完成読み物<span class="sub">『Vere aŭ Fantazie』全46章</span></td><td><a href="https://takatakatake.github.io/esperanto_html/vere-aux-fantazie/">語根ルビ版(日本語)</a> / <a href="https://takatakatake.github.io/esperanto_html/vere_aux_fantazie_kun_cxinaj_anotacioj/">中文注釈版</a></td><td><a href="https://github.com/Takatakatake/esperanto_html">Takatakatake/esperanto_html</a></td></tr>
-        <tr><td class="key">逆変換器</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">kanjized-esperanto-reverter</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a></td></tr>
+        <tr><td class="key">逆変換器</td><td><a href="https://kanjized-esperanto-reverter.streamlit.app/">日本語版</a> / <a href="https://hanzized-esperanto-reverter-zh.streamlit.app/">中国語版</a></td><td><a href="https://github.com/Takatakatake/kanjized-esperanto-reverter">Takatakatake/kanjized-esperanto-reverter</a><br><a href="https://github.com/Takatakatake/hanzized-esperanto-reverter-zh">Takatakatake/hanzized-esperanto-reverter-zh</a></td></tr>
         <tr><td class="key">クイズ 日本語</td><td><a href="https://esperanto-quiz.streamlit.app/">esperanto-quiz</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">Takatakatake/esperanto_quiz</a></td></tr>
         <tr><td class="key">クイズ 中文</td><td><a href="https://esperanto-quiz-zh.streamlit.app/">esperanto-quiz-zh</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">同上</a></td></tr>
         <tr><td class="key">クイズ 한국어</td><td><a href="https://esperanto-quiz-ko.streamlit.app/">esperanto-quiz-ko</a></td><td><a href="https://github.com/Takatakatake/esperanto_quiz">同上</a></td></tr>
@@ -566,7 +568,7 @@ footer a{color:var(--green)}
 
 <footer>
   <div class="wrap">
-    エスペラント漢字化プロジェクト — アプリ・ツール早わかりガイド（整理日 2026-07-05）<br>
+    エスペラント漢字化プロジェクト — アプリ・ツール早わかりガイド（整理日 2026-12-05）<br>
     <a href="kanji.html">語根漢字割当表</a> ・ <a href="words.html">複合語ビュー</a> ・ <a href="https://github.com/Takatakatake/kanji_assign">GitHub: Takatakatake/kanji_assign</a>
   </div>
 </footer>
