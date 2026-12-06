@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 369件
+【草】 368件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -304,7 +304,6 @@
   pejotl         草ᴾᵀ        F=1     piv     
   portulak       草ᴾᵁ        F=1     piv     
   pulsatil       草ᴾᵁᴸ       F=1     piv     
-  pulmonari      草ᴾᵁᴸᴹ      F=1     piv     
   papaver        草ᴾⱽ        F=1     piv     
   pozidoni       草ᴾᶻ        F=1     piv     
   rubi           草ᴿᴮ        F=1     piv     
@@ -371,14 +370,13 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 250件
+【木】 248件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
   koka           木ᴷᴼᴷᴬ      F=5     pejvo   
   ĵaŭd           木ᴶ̂        F=3     cal     
   kornus         木ᴷᴿ        F=2     pejvo   
-  sorp           木ˢ         F=2     pejvo   
   tili           木ᵀ         F=2     pejvo   
   ailant         木ᴬᴵᴸ       F=1     pejvo   
   ardizi         木ᴬᴿᴰ       F=1     pejvo   
@@ -569,7 +567,6 @@
   mezere         木ᴹᶻ        F=1     piv     
   nau^l          木ᴺ         F=1     piv     
   orn            木ᴼ         F=1     piv     
-  okrom          木ᴼᴷ        F=1     piv     
   opul           木ᴼᴾ        F=1     piv     
   pirakant       木ᴾᴬ        F=1     piv     
   palisandr      木ᴾᴬᴸ       F=1     piv     
@@ -1098,7 +1095,7 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【兽】 58件
+【兽】 56件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1147,9 +1144,7 @@
   martes         兽ᴹᵀ        F=1     piv     
   mazam          兽ᴹᶻ        F=1     piv     
   nazu           兽ᴺ         F=1     piv     
-  orikteropod    兽ᴼᴰ        F=1     piv     
   okapi          兽ᴼᴷ        F=1     piv     
-  orikterop      兽ᴼᵀ        F=1     piv     
   pudu           兽ᴾ         F=1     piv     
   serval         兽ˢ         F=1     piv     
   tragelaf       兽ᵀᴳ        F=1     piv     
@@ -1397,7 +1392,7 @@
   titi           猴ᵀ         F=1     piv     
   tarsi          猴ᵀᴿ        F=1     piv     
 
-【果】 23件
+【果】 24件
   frukt          果          F=65    basic   
   nuks           果ᴺ         F=14    basic   
   rezult         果ᴿ         F=14    basic   
@@ -1412,6 +1407,7 @@
   pampelmus      果ᴾ         F=3     pejvo   
   lici           果ᴸ         F=2     pejvo   
   rubus          果ᴿᴮ        F=2     pejvo   
+  sorp           果ˢᴿ        F=2     pejvo   
   eriobotri      果ᴱ         F=1     pejvo   
   flakurti       果ᶠᴸ        F=1     pejvo   
   gujav          果ᴳ         F=1     pejvo   
@@ -6889,10 +6885,6 @@
   arkipelag      群岛         F=2     pejvo   
   arh^ipelag     群岛ᴬᴴ̂      F=1     pejvo   
 
-【刑】 2件
-  kriminal       刑          F=8     pejvo   
-  linc^          刑ᴸ         F=3     pejvo   
-
 【景】 2件
   pejzaĝ         景          F=4     basic   
   panoram        景ᴾᴺ        F=4     basic   
@@ -7780,6 +7772,10 @@
 【度】 2件
   grad           度          F=30    basic   
   skal           度ˢ         F=13    basic   
+
+【土豚】 2件
+  orikterop      土豚         F=1     piv     
+  orikteropod    土豚ᴼᴰ       F=1     piv     
 
 【怒】 2件
   koler          怒          F=18    basic   
