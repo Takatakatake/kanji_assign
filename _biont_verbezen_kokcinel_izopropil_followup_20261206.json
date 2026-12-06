@@ -1,0 +1,355 @@
+{
+  "approval": "2026年12月6日、利用者が以下の4語根を採用した。biont＝生ᴮᴵ在ᴼ。PIV は古語 bionto を vivulo（生きているもの）と定義する。生きて存在するものを表し、将来の意味はない。生ᴮᴵと在ᴼは既存の biontologi と共通にする。学習者版 bi/ont/o に限って ont に存在の字を使う。独立の ont や、bi と ont を別々に明示したときの将を保つ。 verbezen＝菊ⱽᶻ。PIV は verbesino を verbezeno の異名とし、キク科 Verbesina 属には草本・低木・高木を挙げる。科を共通の「菊」で示し、verbesin＝菊ⱽ、krizantem＝菊と区別できる従来の上付きⱽᶻを引き継ぐ。 kokcinel＝甲ᴷᴷ。PIV はテントウムシ属 Coccinella と近縁属を甲虫目に含める。甲虫目 koleopter＝甲ᴷᴸ に合わせて「甲」を使い、無印の kiras＝甲、既存の甲虫の識別子、旧表記の虫ᴷᶜを保護する。 izopropil＝异丙。PIV の化学接頭辞 izo/ の異性体義と、中央の炭素で結合するイソプロピル基 (CH₃)₂CH− に合わせる。中国語の「异丙基」「异丙苯」とも対応する。学術版および語根単位の短形は异丙。学習者版の izo/prop/il/o と izo/prop/il/benzen/o のみ异ᴵ/丙/基を用い、通常の izo＝等ᴵを保つ。 retort＝锅ᴿ。化学用レトルトは加熱・乾留にも使われ、大型の乾留器も含む。従来の一字と上付きでこの用途を示す。長く曲がった首の形を表す曲颈瓶は今回の採用から外す。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-06",
+  "changes": [
+    {
+      "root": "biont",
+      "old_k": "生ᴮᴵ将",
+      "new_k": "生ᴮᴵ在ᴼ",
+      "old_disp": "生ᴮᴵ将",
+      "new_disp": "生ᴮᴵ在ᴼ",
+      "old_row": {
+        "root": "biont",
+        "kanji": "生ᴮᴵ将",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴵ将",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴵ将"
+      },
+      "new_row": {
+        "root": "biont",
+        "kanji": "生ᴮᴵ在ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴵ在ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴵ在ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "verbezen",
+      "old_k": "草",
+      "new_k": "菊",
+      "old_disp": "草ⱽᶻ",
+      "new_disp": "菊ⱽᶻ",
+      "old_row": {
+        "root": "verbezen",
+        "kanji": "草",
+        "id": "vz",
+        "id_super": "ⱽᶻ",
+        "disp": "草ⱽᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "verbezen",
+        "kanji": "菊",
+        "id": "vz",
+        "id_super": "ⱽᶻ",
+        "disp": "菊ⱽᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菊"
+      },
+      "new_id": "vz",
+      "k_changed": true
+    },
+    {
+      "root": "kokcinel",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴷᶜ",
+      "new_disp": "甲ᴷᴷ",
+      "old_row": {
+        "root": "kokcinel",
+        "kanji": "虫",
+        "id": "kc",
+        "id_super": "ᴷᶜ",
+        "disp": "虫ᴷᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "kokcinel",
+        "kanji": "甲",
+        "id": "kk",
+        "id_super": "ᴷᴷ",
+        "disp": "甲ᴷᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "kk",
+      "k_changed": true
+    },
+    {
+      "root": "izopropil",
+      "old_k": "等丙",
+      "new_k": "异丙",
+      "old_disp": "等丙",
+      "new_disp": "异丙",
+      "old_row": {
+        "root": "izopropil",
+        "kanji": "等丙",
+        "id": "",
+        "id_super": "",
+        "disp": "等丙",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等丙"
+      },
+      "new_row": {
+        "root": "izopropil",
+        "kanji": "异丙",
+        "id": "",
+        "id_super": "",
+        "disp": "异丙",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "异丙"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "biont": {
+      "root": "biont",
+      "k": "生ᴮᴵ在ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "5"
+    },
+    "verbezen": {
+      "root": "verbezen",
+      "k": "菊",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "0.189"
+    },
+    "kokcinel": {
+      "root": "kokcinel",
+      "k": "甲",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "5"
+    },
+    "izopropil": {
+      "root": "izopropil",
+      "k": "异丙",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_antifraz_hemion_kulan_followup_20261206.json": "846cdca411acb5a590b804261c955e03316a5489cb136f97364c6ef3b16a06d1",
+    "_kalosom_cimbopogon_spalir_followup_20261203.json": "d4e89e4ff1837cb8aaf991657fead67ad4e9456fdc56eb91a06304d08e44b420",
+    "_veter_and_palms_followup_20261202.json": "3da03d29e9ab40dbd21aeee6f7f8812fa399d7a033537eb03365332ed2b3be92",
+    "_six_and_anticiklon_followup_20261201.json": "a0c1e56d7e672f7f1ef2bf229c25412c96c883cc1bbdcd8f0ae041a11ad4d919",
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538",
+    "_instinkt_sfing_and_nine_followup_20261129.json": "da0fae455b57d99cdbe30546f5cbe3487664779acdb6d6336d4cd286900fea5d",
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "biont": "piv",
+    "verbezen": "piv",
+    "kokcinel": "piv",
+    "izopropil": "piv"
+  },
+  "explicit_keep": {
+    "retort": "锅ᴿ"
+  },
+  "verification_controls": {
+    "retort": "锅ᴿ",
+    "verbesin": "菊ⱽ",
+    "krizantem": "菊",
+    "kiras": "甲",
+    "koleopter": "甲ᴷᴸ",
+    "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
+    "bi": "生ᴮᴵ",
+    "ont": "将",
+    "izo": "等ᴵ",
+    "fremd": "异",
+    "propil": "丙",
+    "antifraz": "反ᴬ句",
+    "hemion": "驴ᴴ",
+    "kulan": "驴ᴷᴸ"
+  },
+  "base_owners": {
+    "菊": "krizantem",
+    "甲": "kiras",
+    "异丙": "izopropil",
+    "生ᴮᴵ在ᴼ": "biont"
+  },
+  "retired_identifiers": {
+    "verbezen": {
+      "k": "草",
+      "id": "vz",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    },
+    "kokcinel": {
+      "k": "虫",
+      "id": "kc",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "reverse_compatibility": {
+    "生ᴮᴵ将": "biont",
+    "草ⱽᶻ": "verbezen",
+    "虫ᴷᶜ": "kokcinel",
+    "等丙": "izopropil"
+  },
+  "fixed_identifier_group": "菊",
+  "retained_group_identifiers": [
+    {
+      "root": "kiang",
+      "new_k": "菊",
+      "new_id": "k"
+    }
+  ],
+  "assignment_roots": [
+    "biont",
+    "verbezen",
+    "kokcinel",
+    "izopropil"
+  ],
+  "linked_roots": [],
+  "mirror_proof_update": {
+    "root": "biont",
+    "old": [
+      {
+        "line": 45841,
+        "learner_rendered_head": "bi/ont/o⟦生ᴮᴵ/将/o⟧",
+        "academic_rendered_head": "biont/o⟦生ᴮᴵ将/o⟧"
+      }
+    ],
+    "new": [
+      {
+        "line": 45841,
+        "learner_rendered_head": "bi/ont/o⟦生ᴮᴵ/在ᴼ/o⟧",
+        "academic_rendered_head": "biont/o⟦生ᴮᴵ在ᴼ/o⟧"
+      }
+    ]
+  },
+  "retired_whole_displays": {
+    "生ᴮᴵ将": "biont",
+    "等丙": "izopropil"
+  },
+  "edition_proofs": [
+    {
+      "line": 3758,
+      "learner_rendered_head": "bi/ont/o/logi/o⟦生ᴮᴵ/在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "biontologi/o⟦生ᴮᴵ在ᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 18256,
+      "learner_rendered_head": "kokcinel/o⟦甲ᴷᴷ/o⟧",
+      "academic_rendered_head": "kokcinel/o⟦甲ᴷᴷ/o⟧"
+    },
+    {
+      "line": 56816,
+      "learner_rendered_head": "verbesin/o⟦菊ⱽ/o⟧",
+      "academic_rendered_head": "verbesin/o⟦菊ⱽ/o⟧"
+    },
+    {
+      "line": 56817,
+      "learner_rendered_head": "verbezen/o⟦菊ⱽᶻ/o⟧",
+      "academic_rendered_head": "verbezen/o⟦菊ⱽᶻ/o⟧"
+    },
+    {
+      "line": 57762,
+      "learner_rendered_head": "izo/prop/il/benzen/o⟦异ᴵ/丙/基/benzen/o⟧",
+      "academic_rendered_head": "izopropil/benzen/o⟦异丙/benzen/o⟧"
+    },
+    {
+      "line": 60565,
+      "learner_rendered_head": "izo/prop/il/o⟦异ᴵ/丙/基/o⟧",
+      "academic_rendered_head": "izopropil/o⟦异丙/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "biont": "PIV は古語 bionto を vivulo（生きているもの）と定義する。生きて存在するものを表し、将来の意味はない。生ᴮᴵと在ᴼは既存の biontologi と共通にする。学習者版 bi/ont/o に限って ont に存在の字を使う。独立の ont や、bi と ont を別々に明示したときの将を保つ。",
+    "verbezen": "PIV は verbesino を verbezeno の異名とし、キク科 Verbesina 属には草本・低木・高木を挙げる。科を共通の「菊」で示し、verbesin＝菊ⱽ、krizantem＝菊と区別できる従来の上付きⱽᶻを引き継ぐ。",
+    "kokcinel": "PIV はテントウムシ属 Coccinella と近縁属を甲虫目に含める。甲虫目 koleopter＝甲ᴷᴸ に合わせて「甲」を使い、無印の kiras＝甲、既存の甲虫の識別子、旧表記の虫ᴷᶜを保護する。",
+    "izopropil": "PIV の化学接頭辞 izo/ の異性体義と、中央の炭素で結合するイソプロピル基 (CH₃)₂CH− に合わせる。中国語の「异丙基」「异丙苯」とも対応する。学術版および語根単位の短形は异丙。学習者版の izo/prop/il/o と izo/prop/il/benzen/o のみ异ᴵ/丙/基を用い、通常の izo＝等ᴵを保つ。"
+  },
+  "references": {
+    "biont": [
+      "PIV2020.html（biont/o、13328–13329行）",
+      "https://www.mobot.org/mobot/latindict/keyDetail.aspx?keyWord=-biont"
+    ],
+    "verbezen": [
+      "PIV2020.html（verbesin/o、verbezen/o、125398・125402行）",
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A325878-2"
+    ],
+    "kokcinel": [
+      "PIV2020.html（kokcinel/o、58696行）",
+      "https://www.rinya.maff.go.jp/tohoku/syo/asahi/shasinkan/musi2.html"
+    ],
+    "izopropil": [
+      "PIV2020.html（izo/、49993行、izopropilo、95813行）",
+      "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F18E10BB19E05397BE0A0AB44A"
+    ]
+  },
+  "retained_references": {
+    "retort": "PIV2020.html（retort/o、100335–100339行）"
+  },
+  "retained_decision": {
+    "retort": "化学用レトルトは加熱・乾留にも使われ、大型の乾留器も含む。従来の一字と上付きでこの用途を示す。長く曲がった首の形を表す曲颈瓶は今回の採用から外す。"
+  },
+  "under_review": {}
+}
