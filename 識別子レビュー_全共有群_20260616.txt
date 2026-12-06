@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 368件
+【草】 367件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -365,7 +365,6 @@
   vincetoksik    草ⱽᶜ        F=1     piv     
   vakari         草ⱽᴷ        F=1     piv     
   valerianel     草ⱽᴸ        F=1     piv     
-  verbezen       草ⱽᶻ        F=1     piv     
   ze             草ᶻ         F=1     piv     
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
@@ -866,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 87件
+【虫】 86件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -927,7 +926,6 @@
   ikneu^mon      虫ᴵᴷ        F=1     piv     
   ip             虫ᴵᴾ        F=1     piv     
   karab          虫ᴷᴮ        F=1     piv     
-  kokcinel       虫ᴷᶜ        F=1     piv     
   koriks         虫ᴷᴷ        F=1     piv     
   kantarid       虫ᴷᴺ        F=1     piv     
   kopris         虫ᴷᴾ        F=1     piv     
@@ -955,7 +953,7 @@
   vukeri         虫ⱽᴷ        F=1     piv     
   zigen          虫ᶻ         F=1     piv     
 
-【菊】 69件
+【菊】 70件
   krizantem      菊          F=5     basic   
   kompozit       菊ᴷᴹ        F=2     pejvo   
   aster          菊ᴬ         F=1     pejvo   
@@ -1025,6 +1023,7 @@
   tragopog       菊ᵀᴾ        F=1     piv     
   taraksak       菊ᵀᴿ        F=1     piv     
   verbesin       菊ⱽ         F=1     piv     
+  verbezen       菊ⱽᶻ        F=1     piv     
 
 【金】 67件
   or             金          F=61    basic   
@@ -1574,6 +1573,24 @@
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
 
+【甲】 16件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  harpal         甲ᴴ         F=1     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  blapt          甲ᴮᴾ        F=1     piv     
+  buprest        甲ᴮᴿ        F=1     piv     
+  cetoni         甲ᶜ         F=1     piv     
+  ditisk         甲ᴰ         F=1     piv     
+  dermest        甲ᴰᴿ        F=1     piv     
+  kokcinel       甲ᴷᴷ        F=1     piv     
+  kalosom        甲ᴷᴹ        F=1     piv     
+  ksestobi       甲ᴷˢ        F=1     piv     
+
 【蛇】 16件
   serpent        蛇          F=20    basic   
   meandr         蛇ᴹ         F=2     pejvo   
@@ -1609,23 +1626,6 @@
   niton          气ᴺᵀ        F=1     pejvo   
   radon          气ᴿ         F=1     pejvo   
   ksenon         气ᴷˢ        F=1     piv     
-
-【甲】 15件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  harpal         甲ᴴ         F=1     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
-  blapt          甲ᴮᴾ        F=1     piv     
-  buprest        甲ᴮᴿ        F=1     piv     
-  cetoni         甲ᶜ         F=1     piv     
-  ditisk         甲ᴰ         F=1     piv     
-  dermest        甲ᴰᴿ        F=1     piv     
-  kalosom        甲ᴷᴹ        F=1     piv     
-  ksestobi       甲ᴷˢ        F=1     piv     
 
 【兰】 15件
   orkid          兰          F=4     pejvo   
