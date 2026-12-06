@@ -2948,14 +2948,6 @@
   akomod         适ᴬᴷ        F=3     pejvo   
   adekvat        适ᴬᴰ        F=1     pejvo   
 
-【马】 6件
-  ĉeval          马          F=51    basic   
-  hemion         马ᴴ         F=1     pejvo   
-  mul            马ᴹ         F=1     pejvo   
-  ekv            马ᴱ         F=1     piv     
-  kulan          马ᴷ         F=1     piv     
-  onagr          马ᴼ         F=1     piv     
-
 【鸽】 6件
   kolomb         鸽          F=22    basic   
   turt           鸽ᵀ         F=3     pejvo   
@@ -4878,6 +4870,18 @@
   dekoraci       饰ᴰ         F=6     basic   
   dekor          饰ᴰᴱ        F=3     pejvo   
   garnitur       饰ᴳ         F=2     pejvo   
+
+【马】 4件
+  ĉeval          马          F=51    basic   
+  mul            马ᴹ         F=1     pejvo   
+  ekv            马ᴱ         F=1     piv     
+  onagr          马ᴼ         F=1     piv     
+
+【驴】 4件
+  azen           驴          F=9     basic   
+  hemion         驴ᴴ         F=1     pejvo   
+  kiang          驴ᴷ         F=1     piv     
+  kulan          驴ᴷᴸ        F=1     piv     
 
 【验】 4件
   spert          验          F=21    basic   
@@ -9436,10 +9440,6 @@
 【驱魔】 2件
   ekzorc         驱魔         F=4     pejvo   
   ekzorciz       驱魔ᴱᶻ       F=1     pejvo   
-
-【驴】 2件
-  azen           驴          F=9     basic   
-  kiang          驴ᴷ         F=1     piv     
 
 【驼】 2件
   kamel          驼          F=11    basic   
