@@ -1,0 +1,429 @@
+{
+  "approval": "2026年12月6日、利用者が以下の6語根を採用した。sorp＝果ˢᴿ。PIV の sorp/o はナナカマド属 Sorbus の果実で、木そのものは sorpujo。sorpo を見て果実を思い出せる「果」を選んだ。果実一般の frukt＝果 と、さやを表す silikv＝果ˢ の位置を保ち、sorp は 果ˢᴿ とする。 okrom＝轻木。バルサの木を含む属 Ochroma。中国語の属名は「轻木属」、バルサの樹種名にも「轻木」が使われる。「轻」は材の軽さ、「木」は樹木・木材を示し、バルサの特徴と実在の名称が重なる。 orikterop＝土豚。ツチブタ Orycteropus afer とその属を指す。地面を掘る習性と豚に似た鼻を思い出せる「土豚」は中国語名で、日本語名ツチブタの漢字表記とも一致する。分類は管歯目。PIV の本見出しで短い orikterop に無印を割り当てる。 orikteropod＝土豚ᴼᴰ。PIV は orikteropo と orikteropodo を同じ定義の下に併記する。同じ動物を「土豚」で共用し、より長い語形の手掛かりとして上付きᴼᴰを添える。前からの識別子も同じ。 pulmonari＝肺草。ムラサキ科の Pulmonaria 属。中国の植物誌では「肺草属」、PIV でも pulmoherbo と言い換える。属名の pulmon- はラテン語の肺に由来し、斑入りの葉を肺に見立てた命名とされる。「肺」は語源、「草」は植物を示す。語根 pulmonari は一まとまりのまま扱う。 linĉ＝私刑。linĉi は正式の裁判を経ず、集団が人を処刑すること。刑だけでは手続によらず集団が制裁を加える点が出ず、「私」は公的な裁判権の外で行うこと、「刑」は処罰を示す。日本語の日常語「リンチ」には集団暴行まで含む広い用法があり、訳語の全用法を同一視しない。 alopekur＝草ᴬᴸᴼᴾ。スズメノテッポウ属の草。日本語名・中国語名「看麦娘属」とも「狐尾」の二字から直ちに判別できるとは限らず、草を外す利点が薄いので現行を保つ。 silikv＝果ˢ。さや状の果実に割り当てられた 果ˢ はすでに読みが定着している。新しい sorp が果を共用しても、この識別子を保つ。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-06",
+  "changes": [
+    {
+      "root": "sorp",
+      "old_k": "木",
+      "new_k": "果",
+      "old_disp": "木ˢ",
+      "new_disp": "果ˢᴿ",
+      "old_row": {
+        "root": "sorp",
+        "kanji": "木",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "木ˢ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sorp",
+        "kanji": "果",
+        "id": "sr",
+        "id_super": "ˢᴿ",
+        "disp": "果ˢᴿ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "果"
+      },
+      "new_id": "sr",
+      "k_changed": true
+    },
+    {
+      "root": "okrom",
+      "old_k": "木",
+      "new_k": "轻木",
+      "old_disp": "木ᴼᴷ",
+      "new_disp": "轻木",
+      "old_row": {
+        "root": "okrom",
+        "kanji": "木",
+        "id": "ok",
+        "id_super": "ᴼᴷ",
+        "disp": "木ᴼᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "okrom",
+        "kanji": "轻木",
+        "id": "",
+        "id_super": "",
+        "disp": "轻木",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "轻木"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "orikterop",
+      "old_k": "兽",
+      "new_k": "土豚",
+      "old_disp": "兽ᴼᵀ",
+      "new_disp": "土豚",
+      "old_row": {
+        "root": "orikterop",
+        "kanji": "兽",
+        "id": "ot",
+        "id_super": "ᴼᵀ",
+        "disp": "兽ᴼᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "orikterop",
+        "kanji": "土豚",
+        "id": "",
+        "id_super": "",
+        "disp": "土豚",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "土豚"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "orikteropod",
+      "old_k": "兽",
+      "new_k": "土豚",
+      "old_disp": "兽ᴼᴰ",
+      "new_disp": "土豚ᴼᴰ",
+      "old_row": {
+        "root": "orikteropod",
+        "kanji": "兽",
+        "id": "od",
+        "id_super": "ᴼᴰ",
+        "disp": "兽ᴼᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "orikteropod",
+        "kanji": "土豚",
+        "id": "od",
+        "id_super": "ᴼᴰ",
+        "disp": "土豚ᴼᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "土豚"
+      },
+      "new_id": "od",
+      "k_changed": true
+    },
+    {
+      "root": "pulmonari",
+      "old_k": "草",
+      "new_k": "肺草",
+      "old_disp": "草ᴾᵁᴸᴹ",
+      "new_disp": "肺草",
+      "old_row": {
+        "root": "pulmonari",
+        "kanji": "草",
+        "id": "pulm",
+        "id_super": "ᴾᵁᴸᴹ",
+        "disp": "草ᴾᵁᴸᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "pulmonari",
+        "kanji": "肺草",
+        "id": "",
+        "id_super": "",
+        "disp": "肺草",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "肺草"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "linc^",
+      "old_k": "刑",
+      "new_k": "私刑",
+      "old_disp": "刑ᴸ",
+      "new_disp": "私刑",
+      "old_row": {
+        "root": "linc^",
+        "kanji": "刑",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "刑ᴸ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "刑"
+      },
+      "new_row": {
+        "root": "linc^",
+        "kanji": "私刑",
+        "id": "",
+        "id_super": "",
+        "disp": "私刑",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "私刑"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "expected_priority_rows": {
+    "sorp": {
+      "root": "sorp",
+      "k": "果",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "8",
+      "lat": "4",
+      "E": "0.5",
+      "D": "8",
+      "P": "-0.449"
+    },
+    "okrom": {
+      "root": "okrom",
+      "k": "轻木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "0.491"
+    },
+    "orikterop": {
+      "root": "orikterop",
+      "k": "土豚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "9",
+      "E": "0.6429",
+      "D": "14",
+      "P": "0.514"
+    },
+    "orikteropod": {
+      "root": "orikteropod",
+      "k": "土豚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "11",
+      "E": "0.7857",
+      "D": "14",
+      "P": "0.471"
+    },
+    "pulmonari": {
+      "root": "pulmonari",
+      "k": "肺草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "9",
+      "E": "0.5294",
+      "D": "17",
+      "P": "0.848"
+    },
+    "linc^": {
+      "root": "linc^",
+      "k": "私刑",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "13",
+      "lat": "4",
+      "E": "0.3077",
+      "D": "13",
+      "P": "-0.179"
+    }
+  },
+  "preserved_ledger_sha256": {
+    "_ksestobi_followup_20261206.json": "8c369fd4095522f17a373fbcecf7bec16b4f427d606fb8ec31c6256829660718",
+    "_kalosom_cimbopogon_spalir_followup_20261203.json": "d4e89e4ff1837cb8aaf991657fead67ad4e9456fdc56eb91a06304d08e44b420",
+    "_veter_and_palms_followup_20261202.json": "3da03d29e9ab40dbd21aeee6f7f8812fa399d7a033537eb03365332ed2b3be92",
+    "_six_and_anticiklon_followup_20261201.json": "a0c1e56d7e672f7f1ef2bf229c25412c96c883cc1bbdcd8f0ae041a11ad4d919",
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538",
+    "_instinkt_sfing_and_nine_followup_20261129.json": "da0fae455b57d99cdbe30546f5cbe3487664779acdb6d6336d4cd286900fea5d",
+    "_rose_bat_and_six_followup_20261129.json": "7c7b8c35dbd70f7e601bb0139bc7a2eab31e63730567c7807b53907c54904674",
+    "_centimetr_mikoriz_ding_followup_20261129.json": "8d9f4e1c56d025007246cea3343ef35a5ca161fd07844216d670c13f61645123",
+    "_teleskop_pumik_and_nine_followup_20261129.json": "5ca723a098bbdb5b7b34fda83f5c88714bee27dbab8a973f757095d375d9f309",
+    "_karcin_ekv_pecaj_elektrod_followup_20261129.json": "e9ed2c2a4e57e618f19aa16246798d153433327be9ce711a27a26b0827c4a349",
+    "_tazet_makaon_turbot_uter_pirus_eklezi_followup_20261128.json": "088ac695d1d2f7040fc8876b8bf3c3d2badff33441c71d71a005db62a212ee2d",
+    "_gosipi_kupres_desmod_stakis_legend_followup_20261128.json": "689e02db721b63ad70ebf13c9b4068db0f0bc1bed5eff2831e93260cc86b1bdc",
+    "_malus_kolibr_unau_mebl_followup_20261128.json": "9b1983d2e8602951898e19f6ab4a2106d65dddafd01e0e3b262cb0a785fa6ae7",
+    "_kastane_hipermetrop_kalson_streptopeli_followup_20261128.json": "3015c73ac707f2b1af003a0c99e8a0bc1bcc649fe02c7f3252cf4f60f94f9ca6",
+    "_bibliotek_followup_20261128.json": "583e56d3cfbfff6bd0f3ca6e5094dec18088ca602ce41a7f6e448a8ebb614fba",
+    "_aplaud_satelit_licen_followup_20261128.json": "fd59d95046a40f8d74365d357ba9b8104ba4ed4e37046cccefd42b6b47c6e9c7",
+    "_dafodil_pumili_labrusk_kontralt_followup_20261128.json": "cb1cac78cc52fc0cea01387f58c5d9eec100cdf519a2bdbb506c8915120ca797",
+    "_robur_auriculari_futbal_negund_citron_followup_20261127.json": "f7c3a4710cf0d91c066857e0801bf8be6f373a66e4486c3a634a307d48ae9a83",
+    "_strob_miceli_bradip_followup_20261125.json": "8eb03fe7513f99502bd99cf437033df0c2b072c628f835b3d56ee969f982f576",
+    "_antarkt_followup_20261125.json": "86983dd21b659a9070b98ed3d6c99dc27391bf076922796b556b0f9542cc8df9",
+    "_kari_karton_kanin_tanka_tenis_followup_20261124.json": "a22ea21c873e321d3ebd0bb5af790098e869f0a97674abaa375e739af876ae9e",
+    "_banjan_koriz_knot_farmaci_eksterm_followup_20261124.json": "55b9756547b24be16b1e86f0c6c512da7a28fa5948a0bbfdad74f5d3e9eff21e",
+    "_apotek_followup_20261124.json": "97314a4270ea7a6702f7448c77acd74b0b8d0eeb406c5fc58a260cff891bdf92",
+    "_universitat_boac_karibu_followup_20261123.json": "992902f5e768dcbc6ad47fd287d44e2df0dbcc44643d93e39c6dd27305f8ca8c",
+    "_impertinent_supermarkt_marine_followup_20261123.json": "714b9f79dbcb70bbf42f8d78cd86a8479ea26beb3033229a9c1b34133dc10b5f",
+    "_independent_singletons_followup_20261123.json": "c84db0e0147b73a3164578e2b6e223c749f52362953d00877d276885ecf7ba27",
+    "_mirror_identifier_sync_20261017.json": "81a68b1300e7fde30784c8a071c2b88cfc48b7619ddab43abcd43b7246d8fa4d"
+  },
+  "expected_master_classification": {
+    "sorp": "content",
+    "okrom": "piv",
+    "orikterop": "piv",
+    "orikteropod": "piv",
+    "pulmonari": "piv",
+    "linc^": "content"
+  },
+  "explicit_keep": {
+    "alopekur": "草ᴬᴸᴼᴾ",
+    "silikv": "果ˢ"
+  },
+  "verification_controls": {
+    "alopekur": "草ᴬᴸᴼᴾ",
+    "silikv": "果ˢ",
+    "frukt": "果",
+    "aliz": "果ᴬᴸ",
+    "kurm": "果ᴷᴿ",
+    "pulm": "肺",
+    "herb": "草",
+    "privat": "私",
+    "kriminal": "刑",
+    "lign": "木",
+    "grund": "土",
+    "delfen": "海豚",
+    "ksestobi": "甲ᴷˢ"
+  },
+  "base_owners": {
+    "果": "frukt",
+    "轻木": "okrom",
+    "土豚": "orikterop",
+    "肺草": "pulmonari",
+    "私刑": "linc^"
+  },
+  "retired_identifiers": {
+    "sorp": {
+      "k": "木",
+      "id": "s",
+      "band": "pejvo",
+      "F": 2,
+      "P": -0.999
+    },
+    "okrom": {
+      "k": "木",
+      "id": "ok",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "orikterop": {
+      "k": "兽",
+      "id": "ot",
+      "band": "piv",
+      "F": 1,
+      "P": 0.161
+    },
+    "orikteropod": {
+      "k": "兽",
+      "id": "od",
+      "band": "piv",
+      "F": 1,
+      "P": 0.107
+    },
+    "pulmonari": {
+      "k": "草",
+      "id": "pulm",
+      "band": "piv",
+      "F": 1,
+      "P": -0.093
+    },
+    "linc^": {
+      "k": "刑",
+      "id": "l",
+      "band": "pejvo",
+      "F": 3,
+      "P": -0.986
+    }
+  },
+  "reverse_compatibility": {
+    "木ˢ": "sorp",
+    "木ᴼᴷ": "okrom",
+    "兽ᴼᵀ": "orikterop",
+    "兽ᴼᴰ": "orikteropod",
+    "草ᴾᵁᴸᴹ": "pulmonari",
+    "刑ᴸ": "linc^"
+  },
+  "fixed_identifier_group": "果",
+  "retained_group_identifiers": [
+    {
+      "root": "silikv",
+      "new_k": "果",
+      "new_id": "s"
+    }
+  ],
+  "assignment_roots": [
+    "sorp",
+    "okrom",
+    "orikterop",
+    "orikteropod",
+    "pulmonari",
+    "linc^"
+  ],
+  "linked_roots": [],
+  "rationale_by_root": {
+    "sorp": "PIV の sorp/o はナナカマド属 Sorbus の果実で、木そのものは sorpujo。sorpo を見て果実を思い出せる「果」を選んだ。果実一般の frukt＝果 と、さやを表す silikv＝果ˢ の位置を保ち、sorp は 果ˢᴿ とする。",
+    "okrom": "バルサの木を含む属 Ochroma。中国語の属名は「轻木属」、バルサの樹種名にも「轻木」が使われる。「轻」は材の軽さ、「木」は樹木・木材を示し、バルサの特徴と実在の名称が重なる。",
+    "orikterop": "ツチブタ Orycteropus afer とその属を指す。地面を掘る習性と豚に似た鼻を思い出せる「土豚」は中国語名で、日本語名ツチブタの漢字表記とも一致する。分類は管歯目。PIV の本見出しで短い orikterop に無印を割り当てる。",
+    "orikteropod": "PIV は orikteropo と orikteropodo を同じ定義の下に併記する。同じ動物を「土豚」で共用し、より長い語形の手掛かりとして上付きᴼᴰを添える。前からの識別子も同じ。",
+    "pulmonari": "ムラサキ科の Pulmonaria 属。中国の植物誌では「肺草属」、PIV でも pulmoherbo と言い換える。属名の pulmon- はラテン語の肺に由来し、斑入りの葉を肺に見立てた命名とされる。「肺」は語源、「草」は植物を示す。語根 pulmonari は一まとまりのまま扱う。",
+    "linc^": "linĉi は正式の裁判を経ず、集団が人を処刑すること。刑だけでは手続によらず集団が制裁を加える点が出ず、「私」は公的な裁判権の外で行うこと、「刑」は処罰を示す。日本語の日常語「リンチ」には集団暴行まで含む広い用法があり、訳語の全用法を同一視しない。"
+  },
+  "references": {
+    "sorp": [
+      "PIV2020.html（sorp/o、109620行から）",
+      "https://www.reta-vortaro.de/revo/art/sorp.html"
+    ],
+    "okrom": [
+      "PIV2020.html（okrom/o、83328行から）",
+      "https://www.forestry.gov.cn/u/cms/www/202503/19164151jzlw.pdf#page=6",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:26001-1"
+    ],
+    "orikterop": [
+      "PIV2020.html（orikterop/o、84869行から）",
+      "https://www.ecnu.edu.cn/info/1094/55848.htm",
+      "https://nikkoku-tomonokai.japanknowledge.jp/detail.php?id=143929"
+    ],
+    "orikteropod": [
+      "PIV2020.html（orikteropod/o、84869行から）"
+    ],
+    "pulmonari": [
+      "PIV2020.html（pulmonari/o、96986行から）",
+      "https://www.iplant.cn/foc/pdf/Boraginaceae.pdf#page=29",
+      "https://ipm.missouri.edu/meg/2023/2/lungwort-DT/"
+    ],
+    "linc^": [
+      "PIV2020.html（linĉ/i、70273行から）",
+      "https://www.reta-vortaro.de/revo/art/lincx.html"
+    ]
+  },
+  "retained_decision": {
+    "alopekur": "スズメノテッポウ属の草。日本語名・中国語名「看麦娘属」とも「狐尾」の二字から直ちに判別できるとは限らず、草を外す利点が薄いので現行を保つ。",
+    "silikv": "さや状の果実に割り当てられた 果ˢ はすでに読みが定着している。新しい sorp が果を共用しても、この識別子を保つ。"
+  },
+  "under_review": {}
+}

@@ -842,9 +842,7 @@ kuri疗	kuriterapi	語根表
 兽ᴹᵁ	mungot	語根表	
 兽ᴹᶻ	mazam	語根表	
 兽ᴺ	nazu	語根表	
-兽ᴼᴰ	orikteropod	語根表	
 兽ᴼᴷ	okapi	語根表	
-兽ᴼᵀ	orikterop	語根表	
 兽ᴾ	pudu	語根表	
 兽ᴾᴿ	procion	語根表	
 兽ᵀ	teri	語根表	
@@ -1061,7 +1059,6 @@ kuri疗	kuriterapi	語根表
 刊	revu	語根表	
 刊ᴹ	magazin	語根表	
 刑	kriminal	語根表	
-刑ᴸ	linc^	語根表	
 划	plan	語根表	
 划ˢ	strek	語根表	
 划ˢᴷ	skarifik	語根表	
@@ -1987,6 +1984,8 @@ kuri疗	kuriterapi	語根表
 土学家	grundolog	語根表	
 土源ᴳ	grundgenez	語根表	
 土著	indig^en	語根表	
+土豚	orikterop	語根表	
+土豚ᴼᴰ	orikteropod	語根表	
 土黄	kaki	語根表	
 圣	sankt	語根表	
 圣ˢᴷ	sakral	語根表	
@@ -4015,7 +4014,6 @@ kuri疗	kuriterapi	語根表
 期ᴾ	period	語根表	
 期ᵀ	trimestr	語根表	
 木	lign	語根表	
-木ˢ	sorp	語根表	
 木ˢˢ	sasafras	語根表	
 木ˢᴬ	sparti	語根表	
 木ˢᴬᴺ	santal	語根表	
@@ -4207,7 +4205,6 @@ kuri疗	kuriterapi	語根表
 木ᴺᴿ	neri	語根表	
 木ᴼ	orn	語根表	
 木ᴼˢ	osmant	語根表	
-木ᴼᴷ	okrom	語根表	
 木ᴼᴸ	oleandr	語根表	
 木ᴼᴾ	opul	語根表	
 木ᴼᵀ	oleastr	語根表	
@@ -4403,6 +4400,7 @@ kuri疗	kuriterapi	語根表
 林ᶠ	forst	語根表	
 果	frukt	語根表	
 果ˢ	silikv	語根表	
+果ˢᴿ	sorp	語根表	
 果ᴬ	aniz	語根表	
 果ᴬᴸ	aliz	語根表	
 果ᴱ	eriobotri	語根表	
@@ -6434,6 +6432,7 @@ kuri疗	kuriterapi	語根表
 禾ᴳᴿ	gramin	語根表	
 私	privat	語根表	
 私ᴾᵀ	partikular	語根表	
+私刑	linc^	語根表	
 秃	kalv	語根表	
 秃ᴬ	alopeci	語根表	
 秃鹰	vultur	語根表	
@@ -7130,6 +7129,7 @@ kuri疗	kuriterapi	語根表
 肺ᴾᴺ病ᴾ	pneu^monopati	語根表	
 肺ᴾᴺ除ᴱᴷ	pneu^monektomi	語根表	
 肺炎ᵀ	pulmit	語根表	
+肺草	pulmonari	語根表	
 肾	ren	語根表	
 肾ᴺ	nefr	語根表	
 肾ᴺ学ᴸᴳ	nefrologi	語根表	
@@ -7968,7 +7968,6 @@ kuri疗	kuriterapi	語根表
 草ᴾᵀ	pejotl	語根表	
 草ᴾᵁ	portulak	語根表	
 草ᴾᵁᴸ	pulsatil	語根表	
-草ᴾᵁᴸᴹ	pulmonari	語根表	
 草ᴾᶠ	pasiflor	語根表	
 草ᴾᶻ	pozidoni	語根表	
 草ᴾⱽ	papaver	語根表	
@@ -9221,6 +9220,7 @@ kuri疗	kuriterapi	語根表
 轴线	trace	語根表	
 轴计ᴹ	aksiometr	語根表	
 轻	leg^er	語根表	
+轻木	okrom	語根表	
 轻浮	frivol	語根表	
 载	s^arg^	語根表	
 载体	vehikl	語根表	
