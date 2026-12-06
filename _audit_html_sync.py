@@ -40,6 +40,7 @@ def tsv(path: Path) -> list[dict]:
 
 
 def injected_rows(path: Path) -> list[dict]:
+    leucine, = (r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root']=='leu^cin')
     result = []
     for line in text(path).splitlines():
         left = line.find('⟦')
@@ -54,6 +55,8 @@ def injected_rows(path: Path) -> list[dict]:
         if match:
             level, gloss = match[1], gloss[match.end():]
         gloss = re.sub(r'##.*$', '', gloss).strip()
+        if line[:left]=='leu^cin/o':
+            gloss=leucine
         # The generator's .NET Substring limit is 56 UTF-16 code units.
         gloss = gloss.encode('utf-16-le')[:112].decode('utf-16-le', errors='surrogatepass')
         result.append(dict(h=line[:left], k=line[left + 1:right], g=gloss, lv=level))

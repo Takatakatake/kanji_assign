@@ -36,10 +36,6 @@ if(-not $ontBeing -or ((DispGet 'bi') + $ontBeing) -cne (DispGet 'biont')){
   throw 'Learner and scholarly biont displays disagree'
 }
 $hsep['bi/ont/o'] = @{ont=$ontBeing}
-# 化学の異性体義は、学習者版のイソプロピル基の2見出しでだけ適用する。
-foreach($head in @('izo/prop/il/o','izo/prop/il/benzen/o')){
-  $hsep[$head] = @{izo='异ᴵ'}
-}
 $karpAnat = $hsegDisp["karp`t腕"]; if(-not $karpAnat){ throw "[台帳不整合] karp→腕 の homonym 行が無い(_build_homonym.ps1 の meta/karp sep 行を確認)" }
 $lupPlant = $hsegDisp["lup`t豆"]; if(-not $lupPlant){ throw "[台帳不整合] lup→豆 の homonym 行が無い" }
 # ================= 2026-07-27 第15レンズ「一語根多義の裁定線」: amb行の実現(表駆動) =================

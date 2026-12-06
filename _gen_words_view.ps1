@@ -17,6 +17,8 @@ function JEsc([string]$s){
   return $s.Replace('\','\\').Replace('"','\"').Replace("`t",' ').Replace('<',([char]92+'u003c'))
 }
 
+$leucineGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | Where-Object root -ceq 'leu^cin')
+if($leucineGloss.Count -ne 1){throw 'Missing reviewed leucine gloss'}
 $sb = New-Object System.Text.StringBuilder
 [void]$sb.Append('[')
 $n = 0
@@ -33,6 +35,7 @@ foreach($line in $lines){
   if($m.Success){ $lv = $m.Groups[1].Value; $rest = $rest.Substring($m.Length) }
   # 語義: 内部タグ ## 以降を除去・トリム・長すぎは切詰
   $g = ($rest -replace '##.*$','').Trim()
+  if($head -ceq 'leu^cin/o'){ $g = $leucineGloss[0].gloss }
   if($g.Length -gt 56){ $g = $g.Substring(0,56) }
   if($n -gt 0){ [void]$sb.Append(',') }
   [void]$sb.Append('{"h":"').Append((JEsc $head)).Append('","k":"').Append((JEsc $kanji)).Append('","g":"').Append((JEsc $g)).Append('","lv":"').Append((JEsc $lv)).Append('"}')

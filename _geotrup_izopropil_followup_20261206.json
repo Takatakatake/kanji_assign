@@ -1,0 +1,207 @@
+{
+  "approval": "利用者が指定した2件の採用と3件の維持。izopropilの前回の採用判断をこの語根に限って更新する。",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-06",
+  "changes": [
+    {
+      "root": "geotrup",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴳ",
+      "new_disp": "甲ᴳ",
+      "old_row": {
+        "root": "geotrup",
+        "kanji": "虫",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "虫ᴳ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "geotrup",
+        "kanji": "甲",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "甲ᴳ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "izopropil",
+      "old_k": "异丙",
+      "new_k": "等丙",
+      "old_disp": "异丙",
+      "new_disp": "等丙",
+      "old_row": {
+        "root": "izopropil",
+        "kanji": "异丙",
+        "id": "",
+        "id_super": "",
+        "disp": "异丙",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "异丙"
+      },
+      "new_row": {
+        "root": "izopropil",
+        "kanji": "等丙",
+        "id": "",
+        "id_super": "",
+        "disp": "等丙",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等丙"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "geotrup",
+    "izopropil"
+  ],
+  "linked_roots": [],
+  "expected_priority_rows": {
+    "geotrup": {
+      "root": "geotrup",
+      "k": "甲",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "7",
+      "E": "1.4",
+      "D": "5",
+      "P": "-0.613"
+    },
+    "izopropil": {
+      "root": "izopropil",
+      "k": "等丙",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "9",
+      "E": "0.5294",
+      "D": "17",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "geotrup": "pejvo",
+    "izopropil": "piv"
+  },
+  "verification_controls": {
+    "kalmar": "鱼ᴷᴹ",
+    "metastabil": "超ᴹ稳",
+    "izoleu^cin": "等ᴵ亮ᴸ",
+    "izo": "等ᴵ",
+    "meta": "超ᴹ",
+    "leu^cin": "亮ᴸ",
+    "kiras": "甲",
+    "kokcinel": "甲ᴷᴷ"
+  },
+  "explicit_keep": {
+    "kalmar": "鱼ᴷᴹ",
+    "metastabil": "超ᴹ稳",
+    "izoleu^cin": "等ᴵ亮ᴸ"
+  },
+  "base_owners": {
+    "甲": "kiras",
+    "等丙": "izopropil"
+  },
+  "retired_identifiers": {
+    "geotrup": {
+      "k": "虫",
+      "id": "g",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.443
+    }
+  },
+  "retired_whole_displays": {
+    "异丙": "izopropil"
+  },
+  "reverse_compatibility": {
+    "虫ᴳ": "geotrup",
+    "异丙": "izopropil"
+  },
+  "ordinary_aliases": {
+    "异ᴵ丙基": "izopropil"
+  },
+  "supersedes": {
+    "root": "izopropil",
+    "file": "_biont_verbezen_kokcinel_izopropil_followup_20261206.json",
+    "sha256": "8f4944500e8e6b36ef1c93de4487077c2bcd1818ac57cc89192e7106a17cc961",
+    "scoped_dictionary_lines": [
+      57762,
+      60565
+    ]
+  },
+  "edition_proofs": [
+    {
+      "line": 12842,
+      "learner_rendered_head": "geotrup/o⟦甲ᴳ/o⟧",
+      "academic_rendered_head": "geotrup/o⟦甲ᴳ/o⟧"
+    },
+    {
+      "line": 48305,
+      "learner_rendered_head": "geotrup/ed/oj⟦甲ᴳ/科ᴱ/oj⟧",
+      "academic_rendered_head": "geotrup/ed/oj⟦甲ᴳ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 57762,
+      "learner_rendered_head": "izo/prop/il/benzen/o⟦等ᴵ/丙/基/benzen/o⟧",
+      "academic_rendered_head": "izopropil/benzen/o⟦等丙/benzen/o⟧"
+    },
+    {
+      "line": 60565,
+      "learner_rendered_head": "izo/prop/il/o⟦等ᴵ/丙/基/o⟧",
+      "academic_rendered_head": "izopropil/o⟦等丙/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "geotrup": "Geotrupes属はセンチコガネ科・コウチュウ目。「甲」で同じ目のテントウムシ等とのつながりを示し、無印のkirasを保って従来のᴳを継ぐ。",
+    "izopropil": "iso-の「等しい」に由来する目印を共通にするという本人の裁定を優先した。短形の等丙、学習者版のizo/prop/il=等ᴵ/丙/基を使う。化学では異性体を表すという意味と、中国語の名称「异丙基」は各字の割り当てと区別する。"
+  },
+  "retained_decision": {
+    "kalmar": "イカは頭足類。日本語の墨魚、中国語の鱿鱼、既存のsepi＝墨鱼が、水産物としての名前と「鱼」を結びつける。",
+    "metastabil": "準安定という語全体の意味を注釈で示す。語中のmetaを超ᴹで統一し、metalingvoやmetafizikoの系列として読める。",
+    "izoleu^cin": "イソロイシンを表す。既存のizo＝等ᴵとleŭcin＝亮ᴸを結び付ける。中国語名「异亮氨酸」に合わせて局所表記を増やす方式は採らない。"
+  },
+  "japanese_root_glosses": {
+    "izo": "【接頭】等しい・同じ。化学では異性体を示す",
+    "meta": "【接頭】対象を包括する・その範囲を越える。化学ではメタ位などを示す",
+    "leu^cin": "【化】ロイシン（必須アミノ酸）"
+  },
+  "references": {
+    "geotrup": [
+      "PIV2020.html:38531-38534",
+      "https://www.dcceew.gov.au/sites/default/files/documents/14-species-dung-beetle-risk-analysis.pdf#page=7"
+    ],
+    "izopropil": [
+      "PIV2020.html:49992-49994",
+      "https://www.dictionnaire-academie.fr/article/A9I2141"
+    ],
+    "kalmar": [
+      "https://www.kanjipedia.jp/kotoba/0000321700"
+    ],
+    "metastabil": [
+      "PIV2020.html:75983-75984"
+    ],
+    "izoleu^cin": [
+      "PIV2020.html:69268-69269",
+      "https://iupac.qmul.ac.uk/AminoAcid/tab1.html"
+    ]
+  },
+  "preserved_ledger_sha256": {
+    "_biont_verbezen_kokcinel_izopropil_followup_20261206.json": "8f4944500e8e6b36ef1c93de4487077c2bcd1818ac57cc89192e7106a17cc961"
+  }
+}
