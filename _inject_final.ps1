@@ -24,6 +24,12 @@ Get-Content "$dir\_homonym_disp.tsv" -Encoding UTF8 | Select-Object -Skip 1 | Fo
   $hsegNote[$seg+"`t"+$ovk]=($(if($p.Count -ge 6){$p[5]}else{''}))   # 2026-07-27 続39: 台帳の note を保持($ambRule の封印チェック用)
 }
 # 語釈scoped ルールで使う第2義disp(台帳から引く=識別子が再計算で変わっても自動追随。見つからなければ即throw=沈黙劣化を防ぐ)
+# In this single learner head the borrowed prefix has the same sense as ant in ant/onim/o.
+$antiOpposite = $hsep['ant/onim/o']['ant']
+if(-not $antiOpposite -or ($antiOpposite + (DispGet 'fraz')) -cne (DispGet 'antifraz')){
+  throw 'Learner anti/fraz and scholarly antifraz displays disagree'
+}
+$hsep['anti/fraz/o'] = @{anti=$antiOpposite}
 $karpAnat = $hsegDisp["karp`t腕"]; if(-not $karpAnat){ throw "[台帳不整合] karp→腕 の homonym 行が無い(_build_homonym.ps1 の meta/karp sep 行を確認)" }
 $lupPlant = $hsegDisp["lup`t豆"]; if(-not $lupPlant){ throw "[台帳不整合] lup→豆 の homonym 行が無い" }
 # ================= 2026-07-27 第15レンズ「一語根多義の裁定線」: amb行の実現(表駆動) =================
