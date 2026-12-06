@@ -865,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 86件
+【虫】 85件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -882,7 +882,6 @@
   elatr          虫ᴱᵀ        F=1     pejvo   
   filokser       虫ᶠᴷ        F=1     pejvo   
   fasciol        虫ᶠˢ        F=1     pejvo   
-  geotrup        虫ᴳ         F=1     pejvo   
   iksod          虫ᴵᴰ        F=1     pejvo   
   komatul        虫ᴷᴹ        F=1     pejvo   
   lumbrik        虫ᴸᴮ        F=1     pejvo   
@@ -1573,11 +1572,12 @@
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
 
-【甲】 16件
+【甲】 17件
   kiras          甲          F=15    pejvo   
   skarab         甲ˢ         F=13    pejvo   
   metil          甲ᴹ         F=7     pejvo   
   blend          甲ᴮ         F=3     pejvo   
+  geotrup        甲ᴳ         F=1     pejvo   
   harpal         甲ᴴ         F=1     pejvo   
   koleopter      甲ᴷᴸ        F=1     pejvo   
   lagri          甲ᴸ         F=1     pejvo   
@@ -5609,7 +5609,7 @@
 
 【超】 3件
   hiper          超          F=25    pref    
-  meta           超ᴹ         F=26    pejvo   
+  meta           超ᴹ         F=26    pejvo   【接頭】対象を包括する・その範囲を越える。化学ではメタ位など
   transcend      超ᵀ         F=3     pejvo   
 
 【剃】 3件
@@ -5699,7 +5699,7 @@
 
 【等】 3件
   egal           等          F=47    basic   
-  izo            等ᴵ         F=36    pref    
+  izo            等ᴵ         F=36    pref    【接頭】等しい・同じ。化学では異性体を示す
   ekvivalent     等ᴱᴷ        F=11    pejvo   
 
 【逃】 3件
@@ -5890,7 +5890,7 @@
 【亮】 3件
   hel            亮          F=27    basic   
   bril           亮ᴮ         F=30    basic   
-  leu^cin        亮ᴸ         F=2     piv     【化】イソロイシン
+  leu^cin        亮ᴸ         F=2     piv     【化】ロイシン（必須アミノ酸）
 
 【量】 3件
   kvant          量          F=20    basic   
