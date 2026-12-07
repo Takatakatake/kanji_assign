@@ -1,0 +1,173 @@
+{
+  "approval": "利用者が確定したカニとトリケラトプスの2語根の採用",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-07",
+  "changes": [
+    {
+      "root": "dromi",
+      "old_k": "虾",
+      "new_k": "蟹",
+      "old_disp": "虾ᴰᴿ",
+      "new_disp": "蟹ᴰ",
+      "old_row": {
+        "root": "dromi",
+        "kanji": "虾",
+        "id": "dr",
+        "id_super": "ᴰᴿ",
+        "disp": "虾ᴰᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虾"
+      },
+      "new_row": {
+        "root": "dromi",
+        "kanji": "蟹",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "蟹ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蟹"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "triceratop",
+      "old_k": "龙",
+      "new_k": "三角龙",
+      "old_disp": "龙ᵀ",
+      "new_disp": "三角龙",
+      "old_row": {
+        "root": "triceratop",
+        "kanji": "龙",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "龙ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "龙"
+      },
+      "new_row": {
+        "root": "triceratop",
+        "kanji": "三角龙",
+        "id": "",
+        "id_super": "",
+        "disp": "三角龙",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "三角龙"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "dromi",
+    "triceratop"
+  ],
+  "linked_roots": [],
+  "expected_priority_rows": {
+    "dromi": {
+      "root": "dromi",
+      "k": "蟹",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "5",
+      "E": "0.2632",
+      "D": "19",
+      "P": "1.128"
+    },
+    "triceratop": {
+      "root": "triceratop",
+      "k": "三角龙",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "10",
+      "E": "0.6667",
+      "D": "15",
+      "P": "0.607"
+    }
+  },
+  "expected_master_classification": {
+    "dromi": "piv",
+    "triceratop": "piv"
+  },
+  "verification_controls": {
+    "krab": "蟹",
+    "karcin": "蟹ᴷᶜ",
+    "limul": "蟹ᴸ",
+    "pagur": "蟹ᴾ",
+    "drak": "龙",
+    "trigonometri": "三角",
+    "dinosau^r": "恐龙"
+  },
+  "explicit_keep": {},
+  "base_owners": {
+    "蟹": "krab",
+    "三角龙": "triceratop"
+  },
+  "retired_identifiers": {
+    "dromi": {
+      "k": "虾",
+      "id": "dr",
+      "band": "piv",
+      "F": 1,
+      "P": 0.04
+    },
+    "triceratop": {
+      "k": "龙",
+      "id": "t",
+      "band": "piv",
+      "F": 1,
+      "P": -0.793
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "虾ᴰᴿ": "dromi",
+    "龙ᵀ": "triceratop"
+  },
+  "edition_proofs": [
+    {
+      "line": 46939,
+      "learner_rendered_head": "dromi/o⟦蟹ᴰ/o⟧",
+      "academic_rendered_head": "dromi/o⟦蟹ᴰ/o⟧"
+    },
+    {
+      "line": 56425,
+      "learner_rendered_head": "triceratop/o⟦三角龙/o⟧",
+      "academic_rendered_head": "triceratop/o⟦三角龙/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "dromi": "Dromia は、海綿を背負うカイカムリ科のカニの属。短尾下目に分類され、台湾の専門資料でも綿蟹屬と呼ばれる。エビを思わせる虾から蟹に改めて、無印の krab と他のカニを保ったまま ᴰ で区別する。",
+    "triceratop": "白亜紀後期の角竜。眉の上の二本と鼻の上の一本を三＋角で示し、龙で恐竜を連想できる。三角龙は中国科学院でも Triceratops の名に用いられる。学名末尾の ōps は顔を意味する。中国名の龙を採り、エスペラントの語根 triceratop と名詞語尾 o の区切りを保つ。独立語根は一つのため、三角と龙の複合読みとの区別だけで識別子を加えない。"
+  },
+  "references": {
+    "PIV2020": {
+      "dromi": {
+        "line": 24501,
+        "heading": "dromi/o",
+        "genus": "Dromia"
+      },
+      "triceratop": {
+        "line": 121068,
+        "heading": "triceratop/o",
+        "genus": "Triceratops"
+      }
+    },
+    "classification_dromi": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=98305&source=to_print",
+    "taiwan_genus": "https://www.vliz.be/imisdocs/publications/ocrd/245749.pdf#page=50",
+    "chinese_name": "https://ivpp.cas.cn/xwdt/tpxw/201811/t20181103_5153872.html",
+    "greek_name": "https://goshouramuseum.jp/wp-content/uploads/2023/12/BCPP-Lesson_Book-English.pdf#page=182"
+  },
+  "preserved_ledger_sha256": {
+    "_geotrup_izopropil_followup_20261206.json": "5adb03aaa6a30a65e4be111e8ff039879d3c657e4aa6e0c106f66eea99df472b"
+  }
+}
