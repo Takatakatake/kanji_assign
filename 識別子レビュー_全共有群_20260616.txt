@@ -1441,31 +1441,6 @@
   vakame         藻ⱽ         F=1     piv     
   volvok         藻ⱽᴸ        F=1     piv     
 
-【龙】 23件
-  drak           龙          F=9     pejvo   
-  angvis         龙ᴬᴺ        F=1     pejvo   
-  bazilisk       龙ᴮ         F=1     pejvo   
-  gek            龙ᴳ         F=1     pejvo   
-  igvan          龙ᴵ         F=1     pejvo   
-  skink          龙ˢᴷ        F=1     pejvo   
-  varan          龙ⱽ         F=1     pejvo   
-  agam           龙ᴬ         F=2     piv     
-  akonti         龙ᴬᴷ        F=1     piv     
-  apatosau^r     龙ᴬᴾ        F=1     piv     
-  eu^ripterigi   龙ᴱ         F=1     piv     
-  molok          龙ᴹ         F=1     piv     
-  moloh^         龙ᴹᴴ̂       F=1     piv     
-  mozasau^r      龙ᴹᶻ        F=1     piv     
-  pleziosau^r    龙ᴾ         F=1     piv     
-  pterodaktil    龙ᴾᴰ        F=1     piv     
-  pteranodont    龙ᴾᵀ        F=1     piv     
-  ramforink      龙ᴿ         F=1     piv     
-  scink          龙ˢ         F=1     piv     
-  sfenodont      龙ˢᶠ        F=1     piv     
-  stegosau^r     龙ˢᴳ        F=1     piv     
-  stelion        龙ˢᵀ        F=1     piv     
-  triceratop     龙ᵀ         F=1     piv     
-
 【贝】 22件
   konk           贝          F=16    basic   
   folad          贝ᶠ         F=1     pejvo   
@@ -1490,6 +1465,30 @@
   tridakn        贝ᵀᴷ        F=1     piv     
   testacel       贝ᵀˢ        F=1     piv     
 
+【龙】 22件
+  drak           龙          F=9     pejvo   
+  angvis         龙ᴬᴺ        F=1     pejvo   
+  bazilisk       龙ᴮ         F=1     pejvo   
+  gek            龙ᴳ         F=1     pejvo   
+  igvan          龙ᴵ         F=1     pejvo   
+  skink          龙ˢᴷ        F=1     pejvo   
+  varan          龙ⱽ         F=1     pejvo   
+  agam           龙ᴬ         F=2     piv     
+  akonti         龙ᴬᴷ        F=1     piv     
+  apatosau^r     龙ᴬᴾ        F=1     piv     
+  eu^ripterigi   龙ᴱ         F=1     piv     
+  molok          龙ᴹ         F=1     piv     
+  moloh^         龙ᴹᴴ̂       F=1     piv     
+  mozasau^r      龙ᴹᶻ        F=1     piv     
+  pleziosau^r    龙ᴾ         F=1     piv     
+  pterodaktil    龙ᴾᴰ        F=1     piv     
+  pteranodont    龙ᴾᵀ        F=1     piv     
+  ramforink      龙ᴿ         F=1     piv     
+  scink          龙ˢ         F=1     piv     
+  sfenodont      龙ˢᶠ        F=1     piv     
+  stegosau^r     龙ˢᴳ        F=1     piv     
+  stelion        龙ˢᵀ        F=1     piv     
+
 【花】 20件
   flor           花          F=87    basic   
   gerani         花ᴳ         F=3     pejvo   
@@ -1512,27 +1511,6 @@
   ciklamen       花ᶜ         F=1     piv     
   krokus         花ᴷ         F=1     piv     
 
-【虾】 19件
-  kankr          虾          F=4     basic   
-  astak          虾ᴬˢ        F=1     pejvo   
-  onisk          虾ᴼ         F=1     pejvo   
-  salikok        虾ˢ         F=1     pejvo   
-  Leandr         虾ᴸᴱ        F=2     piv     【動】テナガエビ
-  leandr         虾ᴸᴺ        F=2     piv     【動】テナガエビ
-  armadilidi     虾ᴬ         F=1     piv     
-  birg           虾ᴮ         F=1     piv     
-  dafni          虾ᴰ         F=1     piv     
-  dromi          虾ᴰᴿ        F=1     piv     
-  gamar          虾ᴳ         F=1     piv     
-  krangon        虾ᴷᴺ        F=1     piv     
-  kril           虾ᴷᴿ        F=1     piv     
-  lepad          虾ᴸ         F=1     piv     
-  nau^pli        虾ᴺ         F=1     piv     
-  pene           虾ᴾ         F=1     piv     
-  pandal         虾ᴾᴰ        F=1     piv     
-  palemon        虾ᴾᴸ        F=1     piv     
-  talitr         虾ᵀ         F=1     piv     
-
 【羊齿】 18件
   filik          羊齿         F=9     pejvo   
   osmund         羊齿ᴼ        F=1     pejvo   
@@ -1552,6 +1530,26 @@
   platiceri      羊齿ᴾᵀ       F=1     piv     
   selaginel      羊齿ˢ        F=1     piv     
   skolopendri    羊齿ˢᴷ       F=1     piv     
+
+【虾】 18件
+  kankr          虾          F=4     basic   
+  astak          虾ᴬˢ        F=1     pejvo   
+  onisk          虾ᴼ         F=1     pejvo   
+  salikok        虾ˢ         F=1     pejvo   
+  Leandr         虾ᴸᴱ        F=2     piv     【動】テナガエビ
+  leandr         虾ᴸᴺ        F=2     piv     【動】テナガエビ
+  armadilidi     虾ᴬ         F=1     piv     
+  birg           虾ᴮ         F=1     piv     
+  dafni          虾ᴰ         F=1     piv     
+  gamar          虾ᴳ         F=1     piv     
+  krangon        虾ᴷᴺ        F=1     piv     
+  kril           虾ᴷᴿ        F=1     piv     
+  lepad          虾ᴸ         F=1     piv     
+  nau^pli        虾ᴺ         F=1     piv     
+  pene           虾ᴾ         F=1     piv     
+  pandal         虾ᴾᴰ        F=1     piv     
+  palemon        虾ᴾᴸ        F=1     piv     
+  talitr         虾ᵀ         F=1     piv     
 
 【瓜】 17件
   melon          瓜          F=5     basic   
@@ -2977,6 +2975,13 @@
   faktor         因ᶠ         F=8     basic   
   eti            因ᴱ         F=3     pejvo   
 
+【蟹】 5件
+  krab           蟹          F=3     basic   
+  limul          蟹ᴸ         F=1     pejvo   
+  pagur          蟹ᴾ         F=1     pejvo   
+  dromi          蟹ᴰ         F=1     piv     
+  karcin         蟹ᴷᶜ        F=1     piv     
+
 【角】 5件
   angul          角          F=85    basic   
   korn           角ᴷ         F=33    basic   
@@ -3814,12 +3819,6 @@
   solv           解ˢ         F=31    basic   
   liz            解ᴸ         F=19    suf     【化】溶解・分解
   disoci         解ᴰ         F=5     pejvo   
-
-【蟹】 4件
-  krab           蟹          F=3     basic   
-  limul          蟹ᴸ         F=1     pejvo   
-  pagur          蟹ᴾ         F=1     pejvo   
-  karcin         蟹ᴷᶜ        F=1     piv     
 
 【奇】 4件
   strang         奇          F=8     basic   
