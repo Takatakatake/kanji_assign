@@ -865,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 82件
+【虫】 81件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -946,7 +946,6 @@
   trogi          虫ᵀᴳ        F=1     piv     
   tenebri        虫ᵀᴺ        F=1     piv     
   trips          虫ᵀᴿ        F=1     piv     
-  vukeri         虫ⱽᴷ        F=1     piv     
   zigen          虫ᶻ         F=1     piv     
 
 【菊】 70件
@@ -1863,17 +1862,6 @@
   akcidenc       偶ᴬ         F=2     piv     【哲】偶有性
   aleator        偶ᴬᴸ        F=1     piv     
 
-【古】 9件
-  antikv         古          F=6     basic   
-  arkeo          古ᴬᴼ        F=6     pejvo   
-  arka           古ᴬᴿ        F=4     pejvo   
-  paleont        古ᴾᴺ        F=3     pejvo   
-  arh^e          古ᴬᴴ̂       F=2     pejvo   古い・始原の
-  paleo          古ᴾ         F=2     pejvo   
-  arh^a          古ᴬᴬ        F=1     pejvo   
-  arkaik         古ᴬᴵ        F=1     pejvo   
-  arh^aik        古ᴬᴷ        F=1     pejvo   
-
 【射】 9件
   paf            射          F=46    basic   
   radi           射ᴿ         F=120   basic   
@@ -2035,6 +2023,16 @@
   tiar           冠ᵀ         F=1     pejvo   
   kalot          冠ᴷᴸ        F=2     piv     【数】球冠
   koronari       冠ᴷᴿ        F=2     piv     【解】冠状動脈(の)
+
+【古】 8件
+  antikv         古          F=6     basic   
+  arkeo          古ᴬᴼ        F=6     pejvo   
+  arka           古ᴬᴿ        F=4     pejvo   
+  arh^e          古ᴬᴴ̂       F=2     pejvo   古い・始原の
+  paleo          古ᴾ         F=2     pejvo   
+  arh^a          古ᴬᴬ        F=1     pejvo   
+  arkaik         古ᴬᴵ        F=1     pejvo   
+  arh^aik        古ᴬᴷ        F=1     pejvo   
 
 【散】 8件
   dis            散          F=205   pref    
@@ -8569,6 +8567,10 @@
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
+
+【丝虫】 2件
+  filari         丝虫         F=3     piv     【動】糸状虫・フィラリア
+  vukeri         丝虫ⱽ        F=1     piv     
 
 【丝分】 2件
   mitoz          丝分         F=2     piv     【生】有糸分裂

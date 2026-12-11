@@ -1,0 +1,339 @@
+{
+  "approval": "vukeri・paleontの採用、古生物学者・古生物学への連動、filari・etikedの維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "vukeri",
+      "old_k": "虫",
+      "new_k": "丝虫",
+      "old_disp": "虫ⱽᴷ",
+      "new_disp": "丝虫ⱽ",
+      "old_row": {
+        "root": "vukeri",
+        "kanji": "虫",
+        "id": "vk",
+        "id_super": "ⱽᴷ",
+        "disp": "虫ⱽᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "vukeri",
+        "kanji": "丝虫",
+        "id": "v",
+        "id_super": "ⱽ",
+        "disp": "丝虫ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "丝虫"
+      },
+      "new_id": "v",
+      "k_changed": true
+    },
+    {
+      "root": "paleont",
+      "old_k": "古",
+      "new_k": "古ᴾ在ᴼ",
+      "old_disp": "古ᴾᴺ",
+      "new_disp": "古ᴾ在ᴼ",
+      "old_row": {
+        "root": "paleont",
+        "kanji": "古",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "古ᴾᴺ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "古"
+      },
+      "new_row": {
+        "root": "paleont",
+        "kanji": "古ᴾ在ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ在ᴼ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "古ᴾ在ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "paleontolog",
+      "old_k": "古ᴾᴺ学家",
+      "new_k": "古ᴾ在ᴼ学家",
+      "old_disp": "古ᴾᴺ学家",
+      "new_disp": "古ᴾ在ᴼ学家",
+      "old_row": {
+        "root": "paleontolog",
+        "kanji": "古ᴾᴺ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾᴺ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾᴺ学家"
+      },
+      "new_row": {
+        "root": "paleontolog",
+        "kanji": "古ᴾ在ᴼ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ在ᴼ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾ在ᴼ学家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "paleontologi",
+      "old_k": "古ᴾᴺ学ᴸᴳ",
+      "new_k": "古ᴾ在ᴼ学ᴸᴳ",
+      "old_disp": "古ᴾᴺ学ᴸᴳ",
+      "new_disp": "古ᴾ在ᴼ学ᴸᴳ",
+      "old_row": {
+        "root": "paleontologi",
+        "kanji": "古ᴾᴺ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾᴺ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾᴺ学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "paleontologi",
+        "kanji": "古ᴾ在ᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ在ᴼ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾ在ᴼ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "vukeri",
+    "paleont"
+  ],
+  "linked_roots": [
+    "paleontolog",
+    "paleontologi"
+  ],
+  "pending_decisions": {
+    "reklam": "同じ『宣』を使う語根との比較を希望。宣ᴿは現行のまま採否保留。"
+  },
+  "expected_priority_rows": {
+    "vukeri": {
+      "root": "vukeri",
+      "k": "丝虫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "paleont": {
+      "root": "paleont",
+      "k": "古ᴾ在ᴼ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "-0.477"
+    },
+    "paleontolog": {
+      "root": "paleontolog",
+      "k": "古ᴾ在ᴼ学家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "29",
+      "lat": "11",
+      "E": "0.3793",
+      "D": "29",
+      "P": "5"
+    },
+    "paleontologi": {
+      "root": "paleontologi",
+      "k": "古ᴾ在ᴼ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "12",
+      "E": "0.6316",
+      "D": "19",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "vukeri": "piv",
+    "paleont": "content",
+    "paleontolog": "piv",
+    "paleontologi": "piv"
+  },
+  "verification_controls": {
+    "filari": "丝虫",
+    "etiked": "标ᴱ",
+    "reklam": "宣ᴿ",
+    "biont": "生ᴮᴵ在ᴼ",
+    "ont": "将",
+    "paleo": "古ᴾ",
+    "ontogenez": "在ᴼ源ᴳ"
+  },
+  "explicit_keep": {
+    "etiked": "标ᴱ",
+    "filari": "丝虫"
+  },
+  "retained_reasons": {
+    "etiked": "13画を追加する「标签」は採らず、物や情報を識別する標識を表す9画の「标」と、既存の識別子ᴱを用いる。",
+    "filari": "PIVでも vukeri と関係のある既存の丝虫の無印を保ち、vukeri のみ語頭ⱽを添える。"
+  },
+  "base_owners": {
+    "丝虫": "filari"
+  },
+  "retired_identifiers": {
+    "vukeri": {
+      "k": "虫",
+      "id": "vk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.393
+    },
+    "paleont": {
+      "k": "古",
+      "id": "pn",
+      "band": "pejvo",
+      "F": 3,
+      "P": -1.306
+    }
+  },
+  "retired_whole_displays": {
+    "古ᴾᴺ学家": "paleontolog",
+    "古ᴾᴺ学ᴸᴳ": "paleontologi"
+  },
+  "reverse_compatibility": {
+    "虫ⱽᴷ": "vukeri",
+    "古ᴾᴺ": "paleont",
+    "古ᴾᴺ学家": "paleontolog",
+    "古ᴾᴺ学ᴸᴳ": "paleontologi"
+  },
+  "edition_proofs": [
+    {
+      "line": 29074,
+      "learner_rendered_head": "paleont/o/logi/o⟦古ᴾ在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "paleontologi/o⟦古ᴾ在ᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 29075,
+      "learner_rendered_head": "paleont/o/log/o⟦古ᴾ在ᴼ/o/学家/o⟧",
+      "academic_rendered_head": "paleontolog/o⟦古ᴾ在ᴼ学家/o⟧"
+    },
+    {
+      "line": 56991,
+      "learner_rendered_head": "vukeri/o⟦丝虫ⱽ/o⟧",
+      "academic_rendered_head": "vukeri/o⟦丝虫ⱽ/o⟧"
+    },
+    {
+      "line": 60194,
+      "learner_rendered_head": "mikro/paleont/o/logi/o⟦微/古ᴾ在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "mikro/paleontologi/o⟦微/古ᴾ在ᴼ学ᴸᴳ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "vukeri": "PIV の vukerio は Wuchereria 属で、filario の旧義にも vukerio がある。日本語の属名「糸状虫属」、中国語の種名「班氏丝虫」と細い糸状の姿が一致する。糸状虫をすでに示す filari＝丝虫 と本体を共用し、属名には語頭のⱽを添える。",
+    "paleont": "古生物学の国際語にある paléo-（古い）と onto-（存在するもの）を表す。paleo＝古ᴾ と biont＝生ᴮᴵ在ᴼ の語源要素をそのまま使う。古生物学・微古生物学の既存の教育用分解では paleont を一まとまりに保ち、文法上の将然分詞 -ont-＝将 も従来どおり使う。",
+    "paleontolog": "古生物学者。paleont の採用に連動して古ᴾ在ᴼとし、学者を表す従来の学家を続ける。通常入力の paleont/o/log/o と語根指定時の読み分けを保つ。",
+    "paleontologi": "古生物学。paleont の採用に連動して古ᴾ在ᴼとし、学問の従来表記 学ᴸᴳ を続ける。通常入力の paleont/o/logi/o と語根指定時の読み分けを保つ。"
+  },
+  "references": {
+    "PIV2020": {
+      "vukeri": {
+        "line": 127763,
+        "heading": "vukeri/o"
+      },
+      "filari": {
+        "line": 32760,
+        "heading": "filari/o"
+      },
+      "paleontolog": {
+        "line": 86080,
+        "heading": "paleontolog/o（学問名は同じ項の ~i/o）"
+      },
+      "etiked": {
+        "line": 29656,
+        "heading": "etiked/o"
+      }
+    },
+    "filari_JA": "https://www.mhlw.go.jp/content/10701000/001501598.pdf#page=240",
+    "filari_ZH": "https://www.ndcpa.gov.cn/jbkzzx/jscb/1656328591374094336/LdFjrhBa.pdf#page=18",
+    "paleont": "https://www.dictionnaire-academie.fr/article/A9P0146",
+    "dec6": "_biont_verbezen_kokcinel_izopropil_followup_20261206.json",
+    "july": "_homonym.tsv L102"
+  },
+  "preserved_ledger_sha256": {
+    "_spat_cece_glosin_followup_20261211.json": "8ac0a9e2467a62280c5dbc57795d2ef9a38021ab107c95b164ebe34806eeb5af"
+  },
+  "mirror_proof_updates": [
+    {
+      "root": "paleontolog",
+      "old": [
+        {
+          "line": 29075,
+          "learner_rendered_head": "paleont/o/log/o⟦古ᴾᴺ/o/学家/o⟧",
+          "academic_rendered_head": "paleontolog/o⟦古ᴾᴺ学家/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 29075,
+          "learner_rendered_head": "paleont/o/log/o⟦古ᴾ在ᴼ/o/学家/o⟧",
+          "academic_rendered_head": "paleontolog/o⟦古ᴾ在ᴼ学家/o⟧"
+        }
+      ]
+    },
+    {
+      "root": "paleontologi",
+      "old": [
+        {
+          "line": 29074,
+          "learner_rendered_head": "paleont/o/logi/o⟦古ᴾᴺ/o/学ᴸᴳ/o⟧",
+          "academic_rendered_head": "paleontologi/o⟦古ᴾᴺ学ᴸᴳ/o⟧"
+        },
+        {
+          "line": 60194,
+          "learner_rendered_head": "mikro/paleont/o/logi/o⟦微/古ᴾᴺ/o/学ᴸᴳ/o⟧",
+          "academic_rendered_head": "mikro/paleontologi/o⟦微/古ᴾᴺ学ᴸᴳ/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 29074,
+          "learner_rendered_head": "paleont/o/logi/o⟦古ᴾ在ᴼ/o/学ᴸᴳ/o⟧",
+          "academic_rendered_head": "paleontologi/o⟦古ᴾ在ᴼ学ᴸᴳ/o⟧"
+        },
+        {
+          "line": 60194,
+          "learner_rendered_head": "mikro/paleont/o/logi/o⟦微/古ᴾ在ᴼ/o/学ᴸᴳ/o⟧",
+          "academic_rendered_head": "mikro/paleontologi/o⟦微/古ᴾ在ᴼ学ᴸᴳ/o⟧"
+        }
+      ]
+    }
+  ]
+}
