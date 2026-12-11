@@ -1,0 +1,318 @@
+{
+  "approval": "利用者が確定した生物3語根の更新・独立語根anodの新規割り当て・katodとsunの維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-11",
+  "changes": [
+    {
+      "root": "serval",
+      "old_k": "兽",
+      "new_k": "猫",
+      "old_disp": "兽ˢ",
+      "new_disp": "猫ˢ",
+      "old_row": {
+        "root": "serval",
+        "kanji": "兽",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "兽ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "serval",
+        "kanji": "猫",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "猫ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猫"
+      },
+      "new_id": "s",
+      "k_changed": true,
+      "new_root": false
+    },
+    {
+      "root": "pudu",
+      "old_k": "兽",
+      "new_k": "鹿",
+      "old_disp": "兽ᴾ",
+      "new_disp": "鹿ᴾ",
+      "old_row": {
+        "root": "pudu",
+        "kanji": "兽",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "兽ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "pudu",
+        "kanji": "鹿",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "鹿ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "p",
+      "k_changed": true,
+      "new_root": false
+    },
+    {
+      "root": "ojstr",
+      "old_k": "虫",
+      "new_k": "蝇",
+      "old_disp": "虫ᴼ",
+      "new_disp": "蝇ᴼ",
+      "old_row": {
+        "root": "ojstr",
+        "kanji": "虫",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "虫ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "ojstr",
+        "kanji": "蝇",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "蝇ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蝇"
+      },
+      "new_id": "o",
+      "k_changed": true,
+      "new_root": false
+    },
+    {
+      "root": "anod",
+      "old_k": "",
+      "new_k": "阳",
+      "old_disp": "",
+      "new_disp": "阳ᴬ",
+      "old_row": null,
+      "new_row": {
+        "root": "anod",
+        "kanji": "阳",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "阳ᴬ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "阳"
+      },
+      "new_id": "a",
+      "k_changed": true,
+      "new_root": true
+    }
+  ],
+  "assignment_roots": [
+    "serval",
+    "pudu",
+    "ojstr",
+    "anod"
+  ],
+  "new_roots": [
+    "anod"
+  ],
+  "linked_roots": [],
+  "expected_priority_rows": {
+    "serval": {
+      "root": "serval",
+      "k": "猫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "pudu": {
+      "root": "pudu",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "4",
+      "E": "0.3636",
+      "D": "11",
+      "P": "0.298"
+    },
+    "ojstr": {
+      "root": "ojstr",
+      "k": "蝇",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "5",
+      "E": "0.3571",
+      "D": "14",
+      "P": "0.600"
+    },
+    "anod": {
+      "root": "anod",
+      "k": "阳",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "6",
+      "lat": "4",
+      "E": "0.667",
+      "D": "6",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "serval": "piv",
+    "pudu": "piv",
+    "ojstr": "pejvo",
+    "anod": "pejvo"
+  },
+  "verification_controls": {
+    "sun": "阳",
+    "katod": "阴",
+    "kat": "猫",
+    "cerv": "鹿",
+    "muŝ": "蝇",
+    "anodont": "蚌ᴬ",
+    "nod": "结ᴺ",
+    "ocelot": "猫ᴼ",
+    "sirfed": "蝇ˢ"
+  },
+  "explicit_keep": {
+    "katod": "阴",
+    "sun": "阳"
+  },
+  "retained_reasons": {
+    "katod": "陰極を阴一字で示し、5文字の語根を短く書き、陽極の阳ᴬと対にする。",
+    "sun": "陽は太陽を直接示す基本字。sun に無印を残し、専門語 anod を上付きᴬで区別する。"
+  },
+  "base_owners": {
+    "猫": "kat",
+    "鹿": "cerv",
+    "蝇": "muŝ",
+    "阳": "sun",
+    "阴": "katod"
+  },
+  "retired_identifiers": {
+    "serval": {
+      "k": "兽",
+      "id": "s",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "pudu": {
+      "k": "兽",
+      "id": "p",
+      "band": "piv",
+      "F": 1,
+      "P": 0.298
+    },
+    "ojstr": {
+      "k": "虫",
+      "id": "o",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.343
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "兽ˢ": "serval",
+    "兽ᴾ": "pudu",
+    "虫ᴼ": "ojstr"
+  },
+  "edition_proofs": [
+    {
+      "line": 1821,
+      "learner_rendered_head": "anod/o⟦阳ᴬ/o⟧",
+      "academic_rendered_head": "anod/o⟦阳ᴬ/o⟧"
+    },
+    {
+      "line": 28202,
+      "learner_rendered_head": "ojstr/o⟦蝇ᴼ/o⟧",
+      "academic_rendered_head": "ojstr/o⟦蝇ᴼ/o⟧"
+    },
+    {
+      "line": 45076,
+      "learner_rendered_head": "an/odont/o⟦无ᴬ/odont/o⟧",
+      "academic_rendered_head": "anodont/o⟦蚌ᴬ/o⟧"
+    },
+    {
+      "line": 52658,
+      "learner_rendered_head": "ojstr/ed/oj⟦蝇ᴼ/科ᴱ/oj⟧",
+      "academic_rendered_head": "ojstr/ed/oj⟦蝇ᴼ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 54051,
+      "learner_rendered_head": "pudu/o⟦鹿ᴾ/o⟧",
+      "academic_rendered_head": "pudu/o⟦鹿ᴾ/o⟧"
+    },
+    {
+      "line": 54894,
+      "learner_rendered_head": "serval/o⟦猫ˢ/o⟧",
+      "academic_rendered_head": "serval/o⟦猫ˢ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "serval": "サーバルはネコ科の野生ネコで、PIV の旧学名 Felis serval は現在の Leptailurus serval と同種。「猫」を kat・ocelot などと共用し、画数と識別子の長さを保つ。",
+    "pudu": "プーズー属はシカ科。中国名「普度鹿」にもある「鹿」を cerv などと共用する。短い語根に画数を足さず分類を表せる。",
+    "ojstr": "ヒツジバエ属 Oestrus はハエ目ヒツジバエ科なので、muŝ・sirfed に使われている「蝇」と従来の上付きᴼで区別する。",
+    "anod": "PIV、PEJVO ともに独立見出し anod/o〈アノード・陽極〉。短い katod＝阴 と対にして「阳」一字を使い、無印の sun＝阳 を保つため最短の識別子ᴬを付ける。"
+  },
+  "references": {
+    "PIV2020": {
+      "serval": {
+        "line": 105963,
+        "heading": "serval/o"
+      },
+      "pudu": {
+        "line": 96883,
+        "heading": "pudu/o"
+      },
+      "ojstr": {
+        "line": 83200,
+        "heading": "ojstr/o"
+      },
+      "anod": {
+        "line": 5853,
+        "heading": "anod/o"
+      }
+    },
+    "serval": "https://db.kahaku.go.jp/exh/detail?cls=col_z1_01&pkey=1747010",
+    "pudu": "https://www.parks.or.jp/sczoo/guide/000/000338.html",
+    "ojstr": "https://entsoc.org/sheep-bot-fly-1",
+    "anod": "https://reta-vortaro.de/revo/art/anod.html"
+  },
+  "preserved_ledger_sha256": {
+    "_muskarden_anodont_followup_20261211.json": "1d2f6f295d08741d64da59beef0afe271abc5973b18e4b09128ce7d1d00c2b65"
+  },
+  "root_addition": {
+    "file": "_priority_root_additions_20260712.tsv",
+    "previous_sha256": "25aa4669c37f1bfa6d8ce96f9754cf1208b0a8ab144995093af3511e880e0f59",
+    "sha256": "e205eac61b30024d5268871ff0f5ac903e7b6215163046ed630e72695c471485",
+    "source_lines": [
+      1821,
+      5853
+    ],
+    "root": "anod",
+    "band": "pejvo",
+    "P_override": "5",
+    "former_size": 1317
+  }
+}

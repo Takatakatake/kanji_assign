@@ -1818,7 +1818,7 @@ ann/o:【料】あん（餡）,=dolc^a fabopasto
 Ann/o:{Ｏ}（女子名）アンナ,アンヌ
 an/o⟦员/o⟧:会員
 anobi/o⟦虫ᴬᴺ/o⟧:【虫】アノビウム（シバンムシ科の一属、幼虫が家具・建材の害虫）
-anod/o:【理】アノード,陽極,><katodo,>>elektrodo
+anod/o⟦阳ᴬ/o⟧:【理】アノード,陽極,><katodo,>>elektrodo
 anofel/o⟦蚊ᴬ/o⟧:【虫】ハマダラカ（属）,>>moskito
 anomali/a⟦异ᴬ/a⟧:異例の
 anomali/o⟦异ᴬ/o⟧:{Ｏ}変則,異例
@@ -28199,7 +28199,7 @@ oho!:［間］おお！,おや！（驚き）
 Oh^ock/a Mar/o:【地名】オホーツク海
 -oid-⟦似ᴼ⟧:［学術接尾辞］（類似物を示す）,>>hiperboloido
 oj!:［間］おお！,あ痛！（悲しみ、痛み）
-ojstr/o⟦虫ᴼ/o⟧:【虫】ヒツジバエ（羊蠅）（属）
+ojstr/o⟦蝇ᴼ/o⟧:【虫】ヒツジバエ（羊蠅）（属）
 Ojt/o:【地名】オイテ山（ギリシア，伝説ではヘラクレスの没地）
 ok⟦八⟧:{Ｂ}［数詞］八
 ok/a⟦八/a⟧:第八の,八番目の
@@ -52655,7 +52655,7 @@ Ohi/o/river/o:【PIV】Rivero de Usono, enfluanta en Misisipon (89°09′U, 37°
 Oh^otsk/a:【PIV】Nomepiteto de maro en la NE parto de Azio, malfermig^anta en Pacifikon (150°E, 55°N).
 ojdemi/o:【PIV】(ark. (arkaismo, arkaisme)) = maranaso.
 ojdi/o⟦菌ᴼ/o⟧:【植】【PIV】G. (Genro) (Oidium), tre disvastig^inta, de c^. (c^irkau^) 120 sp-oj (specioj) de mikroskopaj fungoj, neperfektaj formoj de erizifaloj, estigantaj melduon.
-ojstr/ed/oj⟦虫ᴼ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Oestridae) de dipteroj, kies larvoj parazitas en diversaj partoj de la korpo de hufuloj.
+ojstr/ed/oj⟦蝇ᴼ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Oestridae) de dipteroj, kies larvoj parazitas en diversaj partoj de la korpo de hufuloj.
 ok/obl/e⟦八/倍/e⟧:【PIV】Multiplikate per ok: okoble du estas dek ses.
 ok/tet/o⟦八/tet/o⟧:【楽】【PIV】1 Verko por ok voc^oj au^ ok instrumentoj. 2 Grupo de ok personoj, kiuj kantas au^ ludas tian verkon.##偽分解(PIV正式分解)##過細分解 ok/t/e/t/o
 okapi/o⟦兽ᴼᴷ/o⟧:【動】【PIV】Parhufulo (unuspecia g. (genro) Okapia johnstoni) el la fam. (familio) de g^irafedoj, bruna, kun horizontalaj blankaj strioj, vivanta en la regiono de la rivero Kongo.
@@ -54048,7 +54048,7 @@ pudend/o⟦阴部/o⟧:【解】【PIV】Parto, kiu etendig^as de la pubo g^is l
 pudend/a⟦阴部/a⟧:【PIV】Rilata al pudendo: pudendaj arterioj k vejnoj.
 pudl/i⟦搅炼/i⟧:【PIV】(tr (transitiva)) Pritrakti krudferon, por ricevi molan feron veldeblan au^ forg^eblan.
 pudl/ad/o⟦搅炼/行/o⟧:【PIV】Operacio, per kiu oni rafinas la krudferon en specialaj fornoj kun aldono de oksigenhava skorio.
-pudu/o⟦兽ᴾ/o⟧:【動】【PIV】G. (Genro) (Pudu) de S-Amerikaj parhufuloj el la fam. (familio) de cervedoj, la plej malgrandaj el c^iuj cervedoj, kun mallonga, simpla ramuro.
+pudu/o⟦鹿ᴾ/o⟧:【動】【PIV】G. (Genro) (Pudu) de S-Amerikaj parhufuloj el la fam. (familio) de cervedoj, la plej malgrandaj el c^iuj cervedoj, kun mallonga, simpla ramuro.
 puerper/a⟦产后/a⟧:【医】【PIV】Rilata al la akus^o k al la periodo, kiu tuj sekvas g^in: puerpera febro, stato.
 puerper/ec/o⟦产后/性/o⟧:【PIV】Stato de la organismo de nov-akus^intino, g^is s^i retrovas sian ordinaran staton.
 puf!:【PIV】Onomatopeo montranta falon. Vd pum!
@@ -54891,7 +54891,7 @@ serpigin/a:【医】【PIV】Epiteto de ulceroj, erizipeloj ks (kaj simile, kaj 
 serpul/o⟦菌ˢ/o⟧:【植】【動】【PIV】1 G. (Genro) (Serpula el Coniophoraceae) de bazidifungoj kun krusteca bazidiujo kovrita de himenio rete falda; kosmopolita g. (genro) de 14 sp-oj (specioj). 2 G. (Genro) (Serpula) de anelidoj el la klaso de poliketoj, vivantaj en kalkoric^a tubo fiksig^inta al s^tonoj, rokoj ks (kaj simile, kaj similaj).
 serv/ant/in/o⟦务/在/女/o⟧:【PIV】Homo, kiu servas al alia homo au^ al afero, organizo ks (kaj simile, kaj similaj): kia reganto, tia servanto ; sinjoroj sin batas, servantoj vundojn ricevas ; mastro en vojo, servantoj en g^ojo ; se la gasto estas amata, ec^ lia servanto ne restas malsata ; servanto de falsaj dioj ; Mi transdonas tiujn landojn en la manon de Mia servanto Nebukadnecar, reg^o de Babel! ; Klau^dino, servantino de Angeliko .
 serv/ist/ar/o⟦务/家/群/o⟧:【PIV】Tuto de la servistoj en unu domo.
-serval/o⟦兽ˢ/o⟧:【動】【PIV】Sp. (Specio) de feliso (Felis serval), mezgranda Afrika rabobesto.
+serval/o⟦猫ˢ/o⟧:【動】【PIV】Sp. (Specio) de feliso (Felis serval), mezgranda Afrika rabobesto.
 servil/a:【PIV】Ac^e servema, sklave komplezema.
 servir/o⟦发球/o⟧:【PIV】La komenca bato c^e pilkludoj kiel teniso, tabloteniso, retpilko ks (kaj simile, kaj similaj): servirlinio.
 servir/i⟦发球/i⟧:【PIV】(ntr (netransitiva)) Fari la komencan baton c^e pilkludoj.

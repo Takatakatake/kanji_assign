@@ -6491,7 +6491,7 @@ piv	tortrik	蛾
 piv	drozofil	虫
 pejvo	taban	虫
 pejvo	tine	蛾
-pejvo	ojstr	虫
+pejvo	ojstr	蝇
 pejvo	tipul	虫
 piv	alveolin	虫
 piv	fuzulin	虫
@@ -7426,7 +7426,7 @@ piv	pterodaktil	龙
 piv	pterokarp	木
 piv	pterokl	鸟
 piv	pterop	蝠
-piv	pudu	兽
+piv	pudu	鹿
 piv	pufin	鸟
 piv	pukcini	菌
 piv	pulmonari	肺草
@@ -7490,7 +7490,7 @@ piv	seratul	菊
 piv	serin	鸟
 piv	serpentari	鸟
 piv	serpul	菌
-piv	serval	兽
+piv	serval	猫
 piv	sesleri	草
 piv	sezel	伞
 piv	sfagn	苔
@@ -10480,3 +10480,4 @@ piv	urgener	尿ᵁᴿ生ᴳᴿ
 piv	urogener	尿ᵁᴼ生ᴳᴿ
 content	prioritat	优先
 piv	spermatozo	精子
+pejvo	anod	阳
