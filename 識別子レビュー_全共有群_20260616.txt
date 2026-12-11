@@ -865,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 85件
+【虫】 84件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -887,7 +887,6 @@
   lumbrik        虫ᴸᴮ        F=1     pejvo   
   lepism         虫ᴸᴹ        F=1     pejvo   
   mirmeleon      虫ᴹᴿ        F=1     pejvo   
-  ojstr          虫ᴼ         F=1     pejvo   
   taban          虫ᵀᴮ        F=1     pejvo   
   tipul          虫ᵀᴾ        F=1     pejvo   
   lau^s          虫ᴸ         F=7     piv     【動】シラミ
@@ -1093,7 +1092,7 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【兽】 56件
+【兽】 54件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1143,8 +1142,6 @@
   mazam          兽ᴹᶻ        F=1     piv     
   nazu           兽ᴺ         F=1     piv     
   okapi          兽ᴼᴷ        F=1     piv     
-  pudu           兽ᴾ         F=1     piv     
-  serval         兽ˢ         F=1     piv     
   tragelaf       兽ᵀᴳ        F=1     piv     
   tamandu        兽ᵀᴹ        F=1     piv     
   viver          兽ⱽ         F=1     piv     
@@ -3106,6 +3103,13 @@
   krati          治ᴷᴵ        F=3     pejvo   
   regi           治ᴿᴵ        F=3     pejvo   
 
+【鹿】 5件
+  cerv           鹿          F=18    basic   
+  dama           鹿ᴰ         F=3     pejvo   
+  kapreol        鹿ᴷ         F=3     pejvo   
+  pudu           鹿ᴾ         F=1     piv     
+  tragol         鹿ᵀ         F=1     piv     
+
 【式】 5件
   manier         式          F=27    basic   
   mod            式ᴹᴰ        F=14    basic   
@@ -3329,6 +3333,13 @@
   emulsi         乳ᴱ         F=8     pejvo   
   cic            乳ᶜ         F=3     pejvo   
   albumen        乳ᴬ         F=1     pejvo   
+
+【猫】 5件
+  kat            猫          F=27    basic   
+  felis          猫ᶠ         F=1     pejvo   
+  feloid         猫ᶠᴰ        F=1     pejvo   
+  ocelot         猫ᴼ         F=1     piv     
+  serval         猫ˢ         F=1     piv     
 
 【能】 5件
   pov            能          F=58    basic   
@@ -3974,12 +3985,6 @@
   stevard        侍ˢ         F=2     pejvo   
   grum           侍ᴳ         F=1     pejvo   
 
-【鹿】 4件
-  cerv           鹿          F=18    basic   
-  dama           鹿ᴰ         F=3     pejvo   
-  kapreol        鹿ᴷ         F=3     pejvo   
-  tragol         鹿ᵀ         F=1     piv     
-
 【室】 4件
   ĉambr          室          F=68    basic   
   kamer          室ᴷ         F=12    pejvo   
@@ -4171,12 +4176,6 @@
   arbitr         任ᴬᴿ        F=5     basic   
   kapric         任ᴷ         F=4     basic   
   investitur     任ᴵ         F=2     pejvo   
-
-【猫】 4件
-  kat            猫          F=27    basic   
-  felis          猫ᶠ         F=1     pejvo   
-  feloid         猫ᶠᴰ        F=1     pejvo   
-  ocelot         猫ᴼ         F=1     piv     
 
 【配】 4件
   distribu       配          F=16    basic   
@@ -6409,6 +6408,11 @@
   korod          蚀          F=7     pejvo   
   kau^stik       蚀ᴷᵁ̆       F=9     pejvo   
   erozi          蚀ᴱ         F=3     pejvo   
+
+【蝇】 3件
+  muŝ            蝇          F=20    basic   
+  ojstr          蝇ᴼ         F=1     pejvo   
+  sirfed         蝇ˢ         F=1     pejvo   
 
 【观】 3件
   observ         观          F=17    basic   
@@ -9151,10 +9155,6 @@
   lampir         萤          F=2     pejvo   
   luciol         萤ᴸᶜ        F=1     pejvo   
 
-【蝇】 2件
-  muŝ            蝇          F=20    basic   
-  sirfed         蝇ˢ         F=1     pejvo   
-
 【计】 2件
   statistik      计          F=9     basic   
   termometr      计ᵀ         F=0     basic   
@@ -9382,6 +9382,10 @@
 【问】 2件
   demand         问          F=26    basic   
   salut          问ˢ         F=15    basic   
+
+【阳】 2件
+  sun            阳          F=63    basic   
+  anod           阳ᴬ         F=1     pejvo   
 
 【阳具】 2件
   kac            阳具         F=4     piv     陰茎(俗語)
