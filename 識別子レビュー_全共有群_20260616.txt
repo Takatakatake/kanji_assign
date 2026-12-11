@@ -1244,7 +1244,7 @@
   ustilag        菌ᵁᵀ        F=1     piv     
   verticili      菌ⱽ         F=1     piv     
 
-【鼠】 38件
+【鼠】 37件
   mus            鼠          F=15    basic   
   rat            鼠ᴿ         F=6     basic   
   mustel         鼠ᴹˢ        F=6     pejvo   
@@ -1278,7 +1278,6 @@
   lagostom       鼠ᴸ         F=1     piv     
   leming         鼠ᴸᴹ        F=1     piv     
   mikrot         鼠ᴹᴷ        F=1     piv     
-  muskarden      鼠ᴹᴿ        F=1     piv     
   miokastor      鼠ᴹᵀ        F=1     piv     
   ondatr         鼠ᴼ         F=1     piv     
   skunk          鼠ˢᴷ        F=1     piv     
@@ -1441,30 +1440,6 @@
   vakame         藻ⱽ         F=1     piv     
   volvok         藻ⱽᴸ        F=1     piv     
 
-【贝】 22件
-  konk           贝          F=16    basic   
-  folad          贝ᶠ         F=1     pejvo   
-  lolig          贝ᴸᴸ        F=1     pejvo   
-  litorin        贝ᴸᵀ        F=1     pejvo   
-  polp           贝ᴾᴸ        F=1     pejvo   
-  pekten         贝ᴾᵀ        F=1     pejvo   
-  anodont        贝ᴬ         F=1     piv     
-  arkiteu^t      贝ᴬᴿ        F=1     piv     
-  dorid          贝ᴰ         F=1     piv     
-  eledon         贝ᴱ         F=1     piv     
-  gujdak         贝ᴳ         F=1     piv     
-  korbikul       贝ᴷᴿ        F=1     piv     
-  limne          贝ᴸ         F=1     piv     
-  mureks         贝ᴹ         F=1     piv     
-  meleagren      贝ᴹᴸ        F=1     piv     
-  pina           贝ᴾ         F=1     piv     
-  pinktad        贝ᴾᴷ        F=1     piv     
-  panope         贝ᴾᴾ        F=1     piv     
-  skafark        贝ˢ         F=1     piv     
-  tered          贝ᵀ         F=1     piv     
-  tridakn        贝ᵀᴷ        F=1     piv     
-  testacel       贝ᵀˢ        F=1     piv     
-
 【龙】 22件
   drak           龙          F=9     pejvo   
   angvis         龙ᴬᴺ        F=1     pejvo   
@@ -1488,6 +1463,29 @@
   sfenodont      龙ˢᶠ        F=1     piv     
   stegosau^r     龙ˢᴳ        F=1     piv     
   stelion        龙ˢᵀ        F=1     piv     
+
+【贝】 21件
+  konk           贝          F=16    basic   
+  folad          贝ᶠ         F=1     pejvo   
+  lolig          贝ᴸᴸ        F=1     pejvo   
+  litorin        贝ᴸᵀ        F=1     pejvo   
+  polp           贝ᴾᴸ        F=1     pejvo   
+  pekten         贝ᴾᵀ        F=1     pejvo   
+  arkiteu^t      贝ᴬᴿ        F=1     piv     
+  dorid          贝ᴰ         F=1     piv     
+  eledon         贝ᴱ         F=1     piv     
+  gujdak         贝ᴳ         F=1     piv     
+  korbikul       贝ᴷᴿ        F=1     piv     
+  limne          贝ᴸ         F=1     piv     
+  mureks         贝ᴹ         F=1     piv     
+  meleagren      贝ᴹᴸ        F=1     piv     
+  pina           贝ᴾ         F=1     piv     
+  pinktad        贝ᴾᴷ        F=1     piv     
+  panope         贝ᴾᴾ        F=1     piv     
+  skafark        贝ˢ         F=1     piv     
+  tered          贝ᵀ         F=1     piv     
+  tridakn        贝ᵀᴷ        F=1     piv     
+  testacel       贝ᵀˢ        F=1     piv     
 
 【花】 20件
   flor           花          F=87    basic   
@@ -4492,6 +4490,12 @@
   artemizi       艾ᴬᴿ        F=1     pejvo   
   estragon       艾ᴱ         F=1     pejvo   
 
+【蚌】 4件
+  ostr           蚌          F=5     pejvo   
+  mitul          蚌ᴹ         F=3     pejvo   
+  lima           蚌ᴸ         F=1     pejvo   
+  anodont        蚌ᴬ         F=1     piv     
+
 【丝】 4件
   silk           丝          F=22    basic   
   faden          丝ᶠ         F=39    basic   
@@ -6071,11 +6075,6 @@
   kitel          罩ᴷ         F=2     basic   
   klos^          罩ᴷᴸ        F=7     pejvo   
 
-【蚌】 3件
-  ostr           蚌          F=5     pejvo   
-  mitul          蚌ᴹ         F=3     pejvo   
-  lima           蚌ᴸ         F=1     pejvo   
-
 【蠕】 3件
   helmint        蠕          F=4     piv     【動】蠕虫
   trikin         蠕ᵀ         F=1     pejvo   
@@ -7419,6 +7418,10 @@
 【垂体】 2件
   hipofiz        垂体         F=3     piv     【解】下垂体
   pituitari      垂体ᴾ        F=1     piv     
+
+【睡鼠】 2件
+  glir           睡鼠         F=2     pejvo   
+  muskarden      睡鼠ᴹ        F=1     piv     
 
 【睡莲】 2件
   nimfe          睡莲         F=2     pejvo   

@@ -1,0 +1,187 @@
+{
+  "approval": "利用者が確定したヤマネと二枚貝の2語根の採用・3語根の維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-11",
+  "changes": [
+    {
+      "root": "muskarden",
+      "old_k": "鼠",
+      "new_k": "睡鼠",
+      "old_disp": "鼠ᴹᴿ",
+      "new_disp": "睡鼠ᴹ",
+      "old_row": {
+        "root": "muskarden",
+        "kanji": "鼠",
+        "id": "mr",
+        "id_super": "ᴹᴿ",
+        "disp": "鼠ᴹᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鼠"
+      },
+      "new_row": {
+        "root": "muskarden",
+        "kanji": "睡鼠",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "睡鼠ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "睡鼠"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "anodont",
+      "old_k": "贝",
+      "new_k": "蚌",
+      "old_disp": "贝ᴬ",
+      "new_disp": "蚌ᴬ",
+      "old_row": {
+        "root": "anodont",
+        "kanji": "贝",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "贝ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "贝"
+      },
+      "new_row": {
+        "root": "anodont",
+        "kanji": "蚌",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "蚌ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蚌"
+      },
+      "new_id": "a",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "muskarden",
+    "anodont"
+  ],
+  "linked_roots": [],
+  "expected_priority_rows": {
+    "muskarden": {
+      "root": "muskarden",
+      "k": "睡鼠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "26",
+      "lat": "9",
+      "E": "0.3462",
+      "D": "26",
+      "P": "1.803"
+    },
+    "anodont": {
+      "root": "anodont",
+      "k": "蚌",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "0.097"
+    }
+  },
+  "expected_master_classification": {
+    "muskarden": "piv",
+    "anodont": "piv"
+  },
+  "verification_controls": {
+    "bapt": "洗ᴮ",
+    "student": "学ˢ",
+    "koloid": "胶ᴷᴸ",
+    "glir": "睡鼠",
+    "ostr": "蚌",
+    "mitul": "蚌ᴹ",
+    "lima": "蚌ᴸ",
+    "lav": "洗",
+    "lern": "学",
+    "glu": "胶"
+  },
+  "explicit_keep": {
+    "bapt": "洗ᴮ",
+    "student": "学ˢ",
+    "koloid": "胶ᴷᴸ"
+  },
+  "retained_reasons": {
+    "bapt": "4文字の短い語根を洗一字で書ける利点を重視する。水による清めを示す。無印の lav＝洗 と区別するᴮを保つ。船や鐘に命名する用法は、洗礼時の命名からの類推。",
+    "student": "公開正本の「生」を含む76語根のどれにも、学ぶ人という身分を「生」に割り当てた前例はなかった。現行の一字と識別子を選ぶ。",
+    "koloid": "国際語 colloid の名に含まれる「にかわ状」の手掛かりを胶一字で残せる。無印の glu＝胶 と識別するᴷᴸを保つ。"
+  },
+  "base_owners": {
+    "睡鼠": "glir",
+    "蚌": "ostr"
+  },
+  "retired_identifiers": {
+    "muskarden": {
+      "k": "鼠",
+      "id": "mr",
+      "band": "piv",
+      "F": 1,
+      "P": 0.399
+    },
+    "anodont": {
+      "k": "贝",
+      "id": "a",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "鼠ᴹᴿ": "muskarden",
+    "贝ᴬ": "anodont"
+  },
+  "edition_proofs": [
+    {
+      "line": 52284,
+      "learner_rendered_head": "muskarden/o⟦睡鼠ᴹ/o⟧",
+      "academic_rendered_head": "muskarden/o⟦睡鼠ᴹ/o⟧"
+    },
+    {
+      "line": 45076,
+      "learner_rendered_head": "an/odont/o⟦无ᴬ/odont/o⟧",
+      "academic_rendered_head": "anodont/o⟦蚌ᴬ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "muskarden": "Muscardinus avellanarius はヤマネ科のヨーロッパヤマネで、台湾教育部はこの種を「睡鼠」の名で掲載している。実際に冬眠する習性を睡で思い出せる。既存の glir＝睡鼠 と字面を共用し、属を識別する上付きᴹを付ける。",
+    "anodont": "Anodonta はイシガイ科の淡水二枚貝の属。中国大陸の「无齿蚌属」、台湾の「圓蚌屬」に使われる蚌を、既存の ostr＝蚌 などと共用する。学習者版の通常変換は殻のかみ合わせに歯がないことを映した an/odont/o、語根指定と学術版は anodont/o。"
+  },
+  "references": {
+    "PIV2020": {
+      "muskarden": {
+        "line": 79441,
+        "heading": "muskarden/o"
+      },
+      "anodont": {
+        "line": 5856,
+        "heading": "anodont/o"
+      },
+      "bapt": {
+        "line": 11264,
+        "heading": "bapt/i"
+      }
+    },
+    "muskarden_species": "https://www.mammaldiversity.org/taxon/1001530/",
+    "muskarden_zh": "https://pedia.cloud.edu.tw/Entry/Detail?title=%E7%9D%A1%E9%BC%A0",
+    "anodont_bivalve": "https://www.tbn.org.tw/taxa/03d4c641-55fb-460a-b49f-c15348a123cf",
+    "anodont_china": "https://hbepb.hebei.gov.cn/zycms/ewebeditor/uploadfile/20240305112147736.pdf#page=24"
+  },
+  "preserved_ledger_sha256": {
+    "_dromi_triceratop_followup_20261207.json": "dbee8d960726a22bec280a354ff84471e497c7b60eacc1b8f4d27bf0b39b668f"
+  }
+}
