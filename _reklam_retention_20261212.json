@@ -1,0 +1,81 @@
+{
+  "approval": "reklam＝宣ᴿの明示維持",
+  "status": "CONFIRMED_EXPLICIT_USER_RETENTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "assignment_roots": [],
+  "linked_roots": [],
+  "changes": [],
+  "explicit_keep": {
+    "reklam": "宣ᴿ"
+  },
+  "retained_reasons": {
+    "reklam": "公衆に知らせる「宣」を、予告・告知の anonc＝宣、宣言・表明の deklar＝宣ᴰ、公布・布告の proklam＝宣ᴾ、宣言の deklaraci＝宣ᴰᶜ と共用する。reklam は商品や運動を人々に勧める宣伝・広告の意味を識別子ᴿで区別できる。日中で分かりやすい「广告」も比較したが、anonc/et/o〈三行広告〉と kompar/a reklam/o〈比較広告〉のように、広告の用例は両語根にまたがる。短い一字を共用する現行表記の維持で確定した。"
+  },
+  "compared_alternative": {
+    "reklam": "广告"
+  },
+  "supersedes_pending_decision": {
+    "source": "_vukeri_paleont_followup_20261212.json",
+    "sha256": "61c019e08011b7712fd6cb0a3b7aa9afc7b6a6235207b3418c191a7e8e38c3ca",
+    "root": "reklam",
+    "prior_status": "検討・保留",
+    "current_status": "明示維持"
+  },
+  "shared_character_owners": {
+    "anonc": {
+      "display": "宣",
+      "registered_word_rows": 15
+    },
+    "reklam": {
+      "display": "宣ᴿ",
+      "registered_word_rows": 21
+    },
+    "deklar": {
+      "display": "宣ᴰ",
+      "registered_word_rows": 11
+    },
+    "proklam": {
+      "display": "宣ᴾ",
+      "registered_word_rows": 6
+    },
+    "deklaraci": {
+      "display": "宣ᴰᶜ",
+      "registered_word_rows": 1
+    }
+  },
+  "dictionary_examples": {
+    "am/deklar/o": {
+      "display": "爱/宣ᴰ/o",
+      "gloss": "愛の告白"
+    },
+    "anonc/et/o": {
+      "display": "宣/小/o",
+      "gloss": "三行広告"
+    },
+    "deklaraci/o": {
+      "display": "宣ᴰᶜ/o",
+      "gloss": "=deklaro,宣言"
+    },
+    "kompar/a reklam/o": {
+      "display": "较/a 宣ᴿ/o",
+      "gloss": "比較広告"
+    },
+    "milit/proklam/o": {
+      "display": "战/宣ᴾ/o",
+      "gloss": "宣戦布告"
+    }
+  },
+  "references": {
+    "published_roots": "https://takatakatake.github.io/kanji_assign/kanji.html",
+    "published_words": "https://takatakatake.github.io/kanji_assign/words.html",
+    "ReVo": "https://reta-vortaro.de/revo/art/reklam.html",
+    "PIV2020": {
+      "anonc": 5887,
+      "deklar": 20362,
+      "deklaraci": 20376,
+      "proklam": 95528,
+      "reklam": 99432
+    }
+  }
+}
