@@ -1,0 +1,258 @@
+{
+  "approval": "鋤とツェツェバエ3語根の採用、クワガタと紙巻きたばこ2語根の維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-11",
+  "changes": [
+    {
+      "root": "s^pat",
+      "old_k": "耕",
+      "new_k": "锹",
+      "old_disp": "耕ˢ̂",
+      "new_disp": "锹",
+      "old_row": {
+        "root": "s^pat",
+        "kanji": "耕",
+        "id": "ŝ",
+        "id_super": "ˢ̂",
+        "disp": "耕ˢ̂",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "耕"
+      },
+      "new_row": {
+        "root": "s^pat",
+        "kanji": "锹",
+        "id": "",
+        "id_super": "",
+        "disp": "锹",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "锹"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cece",
+      "old_k": "虫",
+      "new_k": "蝇",
+      "old_disp": "虫ᶜ",
+      "new_disp": "蝇ᶜ",
+      "old_row": {
+        "root": "cece",
+        "kanji": "虫",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "虫ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "cece",
+        "kanji": "蝇",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "蝇ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝇"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "glosin",
+      "old_k": "虫",
+      "new_k": "蝇",
+      "old_disp": "虫ᴳᴺ",
+      "new_disp": "蝇ᴳ",
+      "old_row": {
+        "root": "glosin",
+        "kanji": "虫",
+        "id": "gn",
+        "id_super": "ᴳᴺ",
+        "disp": "虫ᴳᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "glosin",
+        "kanji": "蝇",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "蝇ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝇"
+      },
+      "new_id": "g",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "s^pat",
+    "cece",
+    "glosin"
+  ],
+  "linked_roots": [],
+  "expected_priority_rows": {
+    "s^pat": {
+      "root": "s^pat",
+      "k": "锹",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "14",
+      "lat": "4",
+      "E": "0.2857",
+      "D": "14",
+      "P": "-0.072"
+    },
+    "cece": {
+      "root": "cece",
+      "k": "蝇",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "4",
+      "E": "0.2857",
+      "D": "14",
+      "P": "0.621"
+    },
+    "glosin": {
+      "root": "glosin",
+      "k": "蝇",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "6",
+      "E": "0.4286",
+      "D": "14",
+      "P": "0.578"
+    }
+  },
+  "expected_master_classification": {
+    "s^pat": "content",
+    "cece": "piv",
+    "glosin": "piv"
+  },
+  "verification_controls": {
+    "lukan": "锹甲",
+    "cigared": "烟ᶜ",
+    "muŝ": "蝇",
+    "ojstr": "蝇ᴼ",
+    "sirfed": "蝇ˢ",
+    "fum": "烟",
+    "tabak": "烟ᵀ",
+    "cigar": "烟ᶜᴵ"
+  },
+  "explicit_keep": {
+    "lukan": "锹甲",
+    "cigared": "烟ᶜ"
+  },
+  "retained_reasons": {
+    "lukan": "クワガタの属 Lucanus は中国の分類表で「锹甲属」。锹は日本語の鍬形と雄の大あごの姿を、甲は甲虫であることを示す。二字を保つと道具の ŝpat＝锹 とも区別できる。",
+    "cigared": "紙巻きたばこ・葉巻・たばこを「烟」でまとめ、紙巻きはᶜと既存の注釈で区別する。烟ᵀ は tabak、烟ᶜᴵ は cigar、無印の烟は fum。"
+  },
+  "base_owners": {
+    "锹": "s^pat",
+    "蝇": "muŝ"
+  },
+  "retired_identifiers": {
+    "s^pat": {
+      "k": "耕",
+      "id": "ŝ",
+      "band": "pejvo",
+      "F": 3,
+      "P": -0.506
+    },
+    "cece": {
+      "k": "虫",
+      "id": "c",
+      "band": "piv",
+      "F": 1,
+      "P": -0.293
+    },
+    "glosin": {
+      "k": "虫",
+      "id": "gn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.393
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "耕ˢ̂": "s^pat",
+    "虫ᶜ": "cece",
+    "虫ᴳᴺ": "glosin"
+  },
+  "edition_proofs": [
+    {
+      "line": 39432,
+      "learner_rendered_head": "s^pat/i⟦锹/i⟧",
+      "academic_rendered_head": "s^pat/i⟦锹/i⟧"
+    },
+    {
+      "line": 39433,
+      "learner_rendered_head": "s^pat/o⟦锹/o⟧",
+      "academic_rendered_head": "s^pat/o⟦锹/o⟧"
+    },
+    {
+      "line": 46190,
+      "learner_rendered_head": "cece/o⟦蝇ᶜ/o⟧",
+      "academic_rendered_head": "cece/o⟦蝇ᶜ/o⟧"
+    },
+    {
+      "line": 48405,
+      "learner_rendered_head": "glosin/o⟦蝇ᴳ/o⟧",
+      "academic_rendered_head": "glosin/o⟦蝇ᴳ/o⟧"
+    },
+    {
+      "line": 59512,
+      "learner_rendered_head": "s^pat/kruc/o⟦锹/十字/o⟧",
+      "academic_rendered_head": "s^pat/kruc/o⟦锹/十字/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "s^pat": "ŝpato の中心義は、土を掘ったり返したりする手道具の鋤。中国語で同じ道具を指す「锹」を採り、動作を示す旧字「耕」より道具の形を思い出しやすくする。動詞の「すく」と錨爪などの転義は既存の語釈に残る。lukan＝锹甲 と字を共用し、锹 一字の独立語根は ŝpat だけなので無印とする。",
+    "cece": "ツェツェバエの通称。PIV は ceceo を glosino の通称とする。ハエ一般の muŝ＝蝇 と漢字をそろえ、従来の識別子ᶜを保つ。",
+    "glosin": "ツェツェバエ属 Glossina はハエ目。通称 cece と同じ「蝇」を用い、Gを一字付けて属名を読み分ける。無印の蝇は muŝ に保つ。"
+  },
+  "references": {
+    "PIV2020": {
+      "s^pat": {
+        "line": 114887,
+        "heading": "ŝpat/o"
+      },
+      "cece": {
+        "line": 16460,
+        "heading": "cece/o"
+      },
+      "glosin": {
+        "line": 39475,
+        "heading": "glosin/o"
+      },
+      "lukan": {
+        "line": 71610,
+        "heading": "lukan/o"
+      },
+      "cigared": {
+        "line": 17442,
+        "heading": "cigared/o"
+      }
+    },
+    "cece": "https://reta-vortaro.de/revo/art/cece.html",
+    "glosin": "https://reta-vortaro.de/revo/art/glosin.html",
+    "lukan": "https://www.forestry.gov.cn/html/lykj/lykj_1716/20190704152301877420072/file/20190704210951288677543.pdf#page=122",
+    "spade": "https://www.zdic.net/hans/%E9%94%B9"
+  },
+  "preserved_ledger_sha256": {
+    "_serval_pudu_ojstr_anod_followup_20261211.json": "cd3b4e7c423ab5d8047f99daa81244bdb1a58f9e6fae82bc68fb522133d4f47c"
+  }
+}
