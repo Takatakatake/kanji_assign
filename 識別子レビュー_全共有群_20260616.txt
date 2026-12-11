@@ -865,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 84件
+【虫】 82件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -903,7 +903,6 @@
   brah^in        虫ᴮᴴ̂       F=1     piv     
   brakin         虫ᴮᴿ        F=1     piv     
   bostrik        虫ᴮˢ        F=1     piv     
-  cece           虫ᶜ         F=1     piv     
   c^ik           虫ᶜ̂        F=1     piv     
   cicindel       虫ᶜᶜ        F=1     piv     
   cecidomi       虫ᶜᴰ        F=1     piv     
@@ -919,7 +918,6 @@
   falen          虫ᶠᴸ        F=1     piv     
   frigan         虫ᶠᴿ        F=1     piv     
   fuzulin        虫ᶠᶻ        F=1     piv     
-  glosin         虫ᴳᴺ        F=1     piv     
   geris          虫ᴳˢ        F=1     piv     
   ikneu^mon      虫ᴵᴷ        F=1     piv     
   ip             虫ᴵᴾ        F=1     piv     
@@ -3677,6 +3675,13 @@
   kvartir        营ᴷⱽ        F=3     pejvo   
   batalion       营ᴮᵀ        F=1     pejvo   
 
+【蝇】 5件
+  muŝ            蝇          F=20    basic   
+  ojstr          蝇ᴼ         F=1     pejvo   
+  sirfed         蝇ˢ         F=1     pejvo   
+  cece           蝇ᶜ         F=1     piv     
+  glosin         蝇ᴳ         F=1     piv     
+
 【补】 5件
   flik           补          F=14    basic   
   kompens        补ᴷ         F=16    basic   
@@ -5214,11 +5219,6 @@
   hobi           好ᴴ         F=2     basic   
   diletant       好ᴰ         F=4     pejvo   
 
-【耕】 3件
-  kultur         耕          F=46    basic   
-  plug           耕ᴾ         F=17    basic   
-  s^pat          耕ˢ̂        F=3     pejvo   
-
 【衡】 3件
   ekvilibr       衡          F=19    basic   
   pes            衡ᴾ         F=22    basic   
@@ -6409,11 +6409,6 @@
   kau^stik       蚀ᴷᵁ̆       F=9     pejvo   
   erozi          蚀ᴱ         F=3     pejvo   
 
-【蝇】 3件
-  muŝ            蝇          F=20    basic   
-  ojstr          蝇ᴼ         F=1     pejvo   
-  sirfed         蝇ˢ         F=1     pejvo   
-
 【观】 3件
   observ         观          F=17    basic   
   ideologi       观ᴵ         F=0     basic   
@@ -7010,6 +7005,10 @@
 【甲状】 2件
   tiroid         甲状         F=9     pejvo   
   tire           甲状ᵀᴱ       F=2     piv     【解】甲状軟骨
+
+【耕】 2件
+  kultur         耕          F=46    basic   
+  plug           耕ᴾ         F=17    basic   
 
 【行】 2件
   ad             行          F=1555  suf     
