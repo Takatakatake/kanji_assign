@@ -1,0 +1,188 @@
+{
+  "approval": "holoste・onkocerkの採用とfragment・opilion・falangi・tegmentの維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "holoste",
+      "old_k": "硬骨",
+      "new_k": "全ᴴ骨",
+      "old_disp": "硬骨",
+      "new_disp": "全ᴴ骨",
+      "old_row": {
+        "root": "holoste",
+        "kanji": "硬骨",
+        "id": "",
+        "id_super": "",
+        "disp": "硬骨",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "硬骨"
+      },
+      "new_row": {
+        "root": "holoste",
+        "kanji": "全ᴴ骨",
+        "id": "",
+        "id_super": "",
+        "disp": "全ᴴ骨",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "全ᴴ骨"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "onkocerk",
+      "old_k": "盘尾",
+      "new_k": "丝虫",
+      "old_disp": "盘尾",
+      "new_disp": "丝虫ᴼ",
+      "old_row": {
+        "root": "onkocerk",
+        "kanji": "盘尾",
+        "id": "",
+        "id_super": "",
+        "disp": "盘尾",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "盘尾"
+      },
+      "new_row": {
+        "root": "onkocerk",
+        "kanji": "丝虫",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "丝虫ᴼ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "丝虫"
+      },
+      "new_id": "o",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "holoste",
+    "onkocerk"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "holoste": {
+      "root": "holoste",
+      "k": "全ᴴ骨",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "0.370"
+    },
+    "onkocerk": {
+      "root": "onkocerk",
+      "k": "丝虫",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "-0.217"
+    }
+  },
+  "expected_master_classification": {
+    "holoste": "content",
+    "onkocerk": "content"
+  },
+  "verification_controls": {
+    "fragment": "碎ᶠᴳ",
+    "opilion": "盲蛛",
+    "falangi": "蛛ᶠ",
+    "tegment": "顶ᵀ",
+    "filari": "丝虫",
+    "vukeri": "丝虫ⱽ",
+    "holost": "草ᴴˢ",
+    "holo": "全ᴴ",
+    "ost": "骨",
+    "frakas": "碎",
+    "pec": "片"
+  },
+  "explicit_keep": {
+    "fragment": "碎ᶠᴳ",
+    "opilion": "盲蛛",
+    "falangi": "蛛ᶠ",
+    "tegment": "顶ᵀ"
+  },
+  "retained_reasons": {
+    "fragment": "破片・作品の断片には「片」を加える利点もあるが、「碎」だけでも断片的な状態とばらばらにする動作を表せる。既存の識別子ᶠᴳで「砕く」の frakas＝碎 と区別し、4画を加えずに済む。",
+    "opilion": "中国の分類図鑑は Opilio を「盲蛛属」と記す。大半のザトウムシには眼があり、「盲」は生態の説明としては弱いが、既成の属名をそのまま引ける利点がある。",
+    "falangi": "Phalangium はザトウムシ目だが、大半のザトウムシには眼があり、「盲」を足すと生態を誤解させうる。蛛ᶠの簡潔さを保つ。",
+    "tegment": "建物のほか列車の屋根や組織の傘下という比喩にも使う。「屋」を加えず、頂部を表す既存の「顶」一字を保つ。"
+  },
+  "base_owners": {
+    "丝虫": "filari"
+  },
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "硬骨": "holoste",
+    "盘尾": "onkocerk"
+  },
+  "reverse_compatibility": {
+    "硬骨": "holoste",
+    "盘尾": "onkocerk"
+  },
+  "edition_proofs": [
+    {
+      "line": 49114,
+      "learner_rendered_head": "holoste/o⟦全ᴴ骨/o⟧",
+      "academic_rendered_head": "holoste/o⟦全ᴴ骨/o⟧"
+    },
+    {
+      "line": 49115,
+      "learner_rendered_head": "holoste/oj⟦全ᴴ骨/oj⟧",
+      "academic_rendered_head": "holoste/oj⟦全ᴴ骨/oj⟧"
+    },
+    {
+      "line": 52746,
+      "learner_rendered_head": "onkocerk/o⟦丝虫ᴼ/o⟧",
+      "academic_rendered_head": "onkocerk/o⟦丝虫ᴼ/o⟧"
+    },
+    {
+      "line": 52747,
+      "learner_rendered_head": "onkocerk/oz/o⟦丝虫ᴼ/症ᴼ/o⟧",
+      "academic_rendered_head": "onkocerk/oz/o⟦丝虫ᴼ/症ᴼ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "holoste": "魚の全骨類 Holostei と植物属 Holosteum の両名に、ギリシャ語の「全体＋骨」が現れる。既存の holo＝全ᴴ と ost＝骨 を共用し、両義を一つの表記で読める。現行の硬骨は他の独立語根で使われず、22画から16画になる。",
+    "onkocerk": "Onchocerca は糸状虫の一属。盘尾は中国語の属名と尾に由来する特徴を示すが、日本語話者が初見で糸状虫を連想しにくい。乌头から植物を思い浮かべにくいとして退けたトリカブトの検討と同じ理由で、細い糸状の姿と虫の仲間を伝える丝虫を採用する。filari＝丝虫、vukeri＝丝虫ⱽと共用し、Onchocerca の語頭を表すᴼで区別する。18画から11画になる。"
+  },
+  "references": {
+    "PIV2020": {
+      "holoste": [
+        45253,
+        45257
+      ],
+      "onkocerk": 84048,
+      "fragment": 35462,
+      "falangi": 30755,
+      "opilion": 84212,
+      "tegment": 116851
+    },
+    "植物の属名の語源": "https://www.mobot.org/mobot/latindict/keyDetail.aspx?keyWord=oste",
+    "魚類の中国語名称": "https://www.vertpala.ac.cn/CN/Y2017/V55/I2/162",
+    "糸状虫の分類": "https://www.jstage.jst.go.jp/article/mez/66/2/66_23/_pdf#page=2",
+    "中国語の盘尾线虫属": "https://www.phsciencedata.cn/Share/ky_sjml.jsp?id=a5501361-8da4-4d67-8f39-f5d0fcf5866d",
+    "ザトウムシの眼": "https://www.nmns.edu.tw/scienceimages/no7/b5ac31ee-fb18-11eb-ad5a-47209e113cf8/",
+    "中国土壌動物検索図鑑": "https://mndi.museunacional.ufrj.br/aracnologia/pdfliteratura/Tsurusaki/Tsurusaki%2C%20Song%20%281998%29%20Pictorial%20key%20soil%20animals%2COpiliones.PDF#page=10"
+  },
+  "preserved_ledger_sha256": {
+    "_vukeri_paleont_followup_20261212.json": "61c019e08011b7712fd6cb0a3b7aa9afc7b6a6235207b3418c191a7e8e38c3ca"
+  },
+  "mirror_proof_updates": []
+}
