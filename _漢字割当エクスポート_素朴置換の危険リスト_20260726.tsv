@@ -89,8 +89,15 @@
 学習者版	2003	別の字になる	anti/fon/o	抗ᴬ/声ᶠᴼ/o	抗ᴬ/底ᶠᴼ/o	【楽】交唱（聖歌）##偽分解(PIV正式分解)
 学習者版	2004	別の字になる	anti/fraz/o	反ᴬ/句/o	抗ᴬ/句/o	【修】語意の反用,反語##偽分解
 学習者版	2005	別の字になる	anti/gen/o	抗ᴬ/原ᴳ/o	抗ᴬ/生ᴳ/o	【医】抗原##偽分解
+学習者版	2010	別の字になる	anti/korpuskl/o	反ᴬ/粒ᴷ/o	抗ᴬ/粒ᴷ/o	《古》【理】=kontrau^partiklo（反粒子）##偽分解
+学習者版	2023	別の字になる	anti/materi/o	反ᴬ/质ᴹ/o	抗ᴬ/质ᴹ/o	【理】反物質
+学習者版	2025	別の字になる	anti/neu^trin/o	反ᴬ/中微子/o	抗ᴬ/中微子/o	【理】反ニュートリノ##偽分解
 学習者版	2026	別の字になる	anti/nomi/o	抗ᴬ/律ᴺ/o	抗ᴬ/学ᴺ/o	【哲】二律背反##偽分解
-学習者版	2034	別の字になる	anti/prot/on/o	抗ᴬ/质子/子ᴼ/o	抗ᴬ/质子/on/o	【理】反陽子##偽分解(PIV正式分解)
+学習者版	2027	別の字になる	anti/partikl/o	反ᴬ/粒ᴾ/o	抗ᴬ/粒ᴾ/o	【理】=kontrau^partiklo（反粒子）##偽分解
+学習者版	2032	別の字になる	anti/pod/a	反ᴬ/足ᴾᴼ/a	抗ᴬ/足ᴾᴼ/a	【地理】対蹠的な;《転》正反対の##偽分解
+学習者版	2033	別の字になる	anti/pod/o	反ᴬ/足ᴾᴼ/o	抗ᴬ/足ᴾᴼ/o	{Ｏ}【地理】対蹠地（たいせきち）##偽分解
+学習者版	2034	別の字になる	anti/prot/on/o	反ᴬ/质子/子ᴼ/o	抗ᴬ/质子/on/o	【理】反陽子##偽分解(PIV正式分解)
+学習者版	2043	別の字になる	anti/tez/o	反ᴬ/题ᵀᶻ/o	抗ᴬ/题ᵀᶻ/o	{Ｏ}【哲】アンチテーゼ;【修】対照法##偽分解
 学習者版	2046	別の字になる	ant/onim/o	反ᴬ/名ᴼ/o	在/名ᴼ/o	【語】反意語##偽分解##過細分解 a/n/t/onim/o
 学習者版	2090	別の字になる	a/pati/a	无ᴬ/情/a	a/情/a	無感動の,冷淡な##偽分解
 学習者版	2091	別の字になる	a/pati/o	无ᴬ/情/o	a/情/o	{Ｏ}無感動,無関心,冷淡,><simpatio##偽分解
@@ -126,7 +133,7 @@
 学習者版	2745	別の字になる	a/trofi/i	无ᴬ/养ᵀ/i	a/养ᵀ/i	［他］【病】萎縮させる##偽分解
 学習者版	2746	別の字になる	a/trofi/ig^/i	无ᴬ/养ᵀ/成/i	a/养ᵀ/成/i	［自］【病】萎縮する##偽分解
 学習者版	2747	別の字になる	a/trofi/o	无ᴬ/养ᵀ/o	a/养ᵀ/o	【病】萎縮##偽分解
-学習者版	2748	別の字になる	atrop/in/o	颠ᴬ/in/o	颠ᴬ/女/o	【化】アトロピン##偽分解(PIV正式分解)
+学習者版	2748	別の字になる	atrop/in/o	茄ᴬᵀ/in/o	茄ᴬᵀ/女/o	【化】アトロピン##偽分解(PIV正式分解)
 学習者版	2810	取りこぼし(注入は漢字だが素朴置換は引けない)	au^strali/an/o	au^strali/员/o	au^strali/an/o	オーストラリア人
 学習者版	2812	取りこぼし(注入は漢字だが素朴置換は引けない)	au^str/i/an/o	au^str/i/员/o	au^str/i/an/o	オーストリア人,オーストリア国民
 学習者版	2825	別の字になる	au^t/ism/a infan/o	自ᴬ/主义/a 童/o	车/主义/a 童/o	自閉症児##偽分解##過細分解 a/u^/t/ism/a infan/o
@@ -1561,7 +1568,7 @@
 学習者版	39802	別の字になる	taj/land/an/o	taj/国/员/o	taj/国/an/o	タイ国民
 学習者版	39819	取りこぼし(注入は漢字だが素朴置換は引けない)	tajvan/an/o	tajvan/员/o	tajvan/an/o	台湾人
 学習者版	39827	別の字になる	taksi/metr/o	车ᵀᴷ/计ᴹ/o	车ᵀᴷ/米/o	タクシーメーター,料金自動表示器##偽分解
-学習者版	39902	別の字になる	tang/o	舞ᵀ/o	颠/o	【楽】タンゴ
+学習者版	39902	別の字になる	tang/o	舞ᵀ/o	摇ᵀ/o	【楽】タンゴ
 学習者版	39909	別の字になる	tan/in/o	制革/in/o	制革/女/o	{Ｏ}【化】タンニン##偽分解(PIV正式分解)
 学習者版	39919	取りこぼし(注入は漢字だが素朴置換は引けない)	tanzani/an/o	tanzani/员/o	tanzani/an/o	タンザニア人
 学習者版	39922	別の字になる	ta/o/ism/an/o	ta/o/主义/员/o	ta/o/主义/an/o	【宗】道士##偽分解
@@ -1841,6 +1848,7 @@
 学習者版	45082	別の字になる	an/onim/ec/o	无ᴬ/名ᴼ/性/o	an/名ᴼ/性/o	【PIV】Stato de io, iu anonima: sin kas^i sub anonimeco.##偽分解#
 学習者版	45104	別の字になる	ant/heli/o	抗ᴬᴺ/日ᴴᴱ/o	在/气ᴴ/o	【PIV】Optika aperaj^o, difuza bildo de Suno en la kontrau^a d
 学習者版	45114	別の字になる	anti/nomi/a	抗ᴬ/律ᴺ/a	抗ᴬ/学ᴺ/a	【PIV】Formanta antinomion: antinomiaj konceptoj.##偽分解
+学習者版	45118	別の字になる	anti/pod/ul/oj	反ᴬ/足ᴾᴼ/者/oj	抗ᴬ/足ᴾᴼ/者/oj	【PIV】Tiuj, kiuj log^as antipode de ni.##偽分解
 学習者版	45134	別の字になる	antrop/o/fag/o	人ᴬ/o/吞/o	人ᴬ/o/树ᶠ/o	【PIV】Homo, kiu en difinitaj okazoj mang^as la karnon de alia
 学習者版	45135	別の字になる	antrop/o/fag/ism/o	人ᴬ/o/吞/主义/o	人ᴬ/o/树ᶠ/主义/o	【PIV】Tiu aparta kutimo de la antropofagoj: la antropofagismo
 学習者版	45142	別の字になる	an/uri/o	无ᴬ/尿/o	an/鸟ᵁᴿ/o	【医】【PIV】Halto de la urina sekrecio.##偽分解##過細分解 a/n/uri/o
@@ -2939,7 +2947,7 @@
 学習者版	60021	別の字になる	pus/nefr/it/o	脓/肾ᴺ/炎ᵀ/o	脓/肾ᴺ/受/o	【PIV】Pusa rena afekcio kun grava rena detruo k funkciperdo.#
 学習者版	60029	別の字になる	poli/neu^r/it/o	多ᴾ/神经ᴺᵁ̆/炎ᵀ/o	多ᴾ/神经ᴺᵁ̆/受/o	【PIV】Malsano, karakterizata de samtempa inflamo de multaj ne
 学習者版	60030	別の字になる	trofi/neu^r/oz/o	养ᵀ/神经ᴺᵁ̆/症ᴼ/o	养ᵀ/神经ᴺᵁ̆/富ᴼ/o	【PIV】Kn (Kolektiva nomo) de afekcioj, karakterizataj de nutr
-学習者版	60031	別の字になる	anti/neu^tr/on/o	抗ᴬ/中ᴺᴱ/子ᴼ/o	抗ᴬ/中ᴺᴱ/on/o	【PIV】La antipartiklo de neu^trono.##偽分解
+学習者版	60031	別の字になる	anti/neu^tr/on/o	反ᴬ/中ᴺᴱ/子ᴼ/o	抗ᴬ/中ᴺᴱ/on/o	【PIV】La antipartiklo de neu^trono.##偽分解
 学習者版	60038	別の字になる	hipo/nitr/it/o	亚/氮/盐ᴵ/o	亚/氮/受/o	【化】【PIV】Salo de hipo nitrita acido H 2 N 2 O 2.##偽分解(PIV正式分解
 学習者版	60039	別の字になる	sen/nitr/at/ig/o	无/氮/盐ᴬ/使/o	无/氮/被/使/o	【生態】【PIV】Reduktado de nitrato al nitrito, amonio k ec^ nitro
 学習者版	60065	別の字になる	okt/an/nombr/o	辛/an/数/o	八度ᴼᴷ/an/数/o	【PIV】Mezuro de la kvalito de benzino kompare kun pura izookt
@@ -3111,6 +3119,7 @@
 学術版	1855	取りこぼし(注入は漢字だが素朴置換は引けない)	-ant-	在	-ant-	{Ｂ}［分詞接尾辞］（能動・継続）
 学術版	1868	別の字になる	antau^/a du/on/o	前/a 二/分/o	前/a 二/on/o	前半,=unua duono
 学術版	1878	別の字になる	antau^/c^ar/o	前/车ᶜ̂/o	前/因/o	（四輪車の）前部,前車
+学術版	2023	別の字になる	anti/materi/o	反ᴬ/质ᴹ/o	抗ᴬ/质ᴹ/o	【理】反物質
 学術版	2220	取りこぼし(注入は漢字だが素朴置換は引けない)	-ar-	群	-ar-	{Ｂ}［接尾辞］（同種のものの集団を示す）,>>arbaro,>>homaro
 学術版	2313	取りこぼし(注入は漢字だが素朴置換は引けない)	argentin/an/o	argentin/员/o	argentin/an/o	アルゼンチン人
 学術版	2344	別の字になる	ari/an/ism/o	ari/员/主义/o	ari/an/主义/o	【キ】アリウス主義（異端とされた教説）
@@ -4077,7 +4086,7 @@
 学術版	39511	別の字になる	s^tat/an/o	国ˢ̂/员/o	国ˢ̂/an/o	=regnano（国民）,=civitano（国民）
 学術版	39802	別の字になる	taj/land/an/o	taj/国/员/o	taj/国/an/o	タイ国民
 学術版	39819	取りこぼし(注入は漢字だが素朴置換は引けない)	tajvan/an/o	tajvan/员/o	tajvan/an/o	台湾人
-学術版	39902	別の字になる	tang/o	舞ᵀ/o	颠/o	【楽】タンゴ
+学術版	39902	別の字になる	tang/o	舞ᵀ/o	摇ᵀ/o	【楽】タンゴ
 学術版	39919	取りこぼし(注入は漢字だが素朴置換は引けない)	tanzani/an/o	tanzani/员/o	tanzani/an/o	タンザニア人
 学術版	39922	別の字になる	taoism/an/o	道主义/员/o	道主义/an/o	【宗】道士
 学術版	39998	別の字になる	T-c^el/a leu^kemi/o	T-胞/a 白血病/o	T-c^el/a 白血病/o	【病】Ｔ細胞白血病
@@ -4590,6 +4599,7 @@
 学術版	59925	別の字になる	trans/mont/an/o	越/山/员/o	越/山/an/o	【PIV】Log^anto trans la montoj.
 学術版	59984	別の字になる	en/murmur/i	内/咕/i	en/咕/i	【PIV】Enmiksi kiel murmuron: l a tenorulo levis sian voc^on d
 学術版	60019	別の字になる	pio/nefr/oz/o	脓ᴾᴵ/肾ᴺ/症ᴼ/o	脓ᴾᴵ/肾ᴺ/富ᴼ/o	【PIV】(evi (evitinda)) = pionefrito.
+学術版	60031	別の字になる	anti/neu^tron/o	反ᴬ/中子ᴺ/o	抗ᴬ/中子ᴺ/o	【PIV】La antipartiklo de neu^trono.
 学術版	60074	別の字になる	pic^/norm/o	调ᴾ/范/o	阴户/范/o	【楽】【PIV】G^enerale akceptita frekvenco de tono: 440 estas la 
 学術版	60079	別の字になる	en/nov/aj^/o	内/新/物/o	en/新/物/o	【PIV】(ark. (arkaismo, arkaisme)) Io, kion oni nove enkonduka
 学術版	60101	別の字になる	du/on/oficial/a	二/分/官/a	二/on/官/a	【PIV】Venanta de au^toritata fonto, sed ne havanta oficialeco

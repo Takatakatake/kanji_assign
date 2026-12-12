@@ -1501,9 +1501,15 @@ kuri疗	kuriterapi	語根表
 反	mal	語根表	
 反ᴬ	ant	同綴異義台帳(sep)	曖昧(候補複数)
 反ᴬ	anti	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+反ᴬ中微子	antineu^trin	語根表	
 反ᴬ句	antifraz	語根表	
 反ᴬ名ᴼ	antonim	語根表	
 反ᴬ极ᴬ	antarkt	語根表	
+反ᴬ粒ᴷ	antikorpuskl	語根表	
+反ᴬ粒ᴾ	antipartikl	語根表	
+反ᴬ质子子ᴼ	antiproton	語根表	
+反ᴬ足ᴾᴼ	antipod	語根表	
+反ᴬ题ᵀᶻ	antitez	語根表	
 反ᴵ	ironi	語根表	
 反ᴷ	kontra	語根表	
 反ᴼ	opon	語根表	
@@ -3390,7 +3396,6 @@ kuri疗	kuriterapi	語根表
 抗ᴬ	anti	語根表	
 抗ᴬᴺ	ant	同綴異義台帳(sep)	
 抗ᴬᴺ日ᴴᴱ	antheli	語根表	
-抗ᴬ中微子	antineu^trin	語根表	
 抗ᴬ体	antikorp	語根表	
 抗ᴬ原ᴳ	antigen	語根表	
 抗ᴬ声ᶠᴼ	antifon	語根表	
@@ -3399,13 +3404,8 @@ kuri疗	kuriterapi	語根表
 抗ᴬ毒ᵀᴺ	antitoksin	語根表	
 抗ᴬ气旋	anticiklon	語根表	
 抗ᴬ生ᴮᴼ布ᵀᴷ	antibiotik	語根表	
-抗ᴬ粒ᴷ	antikorpuskl	語根表	
-抗ᴬ粒ᴾ	antipartikl	語根表	
 抗ᴬ腐ˢ	antiseps	語根表	
 抗ᴬ节ˢᵀ	antistrof	語根表	
-抗ᴬ质子子ᴼ	antiproton	語根表	
-抗ᴬ足ᴾᴼ	antipod	語根表	
-抗ᴬ题ᵀᶻ	antitez	語根表	
 抗ᴾᴺ	protestant	語根表	
 抗ᴿ	rezist	語根表	
 抗ᴿᴺ	rezistanc	語根表	
@@ -3609,6 +3609,7 @@ kuri疗	kuriterapi	語根表
 摇ˢ̂	s^ancel	語根表	
 摇ᴮ	balanc	語根表	
 摇ᴸ	lul	語根表	
+摇ᵀ	tang	語根表	
 摇ⱽ	vobl	語根表	
 摇琴	gurd	語根表	
 摘	pluk	語根表	
@@ -5869,7 +5870,9 @@ kuri疗	kuriterapi	語根表
 甲ᴹ	metil	語根表	
 甲ᴹᴱ	met	同綴異義台帳(sep)	
 甲ᴹᴸ	melolont	語根表	
+甲ᵀ	tenebri	語根表	
 甲ᶜ	cetoni	語根表	
+甲ᶜᴿ	cerambik	語根表	
 甲板	ferdek	語根表	
 甲氧	metoksi	語根表	
 甲状	tiroid	語根表	
@@ -7602,6 +7605,8 @@ kuri疗	kuriterapi	語根表
 茄ˢ	solan	語根表	
 茄ˢᵀ	stramoni	語根表	
 茄ᴬ	alkekeng	語根表	
+茄ᴬᵀ	atrop	語根表	
+茄ᴮ	beladon	語根表	
 茄ᴰ	datur	語根表	
 茄ᴴ	hiskiam	語根表	
 茄ᴴᶜ	hiosciam	語根表	
@@ -8374,7 +8379,6 @@ kuri疗	kuriterapi	語根表
 虫ᴮᴿ	brakin	語根表	
 虫ᴰᴹ	demodeks	語根表	
 虫ᴰᶠ	difilobotri	語根表	
-虫ᴰᶻ	drozofil	語根表	
 虫ᴱ	entom	語根表	
 虫ᴱᴴ̂	eh^inokok	語根表	
 虫ᴱᴷ	ekinokok	語根表	
@@ -8418,12 +8422,10 @@ kuri疗	kuriterapi	語根表
 虫ᵀᴮ	taban	語根表	
 虫ᵀᴳ	trogi	語根表	
 虫ᵀᴹ	trombidi	語根表	
-虫ᵀᴺ	tenebri	語根表	
 虫ᵀᴾ	tipul	語根表	
 虫ᵀᴿ	trips	語根表	
 虫ᶜ̂	c^ik	語根表	
 虫ᶜᴰ	cecidomi	語根表	
-虫ᶜᴹ	cerambik	語根表	
 虫ᶜᴿ	cerkari	語根表	
 虫ᶜᶜ	cicindel	語根表	
 虫ᶠ	ftir	語根表	
@@ -8564,6 +8566,7 @@ kuri疗	kuriterapi	語根表
 蜡蝉形ᴹ	fulgoromorf	語根表	
 蝇	mus^	語根表	
 蝇ˢ	sirfed	語根表	
+蝇ᴰ	drozofil	語根表	
 蝇ᴳ	glosin	語根表	
 蝇ᴼ	ojstr	語根表	
 蝇ᶜ	cece	語根表	
@@ -10033,9 +10036,6 @@ kuri疗	kuriterapi	語根表
 额	frunt	語根表	
 额ᴷ	kvot	語根表	
 额ᴷᴺ	kontingent	語根表	
-颠	tang	語根表	
-颠ᴬ	atrop	語根表	
-颠ᴮ	beladon	語根表	
 颤	trem	語根表	
 颤计ᴹ	tremometr	語根表	
 颤音	tril	語根表	
