@@ -4055,12 +4055,6 @@
   normal         正ᴺ         F=14    basic   
   legitim        正ᴸ         F=7     pejvo   
 
-【声】 4件
-  son            声          F=95    basic   
-  voĉ            声ⱽ         F=55    basic   
-  fonograf       声ᶠ         F=0     basic   
-  foni           声ᶠᴵ        F=2     pejvo   
-
 【接】 4件
   kontakt        接          F=23    basic   
   junt           接ᴶ         F=11    pejvo   
@@ -5465,6 +5459,11 @@
   spermat        精子         F=2     piv     【生】精母細胞
   spermati       精子ˢᴵ       F=2     piv     【植】精子(不動精子)
   spermatozo     精子ˢᶻ       F=1     piv     
+
+【声】 3件
+  son            声          F=95    basic   
+  voĉ            声ⱽ         F=55    basic   
+  foni           声ᶠᴵ        F=2     pejvo   
 
 【青】 3件
   cian           青          F=1     pejvo   
@@ -7179,10 +7178,6 @@
 【次】 2件
   foj            次          F=39    basic   
   sekundar       次ˢ         F=2     pejvo   
-
-【磁】 2件
-  magnet         磁          F=66    basic   
-  magnetofon     磁ᴹᶠ        F=0     basic   
 
 【耳ᴼᵀ镜ˢᴷ】 2件
   otoskop        耳ᴼᵀ镜ˢᴷ     F=1     piv     
