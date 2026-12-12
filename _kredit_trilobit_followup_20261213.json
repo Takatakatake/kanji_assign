@@ -1,0 +1,259 @@
+{
+  "approval": "信用を信受、三葉虫を三叶ᴸ虫とし、既存の分解と語釈、prunt・mikrokredit・diskredit の表記を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "kredit",
+      "old_k": "贷",
+      "new_k": "信受",
+      "old_disp": "贷",
+      "new_disp": "信受",
+      "old_row": {
+        "root": "kredit",
+        "kanji": "贷",
+        "id": "",
+        "id_super": "",
+        "disp": "贷",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "贷"
+      },
+      "new_row": {
+        "root": "kredit",
+        "kanji": "信受",
+        "id": "",
+        "id_super": "",
+        "disp": "信受",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "信受"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "trilobit",
+      "old_k": "三叶ᴸ受",
+      "new_k": "三叶ᴸ虫",
+      "old_disp": "三叶ᴸ受",
+      "new_disp": "三叶ᴸ虫",
+      "old_row": {
+        "root": "trilobit",
+        "kanji": "三叶ᴸ受",
+        "id": "",
+        "id_super": "",
+        "disp": "三叶ᴸ受",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "三叶ᴸ受"
+      },
+      "new_row": {
+        "root": "trilobit",
+        "kanji": "三叶ᴸ虫",
+        "id": "",
+        "id_super": "",
+        "disp": "三叶ᴸ虫",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "三叶ᴸ虫"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "kredit",
+    "trilobit"
+  ],
+  "linked_roots": [
+    "trilobit"
+  ],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "kredit": {
+      "root": "kredit",
+      "k": "信受",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "17",
+      "lat": "6",
+      "E": "0.3529",
+      "D": "17",
+      "P": "1.594"
+    },
+    "trilobit": {
+      "root": "trilobit",
+      "k": "三叶ᴸ虫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "kredit": "content",
+    "trilobit": "piv"
+  },
+  "verification_controls": {
+    "prunt": "借",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受",
+    "kred": "信",
+    "it": "受",
+    "tri": "三",
+    "lob": "叶ᴸ",
+    "insekt": "虫",
+    "akredit": "信任"
+  },
+  "explicit_keep": {
+    "prunt": "借",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受"
+  },
+  "retained_reasons": {
+    "prunt": "返す約束で貸し借りする意味。現在の借を保ち、信用を表す kredit と区別する。",
+    "mikrokredit": "小規模な融資。微と信受で構成が読める。",
+    "diskredit": "信用を傷つけること。散と信受で構成が読める。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "三": "tri",
+    "信": "kred",
+    "受": "it",
+    "虫": "insekt",
+    "借": "prunt"
+  },
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "贷": "kredit",
+    "三叶ᴸ受": "trilobit"
+  },
+  "reverse_compatibility": {
+    "贷": "kredit",
+    "三叶ᴸ受": "trilobit"
+  },
+  "edition_proofs": [
+    {
+      "line": 7068,
+      "learner_rendered_head": "diskredit/i⟦散信受/i⟧",
+      "academic_rendered_head": "diskredit/i⟦散信受/i⟧"
+    },
+    {
+      "line": 14424,
+      "learner_rendered_head": "hipotek/a kred/it/o⟦抵/a 信/受/o⟧",
+      "academic_rendered_head": "hipotek/a kredit/o⟦抵/a 信受/o⟧"
+    },
+    {
+      "line": 20072,
+      "learner_rendered_head": "kred/it/a sald/o⟦信/受/a 余ˢ/o⟧",
+      "academic_rendered_head": "kredit/a sald/o⟦信受/a 余ˢ/o⟧"
+    },
+    {
+      "line": 20073,
+      "learner_rendered_head": "kred/it/e⟦信/受/e⟧",
+      "academic_rendered_head": "kredit/e⟦信受/e⟧"
+    },
+    {
+      "line": 20074,
+      "learner_rendered_head": "kred/it/i⟦信/受/i⟧",
+      "academic_rendered_head": "kredit/i⟦信受/i⟧"
+    },
+    {
+      "line": 20075,
+      "learner_rendered_head": "kred/it/ig/i⟦信/受/使/i⟧",
+      "academic_rendered_head": "kredit/ig/i⟦信受/使/i⟧"
+    },
+    {
+      "line": 20076,
+      "learner_rendered_head": "kred/it/kart/o⟦信/受/卡/o⟧",
+      "academic_rendered_head": "kredit/kart/o⟦信受/卡/o⟧"
+    },
+    {
+      "line": 20077,
+      "learner_rendered_head": "kred/it/leter/o⟦信/受/信ᴸ/o⟧",
+      "academic_rendered_head": "kredit/leter/o⟦信受/信ᴸ/o⟧"
+    },
+    {
+      "line": 20078,
+      "learner_rendered_head": "kred/it/o⟦信/受/o⟧",
+      "academic_rendered_head": "kredit/o⟦信受/o⟧"
+    },
+    {
+      "line": 23563,
+      "learner_rendered_head": "mal/kred/it/ig/i⟦反/信/受/使/i⟧",
+      "academic_rendered_head": "mal/kredit/ig/i⟦反/信受/使/i⟧"
+    },
+    {
+      "line": 25395,
+      "learner_rendered_head": "mikro/kred/it/o⟦微/信/受/o⟧",
+      "academic_rendered_head": "mikrokredit/o⟦微信受/o⟧"
+    },
+    {
+      "line": 25705,
+      "learner_rendered_head": "mis/kred/it/ig/i⟦误/信/受/使/i⟧",
+      "academic_rendered_head": "mis/kredit/ig/i⟦误/信受/使/i⟧"
+    },
+    {
+      "line": 25706,
+      "learner_rendered_head": "mis/kred/it/o⟦误/信/受/o⟧",
+      "academic_rendered_head": "mis/kredit/o⟦误/信受/o⟧"
+    },
+    {
+      "line": 35927,
+      "learner_rendered_head": "sen/kred/it/ig/i⟦无/信/受/使/i⟧",
+      "academic_rendered_head": "sen/kredit/ig/i⟦无/信受/使/i⟧"
+    },
+    {
+      "line": 56452,
+      "learner_rendered_head": "tri/lob/it/oj⟦三/叶ᴸ/虫/oj⟧",
+      "academic_rendered_head": "trilobit/oj⟦三叶ᴸ虫/oj⟧"
+    },
+    {
+      "line": 59475,
+      "learner_rendered_head": "dis/kred/it/ig/i⟦散/信/受/使/i⟧",
+      "academic_rendered_head": "dis/kredit/ig/i⟦散/信受/使/i⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "kredit": "信用・信用貸し・貸方を指す。PIV の第一義は代金を後払いする人などが得ている信用。受ける信用という覚え方と、学習者版の kred/it/o＝信/受/o を両立させる。独立語根としての kredit も保ち、kred＋it を歴史的な語源とは断定しない。",
+    "trilobit": "三葉虫類。tri の三と lob の叶ᴸを残し、虫で生き物と分かるようにする。学習者版の tri/lob/it/oj は区切りを保ち、この見出しだけ it の位置に虫を表示する。一般の受動分詞 it＝受には影響させない。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "kredit": "63911–63916",
+      "trilobit": 121227,
+      "lob": 70872,
+      "prunt": 96442
+    }
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_tang_anti_and_five_followup_20261212.json": "7a342ce59a39558a6826a36950ffeb2d41c217dccab7a696c0b163386baf3b32"
+  },
+  "mirror_proof_updates": [
+    {
+      "root": "trilobit",
+      "old": [
+        {
+          "line": 56452,
+          "learner_rendered_head": "tri/lob/it/oj⟦三/叶ᴸ/受/oj⟧",
+          "academic_rendered_head": "trilobit/oj⟦三叶ᴸ受/oj⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 56452,
+          "learner_rendered_head": "tri/lob/it/oj⟦三/叶ᴸ/虫/oj⟧",
+          "academic_rendered_head": "trilobit/oj⟦三叶ᴸ虫/oj⟧"
+        }
+      ]
+    }
+  ]
+}

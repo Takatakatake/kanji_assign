@@ -14421,7 +14421,7 @@ hipokrit/ul/o⟦伪善/者/o⟧:偽善者,猫かぶり
 hiponim/o⟦亚名ᴺᴵ/o⟧:【語】下位語,=subvorto,><hiperonimo
 hipopotam/o⟦马河ᴾ/o⟧:{Ｏ}【動】カバ
 hipotek/aj^/o⟦抵/物/o⟧:抵当,担保
-hipotek/a kredit/o⟦抵/a 贷/o⟧:【経】モーゲージ,抵当貸し,（特に）住宅ローン
+hipotek/a kredit/o⟦抵/a 信受/o⟧:【経】モーゲージ,抵当貸し,（特に）住宅ローン
 hipotek/a merkat/o⟦抵/a 市ᴹ/o⟧:【経】抵当権市場,モーゲージ市場
 hipotek/bank/o⟦抵/银ᴮ/o⟧:勧業銀行,抵当銀行
 hipotek/i⟦抵/i⟧:［他］抵当に入れる,担保に入れる
@@ -20069,13 +20069,13 @@ kred/ig/i⟦信/使/i⟧:［他］信じさせる,信用させる
 kred/i je Di/o⟦信/i je Di/o⟧:神（の存在）を信じる,神を信仰する
 kred/ind/a⟦信/值/a⟧:信ずべき
 kred/i religi/on⟦信/i 宗/on⟧:宗教を信じる
-kredit/a sald/o⟦贷/a 余ˢ/o⟧:【商】貸方残高;貸越額
-kredit/e⟦贷/e⟧:【商】掛けで,信用貸しで
-kredit/i⟦贷/i⟧:［他］【商】貸方に記入する,><debeti;掛売りする
-kredit/ig/i⟦贷/使/i⟧:［他］【商】信用させる
-kredit/kart/o⟦贷/卡/o⟧:クレジットカード
-kredit/leter/o⟦贷/信ᴸ/o⟧:【商】信用状
-kredit/o⟦贷/o⟧:{Ｂ}【商】信用;掛け,信用貸;（簿記の）貸方,><debeto
+kredit/a sald/o⟦信受/a 余ˢ/o⟧:【商】貸方残高;貸越額
+kredit/e⟦信受/e⟧:【商】掛けで,信用貸しで
+kredit/i⟦信受/i⟧:［他］【商】貸方に記入する,><debeti;掛売りする
+kredit/ig/i⟦信受/使/i⟧:［他］【商】信用させる
+kredit/kart/o⟦信受/卡/o⟧:クレジットカード
+kredit/leter/o⟦信受/信ᴸ/o⟧:【商】信用状
+kredit/o⟦信受/o⟧:{Ｂ}【商】信用;掛け,信用貸;（簿記の）貸方,><debeto
 kreditor/o:{Ｏ}【商】債権者,><debitoro
 kred/komun/um/o⟦信/共ᴷᴹ/um/o⟧:信仰共同体
 kred/konfes/o⟦信/认ᴷᶠ/o⟧:【キ】信仰告白,信条
@@ -23560,7 +23560,7 @@ mal/kovr/aj^/o⟦反/盖/物/o⟧:むき出しの部分
 mal/kovr/i⟦反/盖/i⟧:［他］覆いを取る,あらわにする;発見する,見つける;さらけ出す,暴く;明かす
 mal/kovr/o⟦反/盖/o⟧:除幕;発見;暴露
 mal/kred/i⟦反/信/i⟧:［他］信じることを拒む,不信を唱える
-mal/kredit/ig/i⟦反/贷/使/i⟧:［他］=senkreditigi（信用を失わせる）
+mal/kredit/ig/i⟦反/信受/使/i⟧:［他］=senkreditigi（信用を失わせる）
 mal/kresk/a⟦反/育/a⟧:【情】降順の
 mal/kresk/ant/a funkci/o⟦反/育/在/a 功/o⟧:【数】減少関数
 mal/kresk/ant/a lun/o⟦反/育/在/a 月/o⟧:下弦の月
@@ -25702,8 +25702,8 @@ mis/kontakt/o⟦误/接/o⟧:【電】接触不良
 mis/kopi/i⟦误/复ᴷ/i⟧:［他］写し間違える,誤写する
 mis/korekt/i⟦误/改/i⟧:［他］間違って訂正する
 mis/korekt/o⟦误/改/o⟧:間違った訂正
-mis/kredit/ig/i⟦误/贷/使/i⟧:［他］評判を悪くする
-mis/kredit/o⟦误/贷/o⟧:不評,信用低下
+mis/kredit/ig/i⟦误/信受/使/i⟧:［他］評判を悪くする
+mis/kredit/o⟦误/信受/o⟧:不評,信用低下
 mis/kresk/i⟦误/育/i⟧:［自］育ちそこなう,いじける
 mis/leg/i⟦误/读/i⟧:［他］読み損なう,間違って読む
 mis/lok/i⟦误/处/i⟧:［他］置き違える
@@ -35924,7 +35924,7 @@ sen/kost/a⟦无/费/a⟧:無料の,無償の
 sen/kost/e⟦无/费/e⟧:無料で,無償で
 sen/kot/ig/i⟦无/泥/使/i⟧:［他］泥を落とす
 sen/kovr/a⟦无/盖/a⟧:覆い（屋根）のない,雨ざらしの,開けた
-sen/kredit/ig/i⟦无/贷/使/i⟧:［他］【商】信用を失わせる
+sen/kredit/ig/i⟦无/信受/使/i⟧:［他］【商】信用を失わせる
 sen/krem/a lakt/o⟦无/酪/a 乳/o⟧:脱脂乳
 sen/krem/ig/i⟦无/酪/使/i⟧:［他］脱脂する
 sen/krim/a⟦无/罪ᴷᴿ/a⟧:無罪の,無実の,潔白な
@@ -56449,7 +56449,7 @@ trikolom/o⟦茸ᵀᴷ/o⟧:【植】【PIV】G. (Genro) (Tricholoma el trikolom
 trikopter/oj⟦毛ᵀ翅/oj⟧:【動】【PIV】Ordo (Trichoptera) de insektoj kun pupa stadio, malakra suc^rostro k har-au^ skvam-kovritaj flugiloj, la antau^aj pergamenecaj, la postaj membranecaj k faldeblaj; la larvoj vivas en akvo, krom unu escepto, g^enerale en ingo, kovrita per vegetaj^aj pecetoj, s^tonetoj ks (kaj simile, kaj similaj). see frigano.
 trikvetr/o:【PIV】Vd (vidu) trik(v)etro.
 trili/o⟦草ᵀᴿ/o⟧:【植】【PIV】G. (Genro) (Trillium el triliacoj) de plurjaraj herboj, kies tigo portas unu verticilon de tri folioj k unu apeksan floron, s^ang^ig^antan al globa au^ ovoida bero; c^. (c^irkau^) 40 sp-oj (specioj) el N Ameriko k E Azio. Vd pariso.
-trilobit/oj⟦三叶ᴸ受/oj⟧:【PIV】= trilobuloj (Vd (vidu) lobo)
+trilobit/oj⟦三叶ᴸ虫/oj⟧:【PIV】= trilobuloj (Vd (vidu) lobo)
 trimaran/o:【PIV】Velboato, kies korpo konsistas el tri s^eloj - la centra pli granda - paralele kunigitaj.
 tring/o⟦鸟ᵀᴿ/o⟧:【動】【PIV】G. (Genro) (Tringa) de mezgrandaj Eu^ropaj birdoj el la ordo de karadriformaj, fam. (familio) de skolopedoj: rug^krura tringo (T. totanus). Vd kalidro.
 Trinitat/o:【キ】【PIV】1 Triunuo 1. 2 La unua dimanc^o post Pentekosto.
@@ -59472,7 +59472,7 @@ ne/kred/ad/o⟦不/信/行/o⟧:【PIV】Stato de tiu, kiu ne kredas, precipe re
 ne/kred/ant/in/o⟦不/信/在/女/o⟧:【PIV】Tiu, kiu ne kredas la religion regantan en ties medio. Vd ateisto, liberpensa, senreligia.
 sen/kred/e⟦无/信/e⟧:【PIV】En la maniero de iu, kiu ne kredas: multaj balancas senkrede la kapon, legante miajn vortojn .
 ne/kred/ind/a⟦不/信/值/a⟧:【PIV】Ne inda esti kredata.
-dis/kredit/ig/i⟦散/贷/使/i⟧:【PIV】Miskreditigi: ili diskreditigas nian ideon ; g^ia diskreditigado k detruado .
+dis/kredit/ig/i⟦散/信受/使/i⟧:【PIV】Miskreditigi: ili diskreditigas nian ideon ; g^ia diskreditigado k detruado .
 al/krement/i⟦向/变ᴷ/i⟧:【PIV】Krementi aldonante konstantan kvanton: alkremento.
 de/krement/i⟦从/变ᴷ/i⟧:【PIV】Krementi deprenante konstantan kvanton (krementon 2).
 akv/o/kres/o⟦水/o/草ᴷ/o⟧:【PIV】Oficina nasturtio.

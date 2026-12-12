@@ -30,6 +30,11 @@ if(-not $antiOpposite -or ($antiOpposite + (DispGet 'fraz')) -cne (DispGet 'anti
   throw 'Learner anti/fraz and scholarly antifraz displays disagree'
 }
 $hsep['anti/fraz/o'] = @{anti=$antiOpposite}
+# Keep tri/lob/it/oj segmented in the learner dictionary. Only this fossil name uses 虫 here.
+if(((DispGet 'tri') + (DispGet 'lob') + (DispGet 'insekt')) -cne (DispGet 'trilobit') -or (DispGet 'it') -cne '受'){
+  throw 'Learner trilobite display or the ordinary participle changed'
+}
+$hsep['tri/lob/it/oj'] = @{it=(DispGet 'insekt')}
 # Preserve each dictionary's segmentation. Only the reviewed opposite and antiparticle readings share 反ᴬ.
 foreach($oppositeHead in @('anti/korpuskl/o','anti/materi/o','anti/neu^trin/o','anti/partikl/o',
     'anti/pod/a','anti/pod/o','anti/pod/ul/oj','anti/prot/on/o','anti/tez/o','anti/neu^tr/on/o','anti/neu^tron/o')){
