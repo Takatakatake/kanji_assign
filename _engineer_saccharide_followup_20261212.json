@@ -1,0 +1,267 @@
+{
+  "approval": "技師と糖類の2語根を採用、奇跡と糖類の関連7語根を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "inĝenier",
+      "old_k": "技",
+      "new_k": "技师",
+      "old_disp": "技ᴵ",
+      "new_disp": "技师",
+      "old_row": {
+        "root": "inĝenier",
+        "kanji": "技",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "技ᴵ",
+        "band": "basic",
+        "F": "12",
+        "groupkey": "技"
+      },
+      "new_row": {
+        "root": "inĝenier",
+        "kanji": "技师",
+        "id": "",
+        "id_super": "",
+        "disp": "技师",
+        "band": "basic",
+        "F": "12",
+        "groupkey": "技师"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "sakarid",
+      "old_k": "糖",
+      "new_k": "蔗子",
+      "old_disp": "糖ˢᴰ",
+      "new_disp": "蔗子",
+      "old_row": {
+        "root": "sakarid",
+        "kanji": "糖",
+        "id": "sd",
+        "id_super": "ˢᴰ",
+        "disp": "糖ˢᴰ",
+        "band": "piv",
+        "F": "9",
+        "groupkey": "糖"
+      },
+      "new_row": {
+        "root": "sakarid",
+        "kanji": "蔗子",
+        "id": "",
+        "id_super": "",
+        "disp": "蔗子",
+        "band": "piv",
+        "F": "9",
+        "groupkey": "蔗子"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "inĝenier",
+    "sakarid"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "inĝenier": {
+      "root": "inĝenier",
+      "k": "技师",
+      "band": "basic",
+      "br": "0",
+      "F": "12",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "-1.450"
+    },
+    "sakarid": {
+      "root": "sakarid",
+      "k": "蔗子",
+      "band": "piv",
+      "br": "2",
+      "F": "9",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "-0.726"
+    }
+  },
+  "expected_master_classification": {
+    "inĝenier": "content",
+    "sakarid": "pejvo"
+  },
+  "verification_controls": {
+    "mirakl": "奇ᴹ",
+    "sakar": "蔗",
+    "id": "子",
+    "sakaroz": "蔗糖ᴼ",
+    "monosakarid": "单蔗子",
+    "disakarid": "二ᴰᴵ蔗子",
+    "trisakarid": "三蔗子",
+    "polisakarid": "多ᴾ蔗子",
+    "teknik": "技",
+    "suker": "糖",
+    "majstr": "师"
+  },
+  "explicit_keep": {
+    "mirakl": "奇ᴹ",
+    "sakar": "蔗",
+    "id": "子",
+    "sakaroz": "蔗糖ᴼ",
+    "monosakarid": "单蔗子",
+    "disakarid": "二ᴰᴵ蔗子",
+    "trisakarid": "三蔗子",
+    "polisakarid": "多ᴾ蔗子"
+  },
+  "retained_reasons": {
+    "mirakl": "「奇」から通常では起こらないことを連想できる。奇迹にすると9画増えるため、奇ᴹを保つ。",
+    "sakar": "サトウキビ属を「蔗」で示し、複合語では糖の意味を担う。サッカリンは sakarino 全体の意味。",
+    "id": "接尾辞に使う「子」をそのまま共用する。ここでは糖類名を作る化学の用法。",
+    "sakaroz": "ショ糖の「蔗糖」と、oz に対応する糖ᴼを保つ。糖類一般の蔗子と区別できる。",
+    "monosakarid": "単糖は単位が一つ。单と蔗子を合わせて学習者版の分解とそろえる。",
+    "disakarid": "二糖は単位が二つ。di の二ᴰᴵと蔗子を保つ。",
+    "trisakarid": "三糖は単位が三つ。三と蔗子を保つ。",
+    "polisakarid": "多糖は単位が多数。poli の多ᴾと蔗子を保つ。"
+  },
+  "base_owners": {
+    "技": "teknik",
+    "师": "majstr",
+    "糖": "suker",
+    "蔗": "sakar",
+    "子": "id",
+    "蔗子": "sakarid",
+    "技师": "inĝenier"
+  },
+  "retired_identifiers": {
+    "inĝenier": {
+      "k": "技",
+      "id": "i",
+      "band": "basic",
+      "F": 12,
+      "P": -2.208
+    },
+    "sakarid": {
+      "k": "糖",
+      "id": "sd",
+      "band": "piv",
+      "F": 9,
+      "P": -0.834
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "技ᴵ": "inĝenier",
+    "糖ˢᴰ": "sakarid"
+  },
+  "edition_proofs": [
+    {
+      "line": 5137,
+      "learner_rendered_head": "civil/a ing^enier/o⟦民ᶜ/a 技师/o⟧",
+      "academic_rendered_head": "civil/a ing^enier/o⟦民ᶜ/a 技师/o⟧"
+    },
+    {
+      "line": 5330,
+      "learner_rendered_head": "c^ef/ing^enier/o⟦首/技师/o⟧",
+      "academic_rendered_head": "c^ef/ing^enier/o⟦首/技师/o⟧"
+    },
+    {
+      "line": 8910,
+      "learner_rendered_head": "elektr/o/ing^enier/o⟦电/o/技师/o⟧",
+      "academic_rendered_head": "elektr/o/ing^enier/o⟦电/o/技师/o⟧"
+    },
+    {
+      "line": 15404,
+      "learner_rendered_head": "ing^enier/a⟦技师/a⟧",
+      "academic_rendered_head": "ing^enier/a⟦技师/a⟧"
+    },
+    {
+      "line": 15405,
+      "learner_rendered_head": "ing^enier/art/o⟦技师/艺/o⟧",
+      "academic_rendered_head": "ing^enier/art/o⟦技师/艺/o⟧"
+    },
+    {
+      "line": 15406,
+      "learner_rendered_head": "ing^enier/a stab/o⟦技师/a 参/o⟧",
+      "academic_rendered_head": "ing^enier/a stab/o⟦技师/a 参/o⟧"
+    },
+    {
+      "line": 15407,
+      "learner_rendered_head": "ing^enier/o⟦技师/o⟧",
+      "academic_rendered_head": "ing^enier/o⟦技师/o⟧"
+    },
+    {
+      "line": 15408,
+      "learner_rendered_head": "ing^enier/scienc/o⟦技师/科/o⟧",
+      "academic_rendered_head": "ing^enier/scienc/o⟦技师/科/o⟧"
+    },
+    {
+      "line": 24603,
+      "learner_rendered_head": "mas^in/ing^enier/o⟦机/技师/o⟧",
+      "academic_rendered_head": "mas^in/ing^enier/o⟦机/技师/o⟧"
+    },
+    {
+      "line": 37345,
+      "learner_rendered_head": "son/ing^enier/o⟦声/技师/o⟧",
+      "academic_rendered_head": "son/ing^enier/o⟦声/技师/o⟧"
+    },
+    {
+      "line": 39274,
+      "learner_rendered_head": "s^ip/ing^enier/o⟦船/技师/o⟧",
+      "academic_rendered_head": "s^ip/ing^enier/o⟦船/技师/o⟧"
+    },
+    {
+      "line": 49431,
+      "learner_rendered_head": "ing^enier/ar/o⟦技师/群/o⟧",
+      "academic_rendered_head": "ing^enier/ar/o⟦技师/群/o⟧"
+    },
+    {
+      "line": 49432,
+      "learner_rendered_head": "ing^enier/i/o⟦技师/i/o⟧",
+      "academic_rendered_head": "ing^enier/i/o⟦技师/i/o⟧"
+    },
+    {
+      "line": 54599,
+      "learner_rendered_head": "sakar/id/o⟦蔗/子/o⟧",
+      "academic_rendered_head": "sakarid/o⟦蔗子/o⟧"
+    },
+    {
+      "line": 60829,
+      "learner_rendered_head": "oligo/sakar/id/o⟦寡ᴼ/蔗/子/o⟧",
+      "academic_rendered_head": "oligo/sakarid/o⟦寡ᴼ/蔗子/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "inĝenier": "「技」は技術、「师」はそれを職業とする人を示す。技術そのものを表す teknik＝技 と区別し、讲师・导师とも人を表す字を共有する。電気・機械・音響などの技師にも使える。",
+    "sakarid": "PIVの sakar は複合語で糖を表し、化学の -id は糖類の名にも付く。学習者版の sakar＋id＝蔗＋子と同じ字面を独立語根にも用い、上付きのない蔗子で両方を読めるようにする。子はこの語では化学の -id に対応する。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "inĝenier": 48260,
+      "mirakl": "77229–77231",
+      "sakar": "102996–103000",
+      "sakarid": 103004,
+      "id": 46484,
+      "sakarino": 103005,
+      "sakarozo": 103006,
+      "糖類": "103011–103016"
+    },
+    "学習者版": "15407,34885,34886,54596,54599,60827–60834"
+  },
+  "reviewed_ja_glosses": {
+    "sakar": "サトウキビ属。複合語では糖",
+    "sakarid": "糖類（単糖・二糖・多糖など）"
+  },
+  "preserved_ledger_sha256": {
+    "_deer_vine_followup_20261212.json": "1fe43bedefa9028c6b0f5a91694155fd263871ad6f2bf08aa5433cf08ba45838"
+  },
+  "mirror_proof_updates": []
+}

@@ -1891,17 +1891,6 @@
   poez           生ᴾ         F=6     piv     【生】造血
   plazi          生ᴾᴸ        F=5     piv     【医】形成・増殖
 
-【糖】 9件
-  suker          糖          F=39    basic   
-  konfit         糖ᴷ         F=5     basic   
-  bombon         糖ᴮ         F=4     basic   
-  kand           糖ᴷᴰ        F=5     pejvo   
-  glukoz         糖ᴳ         F=2     pejvo   
-  sakarid        糖ˢᴰ        F=9     piv     【化】二糖(糖類)
-  gluk           糖ᴳᴸ        F=4     piv     【化】ブドウ糖
-  glik           糖ᴳᴵ        F=3     piv     【化】グリコール
-  glucid         糖ᴳᶜ        F=2     piv     【化】糖質
-
 【秘】 9件
   sekret         秘          F=20    basic   
   sekretari      秘ˢᴿ        F=9     basic   
@@ -2099,6 +2088,16 @@
   pierid         蝶ᴾᴿ        F=1     piv     
   pieris         蝶ᴾˢ        F=1     piv     
   vanes          蝶ⱽ         F=1     piv     
+
+【糖】 8件
+  suker          糖          F=39    basic   
+  konfit         糖ᴷ         F=5     basic   
+  bombon         糖ᴮ         F=4     basic   
+  kand           糖ᴷᴰ        F=5     pejvo   
+  glukoz         糖ᴳ         F=2     pejvo   
+  gluk           糖ᴳᴸ        F=4     piv     【化】ブドウ糖
+  glik           糖ᴳᴵ        F=3     piv     【化】グリコール
+  glucid         糖ᴳᶜ        F=2     piv     【化】糖質
 
 【皮】 8件
   haŭt           皮          F=37    basic   
@@ -3837,12 +3836,6 @@
   mirakl         奇ᴹ         F=5     basic   
   bizar          奇ᴮ         F=1     pejvo   
 
-【技】 4件
-  teknik         技          F=26    basic   
-  inĝenier       技ᴵ         F=12    basic   
-  teknologi      技ᵀᴸ        F=7     basic   
-  teĥnik         技ᵀᴴ̂       F=2     basic   
-
 【客】 4件
   gast           客          F=24    basic   
   pasaĝer        客ᴾ         F=9     basic   
@@ -5074,6 +5067,11 @@
   flag           旗          F=19    basic   
   standard       旗ˢ         F=3     basic   
   veksil         旗ⱽ         F=2     piv     旗章学
+
+【技】 3件
+  teknik         技          F=26    basic   
+  teknologi      技ᵀᴸ        F=7     basic   
+  teĥnik         技ᵀᴴ̂       F=2     basic   
 
 【疑】 3件
   dub            疑          F=23    basic   

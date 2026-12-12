@@ -67,7 +67,7 @@ foreach($line in (Get-Content "$dir\_html_academic_gloss_roots.txt" -Encoding UT
   $academicRoots[(ToHsys $root)]=$true
   if($root -cnotin @('metakarp','metakarpe')){ $null=$reviewedAllowed.Add($root) }
 }
-foreach($root in @('nj','ĉar','ŝton','mal','re','logi','fraj','pterig','uter','izo','meta','leu^cin')){ $null=$reviewedAllowed.Add($root) }
+foreach($root in @('nj','ĉar','ŝton','mal','re','logi','fraj','pterig','uter','izo','meta','leu^cin','sakar','sakarid')){ $null=$reviewedAllowed.Add($root) }
 $sidecarRows=@(Import-Csv "$dir\_identifier_sidecar.tsv" -Encoding UTF8 -Delimiter "`t")
 $knownRoots=[System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
 foreach($row in $sidecarRows){ $null=$knownRoots.Add([string]$row.root) }
