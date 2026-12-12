@@ -1089,7 +1089,7 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【兽】 54件
+【兽】 51件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1110,7 +1110,6 @@
   alcelaf        兽ᴬᴸ        F=1     piv     
   armadel        兽ᴬᴿ        F=1     piv     
   boselaf        兽ᴮᴸ        F=1     piv     
-  blastocer      兽ᴮˢ        F=1     piv     
   civetikt       兽ᶜ         F=1     piv     
   dazip          兽ᴰᴬ        F=1     piv     
   dendrolag      兽ᴰᴰ        F=1     piv     
@@ -1120,7 +1119,6 @@
   focen          兽ᶠ         F=1     piv     
   falanger       兽ᶠᴸ        F=1     piv     
   gau^r          兽ᴳ         F=1     piv     
-  gvemul         兽ᴳᴹ        F=1     piv     
   gvanak         兽ᴳⱽ        F=1     piv     
   hin            兽ᴴ         F=1     piv     
   h^ironekt      兽ᴴ̂        F=1     piv     
@@ -1136,7 +1134,6 @@
   monodelf       兽ᴹᴺ        F=1     piv     
   marmoz         兽ᴹᴿ        F=1     piv     
   martes         兽ᴹᵀ        F=1     piv     
-  mazam          兽ᴹᶻ        F=1     piv     
   nazu           兽ᴺ         F=1     piv     
   okapi          兽ᴼᴷ        F=1     piv     
   tragelaf       兽ᵀᴳ        F=1     piv     
@@ -2042,6 +2039,16 @@
   eman           散ᴱ         F=6     pejvo   
   loz            散ᴸ         F=2     pejvo   
   sporad         散ˢ         F=2     pejvo   
+
+【鹿】 8件
+  cerv           鹿          F=18    basic   
+  dama           鹿ᴰ         F=3     pejvo   
+  kapreol        鹿ᴷ         F=3     pejvo   
+  blastocer      鹿ᴮᴸ        F=1     piv     
+  gvemul         鹿ᴳ         F=1     piv     
+  mazam          鹿ᴹ         F=1     piv     
+  pudu           鹿ᴾ         F=1     piv     
+  tragol         鹿ᵀ         F=1     piv     
 
 【主】 8件
   mastr          主          F=37    basic   
@@ -3098,13 +3105,6 @@
   krati          治ᴷᴵ        F=3     pejvo   
   regi           治ᴿᴵ        F=3     pejvo   
 
-【鹿】 5件
-  cerv           鹿          F=18    basic   
-  dama           鹿ᴰ         F=3     pejvo   
-  kapreol        鹿ᴷ         F=3     pejvo   
-  pudu           鹿ᴾ         F=1     piv     
-  tragol         鹿ᵀ         F=1     piv     
-
 【式】 5件
   manier         式          F=27    basic   
   mod            式ᴹᴰ        F=14    basic   
@@ -3944,12 +3944,6 @@
   krepusk        昏ᴷ         F=7     basic   
   komat          昏ᴷᴹ        F=5     pejvo   
   stupor         昏ˢᵀ        F=4     piv     【医】昏迷
-
-【叉】 4件
-  fork           叉          F=18    basic   
-  harpun         叉ᴴ         F=5     pejvo   
-  bifid          叉ᴮ         F=2     piv     二分した
-  dikotom        叉ᴰ         F=2     piv     【植】二叉分枝の
 
 【才】 4件
   geni           才          F=4     basic   
@@ -5256,6 +5250,11 @@
   ŝtat           国ˢ̂        F=59    basic   
   regn           国ᴿ         F=22    basic   
 
+【叉】 3件
+  fork           叉          F=18    basic   
+  harpun         叉ᴴ         F=5     pejvo   
+  bifid          叉ᴮ         F=2     piv     二分した
+
 【座】 3件
   ing            座          F=63    suf     
   tron           座ᵀ         F=11    pejvo   
@@ -5845,6 +5844,11 @@
   renvers        翻          F=8     basic   
   revers         翻ᴿⱽ        F=3     pejvo   
   lop            翻ᴸ         F=2     pejvo   
+
+【蔓】 3件
+  sarment        蔓          F=2     piv     【植】つる枝・蔓
+  lian           蔓ᴸ         F=1     pejvo   
+  barbaden       蔓ᴮ         F=2     piv     【植】オオミノトケイソウ
 
 【明】 3件
   morgaŭ         明          F=6     func    
@@ -8115,10 +8119,6 @@
 【慢】 2件
   kronik         慢          F=8     pejvo   
   adag^          慢ᴬ         F=2     pejvo   
-
-【蔓】 2件
-  sarment        蔓          F=2     piv     【植】つる枝・蔓
-  lian           蔓ᴸ         F=1     pejvo   
 
 【味】 2件
   gust           味          F=39    basic   
