@@ -30,6 +30,12 @@ if(-not $antiOpposite -or ($antiOpposite + (DispGet 'fraz')) -cne (DispGet 'anti
   throw 'Learner anti/fraz and scholarly antifraz displays disagree'
 }
 $hsep['anti/fraz/o'] = @{anti=$antiOpposite}
+# Preserve each dictionary's segmentation. Only the reviewed opposite and antiparticle readings share 反ᴬ.
+foreach($oppositeHead in @('anti/korpuskl/o','anti/materi/o','anti/neu^trin/o','anti/partikl/o',
+    'anti/pod/a','anti/pod/o','anti/pod/ul/oj','anti/prot/on/o','anti/tez/o','anti/neu^tr/on/o','anti/neu^tron/o')){
+  if(-not $hsep.ContainsKey($oppositeHead)){ $hsep[$oppositeHead]=@{} }
+  $hsep[$oppositeHead]['anti']=$antiOpposite
+}
 # 生物を表す bionto は、既存の biontologio と同じ ont の読みを使う。
 $ontBeing = $hsep['bi/ont/o/logi/o']['ont']
 if(-not $ontBeing -or ((DispGet 'bi') + $ontBeing) -cne (DispGet 'biont')){

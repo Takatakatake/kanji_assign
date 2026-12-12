@@ -865,7 +865,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【虫】 81件
+【虫】 78件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -906,10 +906,8 @@
   c^ik           虫ᶜ̂        F=1     piv     
   cicindel       虫ᶜᶜ        F=1     piv     
   cecidomi       虫ᶜᴰ        F=1     piv     
-  cerambik       虫ᶜᴹ        F=1     piv     
   cerkari        虫ᶜᴿ        F=1     piv     
   difilobotri    虫ᴰᶠ        F=1     piv     
-  drozofil       虫ᴰᶻ        F=1     piv     
   elafr          虫ᴱᶠ        F=1     piv     
   eh^inokok      虫ᴱᴴ̂       F=1     piv     
   ekinokok       虫ᴱᴷ        F=1     piv     
@@ -944,7 +942,6 @@
   sarkopsil      虫ˢˢ        F=1     piv     
   saturni        虫ˢᵀ        F=1     piv     
   trogi          虫ᵀᴳ        F=1     piv     
-  tenebri        虫ᵀᴺ        F=1     piv     
   trips          虫ᵀᴿ        F=1     piv     
   zigen          虫ᶻ         F=1     piv     
 
@@ -1499,6 +1496,27 @@
   tridakn        贝ᵀᴷ        F=1     piv     
   testacel       贝ᵀˢ        F=1     piv     
 
+【甲】 19件
+  kiras          甲          F=15    pejvo   
+  skarab         甲ˢ         F=13    pejvo   
+  metil          甲ᴹ         F=7     pejvo   
+  blend          甲ᴮ         F=3     pejvo   
+  geotrup        甲ᴳ         F=1     pejvo   
+  harpal         甲ᴴ         F=1     pejvo   
+  koleopter      甲ᴷᴸ        F=1     pejvo   
+  lagri          甲ᴸ         F=1     pejvo   
+  melolont       甲ᴹᴸ        F=1     pejvo   
+  blapt          甲ᴮᴾ        F=1     piv     
+  buprest        甲ᴮᴿ        F=1     piv     
+  cetoni         甲ᶜ         F=1     piv     
+  cerambik       甲ᶜᴿ        F=1     piv     
+  ditisk         甲ᴰ         F=1     piv     
+  dermest        甲ᴰᴿ        F=1     piv     
+  kokcinel       甲ᴷᴷ        F=1     piv     
+  kalosom        甲ᴷᴹ        F=1     piv     
+  ksestobi       甲ᴷˢ        F=1     piv     
+  tenebri        甲ᵀ         F=1     piv     
+
 【羊齿】 18件
   filik          羊齿         F=9     pejvo   
   osmund         羊齿ᴼ        F=1     pejvo   
@@ -1558,25 +1576,6 @@
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
 
-【甲】 17件
-  kiras          甲          F=15    pejvo   
-  skarab         甲ˢ         F=13    pejvo   
-  metil          甲ᴹ         F=7     pejvo   
-  blend          甲ᴮ         F=3     pejvo   
-  geotrup        甲ᴳ         F=1     pejvo   
-  harpal         甲ᴴ         F=1     pejvo   
-  koleopter      甲ᴷᴸ        F=1     pejvo   
-  lagri          甲ᴸ         F=1     pejvo   
-  melolont       甲ᴹᴸ        F=1     pejvo   
-  blapt          甲ᴮᴾ        F=1     piv     
-  buprest        甲ᴮᴿ        F=1     piv     
-  cetoni         甲ᶜ         F=1     piv     
-  ditisk         甲ᴰ         F=1     piv     
-  dermest        甲ᴰᴿ        F=1     piv     
-  kokcinel       甲ᴷᴷ        F=1     piv     
-  kalosom        甲ᴷᴹ        F=1     piv     
-  ksestobi       甲ᴷˢ        F=1     piv     
-
 【蛇】 16件
   serpent        蛇          F=20    basic   
   meandr         蛇ᴹ         F=2     pejvo   
@@ -1630,6 +1629,22 @@
   spirantes      兰ˢ         F=1     piv     
   vanda          兰ⱽ         F=1     piv     
 
+【茄】 14件
+  tomat          茄          F=3     basic   
+  beladon        茄ᴮ         F=1     pejvo   
+  datur          茄ᴰ         F=1     pejvo   
+  mandragor      茄ᴹ         F=1     pejvo   
+  solan          茄ˢ         F=1     pejvo   
+  atrop          茄ᴬᵀ        F=3     piv     【植】ベラドンナ属
+  alkekeng       茄ᴬ         F=1     piv     
+  fizalid        茄ᶠ         F=1     piv     
+  hiskiam        茄ᴴ         F=1     piv     
+  hiosciam       茄ᴴᶜ        F=1     piv     
+  likopersik     茄ᴸ         F=1     piv     
+  melongen       茄ᴹᴸ        F=1     piv     
+  petuni         茄ᴾ         F=1     piv     
+  stramoni       茄ˢᵀ        F=1     piv     
+
 【菜】 14件
   legom          菜          F=15    basic   
   brasik         菜ᴮ         F=31    basic   
@@ -1645,20 +1660,6 @@
   lunari         菜ᴸᴺ        F=1     pejvo   
   asparag        菜ᴬˢ        F=1     piv     
   brokol         菜ᴮᴷ        F=1     piv     
-
-【茄】 12件
-  tomat          茄          F=3     basic   
-  datur          茄ᴰ         F=1     pejvo   
-  mandragor      茄ᴹ         F=1     pejvo   
-  solan          茄ˢ         F=1     pejvo   
-  alkekeng       茄ᴬ         F=1     piv     
-  fizalid        茄ᶠ         F=1     piv     
-  hiskiam        茄ᴴ         F=1     piv     
-  hiosciam       茄ᴴᶜ        F=1     piv     
-  likopersik     茄ᴸ         F=1     piv     
-  melongen       茄ᴹᴸ        F=1     piv     
-  petuni         茄ᴾ         F=1     piv     
-  stramoni       茄ˢᵀ        F=1     piv     
 
 【犬】 12件
   hund           犬          F=60    basic   
@@ -2870,6 +2871,14 @@
   kupul          壳ᴷᴾ        F=1     pejvo   
   karapac        壳ᴷᴿ        F=1     pejvo   
 
+【摇】 6件
+  sku            摇          F=21    basic   
+  balanc         摇ᴮ         F=10    basic   
+  lul            摇ᴸ         F=10    basic   
+  ŝancel         摇ˢ̂        F=9     basic   
+  tang           摇ᵀ         F=3     pejvo   【海】（船が）縦揺れする、【楽】タンゴを踊る。舞ᵀo はタン
+  vobl           摇ⱽ         F=3     piv     振れ回る
+
 【检】 6件
   kontrol        检          F=33    basic   
   ekzamen        检ᴱ         F=31    basic   
@@ -2909,6 +2918,14 @@
   koloid         胶ᴷᴸ        F=5     pejvo   
   aglutin        胶ᴬ         F=3     pejvo   
   mastik         胶ᴹ         F=3     pejvo   
+
+【蝇】 6件
+  muŝ            蝇          F=20    basic   
+  ojstr          蝇ᴼ         F=1     pejvo   
+  sirfed         蝇ˢ         F=1     pejvo   
+  cece           蝇ᶜ         F=1     piv     
+  drozofil       蝇ᴰ         F=1     piv     
+  glosin         蝇ᴳ         F=1     piv     
 
 【论】 6件
   diskut         论          F=18    basic   
@@ -3566,13 +3583,6 @@
   eskort         护ᴱ         F=4     pejvo   
   konvoj         护ᴷ         F=2     pejvo   
 
-【摇】 5件
-  sku            摇          F=21    basic   
-  balanc         摇ᴮ         F=10    basic   
-  lul            摇ᴸ         F=10    basic   
-  ŝancel         摇ˢ̂        F=9     basic   
-  vobl           摇ⱽ         F=3     piv     振れ回る
-
 【晕】 5件
   halo           晕          F=4     pejvo   
   vertig^        晕ⱽ         F=3     pejvo   
@@ -3670,13 +3680,6 @@
   kantonment     营ᴷᴺ        F=3     pejvo   
   kvartir        营ᴷⱽ        F=3     pejvo   
   batalion       营ᴮᵀ        F=1     pejvo   
-
-【蝇】 5件
-  muŝ            蝇          F=20    basic   
-  ojstr          蝇ᴼ         F=1     pejvo   
-  sirfed         蝇ˢ         F=1     pejvo   
-  cece           蝇ᶜ         F=1     piv     
-  glosin         蝇ᴳ         F=1     piv     
 
 【补】 5件
   flik           补          F=14    basic   
@@ -6542,11 +6545,6 @@
   frunt          额          F=3     basic   
   kvot           额ᴷ         F=8     pejvo   
   kontingent     额ᴷᴺ        F=4     pejvo   
-
-【颠】 3件
-  tang           颠          F=3     pejvo   
-  beladon        颠ᴮ         F=1     pejvo   
-  atrop          颠ᴬ         F=3     piv     【植】ベラドンナ属
 
 【馆】 3件
   hotel          馆          F=7     basic   

@@ -1,0 +1,912 @@
+{
+  "approval": "反対・反粒子の6語根、昆虫3語根、ナス科2語根と船の縦揺れを採用。タンゴの舞ᵀを維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "antipod",
+      "old_k": "抗ᴬ足ᴾᴼ",
+      "new_k": "反ᴬ足ᴾᴼ",
+      "old_disp": "抗ᴬ足ᴾᴼ",
+      "new_disp": "反ᴬ足ᴾᴼ",
+      "old_row": {
+        "root": "antipod",
+        "kanji": "抗ᴬ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ足ᴾᴼ"
+      },
+      "new_row": {
+        "root": "antipod",
+        "kanji": "反ᴬ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ足ᴾᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tenebri",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᵀᴺ",
+      "new_disp": "甲ᵀ",
+      "old_row": {
+        "root": "tenebri",
+        "kanji": "虫",
+        "id": "tn",
+        "id_super": "ᵀᴺ",
+        "disp": "虫ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "tenebri",
+        "kanji": "甲",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "甲ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "cerambik",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᶜᴹ",
+      "new_disp": "甲ᶜᴿ",
+      "old_row": {
+        "root": "cerambik",
+        "kanji": "虫",
+        "id": "cm",
+        "id_super": "ᶜᴹ",
+        "disp": "虫ᶜᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "cerambik",
+        "kanji": "甲",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "甲ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "cr",
+      "k_changed": true
+    },
+    {
+      "root": "drozofil",
+      "old_k": "虫",
+      "new_k": "蝇",
+      "old_disp": "虫ᴰᶻ",
+      "new_disp": "蝇ᴰ",
+      "old_row": {
+        "root": "drozofil",
+        "kanji": "虫",
+        "id": "dz",
+        "id_super": "ᴰᶻ",
+        "disp": "虫ᴰᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "drozofil",
+        "kanji": "蝇",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "蝇ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蝇"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "atrop",
+      "old_k": "颠",
+      "new_k": "茄",
+      "old_disp": "颠ᴬ",
+      "new_disp": "茄ᴬᵀ",
+      "old_row": {
+        "root": "atrop",
+        "kanji": "颠",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "颠ᴬ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "颠"
+      },
+      "new_row": {
+        "root": "atrop",
+        "kanji": "茄",
+        "id": "at",
+        "id_super": "ᴬᵀ",
+        "disp": "茄ᴬᵀ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "茄"
+      },
+      "new_id": "at",
+      "k_changed": true
+    },
+    {
+      "root": "beladon",
+      "old_k": "颠",
+      "new_k": "茄",
+      "old_disp": "颠ᴮ",
+      "new_disp": "茄ᴮ",
+      "old_row": {
+        "root": "beladon",
+        "kanji": "颠",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "颠ᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "颠"
+      },
+      "new_row": {
+        "root": "beladon",
+        "kanji": "茄",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "茄ᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "茄"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "antitez",
+      "old_k": "抗ᴬ题ᵀᶻ",
+      "new_k": "反ᴬ题ᵀᶻ",
+      "old_disp": "抗ᴬ题ᵀᶻ",
+      "new_disp": "反ᴬ题ᵀᶻ",
+      "old_row": {
+        "root": "antitez",
+        "kanji": "抗ᴬ题ᵀᶻ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ题ᵀᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ题ᵀᶻ"
+      },
+      "new_row": {
+        "root": "antitez",
+        "kanji": "反ᴬ题ᵀᶻ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ题ᵀᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ题ᵀᶻ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antipartikl",
+      "old_k": "抗ᴬ粒ᴾ",
+      "new_k": "反ᴬ粒ᴾ",
+      "old_disp": "抗ᴬ粒ᴾ",
+      "new_disp": "反ᴬ粒ᴾ",
+      "old_row": {
+        "root": "antipartikl",
+        "kanji": "抗ᴬ粒ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ粒ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ粒ᴾ"
+      },
+      "new_row": {
+        "root": "antipartikl",
+        "kanji": "反ᴬ粒ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ粒ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ粒ᴾ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antikorpuskl",
+      "old_k": "抗ᴬ粒ᴷ",
+      "new_k": "反ᴬ粒ᴷ",
+      "old_disp": "抗ᴬ粒ᴷ",
+      "new_disp": "反ᴬ粒ᴷ",
+      "old_row": {
+        "root": "antikorpuskl",
+        "kanji": "抗ᴬ粒ᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ粒ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ粒ᴷ"
+      },
+      "new_row": {
+        "root": "antikorpuskl",
+        "kanji": "反ᴬ粒ᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ粒ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ粒ᴷ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antineu^trin",
+      "old_k": "抗ᴬ中微子",
+      "new_k": "反ᴬ中微子",
+      "old_disp": "抗ᴬ中微子",
+      "new_disp": "反ᴬ中微子",
+      "old_row": {
+        "root": "antineu^trin",
+        "kanji": "抗ᴬ中微子",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ中微子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ中微子"
+      },
+      "new_row": {
+        "root": "antineu^trin",
+        "kanji": "反ᴬ中微子",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ中微子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ中微子"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antiproton",
+      "old_k": "抗ᴬ质子子ᴼ",
+      "new_k": "反ᴬ质子子ᴼ",
+      "old_disp": "抗ᴬ质子子ᴼ",
+      "new_disp": "反ᴬ质子子ᴼ",
+      "old_row": {
+        "root": "antiproton",
+        "kanji": "抗ᴬ质子子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ质子子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ质子子ᴼ"
+      },
+      "new_row": {
+        "root": "antiproton",
+        "kanji": "反ᴬ质子子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ质子子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ质子子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tang",
+      "old_k": "颠",
+      "new_k": "摇",
+      "old_disp": "颠",
+      "new_disp": "摇ᵀ",
+      "old_row": {
+        "root": "tang",
+        "kanji": "颠",
+        "id": "",
+        "id_super": "",
+        "disp": "颠",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "颠"
+      },
+      "new_row": {
+        "root": "tang",
+        "kanji": "摇",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "摇ᵀ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "摇"
+      },
+      "new_id": "t",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "antipod",
+    "tenebri",
+    "cerambik",
+    "drozofil",
+    "atrop",
+    "beladon",
+    "antitez",
+    "antipartikl",
+    "antikorpuskl",
+    "antineu^trin",
+    "antiproton",
+    "tang"
+  ],
+  "linked_roots": [
+    "antipod",
+    "antitez",
+    "antipartikl",
+    "antikorpuskl",
+    "antineu^trin",
+    "antiproton"
+  ],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "antipod": {
+      "root": "antipod",
+      "k": "反ᴬ足ᴾᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "tenebri": {
+      "root": "tenebri",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "7",
+      "E": "1.4",
+      "D": "5",
+      "P": "-0.613"
+    },
+    "cerambik": {
+      "root": "cerambik",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "-0.673"
+    },
+    "drozofil": {
+      "root": "drozofil",
+      "k": "蝇",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "0.535"
+    },
+    "atrop": {
+      "root": "atrop",
+      "k": "茄",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.774"
+    },
+    "beladon": {
+      "root": "beladon",
+      "k": "茄",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "7",
+      "E": "0.875",
+      "D": "8",
+      "P": "5"
+    },
+    "antitez": {
+      "root": "antitez",
+      "k": "反ᴬ题ᵀᶻ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "5"
+    },
+    "antipartikl": {
+      "root": "antipartikl",
+      "k": "反ᴬ粒ᴾ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "11",
+      "E": "0.7333",
+      "D": "15",
+      "P": "5"
+    },
+    "antikorpuskl": {
+      "root": "antikorpuskl",
+      "k": "反ᴬ粒ᴷ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "12",
+      "E": "0.8",
+      "D": "15",
+      "P": "5"
+    },
+    "antineu^trin": {
+      "root": "antineu^trin",
+      "k": "反ᴬ中微子",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "11",
+      "E": "0.4583",
+      "D": "24",
+      "P": "5"
+    },
+    "antiproton": {
+      "root": "antiproton",
+      "k": "反ᴬ质子子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "10",
+      "E": "0.5556",
+      "D": "18",
+      "P": "5"
+    },
+    "tang": {
+      "root": "tang",
+      "k": "摇",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "13",
+      "lat": "4",
+      "E": "0.3077",
+      "D": "13",
+      "P": "-0.179"
+    }
+  },
+  "expected_master_classification": {
+    "antipod": "piv",
+    "tenebri": "piv",
+    "cerambik": "piv",
+    "drozofil": "piv",
+    "atrop": "content",
+    "beladon": "content",
+    "antitez": "piv",
+    "antipartikl": "piv",
+    "antikorpuskl": "piv",
+    "antineu^trin": "piv",
+    "antiproton": "piv",
+    "tang": "content"
+  },
+  "verification_controls": {
+    "anti": "抗ᴬ",
+    "antifraz": "反ᴬ句",
+    "antarkt": "反ᴬ极ᴬ",
+    "alkekeng": "茄ᴬ",
+    "tomat": "茄",
+    "muŝ": "蝇",
+    "sku": "摇",
+    "kiras": "甲",
+    "cetoni": "甲ᶜ",
+    "tez": "题ᵀᶻ",
+    "pod": "足ᴾᴼ",
+    "partikl": "粒ᴾ",
+    "korpuskl": "粒ᴷ",
+    "prot": "质子",
+    "on": "分",
+    "atropos": "蛾ᴬᵀ"
+  },
+  "explicit_keep": {
+    "anti": "抗ᴬ",
+    "alkekeng": "茄ᴬ",
+    "sku": "摇",
+    "kiras": "甲",
+    "muŝ": "蝇"
+  },
+  "retained_reasons": {
+    "anti": "対抗を表す接頭辞の基本表記。反対関係を示す採用語と反物質、反中性子でのみ今回の反ᴬを使う。",
+    "alkekeng": "すでに使っている茄ᴬを維持し、ベラドンナ属には茄ᴬᵀを使う。",
+    "sku": "揺さぶる意味の既存の無印。船は摇ᵀで区別する。",
+    "kiras": "甲の無印はよろいに残し、甲虫の種別を識別子で示す。",
+    "muŝ": "ハエ一般の無印を守る。"
+  },
+  "fixed_identifier_group": "茄",
+  "retained_group_identifiers": [
+    {
+      "root": "alkekeng",
+      "new_k": "茄",
+      "new_id": "a"
+    }
+  ],
+  "base_owners": {
+    "甲": "kiras",
+    "蝇": "muŝ",
+    "摇": "sku",
+    "茄": "tomat"
+  },
+  "retired_identifiers": {
+    "tenebri": {
+      "k": "虫",
+      "id": "tn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.443
+    },
+    "cerambik": {
+      "k": "虫",
+      "id": "cm",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "drozofil": {
+      "k": "虫",
+      "id": "dz",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "atrop": {
+      "k": "颠",
+      "id": "a",
+      "band": "piv",
+      "F": 3,
+      "P": 0.12
+    },
+    "beladon": {
+      "k": "颠",
+      "id": "b",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "抗ᴬ足ᴾᴼ": "antipod",
+    "抗ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ粒ᴾ": "antipartikl",
+    "抗ᴬ粒ᴷ": "antikorpuskl",
+    "抗ᴬ中微子": "antineu^trin",
+    "抗ᴬ质子子ᴼ": "antiproton",
+    "颠": "tang"
+  },
+  "reverse_compatibility": {
+    "抗ᴬ足ᴾᴼ": "antipod",
+    "虫ᵀᴺ": "tenebri",
+    "虫ᶜᴹ": "cerambik",
+    "虫ᴰᶻ": "drozofil",
+    "颠ᴬ": "atrop",
+    "颠ᴮ": "beladon",
+    "抗ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ粒ᴾ": "antipartikl",
+    "抗ᴬ粒ᴷ": "antikorpuskl",
+    "抗ᴬ中微子": "antineu^trin",
+    "抗ᴬ质子子ᴼ": "antiproton",
+    "颠": "tang"
+  },
+  "edition_proofs": [
+    {
+      "line": 2010,
+      "learner_rendered_head": "anti/korpuskl/o⟦反ᴬ/粒ᴷ/o⟧",
+      "academic_rendered_head": "antikorpuskl/o⟦反ᴬ粒ᴷ/o⟧"
+    },
+    {
+      "line": 2023,
+      "learner_rendered_head": "anti/materi/o⟦反ᴬ/质ᴹ/o⟧",
+      "academic_rendered_head": "anti/materi/o⟦反ᴬ/质ᴹ/o⟧"
+    },
+    {
+      "line": 2025,
+      "learner_rendered_head": "anti/neu^trin/o⟦反ᴬ/中微子/o⟧",
+      "academic_rendered_head": "antineu^trin/o⟦反ᴬ中微子/o⟧"
+    },
+    {
+      "line": 2027,
+      "learner_rendered_head": "anti/partikl/o⟦反ᴬ/粒ᴾ/o⟧",
+      "academic_rendered_head": "antipartikl/o⟦反ᴬ粒ᴾ/o⟧"
+    },
+    {
+      "line": 2032,
+      "learner_rendered_head": "anti/pod/a⟦反ᴬ/足ᴾᴼ/a⟧",
+      "academic_rendered_head": "antipod/a⟦反ᴬ足ᴾᴼ/a⟧"
+    },
+    {
+      "line": 2033,
+      "learner_rendered_head": "anti/pod/o⟦反ᴬ/足ᴾᴼ/o⟧",
+      "academic_rendered_head": "antipod/o⟦反ᴬ足ᴾᴼ/o⟧"
+    },
+    {
+      "line": 2034,
+      "learner_rendered_head": "anti/prot/on/o⟦反ᴬ/质子/子ᴼ/o⟧",
+      "academic_rendered_head": "antiproton/o⟦反ᴬ质子子ᴼ/o⟧"
+    },
+    {
+      "line": 2043,
+      "learner_rendered_head": "anti/tez/o⟦反ᴬ/题ᵀᶻ/o⟧",
+      "academic_rendered_head": "antitez/o⟦反ᴬ题ᵀᶻ/o⟧"
+    },
+    {
+      "line": 2748,
+      "learner_rendered_head": "atrop/in/o⟦茄ᴬᵀ/in/o⟧",
+      "academic_rendered_head": "atropin/o"
+    },
+    {
+      "line": 3460,
+      "learner_rendered_head": "beladon/o⟦茄ᴮ/o⟧",
+      "academic_rendered_head": "beladon/o⟦茄ᴮ/o⟧"
+    },
+    {
+      "line": 39897,
+      "learner_rendered_head": "tang/ad/o⟦摇ᵀ/行/o⟧",
+      "academic_rendered_head": "tang/ad/o⟦摇ᵀ/行/o⟧"
+    },
+    {
+      "line": 39901,
+      "learner_rendered_head": "tang/i⟦摇ᵀ/i⟧",
+      "academic_rendered_head": "tang/i⟦摇ᵀ/i⟧"
+    },
+    {
+      "line": 39902,
+      "learner_rendered_head": "tang/o⟦舞ᵀ/o⟧",
+      "academic_rendered_head": "tang/o⟦舞ᵀ/o⟧"
+    },
+    {
+      "line": 45118,
+      "learner_rendered_head": "anti/pod/ul/oj⟦反ᴬ/足ᴾᴼ/者/oj⟧",
+      "academic_rendered_head": "antipod/ul/oj⟦反ᴬ足ᴾᴼ/者/oj⟧"
+    },
+    {
+      "line": 45464,
+      "learner_rendered_head": "atrop/o⟦茄ᴬᵀ/o⟧",
+      "academic_rendered_head": "atrop/o⟦茄ᴬᵀ/o⟧"
+    },
+    {
+      "line": 45465,
+      "learner_rendered_head": "atrop/ism/o⟦茄ᴬᵀ/主义/o⟧",
+      "academic_rendered_head": "atrop/ism/o⟦茄ᴬᵀ/主义/o⟧"
+    },
+    {
+      "line": 46250,
+      "learner_rendered_head": "cerambik/o⟦甲ᶜᴿ/o⟧",
+      "academic_rendered_head": "cerambik/o⟦甲ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46251,
+      "learner_rendered_head": "cerambik/ed/oj⟦甲ᶜᴿ/科ᴱ/oj⟧",
+      "academic_rendered_head": "cerambik/ed/oj⟦甲ᶜᴿ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 46943,
+      "learner_rendered_head": "drozofil/o⟦蝇ᴰ/o⟧",
+      "academic_rendered_head": "drozofil/o⟦蝇ᴰ/o⟧"
+    },
+    {
+      "line": 46944,
+      "learner_rendered_head": "drozofil/ed/oj⟦蝇ᴰ/科ᴱ/oj⟧",
+      "academic_rendered_head": "drozofil/ed/oj⟦蝇ᴰ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 56051,
+      "learner_rendered_head": "tenebri/o⟦甲ᵀ/o⟧",
+      "academic_rendered_head": "tenebri/o⟦甲ᵀ/o⟧"
+    },
+    {
+      "line": 60031,
+      "learner_rendered_head": "anti/neu^tr/on/o⟦反ᴬ/中ᴺᴱ/子ᴼ/o⟧",
+      "academic_rendered_head": "anti/neu^tron/o⟦反ᴬ/中子ᴺ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "antipod": "地球の反対側では足が逆向きになる。反と足で語源の情景を残す。",
+    "antitez": "修辞の対照法、哲学の反定立。反対の命題を表し、tez の表記を継承。",
+    "antipartikl": "対をなす粒子。「反粒子」の反と partikl の粒ᴾ。",
+    "antikorpuskl": "反粒子の旧称。同じ字面を共用し、korpuskl の識別子を残す。",
+    "antineu^trin": "中国語の反中微子と一致。neŭtrin の表記を保つ。",
+    "antiproton": "反陽子。prot と物理の -on の双方を表示する。",
+    "tenebri": "PIV 117569行の Tenebrio 属は甲虫。上付きも一字減る。[国立環境研究所](https://www.nies.go.jp/biodiversity/invasive/resources/listja_coleoptera.html)",
+    "cerambik": "PIV 16998行の Cerambyx 属は甲虫。「天牛」より分類が伝わる。甲ᶜ は cetoni に維持。[スペイン国立自然科学博物館](https://iberfauna.mncn.csic.es/showficha.aspx?idtax=20058&rank=T)",
+    "drozofil": "PIV 24543–24544行のショウジョウバエ属。ハエの仲間を蝇でまとめ、果実を必須の目印にしない。[国立遺伝学研究所](https://www.ddbj.nig.ac.jp/news/ja/2021-08-04_3.html)",
+    "beladon": "ベラドンナ。草冠から植物、茄からナス科を連想できる。属と種でそろえる。",
+    "atrop": "ベラドンナ属。alkekeng＝茄ᴬ は維持。atropino、atropismo も従う。",
+    "tang": "船の縦揺れを、中国語の「纵摇」と日本語の「縦揺れ」に共通する字で表す。sku＝摇と共用し、専用字の颠を減らす。通常のタンゴは舞ᵀo、複数対格も舞ᵀojnにそろえる。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "tang": "116280–116287",
+      "tenebri": 117569,
+      "cerambik": 16998,
+      "drozofil": 24543,
+      "atrop": 9392,
+      "beladon": 12374
+    },
+    "ReVo": "https://reta-vortaro.de/revo/art/tang.html"
+  },
+  "reviewed_ja_glosses": {
+    "tang": "【海】（船が）縦揺れする、【楽】タンゴを踊る。舞ᵀo はタンゴ"
+  },
+  "preserved_ledger_sha256": {
+    "_engineer_saccharide_followup_20261212.json": "af4faf5320b6588b7bc9cc445d81049a90a56f5b1142131044f0240ea18aa3b3"
+  },
+  "mirror_proof_updates": [
+    {
+      "root": "antipod",
+      "old": [
+        {
+          "line": 2032,
+          "learner_rendered_head": "anti/pod/a⟦抗ᴬ/足ᴾᴼ/a⟧",
+          "academic_rendered_head": "antipod/a⟦抗ᴬ足ᴾᴼ/a⟧"
+        },
+        {
+          "line": 2033,
+          "learner_rendered_head": "anti/pod/o⟦抗ᴬ/足ᴾᴼ/o⟧",
+          "academic_rendered_head": "antipod/o⟦抗ᴬ足ᴾᴼ/o⟧"
+        },
+        {
+          "line": 45118,
+          "learner_rendered_head": "anti/pod/ul/oj⟦抗ᴬ/足ᴾᴼ/者/oj⟧",
+          "academic_rendered_head": "antipod/ul/oj⟦抗ᴬ足ᴾᴼ/者/oj⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2032,
+          "learner_rendered_head": "anti/pod/a⟦反ᴬ/足ᴾᴼ/a⟧",
+          "academic_rendered_head": "antipod/a⟦反ᴬ足ᴾᴼ/a⟧"
+        },
+        {
+          "line": 2033,
+          "learner_rendered_head": "anti/pod/o⟦反ᴬ/足ᴾᴼ/o⟧",
+          "academic_rendered_head": "antipod/o⟦反ᴬ足ᴾᴼ/o⟧"
+        },
+        {
+          "line": 45118,
+          "learner_rendered_head": "anti/pod/ul/oj⟦反ᴬ/足ᴾᴼ/者/oj⟧",
+          "academic_rendered_head": "antipod/ul/oj⟦反ᴬ足ᴾᴼ/者/oj⟧"
+        }
+      ]
+    },
+    {
+      "root": "antitez",
+      "old": [
+        {
+          "line": 2043,
+          "learner_rendered_head": "anti/tez/o⟦抗ᴬ/题ᵀᶻ/o⟧",
+          "academic_rendered_head": "antitez/o⟦抗ᴬ题ᵀᶻ/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2043,
+          "learner_rendered_head": "anti/tez/o⟦反ᴬ/题ᵀᶻ/o⟧",
+          "academic_rendered_head": "antitez/o⟦反ᴬ题ᵀᶻ/o⟧"
+        }
+      ]
+    },
+    {
+      "root": "antipartikl",
+      "old": [
+        {
+          "line": 2027,
+          "learner_rendered_head": "anti/partikl/o⟦抗ᴬ/粒ᴾ/o⟧",
+          "academic_rendered_head": "antipartikl/o⟦抗ᴬ粒ᴾ/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2027,
+          "learner_rendered_head": "anti/partikl/o⟦反ᴬ/粒ᴾ/o⟧",
+          "academic_rendered_head": "antipartikl/o⟦反ᴬ粒ᴾ/o⟧"
+        }
+      ]
+    },
+    {
+      "root": "antikorpuskl",
+      "old": [
+        {
+          "line": 2010,
+          "learner_rendered_head": "anti/korpuskl/o⟦抗ᴬ/粒ᴷ/o⟧",
+          "academic_rendered_head": "antikorpuskl/o⟦抗ᴬ粒ᴷ/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2010,
+          "learner_rendered_head": "anti/korpuskl/o⟦反ᴬ/粒ᴷ/o⟧",
+          "academic_rendered_head": "antikorpuskl/o⟦反ᴬ粒ᴷ/o⟧"
+        }
+      ]
+    },
+    {
+      "root": "antineu^trin",
+      "old": [
+        {
+          "line": 2025,
+          "learner_rendered_head": "anti/neu^trin/o⟦抗ᴬ/中微子/o⟧",
+          "academic_rendered_head": "antineu^trin/o⟦抗ᴬ中微子/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2025,
+          "learner_rendered_head": "anti/neu^trin/o⟦反ᴬ/中微子/o⟧",
+          "academic_rendered_head": "antineu^trin/o⟦反ᴬ中微子/o⟧"
+        }
+      ]
+    },
+    {
+      "root": "antiproton",
+      "old": [
+        {
+          "line": 2034,
+          "learner_rendered_head": "anti/prot/on/o⟦抗ᴬ/质子/子ᴼ/o⟧",
+          "academic_rendered_head": "antiproton/o⟦抗ᴬ质子子ᴼ/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 2034,
+          "learner_rendered_head": "anti/prot/on/o⟦反ᴬ/质子/子ᴼ/o⟧",
+          "academic_rendered_head": "antiproton/o⟦反ᴬ质子子ᴼ/o⟧"
+        }
+      ]
+    }
+  ]
+}
