@@ -40,6 +40,7 @@ def tsv(path: Path) -> list[dict]:
 
 
 def injected_rows(path: Path) -> list[dict]:
+    sugar = {r['root']:r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root'] in ('sakar','sakarid')}
     leucine, = (r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root']=='leu^cin')
     result = []
     for line in text(path).splitlines():
@@ -57,6 +58,10 @@ def injected_rows(path: Path) -> list[dict]:
         gloss = re.sub(r'##.*$', '', gloss).strip()
         if line[:left]=='leu^cin/o':
             gloss=leucine
+        elif line[:left]=='sakar/o':
+            gloss=sugar['sakar']
+        elif line[:left]=='sakar/id/o':
+            gloss=sugar['sakarid']
         # The generator's .NET Substring limit is 56 UTF-16 code units.
         gloss = gloss.encode('utf-16-le')[:112].decode('utf-16-le', errors='surrogatepass')
         result.append(dict(h=line[:left], k=line[left + 1:right], g=gloss, lv=level))

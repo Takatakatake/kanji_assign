@@ -5137,7 +5137,7 @@ cit/sign/o	引/符/o	citsigno	引符o
 civet/o	兽ᶜᴵ/o	civeto	兽ᶜᴵo
 civil/a	民ᶜ/a	civila	民ᶜa
 civil/a edz/ig^/o	民ᶜ/a 夫/成/o	civila edzig^o	民ᶜa 夫成o
-civil/a ing^enier/o	民ᶜ/a 技ᴵ/o	civila ing^eniero	民ᶜa 技ᴵo
+civil/a ing^enier/o	民ᶜ/a 技师/o	civila ing^eniero	民ᶜa 技师o
 civil/a jug^/o	民ᶜ/a 判/o	civila jug^o	民ᶜa 判o
 civil/a jur/o	民ᶜ/a 法/o	civila juro	民ᶜa 法o
 civil/a kaz/o	民ᶜ/a 例ᴷ/o	civila kazo	民ᶜa 例ᴷo
@@ -5330,7 +5330,7 @@ c^ef/gast/o	首/客/o	c^efgasto	首客o
 c^ef/general/o	首/将ᴳ/o	c^efgeneralo	首将ᴳo
 c^ef/herez/ul/o	首/异端/者/o	c^efherezulo	首异端者o
 c^ef/i	首/i	c^efi	首i
-c^ef/ing^enier/o	首/技ᴵ/o	c^efing^eniero	首技ᴵo
+c^ef/ing^enier/o	首/技师/o	c^efing^eniero	首技师o
 c^ef/inspekt/ist/o	首/检ᴵᴺ/家/o	c^efinspektisto	首检ᴵᴺ家o
 c^ef/jug^/ist/o	首/判/家/o	c^efjug^isto	首判家o
 c^ef/kart/o	首/卡/o	c^efkarto	首卡o
@@ -8910,7 +8910,7 @@ elektr/o/energi/o	电/o/能ᴱ/o	elektroenergio	电o能ᴱo
 elektr/o/faktur/o	电/o/账ᶠ/o	elektrofakturo	电o账ᶠo
 elektrofor/o	elektrofor/o	elektroforo	elektroforo
 elektr/o/h^emi/o	电/o/化学ᴴ̂/o	elektroh^emio	电o化学ᴴ̂o
-elektr/o/ing^enier/o	电/o/技ᴵ/o	elektroing^eniero	电o技ᴵo
+elektr/o/ing^enier/o	电/o/技师/o	elektroing^eniero	电o技师o
 elektr/o/kardiograf/i	电/o/心ᴷᴰ记ᴳ/i	elektrokardiografi	电o心ᴷᴰ记ᴳi
 elektr/o/kardiografi/o	电/o/心记/o	elektrokardiografio	电o心记o
 elektr/o/kardiograf/o	电/o/心ᴷᴰ记ᴳ/o	elektrokardiografo	电o心ᴷᴰ记ᴳo
@@ -15404,11 +15404,11 @@ ingredienc/o	ingredienc/o	ingredienco	ingredienco
 ingven/a herni/o	ingven/a herni/o	ingvena hernio	ingvena hernio
 ingven/o	ingven/o	ingveno	ingveno
 ing^eni/a	ing^eni/a	ing^enia	ing^enia
-ing^enier/a	技ᴵ/a	ing^eniera	技ᴵa
-ing^enier/art/o	技ᴵ/艺/o	ing^enierarto	技ᴵ艺o
-ing^enier/a stab/o	技ᴵ/a 参/o	ing^eniera stabo	技ᴵa 参o
-ing^enier/o	技ᴵ/o	ing^eniero	技ᴵo
-ing^enier/scienc/o	技ᴵ/科/o	ing^enierscienco	技ᴵ科o
+ing^enier/a	技师/a	ing^eniera	技师a
+ing^enier/art/o	技师/艺/o	ing^enierarto	技师艺o
+ing^enier/a stab/o	技师/a 参/o	ing^eniera stabo	技师a 参o
+ing^enier/o	技师/o	ing^eniero	技师o
+ing^enier/scienc/o	技师/科/o	ing^enierscienco	技师科o
 inhal/ad/o	吸ᴵ/行/o	inhalado	吸ᴵ行o
 inhal/aj^/o	吸ᴵ/物/o	inhalaj^o	吸ᴵ物o
 inhal/i	吸ᴵ/i	inhali	吸ᴵi
@@ -24603,7 +24603,7 @@ mas^in/ar/o	机/群/o	mas^inaro	机群o
 mas^in/e	机/e	mas^ine	机e
 mas^in/ej/o	机/所/o	mas^inejo	机所o
 mas^in/element/o	机/素/o	mas^inelemento	机素o
-mas^in/ing^enier/o	机/技ᴵ/o	mas^ining^eniero	机技ᴵo
+mas^in/ing^enier/o	机/技师/o	mas^ining^eniero	机技师o
 mas^in/ism/o	机/主义/o	mas^inismo	机主义o
 mas^in/ist/o	机/家/o	mas^inisto	机家o
 mas^in/lingv/o	机/语/o	mas^inlingvo	机语o
@@ -37345,7 +37345,7 @@ song^/ul/o	梦/者/o	song^ulo	梦者o
 son/i	声/i	soni	声i
 son/ig/i	声/使/i	sonigi	声使i
 son/imit/o	声/仿/o	sonimito	声仿o
-son/ing^enier/o	声/技ᴵ/o	soning^eniero	声技ᴵo
+son/ing^enier/o	声/技师/o	soning^eniero	声技师o
 son/izol/a material/o	声/隔/a 材/o	sonizola materialo	声隔a 材o
 son/izol/i	声/隔/i	sonizoli	声隔i
 son/izol/il/o	声/隔/具/o	sonizolilo	声隔具o
@@ -39274,7 +39274,7 @@ s^ip/frajt/o	船/货ᶠ/o	s^ipfrajto	船货ᶠo
 s^ip/fund/o	船/底/o	s^ipfundo	船底o
 s^ip/glit/ej/o	船/滑/所/o	s^ipglitejo	船滑所o
 s^ip/i	船/i	s^ipi	船i
-s^ip/ing^enier/o	船/技ᴵ/o	s^iping^eniero	船技ᴵo
+s^ip/ing^enier/o	船/技师/o	s^iping^eniero	船技师o
 s^ip/ir/i	船/往/i	s^ipiri	船往i
 s^ip/ist/o	船/家/o	s^ipisto	船家o
 s^ip/j^urnal/o	船/记ᴶ̂/o	s^ipj^urnalo	船记ᴶ̂o
@@ -49427,8 +49427,8 @@ infuzori/oj	infuzori/oj	infuzorioj	infuzorioj
 ing/ig^/i	座/成/i	ingig^i	座成i
 ingest/i	吞ᴵ/i	ingesti	吞ᴵi
 ingot/o	ingot/o	ingoto	ingoto
-ing^enier/ar/o	技ᴵ/群/o	ing^enieraro	技ᴵ群o
-ing^enier/i/o	技ᴵ/i/o	ing^enierio	技ᴵio
+ing^enier/ar/o	技师/群/o	ing^enieraro	技师群o
+ing^enier/i/o	技师/i/o	ing^enierio	技师io
 inhib/i	抑ᴵᴺ/i	inhibi	抑ᴵᴺi
 inhib/o	抑ᴵᴺ/o	inhibo	抑ᴵᴺo
 inhib/ant/o	抑ᴵᴺ/在/o	inhibanto	抑ᴵᴺ在o
@@ -54594,7 +54594,7 @@ sak/form/a	袋/形/a	sakforma	袋形a
 sakar/o	蔗/o	sakaro	蔗o
 sakarat/o	蔗盐ᴬ/o	sakarato	蔗盐ᴬo
 sakaraz/o	sakaraz/o	sakarazo	sakarazo
-sakarid/o	糖ˢᴰ/o	sakarido	糖ˢᴰo
+sakarid/o	蔗子/o	sakarido	蔗子o
 sakarometr/o	蔗计ᴹ/o	sakarometro	蔗计ᴹo
 sakarometri/o	蔗测ᴹᵀ/o	sakarometrio	蔗测ᴹᵀo
 sakaromicet/o	蔗菌ᴹᶜ/o	sakaromiceto	蔗菌ᴹᶜo
@@ -60791,7 +60791,7 @@ sperm/o/sak/o	精液/o/袋/o	spermosako	精液o袋o
 spor/sak/o	胞子/袋/o	sporsako	胞子袋o
 disakarid/o	二ᴰᴵ蔗子/o	disakarido	二ᴰᴵ蔗子o
 trisakarid/o	三蔗子/o	trisakarido	三蔗子o
-oligo/sakarid/o	寡ᴼ/糖ˢᴰ/o	oligosakarido	寡ᴼ糖ˢᴰo
+oligo/sakarid/o	寡ᴼ/蔗子/o	oligosakarido	寡ᴼ蔗子o
 polisakarid/o	多ᴾ蔗子/o	polisakarido	多ᴾ蔗子o
 hetero/polisakarid/o	异ᴴ/多ᴾ蔗子/o	heteropolisakarido	异ᴴ多ᴾ蔗子o
 homo/polisakarid/o	同ᴴ/多ᴾ蔗子/o	homopolisakarido	同ᴴ多ᴾ蔗子o
