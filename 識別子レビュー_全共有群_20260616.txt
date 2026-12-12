@@ -1458,29 +1458,6 @@
   stegosau^r     龙ˢᴳ        F=1     piv     
   stelion        龙ˢᵀ        F=1     piv     
 
-【贝】 21件
-  konk           贝          F=16    basic   
-  folad          贝ᶠ         F=1     pejvo   
-  lolig          贝ᴸᴸ        F=1     pejvo   
-  litorin        贝ᴸᵀ        F=1     pejvo   
-  polp           贝ᴾᴸ        F=1     pejvo   
-  pekten         贝ᴾᵀ        F=1     pejvo   
-  arkiteu^t      贝ᴬᴿ        F=1     piv     
-  dorid          贝ᴰ         F=1     piv     
-  eledon         贝ᴱ         F=1     piv     
-  gujdak         贝ᴳ         F=1     piv     
-  korbikul       贝ᴷᴿ        F=1     piv     
-  limne          贝ᴸ         F=1     piv     
-  mureks         贝ᴹ         F=1     piv     
-  meleagren      贝ᴹᴸ        F=1     piv     
-  pina           贝ᴾ         F=1     piv     
-  pinktad        贝ᴾᴷ        F=1     piv     
-  panope         贝ᴾᴾ        F=1     piv     
-  skafark        贝ˢ         F=1     piv     
-  tered          贝ᵀ         F=1     piv     
-  tridakn        贝ᵀᴷ        F=1     piv     
-  testacel       贝ᵀˢ        F=1     piv     
-
 【花】 20件
   flor           花          F=87    basic   
   gerani         花ᴳ         F=3     pejvo   
@@ -1502,6 +1479,28 @@
   tropeol        花ᵀ         F=1     pejvo   
   ciklamen       花ᶜ         F=1     piv     
   krokus         花ᴷ         F=1     piv     
+
+【贝】 20件
+  konk           贝          F=16    basic   
+  folad          贝ᶠ         F=1     pejvo   
+  lolig          贝ᴸᴸ        F=1     pejvo   
+  litorin        贝ᴸᵀ        F=1     pejvo   
+  polp           贝ᴾᴸ        F=1     pejvo   
+  pekten         贝ᴾᵀ        F=1     pejvo   
+  arkiteu^t      贝ᴬᴿ        F=1     piv     
+  dorid          贝ᴰ         F=1     piv     
+  eledon         贝ᴱ         F=1     piv     
+  gujdak         贝ᴳ         F=1     piv     
+  korbikul       贝ᴷᴿ        F=1     piv     
+  limne          贝ᴸ         F=1     piv     
+  mureks         贝ᴹ         F=1     piv     
+  meleagren      贝ᴹᴸ        F=1     piv     
+  pina           贝ᴾ         F=1     piv     
+  pinktad        贝ᴾᴷ        F=1     piv     
+  panope         贝ᴾᴾ        F=1     piv     
+  tered          贝ᵀ         F=1     piv     
+  tridakn        贝ᵀᴷ        F=1     piv     
+  testacel       贝ᵀˢ        F=1     piv     
 
 【羊齿】 18件
   filik          羊齿         F=9     pejvo   
