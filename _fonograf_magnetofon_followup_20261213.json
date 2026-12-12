@@ -1,0 +1,200 @@
+{
+  "approval": "録音機器の独立語根2件を更新。通常の接続母音・既存の分解・語釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "fonograf",
+      "old_k": "声",
+      "new_k": "声ᶠᴼ记ᴳ",
+      "old_disp": "声ᶠ",
+      "new_disp": "声ᶠᴼ记ᴳ",
+      "old_row": {
+        "root": "fonograf",
+        "kanji": "声",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "声ᶠ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "声"
+      },
+      "new_row": {
+        "root": "fonograf",
+        "kanji": "声ᶠᴼ记ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "声ᶠᴼ记ᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "声ᶠᴼ记ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "magnetofon",
+      "old_k": "磁",
+      "new_k": "磁声ᶠᴼ",
+      "old_disp": "磁ᴹᶠ",
+      "new_disp": "磁声ᶠᴼ",
+      "old_row": {
+        "root": "magnetofon",
+        "kanji": "磁",
+        "id": "mf",
+        "id_super": "ᴹᶠ",
+        "disp": "磁ᴹᶠ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "磁"
+      },
+      "new_row": {
+        "root": "magnetofon",
+        "kanji": "磁声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "磁声ᶠᴼ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "磁声ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "fonograf",
+    "magnetofon"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "fonograf": {
+      "root": "fonograf",
+      "k": "声ᶠᴼ记ᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "12",
+      "lat": "8",
+      "E": "0.6667",
+      "D": "12",
+      "P": "1.000"
+    },
+    "magnetofon": {
+      "root": "magnetofon",
+      "k": "磁声ᶠᴼ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "21",
+      "lat": "10",
+      "E": "0.4762",
+      "D": "21",
+      "P": "1.957"
+    }
+  },
+  "expected_master_classification": {
+    "fonograf": "content",
+    "magnetofon": "content"
+  },
+  "verification_controls": {
+    "kredit": "信受",
+    "trilobit": "三叶ᴸ虫",
+    "prunt": "借",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受",
+    "son": "声",
+    "foni": "声ᶠᴵ",
+    "fon": "底ᶠᴼ",
+    "graf": "记ᴳ",
+    "magnet": "磁",
+    "fonogram": "声ᶠᴼ字ᴳᴹ",
+    "fonometr": "声ᶠᴼ计ᴹ",
+    "mikrofon": "微声ᶠᴼ",
+    "telefon": "远声ᶠᴼ",
+    "gramofon": "图ᴳᴹ声ᶠᴼ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "声": "son",
+    "磁": "magnet"
+  },
+  "retired_identifiers": {
+    "fonograf": {
+      "k": "声",
+      "id": "f",
+      "band": "basic",
+      "F": 0,
+      "P": 0.357
+    },
+    "magnetofon": {
+      "k": "磁",
+      "id": "mf",
+      "band": "basic",
+      "F": 0,
+      "P": 1.186
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "声ᶠ": "fonograf",
+    "磁ᴹᶠ": "magnetofon"
+  },
+  "edition_proofs": [
+    {
+      "line": 11576,
+      "learner_rendered_head": "fon/o/graf/o⟦声ᶠᴼ/o/记ᴳ/o⟧",
+      "academic_rendered_head": "fonograf/o⟦声ᶠᴼ记ᴳ/o⟧"
+    },
+    {
+      "line": 11577,
+      "learner_rendered_head": "fon/o/gram/o⟦声ᶠᴼ/o/字ᴳᴹ/o⟧",
+      "academic_rendered_head": "fonogram/o⟦声ᶠᴼ字ᴳᴹ/o⟧"
+    },
+    {
+      "line": 11578,
+      "learner_rendered_head": "fon/o/metr/o⟦声ᶠᴼ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "fonometr/o⟦声ᶠᴼ计ᴹ/o⟧"
+    },
+    {
+      "line": 22877,
+      "learner_rendered_head": "magnet/o/fon/i⟦磁/o/声ᶠᴼ/i⟧",
+      "academic_rendered_head": "magnetofon/i⟦磁声ᶠᴼ/i⟧"
+    },
+    {
+      "line": 22878,
+      "learner_rendered_head": "magnet/o/fon/o⟦磁/o/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "magnetofon/o⟦磁声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 22880,
+      "learner_rendered_head": "magnet/o/metr/o⟦磁/o/计ᴹ/o⟧",
+      "academic_rendered_head": "magnetometr/o⟦磁计ᴹ/o⟧"
+    },
+    {
+      "line": 40113,
+      "learner_rendered_head": "tele/fon/o⟦远/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "telefon/o⟦远声ᶠᴼ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "fonograf": "ろう管蓄音機。音を表す結合形 fon の声ᶠᴼと、記録する graf の记ᴳを組み合わせる。通常の fonografo は学習者版の fon/o/graf/o に沿い、接続母音を残した声ᶠᴼo记ᴳo。独立語根を明示した @fonograf@o は声ᶠᴼ记ᴳo。",
+    "magnetofon": "テープレコーダー。磁気を表す magnet の磁と、音を表す結合形 fon の声ᶠᴼを使う。通常の magnetofono は magnet/o/fon/o に沿って磁o声ᶠᴼo。独立語根の @magnetofon@o は磁声ᶠᴼo。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "fonograf": 34633,
+      "magnetofon": 72285
+    },
+    "_homonym_disp.tsv": "fon の sep と comb を維持。背景の独立語根 fon＝底ᶠᴼ はそのまま。"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_kredit_trilobit_followup_20261213.json": "ff4a8d6b57fd9f85f7cd41271817a09f5ce1c86eff69c3a66badb45aa77248f9"
+  },
+  "mirror_proof_updates": []
+}
