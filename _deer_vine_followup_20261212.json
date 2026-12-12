@@ -1,0 +1,378 @@
+{
+  "approval": "シカ科3語根とbarbaden・dikotomの採用、6語根の維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "mazam",
+      "old_k": "兽",
+      "new_k": "鹿",
+      "old_disp": "兽ᴹᶻ",
+      "new_disp": "鹿ᴹ",
+      "old_row": {
+        "root": "mazam",
+        "kanji": "兽",
+        "id": "mz",
+        "id_super": "ᴹᶻ",
+        "disp": "兽ᴹᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "mazam",
+        "kanji": "鹿",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "鹿ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "gvemul",
+      "old_k": "兽",
+      "new_k": "鹿",
+      "old_disp": "兽ᴳᴹ",
+      "new_disp": "鹿ᴳ",
+      "old_row": {
+        "root": "gvemul",
+        "kanji": "兽",
+        "id": "gm",
+        "id_super": "ᴳᴹ",
+        "disp": "兽ᴳᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "gvemul",
+        "kanji": "鹿",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "鹿ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "blastocer",
+      "old_k": "兽",
+      "new_k": "鹿",
+      "old_disp": "兽ᴮˢ",
+      "new_disp": "鹿ᴮᴸ",
+      "old_row": {
+        "root": "blastocer",
+        "kanji": "兽",
+        "id": "bs",
+        "id_super": "ᴮˢ",
+        "disp": "兽ᴮˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "blastocer",
+        "kanji": "鹿",
+        "id": "bl",
+        "id_super": "ᴮᴸ",
+        "disp": "鹿ᴮᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "bl",
+      "k_changed": true
+    },
+    {
+      "root": "barbaden",
+      "old_k": "西番莲",
+      "new_k": "蔓",
+      "old_disp": "西番莲",
+      "new_disp": "蔓ᴮ",
+      "old_row": {
+        "root": "barbaden",
+        "kanji": "西番莲",
+        "id": "",
+        "id_super": "",
+        "disp": "西番莲",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "西番莲"
+      },
+      "new_row": {
+        "root": "barbaden",
+        "kanji": "蔓",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "蔓ᴮ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "蔓"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "dikotom",
+      "old_k": "叉",
+      "new_k": "二ᴰᴷ切ᵀᴼ",
+      "old_disp": "叉ᴰ",
+      "new_disp": "二ᴰᴷ切ᵀᴼ",
+      "old_row": {
+        "root": "dikotom",
+        "kanji": "叉",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "叉ᴰ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "叉"
+      },
+      "new_row": {
+        "root": "dikotom",
+        "kanji": "二ᴰᴷ切ᵀᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴰᴷ切ᵀᴼ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "二ᴰᴷ切ᵀᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "mazam",
+    "gvemul",
+    "blastocer",
+    "barbaden",
+    "dikotom"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "mazam": {
+      "root": "mazam",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "gvemul": {
+      "root": "gvemul",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "blastocer": {
+      "root": "blastocer",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "barbaden": {
+      "root": "barbaden",
+      "k": "蔓",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "0.130"
+    },
+    "dikotom": {
+      "root": "dikotom",
+      "k": "二ᴰᴷ切ᵀᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "6",
+      "lat": "7",
+      "E": "1.1667",
+      "D": "6",
+      "P": "-0.849"
+    }
+  },
+  "expected_master_classification": {
+    "mazam": "piv",
+    "gvemul": "piv",
+    "blastocer": "piv",
+    "barbaden": "content",
+    "dikotom": "content"
+  },
+  "verification_controls": {
+    "prezident": "统ᴾ",
+    "justic": "义",
+    "kilopod": "千ᴷᴵ足ᴾᴼ",
+    "gasteroste": "刺鱼",
+    "literatur": "文ᴸ",
+    "televid": "视",
+    "boac": "驯鹿ᴮ",
+    "cerv": "鹿",
+    "sarment": "蔓",
+    "lian": "蔓ᴸ",
+    "pudu": "鹿ᴾ",
+    "dama": "鹿ᴰ",
+    "kapreol": "鹿ᴷ",
+    "tragol": "鹿ᵀ",
+    "skafark": "赤贝",
+    "du": "二",
+    "tomi": "切ᵀᴹ"
+  },
+  "explicit_keep": {
+    "prezident": "统ᴾ",
+    "justic": "义",
+    "kilopod": "千ᴷᴵ足ᴾᴼ",
+    "gasteroste": "刺鱼",
+    "literatur": "文ᴸ",
+    "televid": "视"
+  },
+  "retained_reasons": {
+    "prezident": "「总统」の「总」と「统」には意味の重なりがある。統べる働きは一字で示せるので9画の追加を避けた。",
+    "justic": "英語 justice の連想を生かし、司法行政を表すことは語釈で示す。無印の义を残すと、従来の义oと義務論の义ᴰoを区別できる。",
+    "kilopod": "多くの脚を思い浮かべられる「千」と「足」を使い、学習者版の既存の分解に合わせる。語源の chilo は唇を指すこととは区別した。",
+    "gasteroste": "イトヨ属を背びれの棘と魚の二要素で示す。PIVの同義語 dornfiŝo は刺ᴰ鱼o として区別できる。",
+    "literatur": "「文」の一字は文学と文献をともに表せる。「文学」まで書くと文献の意味を捉えにくい。",
+    "televid": "テレビで見ることが视から分かり、televizi＝视ᵀᶻと同じ字を使える。「远视」は遠視のhipermetropが使う。"
+  },
+  "base_owners": {
+    "鹿": "cerv",
+    "蔓": "sarment",
+    "叉": "fork",
+    "二ᴰᴷ切ᵀᴼ": "dikotom"
+  },
+  "retired_identifiers": {
+    "mazam": {
+      "k": "兽",
+      "id": "mz",
+      "band": "piv",
+      "F": 1,
+      "P": 0.271
+    },
+    "gvemul": {
+      "k": "兽",
+      "id": "gm",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "blastocer": {
+      "k": "兽",
+      "id": "bs",
+      "band": "piv",
+      "F": 1,
+      "P": 0.161
+    },
+    "dikotom": {
+      "k": "叉",
+      "id": "d",
+      "band": "piv",
+      "F": 2,
+      "P": -1.499
+    }
+  },
+  "retired_whole_displays": {
+    "西番莲": "barbaden"
+  },
+  "reverse_compatibility": {
+    "兽ᴹᶻ": "mazam",
+    "兽ᴳᴹ": "gvemul",
+    "兽ᴮˢ": "blastocer",
+    "西番莲": "barbaden",
+    "叉ᴰ": "dikotom"
+  },
+  "edition_proofs": [
+    {
+      "line": 45663,
+      "learner_rendered_head": "barbaden/o⟦蔓ᴮ/o⟧",
+      "academic_rendered_head": "barbaden/o⟦蔓ᴮ/o⟧"
+    },
+    {
+      "line": 45664,
+      "learner_rendered_head": "barbaden/ber/o⟦蔓ᴮ/浆果/o⟧",
+      "academic_rendered_head": "barbaden/ber/o⟦蔓ᴮ/浆果/o⟧"
+    },
+    {
+      "line": 45884,
+      "learner_rendered_head": "blastocer/o⟦鹿ᴮᴸ/o⟧",
+      "academic_rendered_head": "blastocer/o⟦鹿ᴮᴸ/o⟧"
+    },
+    {
+      "line": 46743,
+      "learner_rendered_head": "dikotom/a⟦二ᴰᴷ切ᵀᴼ/a⟧",
+      "academic_rendered_head": "dikotom/a⟦二ᴰᴷ切ᵀᴼ/a⟧"
+    },
+    {
+      "line": 46744,
+      "learner_rendered_head": "dikotom/ec/o⟦二ᴰᴷ切ᵀᴼ/性/o⟧",
+      "academic_rendered_head": "dikotom/ec/o⟦二ᴰᴷ切ᵀᴼ/性/o⟧"
+    },
+    {
+      "line": 48619,
+      "learner_rendered_head": "gvemul/o⟦鹿ᴳ/o⟧",
+      "academic_rendered_head": "gvemul/o⟦鹿ᴳ/o⟧"
+    },
+    {
+      "line": 51826,
+      "learner_rendered_head": "mazam/o⟦鹿ᴹ/o⟧",
+      "academic_rendered_head": "mazam/o⟦鹿ᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "mazam": "マザマ属はシカ科で、PIVにも同義語 lancocervo がある。11画の「兽」から同じ11画の「鹿」に移すと、仲間が見え、上付きはᴹの1文字になる。",
+    "gvemul": "南米にすむウエムル属 Hippocamelus はシカ科。「鹿」で仲間を示し、画数を変えず上付きをᴳに短縮できる。",
+    "blastocer": "ヌマジカ Blastocerus dichotomus はシカ科。「鹿」は「兽」と同じ11画。旧文の鹿ᴮは boac が使うので、移動先の優先値を5にして鹿ᴮᴸを割り当てる。",
+    "barbaden": "オオミノトケイソウはつる植物。「蔓」で形が浮かび、「西番莲」からハスの仲間と誤解する心配が減る。28画から14画になり、専用字「番」が不要になる。果実を表す barbadenbero も「蔓ᴮ浆果o」と読める。",
+    "dikotom": "「二つに切り分ける」という語源を、diko に二ᴰᴷ、tom に切ᵀᴼを対応させて示す。二ᴰᴵ子叶の di と区別し、微切ᵀᴼの tom と同じ印を使う。二叉の形を直に描く案より語の成り立ちを重視し、辞書の分解は一語根のまま保つ。"
+  },
+  "references": {
+    "PIV2020": {
+      "mazam": 74588,
+      "gvemul": 41342,
+      "blastocer": 13676,
+      "barbaden": "11392–11395",
+      "justic": 51330,
+      "gasteroste": 37926
+    },
+    "シカ科の分類": {
+      "mazam": "https://www.mammaldiversity.org/taxon/1006292/",
+      "gvemul": "https://www.mammaldiversity.org/taxon/1006290/",
+      "blastocer": "https://www.mammaldiversity.org/taxon/1006289/"
+    },
+    "蔓性とトケイソウ科": "https://www.iplant.cn/z/frps/8532",
+    "dichotomy の語源": "https://ocw.ui.ac.id/pluginfile.php/1102/mod_folder/content/0/Origins%20-%20An%20Etymological%20Dictionary%20of%20Modern%20English.pdf?forcedownload=1#page=826",
+    "イトヨ": "https://www.kahaku.go.jp/research/db/zoology/uodas/fish_in_focus/tennen/itoyo.html"
+  },
+  "preserved_ledger_sha256": {
+    "_skafark_followup_20261212.json": "66ea9f3085d53e6faf9559255a7e45b41ea2f90d87bc0d28a97a670663ad53c1"
+  },
+  "mirror_proof_updates": []
+}
