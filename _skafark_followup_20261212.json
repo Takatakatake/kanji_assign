@@ -1,0 +1,132 @@
+{
+  "approval": "skafarkの採用とkolesterol・sterolの維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-12",
+  "changes": [
+    {
+      "root": "skafark",
+      "old_k": "贝",
+      "new_k": "赤贝",
+      "old_disp": "贝ˢ",
+      "new_disp": "赤贝",
+      "old_row": {
+        "root": "skafark",
+        "kanji": "贝",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "贝ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "贝"
+      },
+      "new_row": {
+        "root": "skafark",
+        "kanji": "赤贝",
+        "id": "",
+        "id_super": "",
+        "disp": "赤贝",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "赤贝"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "skafark"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "skafark": {
+      "root": "skafark",
+      "k": "赤贝",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "skafark": "piv"
+  },
+  "verification_controls": {
+    "kolesterol": "胆醇",
+    "sterol": "固醇",
+    "kolesterin": "胆醇ᴷᴺ",
+    "kolesterolemi": "胆醇血ᴱ",
+    "konk": "贝",
+    "hematit": "赤铁矿",
+    "ekvator": "赤道",
+    "ruf": "赤褐",
+    "gal": "胆",
+    "kole": "胆ᴷ",
+    "alkohol": "醇"
+  },
+  "explicit_keep": {
+    "kolesterol": "胆醇",
+    "sterol": "固醇"
+  },
+  "retained_reasons": {
+    "kolesterol": "「胆」は胆汁、「醇」はアルコール類に由来する命名を示す。胆を使う14語根と醇を使う9語根のうち、両字がそろうのは kolesterol、kolesterin、kolesterolemi の3語根だけ。「胆固醇」には中国語の既成名と sterol の表記を保つ利点があるが、現行の24画でこの系列を識別でき、各8画を節約できる。",
+    "sterol": "ステロールはアルコールの一群。「固」で語源の固さを、「醇」でアルコール類を示し、中国語の「固醇」とも一致する。一般の alkohol＝醇 や、特定のステロールを指す kolesterol＝胆醇 と区別できる。"
+  },
+  "base_owners": {
+    "贝": "konk",
+    "赤贝": "skafark",
+    "胆醇": "kolesterol",
+    "固醇": "sterol"
+  },
+  "retired_identifiers": {
+    "skafark": {
+      "k": "贝",
+      "id": "s",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "贝ˢ": "skafark"
+  },
+  "edition_proofs": [
+    {
+      "line": 36838,
+      "learner_rendered_head": "skafark/o⟦赤贝/o⟧",
+      "academic_rendered_head": "skafark/o⟦赤贝/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "skafark": "両版の辞書が示すアカガイは Scapharca broughtonii。赤い血液と朱色の身を「赤」、貝の仲間を「贝」で表す。日本語の赤貝と中国語の通称「赤贝」は同じ種を指す。4画から11画に増えるが、既存の2字で種を思い出せる。独立語根に同じ表記がないので無印とし、旧表記の贝ˢも復元できるようにする。"
+  },
+  "references": {
+    "辞書原資料": [
+      "学習者版・学術版の skafark/o 見出し（各36838行）"
+    ],
+    "PIV2020": {
+      "sterol": [
+        111475,
+        111479,
+        111480
+      ],
+      "kolesterol": 59071,
+      "kolesterin": 59067
+    },
+    "和名と赤い血液・朱色の身": "https://www.knsk-osaka.jp/zukan/zukan_database/osakawan/8050b3250f4abcc/a29c6b40af378de.html",
+    "中国語での通称「赤贝」": "https://xuebao.dlou.edu.cn/article/2020/2095-1388/202006017.html",
+    "コレステロールとステロール": "https://www.pharm.or.jp/words/post-5.html",
+    "語源": "https://www.academie-medecine.fr/le-dictionnaire/index.php?q=cholest%C3%A9rol",
+    "中国語の固醇・胆固醇": "https://www.cfs.gov.hk/sc_chi/nutrient/nutrient.php?id=3"
+  },
+  "preserved_ledger_sha256": {
+    "_holoste_onkocerk_followup_20261212.json": "4802d9db3eddad95ee69d7077456b140501a4bafc4ee92b366e36414674c84ba"
+  },
+  "mirror_proof_updates": []
+}
