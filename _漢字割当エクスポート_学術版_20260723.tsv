@@ -14424,7 +14424,7 @@ hipokrit/ul/o	伪善/者/o	hipokritulo	伪善者o
 hiponim/o	亚名ᴺᴵ/o	hiponimo	亚名ᴺᴵo
 hipopotam/o	马河ᴾ/o	hipopotamo	马河ᴾo
 hipotek/aj^/o	抵/物/o	hipotekaj^o	抵物o
-hipotek/a kredit/o	抵/a 贷/o	hipoteka kredito	抵a 贷o
+hipotek/a kredit/o	抵/a 信受/o	hipoteka kredito	抵a 信受o
 hipotek/a merkat/o	抵/a 市ᴹ/o	hipoteka merkato	抵a 市ᴹo
 hipotek/bank/o	抵/银ᴮ/o	hipotekbanko	抵银ᴮo
 hipotek/i	抵/i	hipoteki	抵i
@@ -20072,13 +20072,13 @@ kred/ig/i	信/使/i	kredigi	信使i
 kred/i je Di/o	信/i je Di/o	kredi je Dio	信i je Dio
 kred/ind/a	信/值/a	kredinda	信值a
 kred/i religi/on	信/i 宗/on	kredi religion	信i 宗on
-kredit/a sald/o	贷/a 余ˢ/o	kredita saldo	贷a 余ˢo
-kredit/e	贷/e	kredite	贷e
-kredit/i	贷/i	krediti	贷i
-kredit/ig/i	贷/使/i	kreditigi	贷使i
-kredit/kart/o	贷/卡/o	kreditkarto	贷卡o
-kredit/leter/o	贷/信ᴸ/o	kreditletero	贷信ᴸo
-kredit/o	贷/o	kredito	贷o
+kredit/a sald/o	信受/a 余ˢ/o	kredita saldo	信受a 余ˢo
+kredit/e	信受/e	kredite	信受e
+kredit/i	信受/i	krediti	信受i
+kredit/ig/i	信受/使/i	kreditigi	信受使i
+kredit/kart/o	信受/卡/o	kreditkarto	信受卡o
+kredit/leter/o	信受/信ᴸ/o	kreditletero	信受信ᴸo
+kredit/o	信受/o	kredito	信受o
 kreditor/o	kreditor/o	kreditoro	kreditoro
 kred/komun/um/o	信/共ᴷᴹ/um/o	kredkomunumo	信共ᴷᴹumo
 kred/konfes/o	信/认ᴷᶠ/o	kredkonfeso	信认ᴷᶠo
@@ -23563,7 +23563,7 @@ mal/kovr/aj^/o	反/盖/物/o	malkovraj^o	反盖物o
 mal/kovr/i	反/盖/i	malkovri	反盖i
 mal/kovr/o	反/盖/o	malkovro	反盖o
 mal/kred/i	反/信/i	malkredi	反信i
-mal/kredit/ig/i	反/贷/使/i	malkreditigi	反贷使i
+mal/kredit/ig/i	反/信受/使/i	malkreditigi	反信受使i
 mal/kresk/a	反/育/a	malkreska	反育a
 mal/kresk/ant/a funkci/o	反/育/在/a 功/o	malkreskanta funkcio	反育在a 功o
 mal/kresk/ant/a lun/o	反/育/在/a 月/o	malkreskanta luno	反育在a 月o
@@ -25705,8 +25705,8 @@ mis/kontakt/o	误/接/o	miskontakto	误接o
 mis/kopi/i	误/复ᴷ/i	miskopii	误复ᴷi
 mis/korekt/i	误/改/i	miskorekti	误改i
 mis/korekt/o	误/改/o	miskorekto	误改o
-mis/kredit/ig/i	误/贷/使/i	miskreditigi	误贷使i
-mis/kredit/o	误/贷/o	miskredito	误贷o
+mis/kredit/ig/i	误/信受/使/i	miskreditigi	误信受使i
+mis/kredit/o	误/信受/o	miskredito	误信受o
 mis/kresk/i	误/育/i	miskreski	误育i
 mis/leg/i	误/读/i	mislegi	误读i
 mis/lok/i	误/处/i	misloki	误处i
@@ -35927,7 +35927,7 @@ sen/kost/a	无/费/a	senkosta	无费a
 sen/kost/e	无/费/e	senkoste	无费e
 sen/kot/ig/i	无/泥/使/i	senkotigi	无泥使i
 sen/kovr/a	无/盖/a	senkovra	无盖a
-sen/kredit/ig/i	无/贷/使/i	senkreditigi	无贷使i
+sen/kredit/ig/i	无/信受/使/i	senkreditigi	无信受使i
 sen/krem/a lakt/o	无/酪/a 乳/o	senkrema lakto	无酪a 乳o
 sen/krem/ig/i	无/酪/使/i	senkremigi	无酪使i
 sen/krim/a	无/罪ᴷᴿ/a	senkrima	无罪ᴷᴿa
@@ -56447,7 +56447,7 @@ trikolom/o	茸ᵀᴷ/o	trikolomo	茸ᵀᴷo
 trikopter/oj	毛ᵀ翅/oj	trikopteroj	毛ᵀ翅oj
 trikvetr/o	trikvetr/o	trikvetro	trikvetro
 trili/o	草ᵀᴿ/o	trilio	草ᵀᴿo
-trilobit/oj	三叶ᴸ受/oj	trilobitoj	三叶ᴸ受oj
+trilobit/oj	三叶ᴸ虫/oj	trilobitoj	三叶ᴸ虫oj
 trimaran/o	trimaran/o	trimarano	trimarano
 tring/o	鸟ᵀᴿ/o	tringo	鸟ᵀᴿo
 Trinitat/o	Trinitat/o	Trinitato	Trinitato
@@ -59437,7 +59437,7 @@ ne/kred/ad/o	不/信/行/o	nekredado	不信行o
 ne/kred/ant/in/o	不/信/在/女/o	nekredantino	不信在女o
 sen/kred/e	无/信/e	senkrede	无信e
 ne/kred/ind/a	不/信/值/a	nekredinda	不信值a
-dis/kredit/ig/i	散/贷/使/i	diskreditigi	散贷使i
+dis/kredit/ig/i	散/信受/使/i	diskreditigi	散信受使i
 al/krement/i	向/变ᴷ/i	alkrementi	向变ᴷi
 de/krement/i	从/变ᴷ/i	dekrementi	从变ᴷi
 akv/o/kres/o	水/o/草ᴷ/o	akvokreso	水o草ᴷo
