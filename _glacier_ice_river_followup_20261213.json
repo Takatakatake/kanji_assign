@@ -1,0 +1,148 @@
+{
+  "approval": "氷河の表記と版ごとの復元。分解と注釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "glac^er",
+      "old_k": "冰川",
+      "new_k": "冰河",
+      "old_disp": "冰川",
+      "new_disp": "冰河",
+      "old_row": {
+        "root": "glac^er",
+        "kanji": "冰川",
+        "id": "",
+        "id_super": "",
+        "disp": "冰川",
+        "band": "piv",
+        "F": "4",
+        "groupkey": "冰川"
+      },
+      "new_row": {
+        "root": "glac^er",
+        "kanji": "冰河",
+        "id": "",
+        "id_super": "",
+        "disp": "冰河",
+        "band": "piv",
+        "F": "4",
+        "groupkey": "冰河"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "glac^er"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "glac^er": {
+      "root": "glac^er",
+      "k": "冰河",
+      "band": "piv",
+      "br": "2",
+      "F": "4",
+      "st": "14",
+      "lat": "6",
+      "E": "0.4286",
+      "D": "14",
+      "P": "-0.338"
+    }
+  },
+  "expected_master_classification": {
+    "glac^er": "content"
+  },
+  "verification_controls": {
+    "gvanak": "驼ᴳ",
+    "ljam": "驼ᴸ",
+    "venad": "鹿ⱽ",
+    "merg^": "鸭ᴹ",
+    "akumulator": "累具ᴬ",
+    "fenik": "棕ᶠ",
+    "metroksil": "棕ᴹ",
+    "lori": "鹦ᴸ",
+    "geotermik": "地ᴳ热ᵀ学ᴵ",
+    "epigrafik": "表ᴱ记ᴳ学ᴵ",
+    "sinonimik": "共ˢ名ᴼ学ᴵ",
+    "kladik": "支ᴷ学ᴵ",
+    "glaci": "冰",
+    "river": "河",
+    "kalot": "冠ᴷᴸ",
+    "polus": "极ᴾ",
+    "val": "谷",
+    "anas": "鸭",
+    "geo": "地ᴳ",
+    "ven": "来",
+    "ad": "行"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "冰": "glaci",
+    "河": "river",
+    "冰河": "glac^er"
+  },
+  "versioned_readings": {
+    "冰河o": {
+      "current": "glaĉero",
+      "fixed": "glacirivero"
+    },
+    "冰川o": {
+      "current": "glaĉero",
+      "fixed": "glaĉero"
+    }
+  },
+  "decision_history": {
+    "glac^er": "直前は画数の少なさと glacirivero との重なりを理由に冰川を維持した。その後、共用を優先してユーザーが冰河への変更を明示した。複合語との区別だけを目的とする上付き識別子は追加しない。"
+  },
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "冰川": "glac^er"
+  },
+  "reverse_compatibility": {
+    "冰川": "glac^er"
+  },
+  "edition_proofs": [
+    {
+      "line": 48367,
+      "learner_rendered_head": "glac^er/o⟦冰河/o⟧",
+      "academic_rendered_head": "glac^er/o⟦冰河/o⟧"
+    },
+    {
+      "line": 58764,
+      "learner_rendered_head": "kalot/glac^er/o⟦冠ᴷᴸ/冰河/o⟧",
+      "academic_rendered_head": "kalot/glac^er/o⟦冠ᴷᴸ/冰河/o⟧"
+    },
+    {
+      "line": 58765,
+      "learner_rendered_head": "polus/glac^er/o⟦极ᴾ/冰河/o⟧",
+      "academic_rendered_head": "polus/glac^er/o⟦极ᴾ/冰河/o⟧"
+    },
+    {
+      "line": 58766,
+      "learner_rendered_head": "val/glac^er/o⟦谷/冰河/o⟧",
+      "academic_rendered_head": "val/glac^er/o⟦谷/冰河/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "glac^er": "氷河。降り積もった雪が氷の塊になり、ゆっくり流れる姿を表す。日本語の「氷河」と結び付き、冰は glaci の氷、河は river の川をそのまま使える。中国語で一般的な「冰川」から替えると9画から14画に増えるが、「川」を使う独立語根が1件から0件になり、覚える字を一つ減らせる。"
+  },
+  "references": {
+    "learner_and_academic": [
+      "glac^er/o",
+      "glaci/river/o",
+      "kalot/glac^er/o",
+      "polus/glac^er/o",
+      "val/glac^er/o"
+    ]
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_venad_akumulator_ik_followup_20261213.json": "a90e41870a1de108ae8c4bce60e8345ae7f5f3e88c15fc06042f33d4ad1b4507"
+  }
+}
