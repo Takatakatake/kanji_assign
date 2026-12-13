@@ -1,0 +1,197 @@
+{
+  "approval": "巨杉と翅指ᴰの採用、窘と件の維持。分解と注釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "sekvojadendr",
+      "old_k": "木",
+      "new_k": "巨杉",
+      "old_disp": "木ˢᴶ",
+      "new_disp": "巨杉",
+      "old_row": {
+        "root": "sekvojadendr",
+        "kanji": "木",
+        "id": "sj",
+        "id_super": "ˢᴶ",
+        "disp": "木ˢᴶ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sekvojadendr",
+        "kanji": "巨杉",
+        "id": "",
+        "id_super": "",
+        "disp": "巨杉",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "巨杉"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "pterodaktil",
+      "old_k": "龙",
+      "new_k": "翅指ᴰ",
+      "old_disp": "龙ᴾᴰ",
+      "new_disp": "翅指ᴰ",
+      "old_row": {
+        "root": "pterodaktil",
+        "kanji": "龙",
+        "id": "pd",
+        "id_super": "ᴾᴰ",
+        "disp": "龙ᴾᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "龙"
+      },
+      "new_row": {
+        "root": "pterodaktil",
+        "kanji": "翅指ᴰ",
+        "id": "",
+        "id_super": "",
+        "disp": "翅指ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "翅指ᴰ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "sekvojadendr",
+    "pterodaktil"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "sekvojadendr": {
+      "root": "sekvojadendr",
+      "k": "巨杉",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "12",
+      "E": "1.0909",
+      "D": "11",
+      "P": "0.080"
+    },
+    "pterodaktil": {
+      "root": "pterodaktil",
+      "k": "翅指ᴰ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "11",
+      "E": "0.5789",
+      "D": "19",
+      "P": "1.033"
+    }
+  },
+  "expected_master_classification": {
+    "sekvojadendr": "piv",
+    "pterodaktil": "piv"
+  },
+  "verification_controls": {
+    "embaras": "窘",
+    "kondiĉ": "件",
+    "anas": "鸭",
+    "id": "子",
+    "eg": "巨",
+    "abi": "杉",
+    "pter": "翅",
+    "daktil": "枣",
+    "daktilograf": "指ᴰ记ᴳ",
+    "daktiloskopi": "指ᴰ镜ˢᴷ"
+  },
+  "explicit_keep": {
+    "embaras": "窘",
+    "kondiĉ": "件"
+  },
+  "retained_reasons": {
+    "embaras": "困惑や当惑を表す「窘」を保ち、チェスのステイルメイトを指す pat の別義「困」と読みを区別する。",
+    "kondiĉ": "前提や条件を一件の事柄と捉えて「件」を残す。「条件」は日中とも明快だが、条を加える意味が薄く、6画から13画に増える。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "巨": "eg",
+    "杉": "abi",
+    "巨杉": "sekvojadendr",
+    "翅": "pter",
+    "翅指ᴰ": "pterodaktil"
+  },
+  "versioned_readings": {
+    "巨杉o": {
+      "current": "sekvojadendro",
+      "fixed": "egabio"
+    },
+    "翅指ᴰo": {
+      "current": "pterodaktilo",
+      "fixed": "pterdaktilo"
+    }
+  },
+  "decision_history": {
+    "sekvojadendr": "「巨杉o」はこれまで eg と abi に分けて読んだ。新版では独立語根を優先し、複合語との区別だけを理由とする識別子は付けない。",
+    "pterodaktil": "学習者版の pter/o/daktil/o、学術版の pterodaktil/o を保つ。指ᴰ は語構成を示す既存の識別子。"
+  },
+  "retired_identifiers": {
+    "sekvojadendr": {
+      "k": "木",
+      "id": "sj",
+      "band": "piv",
+      "F": 1,
+      "P": -1.193
+    },
+    "pterodaktil": {
+      "k": "龙",
+      "id": "pd",
+      "band": "piv",
+      "F": 1,
+      "P": -0.853
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "木ˢᴶ": "sekvojadendr",
+    "龙ᴾᴰ": "pterodaktil"
+  },
+  "edition_proofs": [
+    {
+      "line": 54026,
+      "learner_rendered_head": "pter/o/daktil/o⟦翅/o/指ᴰ/o⟧",
+      "academic_rendered_head": "pterodaktil/o⟦翅指ᴰ/o⟧"
+    },
+    {
+      "line": 54809,
+      "learner_rendered_head": "sekvojadendr/o⟦巨杉/o⟧",
+      "academic_rendered_head": "sekvojadendr/o⟦巨杉/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "sekvojadendr": "セコイアデンドロン属。中国での属名「巨杉属」と代表種の名「巨杉」を手がかりに、木のなかでも際立つ大きさを「巨」、スギを思わせる針葉樹を「杉」で示す。4画から11画に増えるが、両字を共用できる。",
+    "pterodaktil": "プテロダクティルス属。翼を表す「翅」と、翼を支える長い指を表す「指ᴰ」で、ギリシア語の翼と指に対応する二要素を示す。「龙」5画から19画に増えるが、通常の pter/o/daktil/o と独立指定で同じ意味が読める。指ᴰ は daktilograf と daktiloskopi でも使う。"
+  },
+  "references": {
+    "learner": [
+      "pter/o/daktil/o",
+      "sekvojadendr/o"
+    ],
+    "academic": [
+      "pterodaktil/o",
+      "sekvojadendr/o"
+    ],
+    "flora": "https://www.iplant.cn/foc/pdf/Sequoiadendron.pdf",
+    "anatomy": "https://www.amnh.org/explore/news-blogs/what-is-a-pterosaur"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_glacier_ice_river_followup_20261213.json": "bcc880992da5df7940ec4f3223a18c569b2a7031fc1bab50d2566d1f122f55cc"
+  }
+}
