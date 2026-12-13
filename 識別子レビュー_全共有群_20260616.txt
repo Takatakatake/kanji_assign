@@ -3801,12 +3801,6 @@
   sitel          桶ˢ         F=2     basic   
   tin            桶ᵀ         F=3     pejvo   
 
-【音】 4件
-  prononc        音          F=8     basic   
-  fonetik        音ᶠ         F=4     basic   
-  akustik        音ᴬ         F=3     pejvo   
-  fonet          音ᶠᴼ        F=2     pejvo   
-
 【科】 4件
   scienc         科          F=56    basic   
   sekci          科ˢᴷ        F=4     basic   
@@ -4948,6 +4942,11 @@
   temperatur     温          F=12    basic   
   termi          温ᵀᴿ        F=5     pejvo   
   tepid          温ᵀᴾ        F=2     pejvo   
+
+【音】 3件
+  prononc        音          F=8     basic   
+  akustik        音ᴬ         F=3     pejvo   
+  fonet          音ᶠᴼ        F=2     pejvo   
 
 【下】 3件
   sub            下          F=230   prep    
@@ -9144,10 +9143,6 @@
 【萤】 2件
   lampir         萤          F=2     pejvo   
   luciol         萤ᴸᶜ        F=1     pejvo   
-
-【计】 2件
-  statistik      计          F=9     basic   
-  termometr      计ᵀ         F=0     basic   
 
 【订】 2件
   mend           订          F=21    basic   

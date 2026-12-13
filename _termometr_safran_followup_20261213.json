@@ -1,0 +1,338 @@
+{
+  "approval": "温度計・サフラン・音声学と手形。分解と注釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "termometr",
+      "old_k": "计",
+      "new_k": "热ᵀ计ᴹ",
+      "old_disp": "计ᵀ",
+      "new_disp": "热ᵀ计ᴹ",
+      "old_row": {
+        "root": "termometr",
+        "kanji": "计",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "计ᵀ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "计"
+      },
+      "new_row": {
+        "root": "termometr",
+        "kanji": "热ᵀ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "热ᵀ计ᴹ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "热ᵀ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "safran",
+      "old_k": "藏红花",
+      "new_k": "西红花",
+      "old_disp": "藏红花",
+      "new_disp": "西红花",
+      "old_row": {
+        "root": "safran",
+        "kanji": "藏红花",
+        "id": "",
+        "id_super": "",
+        "disp": "藏红花",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "藏红花"
+      },
+      "new_row": {
+        "root": "safran",
+        "kanji": "西红花",
+        "id": "",
+        "id_super": "",
+        "disp": "西红花",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "西红花"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fonetik",
+      "old_k": "音",
+      "new_k": "音ᶠᴼ学ᴵ",
+      "old_disp": "音ᶠ",
+      "new_disp": "音ᶠᴼ学ᴵ",
+      "old_row": {
+        "root": "fonetik",
+        "kanji": "音",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "音ᶠ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "音"
+      },
+      "new_row": {
+        "root": "fonetik",
+        "kanji": "音ᶠᴼ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠᴼ学ᴵ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "音ᶠᴼ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "termometr",
+    "safran",
+    "fonetik"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "termometr": {
+      "root": "termometr",
+      "k": "热ᵀ计ᴹ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "14",
+      "lat": "9",
+      "E": "0.6429",
+      "D": "14",
+      "P": "1.207"
+    },
+    "safran": {
+      "root": "safran",
+      "k": "西红花",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "19",
+      "lat": "6",
+      "E": "0.3158",
+      "D": "19",
+      "P": "0.419"
+    },
+    "fonetik": {
+      "root": "fonetik",
+      "k": "音ᶠᴼ学ᴵ",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "-0.033"
+    }
+  },
+  "expected_master_classification": {
+    "termometr": "content",
+    "safran": "content",
+    "fonetik": "content"
+  },
+  "verification_controls": {
+    "term": "热ᵀ",
+    "metr": "米",
+    "temperatur": "温",
+    "fonet": "音ᶠᴼ",
+    "ik": "学ᴵ",
+    "fonetism": "音ᶠᴼ主义",
+    "okcident": "西",
+    "kaŝ": "藏",
+    "flor": "花",
+    "krokus": "花ᴷ",
+    "kambi": "汇ᴷ",
+    "trat": "汇",
+    "promes": "诺",
+    "latir": "豆ᴸᵀ",
+    "legumen": "豆ᴸ",
+    "leguminoz": "豆ᴸᶻ",
+    "trikromi": "三色ᴷᴵ",
+    "polikromi": "多ᴾ色ᴷᴵ",
+    "feminism": "女ᶠᴱ主义",
+    "astronomi": "星ᴬ学ᴺ",
+    "marki": "边区",
+    "oniks": "玉ᴼ",
+    "lukt": "斗",
+    "prononc": "音",
+    "statistik": "计"
+  },
+  "explicit_keep": {
+    "kambi": "汇ᴷ"
+  },
+  "retained_reasons": {
+    "kambi": "約束手形も含む手形を指す。「汇」は広く証票を表す「券」より手形・為替を連想しやすく、8画から5画へ3画節約できる。汇票 にすると為替手形の意味に寄りすぎる。無印の trat＝汇、promeskambio＝诺汇ᴷo を保つ。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "音": "prononc",
+    "计": "statistik",
+    "汇": "trat"
+  },
+  "retired_identifiers": {
+    "termometr": {
+      "k": "计",
+      "id": "t",
+      "band": "basic",
+      "F": 0,
+      "P": -0.275
+    },
+    "fonetik": {
+      "k": "音",
+      "id": "f",
+      "band": "basic",
+      "F": 4,
+      "P": -0.943
+    }
+  },
+  "retired_whole_displays": {
+    "藏红花": "safran"
+  },
+  "reverse_compatibility": {
+    "计ᵀ": "termometr",
+    "藏红花": "safran",
+    "音ᶠ": "fonetik"
+  },
+  "edition_proofs": [
+    {
+      "line": 4773,
+      "learner_rendered_head": "celsi/a term/o/metr/o⟦摄氏ᶜᴱ/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "celsi/a termometr/o⟦摄氏ᶜᴱ/a 热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 4777,
+      "learner_rendered_head": "celsius/grad/a term/o/metr/o⟦摄氏/度/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "celsius/grad/a termometr/o⟦摄氏/度/a 热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 4808,
+      "learner_rendered_head": "centezimal/a term/o/metr/o⟦百ᶜᶻ/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "centezimal/a termometr/o⟦百ᶜᶻ/a 热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 10527,
+      "learner_rendered_head": "farenhejt/a term/o/metr/o⟦farenhejt/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "farenhejt/a termometr/o⟦farenhejt/a 热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 11568,
+      "learner_rendered_head": "fonetik/a⟦音ᶠᴼ学ᴵ/a⟧",
+      "academic_rendered_head": "fonetik/a⟦音ᶠᴼ学ᴵ/a⟧"
+    },
+    {
+      "line": 11569,
+      "learner_rendered_head": "fonetik/a sign/o⟦音ᶠᴼ学ᴵ/a 符/o⟧",
+      "academic_rendered_head": "fonetik/a sign/o⟦音ᶠᴼ学ᴵ/a 符/o⟧"
+    },
+    {
+      "line": 11570,
+      "learner_rendered_head": "fonetik/ist/o⟦音ᶠᴼ学ᴵ/家/o⟧",
+      "academic_rendered_head": "fonetik/ist/o⟦音ᶠᴼ学ᴵ/家/o⟧"
+    },
+    {
+      "line": 11571,
+      "learner_rendered_head": "fonetik/o⟦音ᶠᴼ学ᴵ/o⟧",
+      "academic_rendered_head": "fonetik/o⟦音ᶠᴼ学ᴵ/o⟧"
+    },
+    {
+      "line": 18061,
+      "learner_rendered_head": "klinik/a term/o/metr/o⟦诊/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "klinik/a termometr/o⟦诊/a 热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 22999,
+      "learner_rendered_head": "maksimum/term/o/metr/o⟦极ᴹ/热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "maksimum/termometr/o⟦极ᴹ/热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 34850,
+      "learner_rendered_head": "safran/a⟦西红花/a⟧",
+      "academic_rendered_head": "safran/a⟦西红花/a⟧"
+    },
+    {
+      "line": 34851,
+      "learner_rendered_head": "safran/i⟦西红花/i⟧",
+      "academic_rendered_head": "safran/i⟦西红花/i⟧"
+    },
+    {
+      "line": 34852,
+      "learner_rendered_head": "safran/o⟦西红花/o⟧",
+      "academic_rendered_head": "safran/o⟦西红花/o⟧"
+    },
+    {
+      "line": 40416,
+      "learner_rendered_head": "term/o/metr/o⟦热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "termometr/o⟦热ᵀ计ᴹ/o⟧"
+    },
+    {
+      "line": 40419,
+      "learner_rendered_head": "term/o/par/a term/o/metr/o⟦热ᵀ/o/偶/a 热ᵀ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "termopar/a termometr/o⟦热ᵀ偶/a 热ᵀ计ᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "termometr": "温度計を指す。熱に関わる term の「热ᵀ」と、測定器を表す metr の「计ᴹ」を明示する。通常の termometro は接続の o を含む 热ᵀo计ᴹo、独立指定 @termometr@o は 热ᵀ计ᴹo。熱量計の kalorimetro は kalori计ᴹo と区別できる。",
+    "safran": "クロッカス属の一種 Crocus sativus と、その柱頭から作る香辛料を表す。中国の公的な香辛料名「西红花」なら、ベニバナの「红花」と区別し、既存字だけで30画から19画に減らせる。「西」は外来の品を思い出す手掛かりで、原産地は断定しない。花弁は薄紫で、赤いのは香辛料になる柱頭。属全体の krokus は 花ᴷ のまま。",
+    "fonetik": "PIVの第一義は音声学で、同義語は sonscienco。fonet の「音ᶠᴼ」と学問を表す ik の「学ᴵ」を並べて、音を研究する学問と分かるようにする。第二義の fonetismo は、書いた形と比べたときの語の音の構成を指す。表音的な正書法の導入を進める人は fonetisto、音声学者は fonetikisto。既存の fonetik という語根の区切りを保つ。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "termometr": 118148,
+      "safran": 102845,
+      "fonetik": 34609,
+      "kambi": 52974,
+      "krokus": 64760,
+      "fonetism": 34618,
+      "fonetist": 34622,
+      "fonetikisto": 34613
+    },
+    "termometr": "https://www.etymonline.com/word/thermometer",
+    "safran": "https://zwfw.nhc.gov.cn/kzx/tzgg/qt_235/202001/t20200106_1452.html",
+    "safran_plant": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003494.php"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_latir_polikromi_followup_20261213.json": "fa43a56c3a6415a65a674e048ea7907add251d880484dcf28ef01350ef8a281f"
+  },
+  "mirror_proof_updates": [
+    {
+      "root": "termopar",
+      "old": [
+        {
+          "line": 40419,
+          "learner_rendered_head": "term/o/par/a term/o/metr/o⟦热ᵀ/o/偶/a 热ᵀ/o/计ᴹ/o⟧",
+          "academic_rendered_head": "termopar/a termometr/o⟦热ᵀ偶/a 计ᵀ/o⟧"
+        },
+        {
+          "line": 40420,
+          "learner_rendered_head": "term/o/par/o⟦热ᵀ/o/偶/o⟧",
+          "academic_rendered_head": "termopar/o⟦热ᵀ偶/o⟧"
+        }
+      ],
+      "new": [
+        {
+          "line": 40419,
+          "learner_rendered_head": "term/o/par/a term/o/metr/o⟦热ᵀ/o/偶/a 热ᵀ/o/计ᴹ/o⟧",
+          "academic_rendered_head": "termopar/a termometr/o⟦热ᵀ偶/a 热ᵀ计ᴹ/o⟧"
+        },
+        {
+          "line": 40420,
+          "learner_rendered_head": "term/o/par/o⟦热ᵀ/o/偶/o⟧",
+          "academic_rendered_head": "termopar/o⟦热ᵀ偶/o⟧"
+        }
+      ]
+    }
+  ]
+}

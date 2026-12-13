@@ -4770,11 +4770,11 @@ cel/paf/i⟦标/射/i⟧:［自］的を射る;［他］狙い撃つ,狙撃す�
 cel/paf/ist/o⟦标/射/家/o⟧:狙撃兵,狙撃手,スナイパー
 cel/program/o⟦标/程/o⟧:【情】オブジェクトプログラム,目標プログラム
 celsi/a⟦摄氏ᶜᴱ/a⟧:【理】セ氏の,摂氏の,=celsiusa
-celsi/a termometr/o⟦摄氏ᶜᴱ/a 计ᵀ/o⟧:【理】セ氏温度計
+celsi/a termometr/o⟦摄氏ᶜᴱ/a 热ᵀ计ᴹ/o⟧:【理】セ氏温度計
 celsi/grad/o⟦摄氏ᶜᴱ/度/o⟧:【理】セルシウス度（温度の単位，℃）
 Celsi/o:【人名】セルシウス（スウェーデンの天文学者、1701-1744）
 celsius/a⟦摄氏/a⟧:【理】セ氏の,摂氏の,=celsia
-celsius/grad/a termometr/o⟦摄氏/度/a 计ᵀ/o⟧:【理】摂氏温度計
+celsius/grad/a termometr/o⟦摄氏/度/a 热ᵀ计ᴹ/o⟧:【理】摂氏温度計
 celsius/grad/o⟦摄氏/度/o⟧:【理】セルシウス度（温度の単位，℃）
 cel/tabul/o⟦标/板ᵀ/o⟧:【軍】標的
 cel/tau^g/a⟦标/适/a⟧:目的にかなった
@@ -4805,7 +4805,7 @@ cent/el/cent/a⟦百/出/百/a⟧:百パーセントの,完全な
 cent/el/cent/e⟦百/出/百/e⟧:百パーセント,完全に,完璧に
 cent/estr/o⟦百/长ᴱ/o⟧:【史】百人隊長,百人組長
 centezimal/a⟦百ᶜᶻ/a⟧:【数】百分法の,百進法の
-centezimal/a termometr/o⟦百ᶜᶻ/a 计ᵀ/o⟧:セ氏温度計,百分度温度計
+centezimal/a termometr/o⟦百ᶜᶻ/a 热ᵀ计ᴹ/o⟧:セ氏温度計,百分度温度計
 centi-⟦厘⟧:［接頭辞］【学】センチ〜（補助単位，＝１００分の１）
 centiar/o⟦厘亩/o⟧:【単】平方メートル,=kvadrata metro
 centigram/o⟦厘克/o⟧:{Ｏ}【単】センチグラム
@@ -10524,7 +10524,7 @@ far/e de⟦做/e 从⟧:〜によって（行為者を示す）
 far/end/a⟦做/须/a⟧:なすべき
 far/end/aj^/o⟦做/须/物/o⟧:なすべきこと,務め
 farenhejt/a:【理】華氏の,>>celsiusa
-farenhejt/a termometr/o⟦farenhejt/a 计ᵀ/o⟧:【理】カ氏温度計
+farenhejt/a termometr/o⟦farenhejt/a 热ᵀ计ᴹ/o⟧:【理】カ氏温度計
 Farenhejt/o:【人名】ファーレンハイト（ドイツの物理学者、1686-1736）
 far/i⟦做/i⟧:{Ｂ}［他］する,遂行する;作る,つくり出す
 far/i dik/lip/on⟦做/i 厚/唇/on⟧:（不満の意で）口をとがらす,ふくれ面をする
@@ -11565,10 +11565,10 @@ fond/o⟦建ᶠ/o⟧:創立,創設,創建
 fond/oj⟦建ᶠ/oj⟧:=fondaj^o（基金）
 fondus/o⟦基金/o⟧:【経】基金,財団,=fondaj^o
 fonem/o⟦音位/o⟧:【声】音素
-fonetik/a⟦音ᶠ/a⟧:音声学的;音声の
-fonetik/a sign/o⟦音ᶠ/a 符/o⟧:（〜aj 〜oj）発音記号
-fonetik/ist/o⟦音ᶠ/家/o⟧:音声学者
-fonetik/o⟦音ᶠ/o⟧:{Ｏ}音声学
+fonetik/a⟦音ᶠᴼ学ᴵ/a⟧:音声学的;音声の
+fonetik/a sign/o⟦音ᶠᴼ学ᴵ/a 符/o⟧:（〜aj 〜oj）発音記号
+fonetik/ist/o⟦音ᶠᴼ学ᴵ/家/o⟧:音声学者
+fonetik/o⟦音ᶠᴼ学ᴵ/o⟧:{Ｏ}音声学
 fonetism/o⟦音ᶠᴼ主义/o⟧:発音表記法;表音主義,><grafismo
 fon/farb/o⟦底ᶠᴼ/颜ᶠ/o⟧:【美】地塗り
 fon/muzik/o⟦底ᶠᴼ/乐/o⟧:バックグラウンド・ミュージック
@@ -18058,7 +18058,7 @@ klinik/a prov/o⟦诊/a 试/o⟧:（新薬などの）臨床試験
 klinik/a psikologi/o⟦诊/a 心ᴾ/o⟧:臨床心理学
 klinik/a psikolog/o⟦诊/a 心ᴾˢ学家/o⟧:臨床心理士,臨床心理学者
 klinik/a sign/o⟦诊/a 符/o⟧:【医】臨床所見
-klinik/a termometr/o⟦诊/a 计ᵀ/o⟧:【医】体温計,検温計
+klinik/a termometr/o⟦诊/a 热ᵀ计ᴹ/o⟧:【医】体温計,検温計
 klinik/ist/o⟦诊/家/o⟧:臨床医,臨床学者
 klinik/o⟦诊/o⟧:{Ｂ}【医】臨床,臨床講義;臨床講義室;診療所,医院
 klin/i si/n⟦斜/i 己/n⟧:（上体をかがめて）お辞儀する
@@ -22996,7 +22996,7 @@ maksimum/e⟦极ᴹ/e⟧:最大で,最大限に,><minimume
 maksimum/ig/i⟦极ᴹ/使/i⟧:［他］最大にする
 maksimum/ig/o⟦极ᴹ/使/o⟧:最大化
 maksimum/o⟦极ᴹ/o⟧:{Ｂ}最大限,最大量,最高度,最高値,極限;【数】最大,極大,><minimumo
-maksimum/termometr/o⟦极ᴹ/计ᵀ/o⟧:【気】最高温度計
+maksimum/termometr/o⟦极ᴹ/热ᵀ计ᴹ/o⟧:【気】最高温度計
 maksvel/o:【理】マクスウェル（磁束のCGS単位）
 makul/a⟦污/a⟧:しみのついた;斑点のある
 makul/a koni/o⟦污/a 毒参/o⟧:【植】ドクニンジン（種）
@@ -34847,9 +34847,9 @@ saduke/o:【聖】サドカイ人（びと）,サドカイ教徒（ユダヤ教�
 safir/o:{Ｏ}【鉱】サファイア,青玉
 safism/o:【心】（女性の）同性愛,=sapfismo
 safism/ul/in/o⟦safism/者/女/o⟧:【心】女子同性愛者,レスビアン,=lesbanino
-safran/a⟦藏红花/a⟧:サフランの;サフラン色（黄橙色）の
-safran/i⟦藏红花/i⟧:［他］【料】サフラン粉で色・香りをつける
-safran/o⟦藏红花/o⟧:{Ｏ}【植】サフラン（種）,>>krokuso;【料】サフラン粉（香料・着色料）
+safran/a⟦西红花/a⟧:サフランの;サフラン色（黄橙色）の
+safran/i⟦西红花/i⟧:［他］【料】サフラン粉で色・香りをつける
+safran/o⟦西红花/o⟧:{Ｏ}【植】サフラン（種）,>>krokuso;【料】サフラン粉（香料・着色料）
 sagac/a⟦敏/a⟧:{Ｂ}明敏な,賢明な,巧妙な,抜け目のない
 sagac/a observ/ant/o⟦敏/a 观/在/o⟧:鋭い観察者
 sagac/a solv/o⟦敏/a 解ˢ/o⟧:巧妙な解決
@@ -40413,10 +40413,10 @@ termoelektron/o⟦热ᵀ电子ᴼ/o⟧:【理】熱電子
 termokupl/o⟦热ᵀ连ᴷ/o⟧:【理】熱電対,=termoparo
 termologi/o⟦热ᵀ学ᴸᴳ/o⟧:【理】熱学
 termometri/o⟦热ᵀ测ᴹᵀ/o⟧:【理】温度測定
-termometr/o⟦计ᵀ/o⟧:{Ｂ}温度計,寒暖計;【医】体温計
+termometr/o⟦热ᵀ计ᴹ/o⟧:{Ｂ}温度計,寒暖計;【医】体温計
 termonukle/a⟦热ᵀ核ᴺ/a⟧:【理】熱核の
 termonukle/a reakci/o⟦热ᵀ核ᴺ/a 反应/o⟧:【理】熱核反応
-termopar/a termometr/o⟦热ᵀ偶/a 计ᵀ/o⟧:【理】熱電対温度計,熱電温度計
+termopar/a termometr/o⟦热ᵀ偶/a 热ᵀ计ᴹ/o⟧:【理】熱電対温度計,熱電温度計
 termopar/o⟦热ᵀ偶/o⟧:【理】熱電対,=termoelektra paro
 termosifon/o⟦热ᵀ虹吸/o⟧:【理】熱サイホン
 termoskop/o⟦热ᵀ镜ˢᴷ/o⟧:【理】測温器

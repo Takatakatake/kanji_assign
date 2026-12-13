@@ -4773,11 +4773,11 @@ cel/paf/i	标/射/i	celpafi	标射i
 cel/paf/ist/o	标/射/家/o	celpafisto	标射家o
 cel/program/o	标/程/o	celprogramo	标程o
 celsi/a	摄氏ᶜᴱ/a	celsia	摄氏ᶜᴱa
-celsi/a termometr/o	摄氏ᶜᴱ/a 计ᵀ/o	celsia termometro	摄氏ᶜᴱa 计ᵀo
+celsi/a termometr/o	摄氏ᶜᴱ/a 热ᵀ计ᴹ/o	celsia termometro	摄氏ᶜᴱa 热ᵀ计ᴹo
 celsi/grad/o	摄氏ᶜᴱ/度/o	celsigrado	摄氏ᶜᴱ度o
 Celsi/o	Celsi/o	Celsio	Celsio
 celsius/a	摄氏/a	celsiusa	摄氏a
-celsius/grad/a termometr/o	摄氏/度/a 计ᵀ/o	celsiusgrada termometro	摄氏度a 计ᵀo
+celsius/grad/a termometr/o	摄氏/度/a 热ᵀ计ᴹ/o	celsiusgrada termometro	摄氏度a 热ᵀ计ᴹo
 celsius/grad/o	摄氏/度/o	celsiusgrado	摄氏度o
 cel/tabul/o	标/板ᵀ/o	celtabulo	标板ᵀo
 cel/tau^g/a	标/适/a	celtau^ga	标适a
@@ -4808,7 +4808,7 @@ cent/el/cent/a	百/出/百/a	centelcenta	百出百a
 cent/el/cent/e	百/出/百/e	centelcente	百出百e
 cent/estr/o	百/长ᴱ/o	centestro	百长ᴱo
 centezimal/a	百ᶜᶻ/a	centezimala	百ᶜᶻa
-centezimal/a termometr/o	百ᶜᶻ/a 计ᵀ/o	centezimala termometro	百ᶜᶻa 计ᵀo
+centezimal/a termometr/o	百ᶜᶻ/a 热ᵀ计ᴹ/o	centezimala termometro	百ᶜᶻa 热ᵀ计ᴹo
 centi-	厘	centi-	厘
 centiar/o	厘亩/o	centiaro	厘亩o
 centigram/o	厘克/o	centigramo	厘克o
@@ -10527,7 +10527,7 @@ far/e de	做/e 从	fare de	做e 从
 far/end/a	做/须/a	farenda	做须a
 far/end/aj^/o	做/须/物/o	farendaj^o	做须物o
 farenhejt/a	farenhejt/a	farenhejta	farenhejta
-farenhejt/a termometr/o	farenhejt/a 计ᵀ/o	farenhejta termometro	farenhejta 计ᵀo
+farenhejt/a termometr/o	farenhejt/a 热ᵀ计ᴹ/o	farenhejta termometro	farenhejta 热ᵀ计ᴹo
 Farenhejt/o	Farenhejt/o	Farenhejto	Farenhejto
 far/i	做/i	fari	做i
 far/i dik/lip/on	做/i 厚/唇/on	fari diklipon	做i 厚唇on
@@ -11568,10 +11568,10 @@ fond/o	建ᶠ/o	fondo	建ᶠo
 fond/oj	建ᶠ/oj	fondoj	建ᶠoj
 fondus/o	基金/o	fonduso	基金o
 fonem/o	音位/o	fonemo	音位o
-fonetik/a	音ᶠ/a	fonetika	音ᶠa
-fonetik/a sign/o	音ᶠ/a 符/o	fonetika signo	音ᶠa 符o
-fonetik/ist/o	音ᶠ/家/o	fonetikisto	音ᶠ家o
-fonetik/o	音ᶠ/o	fonetiko	音ᶠo
+fonetik/a	音ᶠᴼ学ᴵ/a	fonetika	音ᶠᴼ学ᴵa
+fonetik/a sign/o	音ᶠᴼ学ᴵ/a 符/o	fonetika signo	音ᶠᴼ学ᴵa 符o
+fonetik/ist/o	音ᶠᴼ学ᴵ/家/o	fonetikisto	音ᶠᴼ学ᴵ家o
+fonetik/o	音ᶠᴼ学ᴵ/o	fonetiko	音ᶠᴼ学ᴵo
 fonetism/o	音ᶠᴼ主义/o	fonetismo	音ᶠᴼ主义o
 fon/farb/o	底ᶠᴼ/颜ᶠ/o	fonfarbo	底ᶠᴼ颜ᶠo
 fon/muzik/o	底ᶠᴼ/乐/o	fonmuziko	底ᶠᴼ乐o
@@ -18061,7 +18061,7 @@ klinik/a prov/o	诊/a 试/o	klinika provo	诊a 试o
 klinik/a psikologi/o	诊/a 心ᴾ/o	klinika psikologio	诊a 心ᴾo
 klinik/a psikolog/o	诊/a 心ᴾˢ学家/o	klinika psikologo	诊a 心ᴾˢ学家o
 klinik/a sign/o	诊/a 符/o	klinika signo	诊a 符o
-klinik/a termometr/o	诊/a 计ᵀ/o	klinika termometro	诊a 计ᵀo
+klinik/a termometr/o	诊/a 热ᵀ计ᴹ/o	klinika termometro	诊a 热ᵀ计ᴹo
 klinik/ist/o	诊/家/o	klinikisto	诊家o
 klinik/o	诊/o	kliniko	诊o
 klin/i si/n	斜/i 己/n	klini sin	斜i 己n
@@ -22999,7 +22999,7 @@ maksimum/e	极ᴹ/e	maksimume	极ᴹe
 maksimum/ig/i	极ᴹ/使/i	maksimumigi	极ᴹ使i
 maksimum/ig/o	极ᴹ/使/o	maksimumigo	极ᴹ使o
 maksimum/o	极ᴹ/o	maksimumo	极ᴹo
-maksimum/termometr/o	极ᴹ/计ᵀ/o	maksimumtermometro	极ᴹ计ᵀo
+maksimum/termometr/o	极ᴹ/热ᵀ计ᴹ/o	maksimumtermometro	极ᴹ热ᵀ计ᴹo
 maksvel/o	maksvel/o	maksvelo	maksvelo
 makul/a	污/a	makula	污a
 makul/a koni/o	污/a 毒参/o	makula konio	污a 毒参o
@@ -34850,9 +34850,9 @@ saduke/o	saduke/o	sadukeo	sadukeo
 safir/o	safir/o	safiro	safiro
 safism/o	safism/o	safismo	safismo
 safism/ul/in/o	safism/者/女/o	safismulino	safism者女o
-safran/a	藏红花/a	safrana	藏红花a
-safran/i	藏红花/i	safrani	藏红花i
-safran/o	藏红花/o	safrano	藏红花o
+safran/a	西红花/a	safrana	西红花a
+safran/i	西红花/i	safrani	西红花i
+safran/o	西红花/o	safrano	西红花o
 sagac/a	敏/a	sagaca	敏a
 sagac/a observ/ant/o	敏/a 观/在/o	sagaca observanto	敏a 观在o
 sagac/a solv/o	敏/a 解ˢ/o	sagaca solvo	敏a 解ˢo
@@ -40416,10 +40416,10 @@ termoelektron/o	热ᵀ电子ᴼ/o	termoelektrono	热ᵀ电子ᴼo
 termokupl/o	热ᵀ连ᴷ/o	termokuplo	热ᵀ连ᴷo
 termologi/o	热ᵀ学ᴸᴳ/o	termologio	热ᵀ学ᴸᴳo
 termometri/o	热ᵀ测ᴹᵀ/o	termometrio	热ᵀ测ᴹᵀo
-termometr/o	计ᵀ/o	termometro	计ᵀo
+termometr/o	热ᵀ计ᴹ/o	termometro	热ᵀ计ᴹo
 termonukle/a	热ᵀ核ᴺ/a	termonuklea	热ᵀ核ᴺa
 termonukle/a reakci/o	热ᵀ核ᴺ/a 反应/o	termonuklea reakcio	热ᵀ核ᴺa 反应o
-termopar/a termometr/o	热ᵀ偶/a 计ᵀ/o	termopara termometro	热ᵀ偶a 计ᵀo
+termopar/a termometr/o	热ᵀ偶/a 热ᵀ计ᴹ/o	termopara termometro	热ᵀ偶a 热ᵀ计ᴹo
 termopar/o	热ᵀ偶/o	termoparo	热ᵀ偶o
 termosifon/o	热ᵀ虹吸/o	termosifono	热ᵀ虹吸o
 termoskop/o	热ᵀ镜ˢᴷ/o	termoskopo	热ᵀ镜ˢᴷo
