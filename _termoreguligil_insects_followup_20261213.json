@@ -1,0 +1,733 @@
+{
+  "approval": "自動温度調節器と動物名10件の改訂、氷河・欧州議会・言語学・心臓の活動記録の維持。分解と注釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "termoreguligil",
+      "old_k": "热规使具",
+      "new_k": "热ᵀ规使具",
+      "old_disp": "热规使具",
+      "new_disp": "热ᵀ规使具",
+      "old_row": {
+        "root": "termoreguligil",
+        "kanji": "热规使具",
+        "id": "",
+        "id_super": "",
+        "disp": "热规使具",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "热规使具"
+      },
+      "new_row": {
+        "root": "termoreguligil",
+        "kanji": "热ᵀ规使具",
+        "id": "",
+        "id_super": "",
+        "disp": "热ᵀ规使具",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "热ᵀ规使具"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cicindel",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᶜᶜ",
+      "new_disp": "甲ᶜᶜ",
+      "old_row": {
+        "root": "cicindel",
+        "kanji": "虫",
+        "id": "cc",
+        "id_super": "ᶜᶜ",
+        "disp": "虫ᶜᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "cicindel",
+        "kanji": "甲",
+        "id": "cc",
+        "id_super": "ᶜᶜ",
+        "disp": "甲ᶜᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "cc",
+      "k_changed": true
+    },
+    {
+      "root": "kopris",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴷᴾ",
+      "new_disp": "甲ᴷᴾ",
+      "old_row": {
+        "root": "kopris",
+        "kanji": "虫",
+        "id": "kp",
+        "id_super": "ᴷᴾ",
+        "disp": "虫ᴷᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "kopris",
+        "kanji": "甲",
+        "id": "kp",
+        "id_super": "ᴷᴾ",
+        "disp": "甲ᴷᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "kp",
+      "k_changed": true
+    },
+    {
+      "root": "nekrofor",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴺᴷ",
+      "new_disp": "甲ᴺ",
+      "old_row": {
+        "root": "nekrofor",
+        "kanji": "虫",
+        "id": "nk",
+        "id_super": "ᴺᴷ",
+        "disp": "虫ᴺᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "nekrofor",
+        "kanji": "甲",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "甲ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "n",
+      "k_changed": true
+    },
+    {
+      "root": "tadorn",
+      "old_k": "鸟",
+      "new_k": "鸭",
+      "old_disp": "鸟ᵀᴰ",
+      "new_disp": "鸭ᵀ",
+      "old_row": {
+        "root": "tadorn",
+        "kanji": "鸟",
+        "id": "td",
+        "id_super": "ᵀᴰ",
+        "disp": "鸟ᵀᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "tadorn",
+        "kanji": "鸭",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "鸭ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸭"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "akantias",
+      "old_k": "鱼",
+      "new_k": "鲨",
+      "old_disp": "鱼ᴬᴷ",
+      "new_disp": "鲨ᴬ",
+      "old_row": {
+        "root": "akantias",
+        "kanji": "鱼",
+        "id": "ak",
+        "id_super": "ᴬᴷ",
+        "disp": "鱼ᴬᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "akantias",
+        "kanji": "鲨",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "鲨ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鲨"
+      },
+      "new_id": "a",
+      "k_changed": true
+    },
+    {
+      "root": "somateri",
+      "old_k": "鸟",
+      "new_k": "鸭",
+      "old_disp": "鸟ˢᴹ",
+      "new_disp": "鸭ˢ",
+      "old_row": {
+        "root": "somateri",
+        "kanji": "鸟",
+        "id": "sm",
+        "id_super": "ˢᴹ",
+        "disp": "鸟ˢᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "somateri",
+        "kanji": "鸭",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "鸭ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸭"
+      },
+      "new_id": "s",
+      "k_changed": true
+    },
+    {
+      "root": "saturni",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ˢᵀ",
+      "new_disp": "蛾ˢᵀ",
+      "old_row": {
+        "root": "saturni",
+        "kanji": "虫",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "虫ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "saturni",
+        "kanji": "蛾",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "蛾ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "st",
+      "k_changed": true
+    },
+    {
+      "root": "falen",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᶠᴸ",
+      "new_disp": "蛾ᶠ",
+      "old_row": {
+        "root": "falen",
+        "kanji": "虫",
+        "id": "fl",
+        "id_super": "ᶠᴸ",
+        "disp": "虫ᶠᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "falen",
+        "kanji": "蛾",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "蛾ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "zigen",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᶻ",
+      "new_disp": "蛾ᶻ",
+      "old_row": {
+        "root": "zigen",
+        "kanji": "虫",
+        "id": "z",
+        "id_super": "ᶻ",
+        "disp": "虫ᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "zigen",
+        "kanji": "蛾",
+        "id": "z",
+        "id_super": "ᶻ",
+        "disp": "蛾ᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "z",
+      "k_changed": true
+    },
+    {
+      "root": "melopsitak",
+      "old_k": "鸟",
+      "new_k": "鹦",
+      "old_disp": "鸟ᴹᴸ",
+      "new_disp": "鹦ᴹ",
+      "old_row": {
+        "root": "melopsitak",
+        "kanji": "鸟",
+        "id": "ml",
+        "id_super": "ᴹᴸ",
+        "disp": "鸟ᴹᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "melopsitak",
+        "kanji": "鹦",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "鹦ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹦"
+      },
+      "new_id": "m",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "termoreguligil",
+    "cicindel",
+    "kopris",
+    "nekrofor",
+    "tadorn",
+    "akantias",
+    "somateri",
+    "saturni",
+    "falen",
+    "zigen",
+    "melopsitak"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "termoreguligil": {
+      "root": "termoreguligil",
+      "k": "热ᵀ规使具",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "34",
+      "lat": "14",
+      "E": "0.4118",
+      "D": "34",
+      "P": "5"
+    },
+    "cicindel": {
+      "root": "cicindel",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "-0.673"
+    },
+    "kopris": {
+      "root": "kopris",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "6",
+      "E": "1.2",
+      "D": "5",
+      "P": "-0.553"
+    },
+    "nekrofor": {
+      "root": "nekrofor",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "-0.673"
+    },
+    "tadorn": {
+      "root": "tadorn",
+      "k": "鸭",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "6",
+      "E": "0.6",
+      "D": "10",
+      "P": "0.127"
+    },
+    "akantias": {
+      "root": "akantias",
+      "k": "鲨",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "8",
+      "E": "0.5333",
+      "D": "15",
+      "P": "0.647"
+    },
+    "somateri": {
+      "root": "somateri",
+      "k": "鸭",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "8",
+      "E": "0.8",
+      "D": "10",
+      "P": "0.067"
+    },
+    "saturni": {
+      "root": "saturni",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "7",
+      "E": "0.5385",
+      "D": "13",
+      "P": "0.445"
+    },
+    "falen": {
+      "root": "falen",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "0.491"
+    },
+    "zigen": {
+      "root": "zigen",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "0.491"
+    },
+    "melopsitak": {
+      "root": "melopsitak",
+      "k": "鹦",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "0.719"
+    }
+  },
+  "expected_master_classification": {
+    "termoreguligil": "piv",
+    "cicindel": "piv",
+    "kopris": "piv",
+    "nekrofor": "piv",
+    "tadorn": "piv",
+    "akantias": "piv",
+    "somateri": "piv",
+    "saturni": "piv",
+    "falen": "piv",
+    "zigen": "piv",
+    "melopsitak": "piv"
+  },
+  "verification_controls": {
+    "term": "热ᵀ",
+    "termometr": "热ᵀ计ᴹ",
+    "termoregulig": "热ᵀ规使",
+    "hejt": "热",
+    "kiras": "甲",
+    "koleopter": "甲ᴷᴸ",
+    "karab": "甲ᴷᴮ",
+    "cetoni": "甲ᶜ",
+    "skarab": "甲ˢ",
+    "anas": "鸭",
+    "kairin": "鸭ᴷᴬ",
+    "mote": "蛾",
+    "sfing": "蛾ˢ",
+    "ŝark": "鲨",
+    "skval": "鲨ˢ",
+    "lamn": "鲨ᴸ",
+    "papag": "鹦",
+    "prononc": "音",
+    "safran": "西红花",
+    "fonetik": "音ᶠᴼ学ᴵ",
+    "kambi": "汇ᴷ",
+    "glac^er": "冰川",
+    "eu^roparlament": "欧议",
+    "lingvistik": "学ᴸᴺ",
+    "kardiografi": "心记"
+  },
+  "explicit_keep": {
+    "glac^er": "冰川",
+    "eu^roparlament": "欧议",
+    "lingvistik": "学ᴸᴺ",
+    "kardiografi": "心记"
+  },
+  "retained_reasons": {
+    "glac^er": "氷河の「冰」が氷、「川」が流れを表し、9画で既成名称を示せる。「冰河」は14画に増え、glacirivero の読みとも重なる。",
+    "eu^roparlament": "欧州議会を「欧」「议」の13画で示す。「欧议会」は19画になり、欧议会o を eŭroparlamentkongreso と読む既存の復元にも影響する。parlament は 议会 のまま。",
+    "lingvistik": "「学」が言語学を指す。语学ᴵo は lingviko の表記なので、別の綴りを復元できるよう両者を区別する。interlingvistik も従来の表記を保つ。",
+    "kardiografi": "心臓の活動を記す意味が9画の「心记」で伝わる。以前にも「心志」が意志を連想させるため、学問名の系列より意味を優先した。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "热": "hejt",
+    "甲": "kiras",
+    "鸭": "anas",
+    "蛾": "mote",
+    "鲨": "ŝark",
+    "鹦": "papag"
+  },
+  "decision_history": {
+    "termoreguligil": "12月12日は「使・具」に分解を示す価値があるため保留。その後の termometr＝热ᵀ计ᴹ と、すでにある termoregulig＝热ᵀ规使 が根拠。",
+    "cicindel": "12月1日は虎から種別が伝わりにくいと見送り。今回は karab と同じ甲虫の一字だけを使う。",
+    "kopris": "11月29日に一次照合。今回、属の標本と既存の skarab＝甲ˢ を照合した。",
+    "nekrofor": "維持の明示記録は見つからない。新旧の属名を結び付けた上で、甲虫として比較した。",
+    "tadorn": "11月28日の照合に登場。既存のカモ類5語根に合わせる。",
+    "akantias": "旧記録では魚として妥当と据え置き。後に skvaten、さらに lamn も鲨にそろったことが再検討の理由。",
+    "somateri": "明示維持は見当たらない。名詞複数対格だけ通常変換で materi を拾うため、採用時に別途確認する。",
+    "saturni": "明示維持は見当たらない。既存のガ類と同じ粒度。7画増え、上付きは同じ。",
+    "falen": "11月末に初回照合。7画増える一方、上付きは2字から1字に短縮。",
+    "zigen": "11月末に初回照合。分類が伝わる一方、7画増と上付きの長さが同じ点は弱み。",
+    "melopsitak": "11月末に初回照合。上付きは1字に短縮するが、画数の増加が最大。"
+  },
+  "retired_identifiers": {
+    "cicindel": {
+      "k": "虫",
+      "id": "cc",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "kopris": {
+      "k": "虫",
+      "id": "kp",
+      "band": "piv",
+      "F": 1,
+      "P": -0.393
+    },
+    "nekrofor": {
+      "k": "虫",
+      "id": "nk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "tadorn": {
+      "k": "鸟",
+      "id": "td",
+      "band": "piv",
+      "F": 1,
+      "P": -0.553
+    },
+    "akantias": {
+      "k": "鱼",
+      "id": "ak",
+      "band": "piv",
+      "F": 1,
+      "P": -0.193
+    },
+    "somateri": {
+      "k": "鸟",
+      "id": "sm",
+      "band": "piv",
+      "F": 1,
+      "P": -0.673
+    },
+    "saturni": {
+      "k": "虫",
+      "id": "st",
+      "band": "piv",
+      "F": 1,
+      "P": -0.443
+    },
+    "falen": {
+      "k": "虫",
+      "id": "fl",
+      "band": "piv",
+      "F": 1,
+      "P": -0.343
+    },
+    "zigen": {
+      "k": "虫",
+      "id": "z",
+      "band": "piv",
+      "F": 1,
+      "P": -0.343
+    },
+    "melopsitak": {
+      "k": "鸟",
+      "id": "ml",
+      "band": "piv",
+      "F": 1,
+      "P": -0.793
+    }
+  },
+  "retired_whole_displays": {
+    "热规使具": "termoreguligil"
+  },
+  "reverse_compatibility": {
+    "热规使具": "termoreguligil",
+    "虫ᶜᶜ": "cicindel",
+    "虫ᴷᴾ": "kopris",
+    "虫ᴺᴷ": "nekrofor",
+    "鸟ᵀᴰ": "tadorn",
+    "鱼ᴬᴷ": "akantias",
+    "鸟ˢᴹ": "somateri",
+    "虫ˢᵀ": "saturni",
+    "虫ᶠᴸ": "falen",
+    "虫ᶻ": "zigen",
+    "鸟ᴹᴸ": "melopsitak"
+  },
+  "edition_proofs": [
+    {
+      "line": 44590,
+      "learner_rendered_head": "akantias/o⟦鲨ᴬ/o⟧",
+      "academic_rendered_head": "akantias/o⟦鲨ᴬ/o⟧"
+    },
+    {
+      "line": 46298,
+      "learner_rendered_head": "cicindel/o⟦甲ᶜᶜ/o⟧",
+      "academic_rendered_head": "cicindel/o⟦甲ᶜᶜ/o⟧"
+    },
+    {
+      "line": 47583,
+      "learner_rendered_head": "falen/o⟦蛾ᶠ/o⟧",
+      "academic_rendered_head": "falen/o⟦蛾ᶠ/o⟧"
+    },
+    {
+      "line": 50792,
+      "learner_rendered_head": "kopris/o⟦甲ᴷᴾ/o⟧",
+      "academic_rendered_head": "kopris/o⟦甲ᴷᴾ/o⟧"
+    },
+    {
+      "line": 51883,
+      "learner_rendered_head": "melopsitak/o⟦鹦ᴹ/o⟧",
+      "academic_rendered_head": "melopsitak/o⟦鹦ᴹ/o⟧"
+    },
+    {
+      "line": 52385,
+      "learner_rendered_head": "nekrofor/o⟦甲ᴺ/o⟧",
+      "academic_rendered_head": "nekrofor/o⟦甲ᴺ/o⟧"
+    },
+    {
+      "line": 54733,
+      "learner_rendered_head": "saturni/o⟦蛾ˢᵀ/o⟧",
+      "academic_rendered_head": "saturni/o⟦蛾ˢᵀ/o⟧"
+    },
+    {
+      "line": 55223,
+      "learner_rendered_head": "somateri/o⟦鸭ˢ/o⟧",
+      "academic_rendered_head": "somateri/o⟦鸭ˢ/o⟧"
+    },
+    {
+      "line": 55857,
+      "learner_rendered_head": "tadorn/o⟦鸭ᵀ/o⟧",
+      "academic_rendered_head": "tadorn/o⟦鸭ᵀ/o⟧"
+    },
+    {
+      "line": 57023,
+      "learner_rendered_head": "zigen/o⟦蛾ᶻ/o⟧",
+      "academic_rendered_head": "zigen/o⟦蛾ᶻ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "termoreguligil": "自動温度調節器。この系列で「热ᵀ」は温度を表す term。「规」が調整の基準、「使」がそうさせる働き、「具」がそのための器具。英語の thermoregulator とも対応する。4字すべてを残し、hejt＝热〈加熱する〉と区別する。",
+    "cicindel": "ハンミョウ属 Cicindela。「虫」は昆虫全般。「甲」なら硬い前ばねを持つ甲虫類を想起できる。英語 tiger beetle の虎は足さず、中国語の虎甲にもある「甲」を採る。",
+    "kopris": "ダイコクコガネ属 Copris。コガネムシの仲間。PIVと現代の標本では科の扱いに違いがある。両方で一致するコウチュウ目の「甲」にとどめるのが堅い。",
+    "nekrofor": "モンシデムシ属 Nicrophorus。PIVの旧綴りは Necrophorus。英語の burying beetle に当たる。生態を直訳するよりも「甲」で同類を示す方が短く、上付きも1字減る。",
+    "tadorn": "ツクシガモ属 Tadorna。「鸟」からカモの「鸭」に絞る。日本語のツクシガモ、英語の shelduck と結び付く。「鸭」の中にも「鸟」が残る。5画増と引き換えに上付きが短くなる。",
+    "akantias": "ツノザメ属のサメ Squalus acanthias。PIVで ŝarko の一種。中国語でサメを指す「鲨」は下に「鱼」を含む。skval＝鲨ˢ と属・種を結ぶ。7画増えるため、短さなら現行にも利点がある。",
+    "somateri": "ホンケワタガモ Somateria mollissima。PIVでは molanaso を参照する。英語 common eider。海にすむカモを「鸭」とする。上付きは1字に短縮できる。",
+    "saturni": "ヤママユガ科 Saturnia 属。PIVの大きな目玉模様を持つガ。土星や目玉だけを手掛かりにするより「蛾」が直接的。sfing＝蛾ˢ の読みを守れる。",
+    "falen": "シャクガ科のガの総称。PIVの旧属名 Phalaena と現在の科名 Geometridae を混同しない。英語 geometer moth。虫偏を残し、チョウとの区別ができる。",
+    "zigen": "マダラガ科 Zygaena 属。代表種は昼に飛ぶ。PIVの papilioj という語だけで蝶にせず、属まで見ると「蛾」が合う。",
+    "melopsitak": "セキセイインコ属 Melopsittacus。PIVの papageto。中国語の虎皮鹦鹉の「鹦」を papag と共用できる。「鸟」が下に残る。16画になるため、漢字に不慣れな読者には「鸟」も有利。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "termoreguligil": "99322・118144付近",
+      "cicindel": "17365",
+      "kopris": "62472",
+      "nekrofor": "80645",
+      "tadorn": "115712",
+      "akantias": "2075",
+      "somateri": "109301",
+      "saturni": "104285",
+      "falen": "30828",
+      "zigen": "128086",
+      "melopsitak": "75192"
+    },
+    "termoreguligil": "https://takatakatake.github.io/kanji_assign/words.html",
+    "cicindel": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=7188700",
+    "kopris": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=370218",
+    "nekrofor": "https://www.nhm.ac.uk/our-science/data/uk-species/taxon?tvk=NBNSYS0000023039",
+    "tadorn": "https://www.parks.or.jp/sczoo/guide/000/000364.html",
+    "akantias": "https://www.fisheries.noaa.gov/species/atlantic-spiny-dogfish",
+    "somateri": "https://www.allaboutbirds.org/guide/Common_Eider/id",
+    "saturni": "https://www.ukmoths.org.uk/species/saturnia-pavonia/",
+    "falen": "https://www.ukmoths.org.uk/thumbnails/geometridae",
+    "zigen": "https://www.ukmoths.org.uk/species/zygaena-filipendulae/",
+    "melopsitak": "https://australian.museum/learn/animals/birds/budgerigar/"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_termometr_safran_followup_20261213.json": "f92960211af99db90004c8ed60bbd69ae0424ca451352abf15b6ff34a34aa228"
+  }
+}

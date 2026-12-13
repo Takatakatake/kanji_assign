@@ -5469,6 +5469,7 @@ kuri疗	kuriterapi	語根表
 热ᵀ素	termoelement	語根表	
 热ᵀ虹吸	termosifon	語根表	
 热ᵀ规使	termoregulig	語根表	
+热ᵀ规使具	termoreguligil	語根表	
 热ᵀ计ᴹ	termometr	語根表	
 热ᵀ记ᴳ	termograf	語根表	
 热ᵀ转ᴿᴸ	termorelajs	語根表	
@@ -5478,7 +5479,6 @@ kuri疗	kuriterapi	語根表
 热ᶠ	fervor	語根表	
 热ᶠᴿ	furor	語根表	
 热带	tropik	語根表	
-热规使具	termoreguligil	語根表	
 烹	kuir	語根表	
 烹ᴳ	gastronomi	語根表	
 烹ᴷᴸ	kulinar	語根表	
@@ -5869,13 +5869,16 @@ kuri疗	kuriterapi	語根表
 甲ᴷᴷ	kokcinel	語根表	
 甲ᴷᴸ	koleopter	語根表	
 甲ᴷᴹ	kalosom	語根表	
+甲ᴷᴾ	kopris	語根表	
 甲ᴸ	lagri	語根表	
 甲ᴹ	metil	語根表	
 甲ᴹᴱ	met	同綴異義台帳(sep)	
 甲ᴹᴸ	melolont	語根表	
+甲ᴺ	nekrofor	語根表	
 甲ᵀ	tenebri	語根表	
 甲ᶜ	cetoni	語根表	
 甲ᶜᴿ	cerambik	語根表	
+甲ᶜᶜ	cicindel	語根表	
 甲板	ferdek	語根表	
 甲氧	metoksi	語根表	
 甲状	tiroid	語根表	
@@ -8362,7 +8365,6 @@ kuri疗	kuriterapi	語根表
 虫ˢ	simuli	語根表	
 虫ˢˢ	sarkopsil	語根表	
 虫ˢᴿ	sarkopt	語根表	
-虫ˢᵀ	saturni	語根表	
 虫ᴬ	akar	語根表	
 虫ᴬˢ	afis	語根表	
 虫ᴬᴰ	afrodit	語根表	
@@ -8397,7 +8399,6 @@ kuri疗	kuriterapi	語根表
 虫ᴷᴷ	koriks	語根表	
 虫ᴷᴹ	komatul	語根表	
 虫ᴷᴺ	kantarid	語根表	
-虫ᴷᴾ	kopris	語根表	
 虫ᴷᶻ	krizop	語根表	
 虫ᴸ	lau^s	語根表	
 虫ᴸᴮ	lumbrik	語根表	
@@ -8411,7 +8412,6 @@ kuri疗	kuriterapi	語根表
 虫ᴹᴿ	mirmeleon	語根表	
 虫ᴺ	nepa	語根表	
 虫ᴺᴱ	nere	語根表	
-虫ᴺᴷ	nekrofor	語根表	
 虫ᴺᴿ	nereid	語根表	
 虫ᴺᵀ	notonekt	語根表	
 虫ᴼᴷ	oksiur	語根表	
@@ -8426,15 +8426,12 @@ kuri疗	kuriterapi	語根表
 虫ᶜ̂	c^ik	語根表	
 虫ᶜᴰ	cecidomi	語根表	
 虫ᶜᴿ	cerkari	語根表	
-虫ᶜᶜ	cicindel	語根表	
 虫ᶠ	ftir	語根表	
 虫ᶠˢ	fasciol	語根表	
 虫ᶠᴮ	flebotom	語根表	
 虫ᶠᴷ	filokser	語根表	
-虫ᶠᴸ	falen	語根表	
 虫ᶠᴿ	frigan	語根表	
 虫ᶠᶻ	fuzulin	語根表	
-虫ᶻ	zigen	語根表	
 虫ⱽ	verm	語根表	
 虫垂	apendic	語根表	
 虫垂炎ᵀ	apendicit	語根表	
@@ -8537,6 +8534,7 @@ kuri疗	kuriterapi	語根表
 蛮主义	barbarism	語根表	
 蛾	mote	語根表	
 蛾ˢ	sfing	語根表	
+蛾ˢᵀ	saturni	語根表	
 蛾ᴬ	akeronti	語根表	
 蛾ᴬᴴ̂	ah^eronti	語根表	
 蛾ᴬᵀ	atropos	語根表	
@@ -8545,6 +8543,8 @@ kuri疗	kuriterapi	語根表
 蛾ᴷ	katokal	語根表	
 蛾ᵀ	tine	語根表	
 蛾ᵀᴿ	tortrik	語根表	
+蛾ᶠ	falen	語根表	
+蛾ᶻ	zigen	語根表	
 蜂	abel	語根表	
 蜂ˢ	sfeg	語根表	
 蜂ᴮ	burd	語根表	
@@ -10253,7 +10253,6 @@ kuri疗	kuriterapi	語根表
 鱼ˢᵁ	sturg	語根表	
 鱼ᴬ	angil	語根表	
 鱼ᴬᴰ	aland	語根表	
-鱼ᴬᴷ	akantias	語根表	
 鱼ᴬᴸ	aloz	語根表	
 鱼ᴬᴾ	acipenser	語根表	
 鱼ᴬᴿ	anarik	語根表	
@@ -10351,6 +10350,7 @@ kuri疗	kuriterapi	語根表
 鲨	s^ark	語根表	
 鲨ˢ	skval	語根表	
 鲨ˢᵀ	skvaten	語根表	
+鲨ᴬ	akantias	語根表	
 鲨ᴸ	lamn	語根表	
 鲨皮	s^agrin	語根表	
 鲸	balen	語根表	
@@ -10373,7 +10373,6 @@ kuri疗	kuriterapi	語根表
 鸟ˢᴵ	sit	語根表	
 鸟ˢᴷ	sterkorari	語根表	
 鸟ˢᴸ	sul	語根表	
-鸟ˢᴹ	somateri	語根表	
 鸟ˢᴺ	serpentari	語根表	
 鸟ˢᴾ	sirapt	語根表	
 鸟ˢᴿ	serin	語根表	
@@ -10447,7 +10446,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴹᴮ	marabu	語根表	
 鸟ᴹᴱ	merl	語根表	
 鸟ᴹᴳ	mergul	語根表	
-鸟ᴹᴸ	melopsitak	語根表	
 鸟ᴹᴺ	menur	語根表	
 鸟ᴹᴾ	merop	語根表	
 鸟ᴹᴿ	merg^	語根表	
@@ -10487,7 +10485,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴿ	rubetr	語根表	
 鸟ᵀ	turd	語根表	
 鸟ᵀᴬ	tanagr	語根表	
-鸟ᵀᴰ	tadorn	語根表	
 鸟ᵀᴳ	tangar	語根表	
 鸟ᵀᴷ	tinunkol	語根表	
 鸟ᵀᴺ	tinam	語根表	
@@ -10535,9 +10532,11 @@ kuri疗	kuriterapi	語根表
 鸦片	opi	語根表	
 鸦片ᵀ	teba	語根表	
 鸭	anas	語根表	
+鸭ˢ	somateri	語根表	
 鸭ᴷ	klangul	語根表	
 鸭ᴷᴬ	kairin	語根表	
 鸭ᴷᴿ	kerkedul	語根表	
+鸭ᵀ	tadorn	語根表	
 鸭ᶠ	fuligul	語根表	
 鸵	strut	語根表	
 鸽	kolomb	語根表	
@@ -10556,6 +10555,7 @@ kuri疗	kuriterapi	語根表
 鹦ᴬ	ara	語根表	
 鹦ᴷ	konur	語根表	
 鹦ᴷᴷ	kakatu	語根表	
+鹦ᴹ	melopsitak	語根表	
 鹦ᴾˢ	psitak	語根表	
 鹦螺	nau^til	語根表	
 鹰	falk	語根表	
