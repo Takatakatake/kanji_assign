@@ -369,7 +369,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 248件
+【木】 246件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -481,7 +481,6 @@
   eu^geni        木ᴱᵁ̆       F=1     piv     
   flog           木ᶠ         F=1     piv     
   foradendr      木ᶠᴰ        F=1     piv     
-  fenik          木ᶠᴺ        F=1     piv     
   forsiti        木ᶠᴼ        F=1     piv     
   fortunel       木ᶠᴿ        F=1     piv     
   garcini        木ᴳᶜ        F=1     piv     
@@ -550,7 +549,6 @@
   lavsoni        木ᴸⱽ        F=1     piv     
   manilkar       木ᴹᴬ        F=1     piv     
   maduk          木ᴹᴰ        F=1     piv     
-  metroksil      木ᴹᴱ        F=1     piv     
   mangifer       木ᴹᶠ        F=1     piv     
   mahagon        木ᴹᴴ        F=1     piv     
   miristik       木ᴹᴵ        F=1     piv     
@@ -619,7 +617,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 135件
+【鸟】 133件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -718,10 +716,8 @@
   lagop          鸟ᴸᴳ        F=1     piv     
   lokustel       鸟ᴸᴷ        F=1     piv     
   limoz          鸟ᴸᴹ        F=1     piv     
-  lori           鸟ᴸᴿ        F=1     piv     
   litorn         鸟ᴸᵀ        F=1     piv     
   mergul         鸟ᴹᴳ        F=1     piv     
-  merg^          鸟ᴹᴿ        F=1     piv     
   nandu          鸟ᴺ         F=1     piv     
   nucifrag       鸟ᴺᶜ        F=1     piv     
   neofron        鸟ᴺᶠ        F=1     piv     
@@ -1072,58 +1068,6 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【兽】 50件
-  best           兽          F=49    basic   
-  zo             兽ᶻ         F=16    basic   
-  animal         兽ᴬ         F=8     basic   
-  zoologi        兽ᶻᴸ        F=0     basic   
-  civet          兽ᶜᴵ        F=1     pejvo   
-  galeopitek     兽ᴳᴸ        F=1     pejvo   
-  genot          兽ᴳᴺ        F=1     pejvo   
-  hien           兽ᴴᴱ        F=1     pejvo   
-  koal           兽ᴷᴸ        F=1     pejvo   
-  lutr           兽ᴸ         F=1     pejvo   
-  mirmekofag     兽ᴹ         F=1     pejvo   
-  marsupial      兽ᴹˢ        F=1     pejvo   
-  mungot         兽ᴹᵁ        F=1     pejvo   
-  teri           兽ᵀ         F=3     piv     【動】獣亜綱
-  besti          兽ᴮᴵ        F=2     piv     野獣
-  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
-  agvara         兽ᴬᴳ        F=1     piv     
-  alcelaf        兽ᴬᴸ        F=1     piv     
-  armadel        兽ᴬᴿ        F=1     piv     
-  boselaf        兽ᴮᴸ        F=1     piv     
-  civetikt       兽ᶜ         F=1     piv     
-  dazip          兽ᴰᴬ        F=1     piv     
-  dendrolag      兽ᴰᴰ        F=1     piv     
-  dazipod        兽ᴰᶻ        F=1     piv     
-  ekidn          兽ᴱᴰ        F=1     piv     
-  eh^idn         兽ᴱᴴ̂       F=1     piv     
-  focen          兽ᶠ         F=1     piv     
-  falanger       兽ᶠᴸ        F=1     piv     
-  gau^r          兽ᴳ         F=1     piv     
-  gvanak         兽ᴳⱽ        F=1     piv     
-  hin            兽ᴴ         F=1     piv     
-  h^ironekt      兽ᴴ̂        F=1     piv     
-  halih^er       兽ᴴᴴ̂       F=1     piv     
-  haliker        兽ᴴᴸ        F=1     piv     
-  herpest        兽ᴴᴿ        F=1     piv     
-  koendu         兽ᴷᴰ        F=1     piv     
-  kaguang        兽ᴷᴳ        F=1     piv     
-  kironekt       兽ᴷᵀ        F=1     piv     
-  ljam           兽ᴸᴶ        F=1     piv     
-  lutreol        兽ᴸᴸ        F=1     piv     
-  monodelf       兽ᴹᴺ        F=1     piv     
-  marmoz         兽ᴹᴿ        F=1     piv     
-  martes         兽ᴹᵀ        F=1     piv     
-  nazu           兽ᴺ         F=1     piv     
-  okapi          兽ᴼᴷ        F=1     piv     
-  tragelaf       兽ᵀᴳ        F=1     piv     
-  tamandu        兽ᵀᴹ        F=1     piv     
-  viver          兽ⱽ         F=1     piv     
-  venad          兽ⱽᴺ        F=1     piv     
-  zibet          兽ᶻᴮ        F=1     piv     
-
 【茸】 48件
   agarik         茸          F=1     pejvo   
   bolet          茸ᴮ         F=4     pejvo   
@@ -1173,6 +1117,55 @@
   trikolom       茸ᵀᴷ        F=1     piv     
   tremel         茸ᵀᴹ        F=1     piv     
   volvariel      茸ⱽᴸ        F=1     piv     
+
+【兽】 47件
+  best           兽          F=49    basic   
+  zo             兽ᶻ         F=16    basic   
+  animal         兽ᴬ         F=8     basic   
+  zoologi        兽ᶻᴸ        F=0     basic   
+  civet          兽ᶜᴵ        F=1     pejvo   
+  galeopitek     兽ᴳᴸ        F=1     pejvo   
+  genot          兽ᴳᴺ        F=1     pejvo   
+  hien           兽ᴴᴱ        F=1     pejvo   
+  koal           兽ᴷᴸ        F=1     pejvo   
+  lutr           兽ᴸ         F=1     pejvo   
+  mirmekofag     兽ᴹ         F=1     pejvo   
+  marsupial      兽ᴹˢ        F=1     pejvo   
+  mungot         兽ᴹᵁ        F=1     pejvo   
+  teri           兽ᵀ         F=3     piv     【動】獣亜綱
+  besti          兽ᴮᴵ        F=2     piv     野獣
+  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
+  agvara         兽ᴬᴳ        F=1     piv     
+  alcelaf        兽ᴬᴸ        F=1     piv     
+  armadel        兽ᴬᴿ        F=1     piv     
+  boselaf        兽ᴮᴸ        F=1     piv     
+  civetikt       兽ᶜ         F=1     piv     
+  dazip          兽ᴰᴬ        F=1     piv     
+  dendrolag      兽ᴰᴰ        F=1     piv     
+  dazipod        兽ᴰᶻ        F=1     piv     
+  ekidn          兽ᴱᴰ        F=1     piv     
+  eh^idn         兽ᴱᴴ̂       F=1     piv     
+  focen          兽ᶠ         F=1     piv     
+  falanger       兽ᶠᴸ        F=1     piv     
+  gau^r          兽ᴳ         F=1     piv     
+  hin            兽ᴴ         F=1     piv     
+  h^ironekt      兽ᴴ̂        F=1     piv     
+  halih^er       兽ᴴᴴ̂       F=1     piv     
+  haliker        兽ᴴᴸ        F=1     piv     
+  herpest        兽ᴴᴿ        F=1     piv     
+  koendu         兽ᴷᴰ        F=1     piv     
+  kaguang        兽ᴷᴳ        F=1     piv     
+  kironekt       兽ᴷᵀ        F=1     piv     
+  lutreol        兽ᴸᴸ        F=1     piv     
+  monodelf       兽ᴹᴺ        F=1     piv     
+  marmoz         兽ᴹᴿ        F=1     piv     
+  martes         兽ᴹᵀ        F=1     piv     
+  nazu           兽ᴺ         F=1     piv     
+  okapi          兽ᴼᴷ        F=1     piv     
+  tragelaf       兽ᵀᴳ        F=1     piv     
+  tamandu        兽ᵀᴹ        F=1     piv     
+  viver          兽ⱽ         F=1     piv     
+  zibet          兽ᶻᴮ        F=1     piv     
 
 【菌】 41件
   fung           菌          F=42    basic   
@@ -1854,6 +1847,17 @@
   akcidenc       偶ᴬ         F=2     piv     【哲】偶有性
   aleator        偶ᴬᴸ        F=1     piv     
 
+【鹿】 9件
+  cerv           鹿          F=18    basic   
+  dama           鹿ᴰ         F=3     pejvo   
+  kapreol        鹿ᴷ         F=3     pejvo   
+  blastocer      鹿ᴮᴸ        F=1     piv     
+  gvemul         鹿ᴳ         F=1     piv     
+  mazam          鹿ᴹ         F=1     piv     
+  pudu           鹿ᴾ         F=1     piv     
+  tragol         鹿ᵀ         F=1     piv     
+  venad          鹿ⱽ         F=1     piv     
+
 【射】 9件
   paf            射          F=46    basic   
   radi           射ᴿ         F=120   basic   
@@ -2025,16 +2029,6 @@
   loz            散ᴸ         F=2     pejvo   
   sporad         散ˢ         F=2     pejvo   
 
-【鹿】 8件
-  cerv           鹿          F=18    basic   
-  dama           鹿ᴰ         F=3     pejvo   
-  kapreol        鹿ᴷ         F=3     pejvo   
-  blastocer      鹿ᴮᴸ        F=1     piv     
-  gvemul         鹿ᴳ         F=1     piv     
-  mazam          鹿ᴹ         F=1     piv     
-  pudu           鹿ᴾ         F=1     piv     
-  tragol         鹿ᵀ         F=1     piv     
-
 【主】 8件
   mastr          主          F=37    basic   
   prezid         主ᴾ         F=13    basic   
@@ -2154,6 +2148,16 @@
   reflektor      镜ᴿ         F=2     pejvo   
   binokl         镜ᴮ         F=1     pejvo   
   monokl         镜ᴹ         F=1     pejvo   
+
+【鸭】 8件
+  anas           鸭          F=14    basic   
+  fuligul        鸭ᶠ         F=1     pejvo   
+  klangul        鸭ᴷ         F=1     pejvo   
+  kerkedul       鸭ᴷᴿ        F=1     pejvo   
+  kairin         鸭ᴷᴬ        F=1     piv     
+  merg^          鸭ᴹ         F=1     piv     
+  somateri       鸭ˢ         F=1     piv     
+  tadorn         鸭ᵀ         F=1     piv     
 
 【印】 7件
   pres           印          F=44    basic   
@@ -2488,14 +2492,14 @@
   truk           骗ᵀᴷ        F=4     pejvo   
   bluf           骗ᴮ         F=3     pejvo   
 
-【鸭】 7件
-  anas           鸭          F=14    basic   
-  fuligul        鸭ᶠ         F=1     pejvo   
-  klangul        鸭ᴷ         F=1     pejvo   
-  kerkedul       鸭ᴷᴿ        F=1     pejvo   
-  kairin         鸭ᴷᴬ        F=1     piv     
-  somateri       鸭ˢ         F=1     piv     
-  tadorn         鸭ᵀ         F=1     piv     
+【鹦】 7件
+  papag          鹦          F=8     basic   
+  konur          鹦ᴷ         F=1     pejvo   
+  kakatu         鹦ᴷᴷ        F=1     pejvo   
+  psitak         鹦ᴾˢ        F=3     piv     【動】ヨウム
+  ara            鹦ᴬ         F=1     piv     
+  lori           鹦ᴸ         F=1     piv     
+  melopsitak     鹦ᴹ         F=1     piv     
 
 【鹰】 7件
   falk           鹰          F=14    pejvo   
@@ -2794,6 +2798,14 @@
   volum          册ⱽ         F=3     basic   
   prospekt       册ᴾ         F=2     pejvo   
 
+【棕】 6件
+  palm           棕          F=22    basic   
+  rotang         棕ᴿ         F=1     pejvo   
+  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
+  fenik          棕ᶠ         F=1     piv     
+  kamerops       棕ᴷ         F=1     piv     
+  metroksil      棕ᴹ         F=1     piv     
+
 【蝠】 6件
   vespert        蝠          F=1     pejvo   
   desmod         蝠ᴰ         F=1     piv     
@@ -2969,14 +2981,6 @@
   enad           鸽ᴱ         F=1     pejvo   
   palumb         鸽ᴾ         F=1     pejvo   
   streptopeli    鸽ˢ         F=1     piv     
-
-【鹦】 6件
-  papag          鹦          F=8     basic   
-  konur          鹦ᴷ         F=1     pejvo   
-  kakatu         鹦ᴷᴷ        F=1     pejvo   
-  psitak         鹦ᴾˢ        F=3     piv     【動】ヨウム
-  ara            鹦ᴬ         F=1     piv     
-  melopsitak     鹦ᴹ         F=1     piv     
 
 【位】 5件
   situ           位          F=2     basic   
@@ -4431,12 +4435,6 @@
   arkiv          档ᴬ         F=4     pejvo   
   arh^iv         档ᴬᴴ̂       F=1     pejvo   
 
-【棕】 4件
-  palm           棕          F=22    basic   
-  rotang         棕ᴿ         F=1     pejvo   
-  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
-  kamerops       棕ᴷ         F=1     piv     
-
 【渣】 4件
   feĉ            渣          F=5     basic   
   rekrement      渣ᴿ         F=5     pejvo   
@@ -4868,6 +4866,12 @@
   hemion         驴ᴴ         F=1     pejvo   
   kiang          驴ᴷ         F=1     piv     
   kulan          驴ᴷᴸ        F=1     piv     
+
+【驼】 4件
+  kamel          驼          F=11    basic   
+  alpak          驼ᴬ         F=1     pejvo   
+  gvanak         驼ᴳ         F=1     piv     
+  ljam           驼ᴸ         F=1     piv     
 
 【验】 4件
   spert          验          F=21    basic   
@@ -9431,10 +9435,6 @@
 【驱魔】 2件
   ekzorc         驱魔         F=4     pejvo   
   ekzorciz       驱魔ᴱᶻ       F=1     pejvo   
-
-【驼】 2件
-  kamel          驼          F=11    basic   
-  alpak          驼ᴬ         F=1     pejvo   
 
 【骑】 2件
   rajd           骑          F=24    basic   

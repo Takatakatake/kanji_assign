@@ -867,7 +867,7 @@ aktual/ig/at/a⟦现ᴬᴷ/使/被/a⟧:更新される
 aktual/ig/i⟦现ᴬᴷ/使/i⟧:［他］更新する
 aktual/ig/o⟦现ᴬᴷ/使/o⟧:更新
 akumul/a frekvenc/a distribu/o⟦累/a 频/a 配/o⟧:【統】累積度数分布
-akumulator/o⟦蓄电/o⟧:【電】蓄電池,=akumulilo
+akumulator/o⟦累具ᴬ/o⟧:【電】蓄電池,=akumulilo
 akumul/i⟦累/i⟧:［他］蓄積する
 akumul/ig^/i⟦累/成/i⟧:［自］たまる,集まる,蓄積する
 akumul/il/o⟦累/具/o⟧:【電】蓄電池
@@ -22362,7 +22362,7 @@ liter/um/il/o⟦字/um/具/o⟧:【情】スペルチェッカー
 liter/um/kontrol/il/o⟦字/um/检/具/o⟧:【情】スペルチェッカー
 litin/o:【化】水酸化リチウム
 liti/o⟦金ᴸ/o⟧:【化】リチウム（原子番号３のアルカリ金属元素）
-liti/o-jon/a akumulator/o⟦金ᴸ/o-离子/a 蓄电/o⟧:リチウムイオン蓄電池
+liti/o-jon/a akumulator/o⟦金ᴸ/o-离子/a 累具ᴬ/o⟧:リチウムイオン蓄電池
 lit/kadr/o⟦床/框/o⟧:寝台の骨組み
 lit/kap/o⟦床/头/o⟧:枕元
 lit/korb/o⟦床/篮/o⟧:ベビーかご,ベビーバスケット
@@ -47687,8 +47687,8 @@ fend/o/hav/a⟦裂ᶠ/o/有/a⟧:【PIV】Prezentanta unu fendon: bovo kun korno
 fenestr/a⟦窗/a⟧:【PIV】Rilata al fenestro: fenestra kadro , kovrilo , vitro ; krad fenestraj malliberejoj ; senfenestra c^ambro.
 fenestr/um/o⟦窗/um/o⟧:【PIV】Ligna tabulo au^ metala plato, provizita per c^arniroj au^ kardinoj, turnebla, faldebla au^ disigebla, lokita interne au^ ekstere de la fenestra vitraj^o, por s^irmi kontrau^ lumo au^ s^telistoj: li saltis el lito, pus^is la fenestrumojn, ke krakis c^arniroj ^G; tabuleta, volvebla fenestrumo. see j^aluzio, s^utro, fenestrobreto, fenestrofiksilo, fenestroframo, fenestroklapo, fenestropordo.
 fenetol/o:【化】【PIV】Tradicia nomo de etoksi-benzeno, C 6 H 5-O-C 2 H 5.
-fenik/o⟦木ᶠᴺ/o⟧:【植】【PIV】G. (Genro) (Phoenix el arekacoj) de dioikaj palmoj de 0,3 g^is 20 m altaj, kun plume kunmetaj folioj, kies malsupraj folieroj estas dornoj, kun grandaj infloreskoj (spadikoj) junstadie s^irmitaj de nur unu komuna spato k kun pli-malpli karnaj beroj, unuope enhavantaj lignecan semon (kernon); 17 sp-oj (specioj) el la varmaj partoj de Azio k Afriko k unu el Kreto, i.a. (interalie, inter aliaj):
-fenik/ac/oj⟦木ᶠᴺ/科ᴬ/oj⟧:【PIV】(Phoenicaceae) = arekacoj.
+fenik/o⟦棕ᶠ/o⟧:【植】【PIV】G. (Genro) (Phoenix el arekacoj) de dioikaj palmoj de 0,3 g^is 20 m altaj, kun plume kunmetaj folioj, kies malsupraj folieroj estas dornoj, kun grandaj infloreskoj (spadikoj) junstadie s^irmitaj de nur unu komuna spato k kun pli-malpli karnaj beroj, unuope enhavantaj lignecan semon (kernon); 17 sp-oj (specioj) el la varmaj partoj de Azio k Afriko k unu el Kreto, i.a. (interalie, inter aliaj):
+fenik/ac/oj⟦棕ᶠ/科ᴬ/oj⟧:【PIV】(Phoenicaceae) = arekacoj.
 fenikur/o⟦鸟ᶠᴺ/o⟧:【動】【PIV】G. (Genro) (Phoenicurus) de birdoj el la ordo de paseroformaj, fam. (familio) de turdedoj, kun rustrug^a vosto k vigla kanto. Sin. (sinonimo) rug^vostulo.
 fenotiazin/o:【PIV】(kn (kolektiva nomo)) Neu^rolepta medikamento, uzata i.a. (interalie, inter aliaj) kontrau^ nervo-k psiko-malsanoj pro ecoj anti-ekscitaj, -maniaj, -deliraj k -angoraj.
 fenotip/o⟦现ᶠᴱ型/o⟧:【生】【PIV】Tuto au^ parto de la videblaj au^ konstateblaj karakteroj de individuo, kiuj rezultas el la interago inter g^ia genaro k la medio. Vd diatezo, genotipo, heredo, temperamento.
@@ -48612,7 +48612,7 @@ gut/uj/o⟦滴/器/o⟧:【PIV】1 Defluilo en formo de duoncilindro, metita c^e
 guta/o⟦木ᴳᵀ/o⟧:【植】【PIV】1 Sp. (Specio) de palakvio (Palaquium gutta), pasintece ekspluatata por produktado de gutao 2. 2【化】 Substanco ricevita per koagulado de la laktosuko de diversaj arboj, precipe el la g-oj (genroj) palakvio k pajeno: la c^efa speco de gutao estas gutaperko; la aliaj gutaoj estas uzataj precipe por fals-miksi gutaperkon k por almiksi al c^iklo en la fabrikado de mac^gumo. Vd balato. 3 Blanka amorfa hidrokarbono, (C 10 H 16) x, c^efa komponanto de gutaperko, k c^efa kemia kombinaj^o ankau^ de balato.
 gutifer/oj:【植】【PIV】Kluziacoj.
 guvern/ist/in/o⟦教养/家/女/o⟧:【PIV】Homo, kiu profesie guvernas infanon.
-gvanak/o⟦兽ᴳⱽ/o⟧:【動】【PIV】Sovag^a sp. de lamo (Lama guanicoe) kun iom hirtaj haroj k rondaj orelpintoj, vivanta c^ie en la Anda montaro. Vd alpako, lamo, vikuno.
+gvanak/o⟦驼ᴳ/o⟧:【動】【PIV】Sovag^a sp. de lamo (Lama guanicoe) kun iom hirtaj haroj k rondaj orelpintoj, vivanta c^ie en la Anda montaro. Vd alpako, lamo, vikuno.
 gvaran/o⟦木ᴳⱽ/o⟧:【植】【PIV】1 Sp. (Specio) de pau^linio (Paullinia cupana) el tropika S Ameriko, ligneca, grimpa liano, el kies rostitaj semoj oni preparas gvaranon 2. 2 Pasto, ric^a je kafeino, farata en Brazilo el la semoj de gvarano 1, kiel anstatau^aj^o de c^okolado. Sin. (sinonimo) gvarana pasto. 3 Refres^iga, k tonika trinkaj^o preparita el gvarano 2. Sin. (sinonimo) gvarana trinkaj^o.
 gvarani/o:【PIV】1 Ano de gento el S-Amerikaj indianoj, vivantaj precipe en Paragvajo: la gvarania lingvo, kulturo. 2【経】 Monunuo de Paragvajo.
 Gvebr/o:【PIV】= Gebro.
@@ -51525,7 +51525,7 @@ lizerg/o:【化】【PIV】Radiko de lizergata acido (en kunmetaj^oj).
 lizin/o⟦赖/o⟧:【化】【PIV】Aminacido, NH 2 -(CH 2) 4-CH(NH 2)-COOH, unu el la 20 c^efaj aminacidoj de la proteinoj, esenca por la homo; simb. (simbolo): Lys.
 Lizip/o:【PIV】Helena skulptisto (4a jc (jarcento) a.K. (antau^ Kristo)).
 lizozim/o:【生】【PIV】Antimikroba enzimo de salivo, larmoj, k.a. (kaj aliaj) sekrecioj.
-ljam/o⟦兽ᴸᴶ/o⟧:【動】【PIV】Lamo.
+ljam/o⟦驼ᴸ/o⟧:【動】【PIV】Lamo.
 lo!:【PIV】Interj. (Interjekcio), uzata por atentigi. Vd halo.
 lob/a⟦叶ᴸ/a⟧:【PIV】1 Rilata al lobo. 2 Lobohava.
 lob/et/o⟦叶ᴸ/小/o⟧:【植】【技】【PIV】Malgranda lobo: lobeto de talo de likeno; lobeta pumpilo.
@@ -51572,7 +51572,7 @@ look/o:【PIV】Siropsimila medikamento, formita el emulsio k mucilago (migdalec
 lorant/o⟦木ᴸᵀ/o⟧:【植】【PIV】G. (Genro) (Loranthus el lorantacoj) de nur unu sp. (L. europaeus), arbusteto el SE k C Eu^ropo, duonparazita al fagacoj, pli malofte al olivarbo k kratago.
 lordoz/o:【医】【PIV】Troa antau^enkurbig^o de la lumba vertebraro.
 Loren/an/o:【PIV】Log^anto de tiu regiono. Vd Lotaringo.
-lori/o⟦鸟ᴸᴿ/o⟧:【動】【PIV】G. (Genro) (Lorius) de birdoj el la ordo de psitakoformaj, vivantaj en Au^stralio k apudaj insuloj, sin nutrantaj per nektaro. Vd keo.
+lori/o⟦鹦ᴸ/o⟧:【動】【PIV】G. (Genro) (Lorius) de birdoj el la ordo de psitakoformaj, vivantaj en Au^stralio k apudaj insuloj, sin nutrantaj per nektaro. Vd keo.
 loris/o⟦猴ᴸ/o⟧:【動】【PIV】G. (Genro) (Loris) de S-Aziaj prasimioj, malrapide movig^antaj, senvostaj, kun mallongaj oreloj. Vd galago, indrio, lemuro, tarsio.
 Lot/o:【聖】【PIV】Patriarko, kiun liaj filinoj ebriigis por koiti kun li.
 Lotari/o:【史】【PIV】G^ermana vira nomo, i.a. (interalie, inter aliaj) de imperiestro Lotario la 1a (795−855), nepo de Karolo la Granda.
@@ -51912,7 +51912,7 @@ merd/ul/o⟦屎ᴹ/者/o⟧:【PIV】Ac^ulo, sentau^gulo.
 meretric/o⟦妓ᴹ/o⟧:【PIV】Amoristino.
 meretric/i⟦妓ᴹ/i⟧:【PIV】Praktiki la profesion de meretrico.
 mergul/o⟦鸟ᴹᴳ/o⟧:【PIV】= urio.
-merg^/o⟦鸟ᴹᴿ/o⟧:【動】【PIV】G. (Genro) (Mergus) de nag^birdoj el la ordo de anseroformaj, kun longa, mallarg^a beko k kun kornaj dentoj, kiuj c^asas bestetojn mergig^ante.
+merg^/o⟦鸭ᴹ/o⟧:【動】【PIV】G. (Genro) (Mergus) de nag^birdoj el la ordo de anseroformaj, kun longa, mallarg^a beko k kun kornaj dentoj, kiuj c^asas bestetojn mergig^ante.
 meristem/o:【植】【PIV】Embria histo, precipe en la apekso de la s^osoj k radikoj, en kiu okazas dividig^a kreskado de la c^eloj k el kiu disvolvig^as la specialig^intaj histoj de maturaj organoj: apeksa, unuavica, duavica meristemo. Sin. (sinonimo) kreskopinto, kreskopunkto.
 merkaptan/o:【化】【PIV】Tiolo.
 merkapto/:【化】【PIV】Pref. (Prefikso), samsignifa al tiolo en la nomo de tioloj: merkaptoetanolo, OH-CH 2-CH 2-SH (2-hidroksi-etantiolo).
@@ -51974,7 +51974,7 @@ metop/o:【建】【PIV】Elemento de dorika friso, s^tonplato dekore au^ figure
 metri/o⟦测ᴹᵀ/o⟧:【PIV】Metodo de scienca mezurado: antropo metrio.
 metret/o:【聖】【PIV】Volumena mezurunuo (c^. (c^irkau^) 40 l): estis tie ses akvokuvoj s^tona j , enhavantaj po du g^is tri metretoj .
 metrit/o:【医】【PIV】Uterito.
-metroksil/o⟦木ᴹᴱ/o⟧:【植】【PIV】G. (Genro) (Metroxylon el arekacoj) de arbaj palmoj kun tre grandaj, plume kunmetaj folioj k kun apeksa, granda, plurjara spadiko; c^. (c^irkau^) 5 sp-oj (specioj) el E Malajzio, kelkaj kultivataj por saguo.
+metroksil/o⟦棕ᴹ/o⟧:【植】【PIV】G. (Genro) (Metroxylon el arekacoj) de arbaj palmoj kun tre grandaj, plume kunmetaj folioj k kun apeksa, granda, plurjara spadiko; c^. (c^irkau^) 5 sp-oj (specioj) el E Malajzio, kelkaj kultivataj por saguo.
 metropol/a⟦都/a⟧:【PIV】Log^anta en, rilata al metropolo: la plimulto de la metropolaj Francoj .
 metropolit/o:【キ】【PIV】En la protoeklezio, episkopo en c^efurbo de Romia provinco; en la ortodoksaj eklezioj, supera episkopo, ranganta inter la episkopoj k la patriarko.
 metropoliten/o⟦地铁ᴹᴾ/o⟧:【PIV】(ark. (arkaismo, arkaisme)) = metroo.
@@ -56788,7 +56788,7 @@ velk/oz/o⟦枯/症ᴼ/o⟧:【植】【PIV】Velkmalsano, kau^zata de pluraj sp
 vels^/o:【PIV】(fm (familiara, familiare)) Romando.
 velter/a:【PIV】(pp (se paroli pri) boksisto) Pezanta maksimume 67 kg (kilogramo).
 ven/ebl/a⟦来/可/a⟧:【PIV】(ark) Tia, ke oni povas veni g^is tio: se al sento k prudento ankorau^ iom estas g^i venebla .
-venad/o⟦兽ⱽᴺ/o⟧:【動】【PIV】S-Amerika mamulo (unuspecia g. (genro) Ozotoceros bezoarticus) el la ordo de parhufuloj, fam. (familio) de cervedoj, kun tripinta ramuro.
+venad/o⟦鹿ⱽ/o⟧:【動】【PIV】S-Amerika mamulo (unuspecia g. (genro) Ozotoceros bezoarticus) el la ordo de parhufuloj, fam. (familio) de cervedoj, kun tripinta ramuro.
 Vencesla/o:【PIV】Vira nomo, i.a. (interalie, inter aliaj) de Bohemiaj sanktulo k reg^oj.
 vend/ist/in/o⟦卖/家/女/o⟧:【PIV】Tiu, kiu metie vendadas: se vendisto ne mensogas, li ac^etanton ne allogas ; tio estis vaganta vendisto ; la c^okolada vendistino. Vd komizo.
 Vende/an/o:【PIV】1 Log^anto de tiu departemento. 2 Ano de la kontrau^respublika ribelo (1793−1796), okazinta en Vendeo k c^irkau^aj regionoj.
