@@ -838,7 +838,6 @@ kuri疗	kuriterapi	語根表
 兽ᴸᴸ	lutreol	語根表	
 兽ᴹ	mirmekofag	語根表	
 兽ᴹˢ	marsupial	語根表	
-兽ᴹᴳ	megateri	語根表	
 兽ᴹᴺ	monodelf	語根表	
 兽ᴹᴿ	marmoz	語根表	
 兽ᴹᵀ	martes	語根表	
@@ -1505,6 +1504,7 @@ kuri疗	kuriterapi	語根表
 反ᴬ中微子	antineu^trin	語根表	
 反ᴬ句	antifraz	語根表	
 反ᴬ名ᴼ	antonim	語根表	
+反ᴬ律ᴺ	antinomi	語根表	
 反ᴬ极ᴬ	antarkt	語根表	
 反ᴬ粒ᴷ	antikorpuskl	語根表	
 反ᴬ粒ᴾ	antipartikl	語根表	
@@ -2062,7 +2062,6 @@ kuri疗	kuriterapi	語根表
 场ᴾ	plac	語根表	
 址	adres	語根表	
 均	averag^	語根表	
-坎	ves^t	語根表	
 坏死	gangren	語根表	
 坏血	skorbut	語根表	
 坐	sid	語根表	
@@ -2770,6 +2769,7 @@ kuri疗	kuriterapi	語根表
 巨ᴷ	kolos	語根表	
 巨ᴹ	megalo	語根表	
 巨ᴹᴱ	mega	同綴異義台帳(sep)	
+巨ᴹᴱ兽ᵀ	megateri	語根表	
 巨ᴹᴱ声ᶠᴼ	megafon	語根表	
 巨ᴹᴱ石ᴸᵀ	megalit	語根表	
 巨ᴹ爬虫	megalosau^r	語根表	
@@ -3400,7 +3400,6 @@ kuri疗	kuriterapi	語根表
 抗ᴬ体	antikorp	語根表	
 抗ᴬ原ᴳ	antigen	語根表	
 抗ᴬ声ᶠᴼ	antifon	語根表	
-抗ᴬ律ᴺ	antinomi	語根表	
 抗ᴬ情	antipati	語根表	
 抗ᴬ毒ᵀᴺ	antitoksin	語根表	
 抗ᴬ气旋	anticiklon	語根表	
@@ -3436,7 +3435,6 @@ kuri疗	kuriterapi	語根表
 报ᴿᴵ	riport	語根表	
 报ᴿᶠ	refer	語根表	
 报ᴿᶠ被	referat	語根表	
-报ᵀ	telegraf	語根表	
 报ᵀᴹ	telegram	語根表	
 报复	reprezali	語根表	
 披	mantel	語根表	
@@ -5856,14 +5854,17 @@ kuri疗	kuriterapi	語根表
 甲	kiras	語根表	曖昧(候補複数)
 甲	met	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 甲ˢ	skarab	語根表	
+甲ᴬ	anobi	語根表	
 甲ᴮ	blend	語根表	
 甲ᴮᴾ	blapt	語根表	
 甲ᴮᴿ	buprest	語根表	
 甲ᴰ	ditisk	語根表	
 甲ᴰᴿ	dermest	語根表	
+甲ᴱ	elafr	語根表	
 甲ᴳ	geotrup	語根表	
 甲ᴴ	harpal	語根表	
 甲ᴷˢ	ksestobi	語根表	
+甲ᴷᴮ	karab	語根表	
 甲ᴷᴷ	kokcinel	語根表	
 甲ᴷᴸ	koleopter	語根表	
 甲ᴷᴹ	kalosom	語根表	
@@ -8369,7 +8370,6 @@ kuri疗	kuriterapi	語根表
 虫ᴬᴱ	anelid	語根表	
 虫ᴬᴷ	arkti	語根表	
 虫ᴬᴸ	alcioni	語根表	
-虫ᴬᴺ	anobi	語根表	
 虫ᴬᴿ	argonau^t	語根表	
 虫ᴬᵀ	antedon	語根表	
 虫ᴬᵁ̆	aleu^rod	語根表	
@@ -8386,7 +8386,6 @@ kuri疗	kuriterapi	語根表
 虫ᴱᴷ	ekinokok	語根表	
 虫ᴱᴸ	elater	語根表	
 虫ᴱᵀ	elatr	語根表	
-虫ᴱᶠ	elafr	語根表	
 虫ᴱ学ᴸᴳ	entomologi	語根表	
 虫ᴱ学家	entomolog	語根表	
 虫ᴳˢ	geris	語根表	
@@ -8396,7 +8395,6 @@ kuri疗	kuriterapi	語根表
 虫ᴵᴷ	ikneu^mon	語根表	
 虫ᴵᴾ	ip	語根表	
 虫ᴷ	koral	語根表	
-虫ᴷᴮ	karab	語根表	
 虫ᴷᴷ	koriks	語根表	
 虫ᴷᴹ	komatul	語根表	
 虫ᴷᴺ	kantarid	語根表	
@@ -8639,6 +8637,7 @@ kuri疗	kuriterapi	語根表
 衡ᴮ	bilanc	語根表	
 衡ᴾ	pes	語根表	
 衣	vest	語根表	
+衣ⱽˢ̂	ves^t	語根表	
 补	flik	語根表	
 补ˢ	suplement	語根表	
 补ᴬ	aleksin	語根表	
@@ -9304,6 +9303,7 @@ kuri疗	kuriterapi	語根表
 远自ᴬ记ᴳ	teleau^tograf	語根表	
 远视	hipermetrop	語根表	
 远计ᴹ	telemetr	語根表	
+远记ᴳ	telegraf	語根表	
 远镜ˢᴷ	teleskop	語根表	
 违	delikt	語根表	
 违规	fau^l	語根表	
@@ -10297,7 +10297,6 @@ kuri疗	kuriterapi	語根表
 鱼ᴸ	labr	語根表	
 鱼ᴸᴶ	lojt	語根表	
 鱼ᴸᴷ	labrak	語根表	
-鱼ᴸᴹ	lamn	語根表	
 鱼ᴸᴾ	lampetr	語根表	
 鱼ᴸᵀ	latimeri	語根表	
 鱼ᴸᵁ̆	leu^cisk	語根表	
@@ -10352,6 +10351,7 @@ kuri疗	kuriterapi	語根表
 鲨	s^ark	語根表	
 鲨ˢ	skval	語根表	
 鲨ˢᵀ	skvaten	語根表	
+鲨ᴸ	lamn	語根表	
 鲨皮	s^agrin	語根表	
 鲸	balen	語根表	
 鲸ᴷ	kac^alot	語根表	
