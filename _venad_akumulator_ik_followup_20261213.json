@@ -1,0 +1,765 @@
+{
+  "approval": "生物名7件・蓄電池・学問名4件と venado の読み分け。分解と注釈を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "gvanak",
+      "old_k": "兽",
+      "new_k": "驼",
+      "old_disp": "兽ᴳⱽ",
+      "new_disp": "驼ᴳ",
+      "old_row": {
+        "root": "gvanak",
+        "kanji": "兽",
+        "id": "gv",
+        "id_super": "ᴳⱽ",
+        "disp": "兽ᴳⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "gvanak",
+        "kanji": "驼",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "驼ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "驼"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "ljam",
+      "old_k": "兽",
+      "new_k": "驼",
+      "old_disp": "兽ᴸᴶ",
+      "new_disp": "驼ᴸ",
+      "old_row": {
+        "root": "ljam",
+        "kanji": "兽",
+        "id": "lj",
+        "id_super": "ᴸᴶ",
+        "disp": "兽ᴸᴶ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "ljam",
+        "kanji": "驼",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "驼ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "驼"
+      },
+      "new_id": "l",
+      "k_changed": true
+    },
+    {
+      "root": "venad",
+      "old_k": "兽",
+      "new_k": "鹿",
+      "old_disp": "兽ⱽᴺ",
+      "new_disp": "鹿ⱽ",
+      "old_row": {
+        "root": "venad",
+        "kanji": "兽",
+        "id": "vn",
+        "id_super": "ⱽᴺ",
+        "disp": "兽ⱽᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "venad",
+        "kanji": "鹿",
+        "id": "v",
+        "id_super": "ⱽ",
+        "disp": "鹿ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "v",
+      "k_changed": true
+    },
+    {
+      "root": "merg^",
+      "old_k": "鸟",
+      "new_k": "鸭",
+      "old_disp": "鸟ᴹᴿ",
+      "new_disp": "鸭ᴹ",
+      "old_row": {
+        "root": "merg^",
+        "kanji": "鸟",
+        "id": "mr",
+        "id_super": "ᴹᴿ",
+        "disp": "鸟ᴹᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "merg^",
+        "kanji": "鸭",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "鸭ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸭"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "akumulator",
+      "old_k": "蓄电",
+      "new_k": "累具ᴬ",
+      "old_disp": "蓄电",
+      "new_disp": "累具ᴬ",
+      "old_row": {
+        "root": "akumulator",
+        "kanji": "蓄电",
+        "id": "",
+        "id_super": "",
+        "disp": "蓄电",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "蓄电"
+      },
+      "new_row": {
+        "root": "akumulator",
+        "kanji": "累具ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "累具ᴬ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "累具ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fenik",
+      "old_k": "木",
+      "new_k": "棕",
+      "old_disp": "木ᶠᴺ",
+      "new_disp": "棕ᶠ",
+      "old_row": {
+        "root": "fenik",
+        "kanji": "木",
+        "id": "fn",
+        "id_super": "ᶠᴺ",
+        "disp": "木ᶠᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "fenik",
+        "kanji": "棕",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "棕ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "棕"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "metroksil",
+      "old_k": "木",
+      "new_k": "棕",
+      "old_disp": "木ᴹᴱ",
+      "new_disp": "棕ᴹ",
+      "old_row": {
+        "root": "metroksil",
+        "kanji": "木",
+        "id": "me",
+        "id_super": "ᴹᴱ",
+        "disp": "木ᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "metroksil",
+        "kanji": "棕",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "棕ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "棕"
+      },
+      "new_id": "m",
+      "k_changed": true
+    },
+    {
+      "root": "lori",
+      "old_k": "鸟",
+      "new_k": "鹦",
+      "old_disp": "鸟ᴸᴿ",
+      "new_disp": "鹦ᴸ",
+      "old_row": {
+        "root": "lori",
+        "kanji": "鸟",
+        "id": "lr",
+        "id_super": "ᴸᴿ",
+        "disp": "鸟ᴸᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "lori",
+        "kanji": "鹦",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "鹦ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹦"
+      },
+      "new_id": "l",
+      "k_changed": true
+    },
+    {
+      "root": "geotermik",
+      "old_k": "地热学",
+      "new_k": "地ᴳ热ᵀ学ᴵ",
+      "old_disp": "地热学",
+      "new_disp": "地ᴳ热ᵀ学ᴵ",
+      "old_row": {
+        "root": "geotermik",
+        "kanji": "地热学",
+        "id": "",
+        "id_super": "",
+        "disp": "地热学",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地热学"
+      },
+      "new_row": {
+        "root": "geotermik",
+        "kanji": "地ᴳ热ᵀ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ热ᵀ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地ᴳ热ᵀ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "epigrafik",
+      "old_k": "表记学",
+      "new_k": "表ᴱ记ᴳ学ᴵ",
+      "old_disp": "表记学",
+      "new_disp": "表ᴱ记ᴳ学ᴵ",
+      "old_row": {
+        "root": "epigrafik",
+        "kanji": "表记学",
+        "id": "",
+        "id_super": "",
+        "disp": "表记学",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "表记学"
+      },
+      "new_row": {
+        "root": "epigrafik",
+        "kanji": "表ᴱ记ᴳ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "表ᴱ记ᴳ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "表ᴱ记ᴳ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "sinonimik",
+      "old_k": "共名学",
+      "new_k": "共ˢ名ᴼ学ᴵ",
+      "old_disp": "共名学",
+      "new_disp": "共ˢ名ᴼ学ᴵ",
+      "old_row": {
+        "root": "sinonimik",
+        "kanji": "共名学",
+        "id": "",
+        "id_super": "",
+        "disp": "共名学",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "共名学"
+      },
+      "new_row": {
+        "root": "sinonimik",
+        "kanji": "共ˢ名ᴼ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "共ˢ名ᴼ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "共ˢ名ᴼ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kladik",
+      "old_k": "支学",
+      "new_k": "支ᴷ学ᴵ",
+      "old_disp": "支学",
+      "new_disp": "支ᴷ学ᴵ",
+      "old_row": {
+        "root": "kladik",
+        "kanji": "支学",
+        "id": "",
+        "id_super": "",
+        "disp": "支学",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "支学"
+      },
+      "new_row": {
+        "root": "kladik",
+        "kanji": "支ᴷ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "支ᴷ学ᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "支ᴷ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "gvanak",
+    "ljam",
+    "venad",
+    "merg^",
+    "akumulator",
+    "fenik",
+    "metroksil",
+    "lori",
+    "geotermik",
+    "epigrafik",
+    "sinonimik",
+    "kladik"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "gvanak": {
+      "root": "gvanak",
+      "k": "驼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "6",
+      "E": "0.75",
+      "D": "8",
+      "P": "-0.118"
+    },
+    "ljam": {
+      "root": "ljam",
+      "k": "驼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "4",
+      "E": "0.5",
+      "D": "8",
+      "P": "-0.043"
+    },
+    "venad": {
+      "root": "venad",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "merg^": {
+      "root": "merg^",
+      "k": "鸭",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "4",
+      "E": "0.4",
+      "D": "10",
+      "P": "0.187"
+    },
+    "akumulator": {
+      "root": "akumulator",
+      "k": "累具ᴬ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "19",
+      "lat": "10",
+      "E": "0.5263",
+      "D": "19",
+      "P": "0.643"
+    },
+    "fenik": {
+      "root": "fenik",
+      "k": "棕",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "5",
+      "E": "0.4167",
+      "D": "12",
+      "P": "0.382"
+    },
+    "metroksil": {
+      "root": "metroksil",
+      "k": "棕",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "0.282"
+    },
+    "lori": {
+      "root": "lori",
+      "k": "鹦",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "4",
+      "E": "0.25",
+      "D": "16",
+      "P": "0.832"
+    },
+    "geotermik": {
+      "root": "geotermik",
+      "k": "地ᴳ热ᵀ学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "9",
+      "E": "0.375",
+      "D": "24",
+      "P": "5"
+    },
+    "epigrafik": {
+      "root": "epigrafik",
+      "k": "表ᴱ记ᴳ学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "9",
+      "E": "0.4286",
+      "D": "21",
+      "P": "5"
+    },
+    "sinonimik": {
+      "root": "sinonimik",
+      "k": "共ˢ名ᴼ学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "9",
+      "E": "0.45",
+      "D": "20",
+      "P": "5"
+    },
+    "kladik": {
+      "root": "kladik",
+      "k": "支ᴷ学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "12",
+      "lat": "6",
+      "E": "0.5",
+      "D": "12",
+      "P": "-0.049"
+    }
+  },
+  "expected_master_classification": {
+    "gvanak": "piv",
+    "ljam": "piv",
+    "venad": "piv",
+    "merg^": "piv",
+    "akumulator": "content",
+    "fenik": "piv",
+    "metroksil": "piv",
+    "lori": "piv",
+    "geotermik": "piv",
+    "epigrafik": "piv",
+    "sinonimik": "piv",
+    "kladik": "content"
+  },
+  "verification_controls": {
+    "ven": "来",
+    "ad": "行",
+    "anas": "鸭",
+    "geo": "地ᴳ",
+    "merg": "沉",
+    "lam": "跛",
+    "kamel": "驼",
+    "alpak": "驼ᴬ",
+    "vikun": "小羊驼",
+    "cerv": "鹿",
+    "pudu": "鹿ᴾ",
+    "mazam": "鹿ᴹ",
+    "gvemul": "鹿ᴳ",
+    "blastocer": "鹿ᴮᴸ",
+    "papag": "鹦",
+    "melopsitak": "鹦ᴹ",
+    "palm": "棕",
+    "kamerops": "棕ᴷ",
+    "ele": "油棕",
+    "feniks": "凤",
+    "akumul": "累",
+    "ator": "具ᴬ",
+    "il": "具",
+    "numerator": "号具ᴬ",
+    "fonetik": "音ᶠᴼ学ᴵ",
+    "geoterm": "地ᴳ热ᵀ",
+    "term": "热ᵀ",
+    "epigraf": "表ᴱ记ᴳ",
+    "sinonim": "共ˢ名ᴼ",
+    "klad": "支ᴷ",
+    "ik": "学ᴵ",
+    "termoreguligil": "热ᵀ规使具",
+    "safran": "西红花",
+    "termometr": "热ᵀ计ᴹ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "驼": "kamel",
+    "鹿": "cerv",
+    "鸭": "anas",
+    "棕": "palm",
+    "鹦": "papag",
+    "累": "akumul",
+    "具": "il",
+    "学": "lern"
+  },
+  "decision_history": {
+    "gvanak": "11月29日に alpak と vikun のどちらに寄せるか保留。今回は同属の ljam と対で検討した。ラクダ属 Camelus と同一視はしない。",
+    "ljam": "今回確認した台帳に維持指定なし。PIV は ljamo から動物義の lamo に送る。同綴りの形容詞を巻き込まない。",
+    "venad": "11月28日には抽出止まり。後に mazam・gvemul・blastocer を同じ科の「鹿」でまとめた先例ができた。",
+    "merg^": "11月29日は根拠不足。今回、日中の分類と直近の tadorn＝鸭ᵀ、somateri＝鸭ˢ の先例を突き合わせた。",
+    "akumulator": "前の160語根比較では電気を明示できる現行寄り。今回は「蓄」が独立表でこの1語だけ、単語一覧の分解済みの2行ではすでに累具ᴬ、両版でそのまま復元できる点を加味した。PEJVO原典2本には独立形もある。",
+    "fenik": "維持の指定を確認できず。kamerops、ele と同様にヤシ科という共通点を採る。feniks＝凤〈不死鳥〉とは別綴り。",
+    "metroksil": "維持指定を確認できず。fenik と同じ分類基準で比較した。語頭を長さのメートルとみなさない。",
+    "lori": "11月28日は抽出止まり。今回、環境省の属名と melopsitak＝鹦ᴹ の採用を確認。日本語のヒインコ属とは区別する。",
+    "geotermik": "前回の通常・独立160語根の比較では漢字本体が同じため保留。今回は「前半の語根が独立登録され、同じ意味で使われ、末尾の ik が分野・方法を表す」と範囲を絞った。",
+    "epigrafik": "前回の通常・独立160語根の比較では漢字本体が同じため保留。今回は「前半の語根が独立登録され、同じ意味で使われ、末尾の ik が分野・方法を表す」と範囲を絞った。",
+    "sinonimik": "前回の通常・独立160語根の比較では漢字本体が同じため保留。今回は「前半の語根が独立登録され、同じ意味で使われ、末尾の ik が分野・方法を表す」と範囲を絞った。",
+    "kladik": "前回の通常・独立160語根の比較では漢字本体が同じため保留。今回は「前半の語根が独立登録され、同じ意味で使われ、末尾の ik が分野・方法を表す」と範囲を絞った。"
+  },
+  "retired_identifiers": {
+    "gvanak": {
+      "k": "兽",
+      "id": "gv",
+      "band": "piv",
+      "F": 1,
+      "P": 0.243
+    },
+    "ljam": {
+      "k": "兽",
+      "id": "lj",
+      "band": "piv",
+      "F": 1,
+      "P": 0.298
+    },
+    "venad": {
+      "k": "兽",
+      "id": "vn",
+      "band": "piv",
+      "F": 1,
+      "P": 0.271
+    },
+    "merg^": {
+      "k": "鸟",
+      "id": "mr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.433
+    },
+    "fenik": {
+      "k": "木",
+      "id": "fn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "metroksil": {
+      "k": "木",
+      "id": "me",
+      "band": "piv",
+      "F": 1,
+      "P": -0.968
+    },
+    "lori": {
+      "k": "鸟",
+      "id": "lr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.433
+    }
+  },
+  "retired_whole_displays": {
+    "蓄电": "akumulator",
+    "地热学": "geotermik",
+    "表记学": "epigrafik",
+    "共名学": "sinonimik",
+    "支学": "kladik"
+  },
+  "reverse_compatibility": {
+    "兽ᴳⱽ": "gvanak",
+    "兽ᴸᴶ": "ljam",
+    "兽ⱽᴺ": "venad",
+    "鸟ᴹᴿ": "merg^",
+    "蓄电": "akumulator",
+    "木ᶠᴺ": "fenik",
+    "木ᴹᴱ": "metroksil",
+    "鸟ᴸᴿ": "lori",
+    "地热学": "geotermik",
+    "表记学": "epigrafik",
+    "共名学": "sinonimik",
+    "支学": "kladik"
+  },
+  "edition_proofs": [
+    {
+      "line": 870,
+      "learner_rendered_head": "akumul/ator/o⟦累/具ᴬ/o⟧",
+      "academic_rendered_head": "akumulator/o⟦累具ᴬ/o⟧"
+    },
+    {
+      "line": 22365,
+      "learner_rendered_head": "liti/o-jon/a akumul/ator/o⟦金ᴸ/o-离子/a 累/具ᴬ/o⟧",
+      "academic_rendered_head": "liti/o-jon/a akumulator/o⟦金ᴸ/o-离子/a 累具ᴬ/o⟧"
+    },
+    {
+      "line": 47690,
+      "learner_rendered_head": "fenik/o⟦棕ᶠ/o⟧",
+      "academic_rendered_head": "fenik/o⟦棕ᶠ/o⟧"
+    },
+    {
+      "line": 47691,
+      "learner_rendered_head": "fenik/ac/oj⟦棕ᶠ/科ᴬ/oj⟧",
+      "academic_rendered_head": "fenik/ac/oj⟦棕ᶠ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 48615,
+      "learner_rendered_head": "gvanak/o⟦驼ᴳ/o⟧",
+      "academic_rendered_head": "gvanak/o⟦驼ᴳ/o⟧"
+    },
+    {
+      "line": 51528,
+      "learner_rendered_head": "ljam/o⟦驼ᴸ/o⟧",
+      "academic_rendered_head": "ljam/o⟦驼ᴸ/o⟧"
+    },
+    {
+      "line": 51575,
+      "learner_rendered_head": "lori/o⟦鹦ᴸ/o⟧",
+      "academic_rendered_head": "lori/o⟦鹦ᴸ/o⟧"
+    },
+    {
+      "line": 51915,
+      "learner_rendered_head": "merg^/o⟦鸭ᴹ/o⟧",
+      "academic_rendered_head": "merg^/o⟦鸭ᴹ/o⟧"
+    },
+    {
+      "line": 51977,
+      "learner_rendered_head": "metroksil/o⟦棕ᴹ/o⟧",
+      "academic_rendered_head": "metroksil/o⟦棕ᴹ/o⟧"
+    },
+    {
+      "line": 56791,
+      "learner_rendered_head": "venad/o⟦鹿ⱽ/o⟧",
+      "academic_rendered_head": "venad/o⟦鹿ⱽ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "gvanak": "グアナコ。南米の野生のラクダ科動物 Lama guanicoe。中国語名は「原驼」。国際的な guanaco と学名から種を確かめられる。「兽」は獣全般、「驼」はここではラクダ科。原の字で野生と家畜を区別するより、上付きの G を残すほうが短い。",
+    "ljam": "リャマ。PIVの動物義の lamo を指す別形。家畜のリャマ Lama glama。英語・スペイン語の llama と中国語の「大羊驼」が手掛かり。兽から驼に絞ると、グアナコ、アルパカとの近さを同じ字で覚えられる。",
+    "venad": "南米のパンパスジカ Ozotoceros bezoarticus。スペイン語の venado de las pampas に語形がよく残る。分かれた角を思い浮かべやすい「鹿」で、獣からシカ科まで絞れる。シカ属 Cervus とは別の属。 動物は独立指定 @venad@o → 鹿ⱽo とする。通常の venado は動詞 ven に継続・反復の ad と名詞語尾 o が続く読みを優先し、来行o とする。辞書の動物名 venad/o は残す。",
+    "merg^": "アイサ属 Mergus。カワアイサなどのカモ科の水鳥。中国語は「秋沙鸭属」。末字の鸭に鳥の形も残る。Mergus と merĝ の対応からも覚えられる。広く鳥を表す鸟に対し、カモ科まで絞れる。",
+    "akumulator": "蓄電池。電気をためて必要時に取り出す装置。国際語 accumulator、フランス語 accumulateur と同型。akumul＝累 は累積、ator＝具ᴬ は装置。PIVも akumuli の下に収める。通常の akumulatoro＝累具ᴬo と独立指定がそろい、akumulilo＝累具o とは上付きで区別できる。 独立表で「蓄」を使う最後の一件を改め、使用字種を一つ減らす。",
+    "fenik": "ナツメヤシ属 Phoenix。中国植物志の刺葵属、棕榈科。日本語でもナツメヤシ、カナリーヤシなど。棕なら木偏を保ったまま palm と同系だと分かる。実だけを表す枣に寄せず、属の範囲を保つ。",
+    "metroksil": "サゴヤシ属 Metroxylon。属名はギリシャ語で木の髄と木材に由来する。棕は木偏を残してヤシ科を示す。代表種でサゴが取れるが、でんぷんを表す sagu＝西米 は別に残せる。",
+    "lori": "オビロインコ属 Lorius。花蜜を食べるインコの仲間。学名 Lorius が語形の手掛かり。中国語の鹦鹉の頭字で、下部の鸟が鳥類を示す。オウム目の仲間を papag や melopsitak と同じ字でまとめられる。",
+    "geotermik": "地熱学。地球内部の熱を研究する分野。geo は地球、term は熱、ik は研究分野。英語 geothermal の geo＋thermal が手掛かり。geoterm＝地ᴳ热ᵀ を丸ごと読み、fonetik と同じ学ᴵを足せる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "epigrafik": "碑文学・金石学。古代の碑文や銘文を研究する。英語 epigraphy に通じる。表面に記すという情景を epi＝表ᴱ と graf＝记ᴳ で表し、epigraf＝表ᴱ记ᴳ に学ᴵを加える。PIVの epigrafo の第1義が対象。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "sinonimik": "類義語どうしの意味の微妙な違いを調べる学問。国際語 synonym の syn- は一緒、onyma は名。共と名で同じ意味に結び付く言葉を示し、学で研究対象とする。既存の sinonim＝共ˢ名ᴼ を生かす。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "kladik": "分岐学、分岐分類法。進化上の関係に従って生物を分類する方法。英語 cladistics。系統樹の枝を支、研究方法を学でとらえる。klad＝支ᴷ と kladogenez＝支ᴷ源ᴳ に合わせる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "gvanak": "41300",
+      "ljam": "70848",
+      "venad": "125088",
+      "merg^": "75532",
+      "akumulator": "2712",
+      "fenik": "31998",
+      "metroksil": "76151",
+      "lori": "71330",
+      "geotermik": "38523",
+      "epigrafik": "28310",
+      "sinonimik": "107379",
+      "kladik": "57357"
+    },
+    "gvanak": "https://www.forestry.gov.cn/u/cms/www/202305/12164417ju0e.pdf#page=6",
+    "ljam": "https://ylj.sjz.gov.cn/sjzszoo/columns/9a88a929-2341-41b5-9c86-9f6ffde59868/202401/13/9f675e24-2885-4b60-9177-87a7541f7b94.html",
+    "venad": "https://animaldiversity.org/accounts/Ozotoceros_bezoarticus/",
+    "merg^": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=705692",
+    "akumulator": "https://www.cnrtl.fr/definition/accumulateur",
+    "fenik": "https://www.iplant.cn/z/frps/17809",
+    "metroksil": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331238-2/general-information",
+    "lori": "https://www.env.go.jp/nature/yasei/manual_idrs/oumu.pdf#page=36",
+    "geotermik": "https://www.energy.gov/hgeo/geothermal/geothermal-basics",
+    "epigrafik": "https://www.merriam-webster.com/dictionary/epigraph",
+    "sinonimik": "https://www.merriam-webster.com/dictionary/synonym",
+    "kladik": "https://ib.berkeley.edu/courses/ib160/h2.html"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_termoreguligil_insects_followup_20261213.json": "d0272f256ce6ac1ea190a2b2b814ed72cbac5a27453ab29cd4abb5794e900833"
+  }
+}

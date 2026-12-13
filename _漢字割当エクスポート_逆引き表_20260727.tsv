@@ -779,12 +779,12 @@ kuri疗	kuriterapi	語根表
 共	kun	語根表	
 共ˢ	sin	同綴異義台帳(sep)	
 共ˢ名ᴼ	sinonim	語根表	
+共ˢ名ᴼ学ᴵ	sinonimik	語根表	
 共ˢ时ᴷ	sinkron	語根表	
 共ˢ时ᴷ镜ˢᴷ	sinkronoskop	語根表	
 共ˢ节ᴬᴿ	sinartr	語根表	
 共ˢ骨	sinost	語根表	
 共ᴷᴹ	komun	語根表	
-共名学	sinonimik	語根表	
 共和	respublik	語根表	
 共振	mezomer	語根表	
 共济会	framason	語根表	
@@ -822,7 +822,6 @@ kuri疗	kuriterapi	語根表
 兽ᴳ	gau^r	語根表	
 兽ᴳᴸ	galeopitek	語根表	
 兽ᴳᴺ	genot	語根表	
-兽ᴳⱽ	gvanak	語根表	
 兽ᴴ	hin	語根表	
 兽ᴴ̂	h^ironekt	語根表	
 兽ᴴᴱ	hien	語根表	
@@ -834,7 +833,6 @@ kuri疗	kuriterapi	語根表
 兽ᴷᴸ	koal	語根表	
 兽ᴷᵀ	kironekt	語根表	
 兽ᴸ	lutr	語根表	
-兽ᴸᴶ	ljam	語根表	
 兽ᴸᴸ	lutreol	語根表	
 兽ᴹ	mirmekofag	語根表	
 兽ᴹˢ	marsupial	語根表	
@@ -860,7 +858,6 @@ kuri疗	kuriterapi	語根表
 兽ᶻ形ᴹ	zoomorf	語根表	
 兽ᶻ植ᶠ	zoofit	語根表	
 兽ⱽ	viver	語根表	
-兽ⱽᴺ	venad	語根表	
 兽医	veterinar	語根表	
 兽相	fau^n	語根表	
 内	en	語根表	曖昧(候補複数)
@@ -2036,6 +2033,7 @@ kuri疗	kuriterapi	語根表
 地ᴳ测ᴹᴱ	geometr	語根表	
 地ᴳ测ᴹᵀ	geometri	語根表	
 地ᴳ热ᵀ	geoterm	語根表	
+地ᴳ热ᵀ学ᴵ	geotermik	語根表	
 地ᴳ物理	geofizik	語根表	
 地ᴳ球ˢ	geosfer	語根表	
 地ᴳ记ᴳ	geograf	語根表	
@@ -2047,7 +2045,6 @@ kuri疗	kuriterapi	語根表
 地ᵀᴾ记ᴳ	topograf	語根表	
 地主	junkr	語根表	
 地方	endemi	語根表	
-地热学	geotermik	語根表	
 地籍	katastr	語根表	
 地籍ᴷᴰ	kadastr	語根表	
 地衣	liken	語根表	
@@ -3635,9 +3632,9 @@ kuri疗	kuriterapi	語根表
 支ᴮ镜ˢᴷ	bronkoskop	語根表	
 支ᴮ镜ˢᴷᴮᴵ	bronkoskopi	語根表	
 支ᴷ	klad	語根表	
+支ᴷ学ᴵ	kladik	語根表	
 支ᴷ源ᴳ	kladogenez	語根表	
 支ᶠ	fili	語根表	
-支学	kladik	語根表	
 收	ricev	語根表	
 收ᴬ	adopt	語根表	
 收ᶠ	ferl	語根表	
@@ -4183,7 +4180,6 @@ kuri疗	kuriterapi	語根表
 木ᴹ	muskat	語根表	
 木ᴹᴬ	manilkar	語根表	
 木ᴹᴰ	maduk	語根表	
-木ᴹᴱ	metroksil	語根表	
 木ᴹᴱᴸ	meli	語根表	
 木ᴹᴳ	magnoli	語根表	
 木ᴹᴳ植ᶠ	magnolifit	語根表	
@@ -4260,7 +4256,6 @@ kuri疗	kuriterapi	語根表
 木ᶠˢ	fraksen	語根表	
 木ᶠᴰ	foradendr	語根表	
 木ᶠᴳ	frangol	語根表	
-木ᶠᴺ	fenik	語根表	
 木ᶠᴼ	forsiti	語根表	
 木ᶠᴿ	fortunel	語根表	
 木ᶠᵀ	fatsi	語根表	
@@ -4661,7 +4656,9 @@ kuri疗	kuriterapi	語根表
 棕	palm	語根表	
 棕ᴬ	arek	語根表	
 棕ᴷ	kamerops	語根表	
+棕ᴹ	metroksil	語根表	
 棕ᴿ	rotang	語根表	
+棕ᶠ	fenik	語根表	
 棚	bud	語根表	
 棚ˢ̂	s^ed	語根表	
 棚ᴮᴿ	barak	語根表	
@@ -6761,6 +6758,7 @@ kuri疗	kuriterapi	語根表
 紫花	viol	語根表	
 累	akumul	語根表	
 累ᴷ	kumul	語根表	
+累具ᴬ	akumulator	語根表	
 絮	flok	語根表	
 红	rug^	語根表	
 红ˢ	skarlat	語根表	
@@ -8283,7 +8281,6 @@ kuri疗	kuriterapi	語根表
 葵	malv	語根表	
 蒜	ajl	語根表	
 蒸	transpir	語根表	
-蓄电	akumulator	語根表	
 蓝	blu	語根表	
 蓝ᴵ	indig	語根表	
 蓝ᴵ糖ᴼ子	indigozid	語根表	
@@ -8662,11 +8659,11 @@ kuri疗	kuriterapi	語根表
 表ᴱ皮ᴰ	epiderm	語根表	
 表ᴱ胃ᴳ	epigastr	語根表	
 表ᴱ记ᴳ	epigraf	語根表	
+表ᴱ记ᴳ学ᴵ	epigrafik	語根表	
 表ᴱ通ᴰ镜ˢᴷ	epidiaskop	語根表	
 表ᴸ	list	語根表	
 表ᴿ	reprezent	語根表	
 表意	ideografi	語根表	
-表记学	epigrafik	語根表	
 衫	c^emiz	語根表	
 衫ᴮ	bluz	語根表	
 衰	atenu	語根表	
@@ -10158,6 +10155,8 @@ kuri疗	kuriterapi	語根表
 驻官	rezident	語根表	
 驼	kamel	語根表	
 驼ᴬ	alpak	語根表	
+驼ᴳ	gvanak	語根表	
+驼ᴸ	ljam	語根表	
 驼鹿	alk	語根表	
 驾	s^ofor	語根表	
 驾ˢ	stir	語根表	
@@ -10440,7 +10439,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴸᴳ	lagop	語根表	
 鸟ᴸᴷ	lokustel	語根表	
 鸟ᴸᴹ	limoz	語根表	
-鸟ᴸᴿ	lori	語根表	
 鸟ᴸᵀ	litorn	語根表	
 鸟ᴹ	majn	語根表	
 鸟ᴹᴮ	marabu	語根表	
@@ -10448,7 +10446,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴹᴳ	mergul	語根表	
 鸟ᴹᴺ	menur	語根表	
 鸟ᴹᴾ	merop	語根表	
-鸟ᴹᴿ	merg^	語根表	
 鸟ᴹᵀ	motacil	語根表	
 鸟ᴺ	nandu	語根表	
 鸟ᴺᴷ	nikte	語根表	
@@ -10536,6 +10533,7 @@ kuri疗	kuriterapi	語根表
 鸭ᴷ	klangul	語根表	
 鸭ᴷᴬ	kairin	語根表	
 鸭ᴷᴿ	kerkedul	語根表	
+鸭ᴹ	merg^	語根表	
 鸭ᵀ	tadorn	語根表	
 鸭ᶠ	fuligul	語根表	
 鸵	strut	語根表	
@@ -10555,6 +10553,7 @@ kuri疗	kuriterapi	語根表
 鹦ᴬ	ara	語根表	
 鹦ᴷ	konur	語根表	
 鹦ᴷᴷ	kakatu	語根表	
+鹦ᴸ	lori	語根表	
 鹦ᴹ	melopsitak	語根表	
 鹦ᴾˢ	psitak	語根表	
 鹦螺	nau^til	語根表	
@@ -10573,6 +10572,7 @@ kuri疗	kuriterapi	語根表
 鹿ᴹ	mazam	語根表	
 鹿ᴾ	pudu	語根表	
 鹿ᵀ	tragol	語根表	
+鹿ⱽ	venad	語根表	
 鹿皮	s^am	語根表	
 麦	tritik	語根表	
 麦ˢ	spelt	語根表	
