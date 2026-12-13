@@ -2452,7 +2452,7 @@ arok/i	arok/i	aroki	aroki
 arom/a	香ᴬ/a	aroma	香ᴬa
 arom/a herb/o	香ᴬ/a 草/o	aroma herbo	香ᴬa 草o
 arom/aj^/o	香ᴬ/物/o	aromaj^o	香ᴬ物o
-arom/a latir/o	香ᴬ/a 香豌豆/o	aroma latiro	香ᴬa 香豌豆o
+arom/a latir/o	香ᴬ/a 豆ᴸᵀ/o	aroma latiro	香ᴬa 豆ᴸᵀo
 arom/herb/o	香ᴬ/草/o	aromherbo	香ᴬ草o
 arom/i	香ᴬ/i	aromi	香ᴬi
 arom/ig/i	香ᴬ/使/i	aromigi	香ᴬ使i
@@ -2624,14 +2624,14 @@ astrolab/o	astrolab/o	astrolabo	astrolabo
 astrologi/o	星ᴬ学ᴸᴳ/o	astrologio	星ᴬ学ᴸᴳo
 astrolog/o	星ᴬ学家/o	astrologo	星ᴬ学家o
 astronau^t/o	星ᴬ航ᴺᴬ/o	astronau^to	星ᴬ航ᴺᴬo
-astronomi/a	天ᴬ/a	astronomia	天ᴬa
-astronomi/a almanak/o	天ᴬ/a 历书/o	astronomia almanako	天ᴬa 历书o
-astronomi/aj cifer/oj	天ᴬ/aj 数ᶜ/oj	astronomiaj ciferoj	天ᴬaj 数ᶜoj
-astronomi/a latitud/o	天ᴬ/a 纬/o	astronomia latitudo	天ᴬa 纬o
-astronomi/a map/o	天ᴬ/a 图/o	astronomia mapo	天ᴬa 图o
-astronomi/a observatori/o	天ᴬ/a 观台/o	astronomia observatorio	天ᴬa 观台o
-astronomi/a teleskop/o	天ᴬ/a 远镜ˢᴷ/o	astronomia teleskopo	天ᴬa 远镜ˢᴷo
-astronomi/o	天ᴬ/o	astronomio	天ᴬo
+astronomi/a	星ᴬ学ᴺ/a	astronomia	星ᴬ学ᴺa
+astronomi/a almanak/o	星ᴬ学ᴺ/a 历书/o	astronomia almanako	星ᴬ学ᴺa 历书o
+astronomi/aj cifer/oj	星ᴬ学ᴺ/aj 数ᶜ/oj	astronomiaj ciferoj	星ᴬ学ᴺaj 数ᶜoj
+astronomi/a latitud/o	星ᴬ学ᴺ/a 纬/o	astronomia latitudo	星ᴬ学ᴺa 纬o
+astronomi/a map/o	星ᴬ学ᴺ/a 图/o	astronomia mapo	星ᴬ学ᴺa 图o
+astronomi/a observatori/o	星ᴬ学ᴺ/a 观台/o	astronomia observatorio	星ᴬ学ᴺa 观台o
+astronomi/a teleskop/o	星ᴬ学ᴺ/a 远镜ˢᴷ/o	astronomia teleskopo	星ᴬ学ᴺa 远镜ˢᴷo
+astronomi/o	星ᴬ学ᴺ/o	astronomio	星ᴬ学ᴺo
 astronom/o	星ᴬ学ᴺᴼ/o	astronomo	星ᴬ学ᴺᴼo
 Asturi/o	Asturi/o	Asturio	Asturio
 Asuncion/o	Asuncion/o	Asunciono	Asunciono
@@ -4099,7 +4099,7 @@ bon/manier/a	良/式/a	bonmaniera	良式a
 Bonn/o	Bonn/o	Bonno	Bonno
 bon/o	良/o	bono	良o
 bon/odor/a	良/气ᴼ/a	bonodora	良气ᴼa
-bon/odor/a latir/o	良/气ᴼ/a 香豌豆/o	bonodora latiro	良气ᴼa 香豌豆o
+bon/odor/a latir/o	良/气ᴼ/a 豆ᴸᵀ/o	bonodora latiro	良气ᴼa 豆ᴸᵀo
 bon/odor/fum/aj^/o	良/气ᴼ/烟/物/o	bonodorfumaj^o	良气ᴼ烟物o
 bon/odor/fum/ig/i	良/气ᴼ/烟/使/i	bonodorfumigi	良气ᴼ烟使i
 bon/odor/i	良/气ᴼ/i	bonodori	良气ᴼi
@@ -10713,7 +10713,7 @@ felt/o	毡/o	felto	毡o
 felt/o/garn/i	毡/o/装ᴳ/i	feltogarni	毡o装ᴳi
 femal/a	雌/a	femala	雌a
 femal/o	雌/o	femalo	雌o
-feminism/o	女ᶠ/o	feminismo	女ᶠo
+feminism/o	女ᶠᴱ主义/o	feminismo	女ᶠᴱ主义o
 feminist/o	女ᶠᴱ家/o	feministo	女ᶠᴱ家o
 femur/a biceps/o	股ᶠ/a 二头肌/o	femura bicepso	股ᶠa 二头肌o
 femur/aj^/o	股ᶠ/物/o	femuraj^o	股ᶠ物o
@@ -20582,7 +20582,7 @@ kult/i	拜ᴷ/i	kulti	拜ᴷi
 kultiv/ad/o	栽/行/o	kultivado	栽行o
 kultiv/a koriandr/o	栽/a 香菜/o	kultiva koriandro	栽a 香菜o
 kultiv/a laktuk/o	栽/a 生菜/o	kultiva laktuko	栽a 生菜o
-kultiv/a latir/o	栽/a 香豌豆/o	kultiva latiro	栽a 香豌豆o
+kultiv/a latir/o	栽/a 豆ᴸᵀ/o	kultiva latiro	栽a 豆ᴸᵀo
 kultiv/a medikag/o	栽/a 牧草ᴹ/o	kultiva medikago	栽a 牧草ᴹo
 kultiv/arb/ar/o	栽/树/群/o	kultivarbaro	栽树群o
 kultiv/at/a kamp/o	栽/被/a 田/o	kultivata kampo	栽被a 田o
@@ -21582,7 +21582,7 @@ latin/o	latin/o	latino	latino
 latin/o	latin/o	latino	latino
 Latin/o-3	Latin/o-3	Latino-3	Latino-3
 latin/skrib/a	latin/书ˢ/a	latinskriba	latin书ˢa
-latir/o	香豌豆/o	latiro	香豌豆o
+latir/o	豆ᴸᵀ/o	latiro	豆ᴸᵀo
 latis/fenestr/o	格ᴸ/窗/o	latisfenestro	格ᴸ窗o
 latis/mast/o	格ᴸ/柱/o	latismasto	格ᴸ柱o
 latis/o	格ᴸ/o	latiso	格ᴸo
@@ -22651,13 +22651,13 @@ luks/impost/o	奢/税/o	luksimposto	奢税o
 luks/o	奢/o	lukso	奢o
 luks/o	照ᴸ/o	lukso	照ᴸo
 Luksor/o	Luksor/o	Luksoro	Luksoro
-lukt/art/o	搏/艺/o	luktarto	搏艺o
-lukt/ej/o	搏/所/o	luktejo	搏所o
-lukt/i	搏/i	lukti	搏i
-lukt/ist/o	搏/家/o	luktisto	搏家o
-lukt/o	搏/o	lukto	搏o
-lukt/o por viv/o	搏/o 为 活/o	lukto por vivo	搏o 为 活o
-lukt/o/sport/o	搏/o/体ˢ/o	luktosporto	搏o体ˢo
+lukt/art/o	斗/艺/o	luktarto	斗艺o
+lukt/ej/o	斗/所/o	luktejo	斗所o
+lukt/i	斗/i	lukti	斗i
+lukt/ist/o	斗/家/o	luktisto	斗家o
+lukt/o	斗/o	lukto	斗o
+lukt/o por viv/o	斗/o 为 活/o	lukto por vivo	斗o 为 活o
+lukt/o/sport/o	斗/o/体ˢ/o	luktosporto	斗o体ˢo
 lul/a	摇ᴸ/a	lula	摇ᴸa
 lul/c^eval/o	摇ᴸ/马/o	lulc^evalo	摇ᴸ马o
 lul/e	摇ᴸ/e	lule	摇ᴸe
@@ -28462,7 +28462,7 @@ oni/a	人ᴼ/a	onia	人ᴼa
 oni/dir/e	人ᴼ/说/e	onidire	人ᴼ说e
 oni/dir/o	人ᴼ/说/o	onidiro	人ᴼ说o
 on/ig/i	分/使/i	onigi	分使i
-oniks/o	玛瑙/o	onikso	玛瑙o
+oniks/o	玉ᴼ/o	onikso	玉ᴼo
 oni/n	人ᴼ/n	onin	人ᴼn
 onisk/o	虾ᴼ/o	onisko	虾ᴼo
 onj/o	onj/o	onjo	onjo
@@ -31060,8 +31060,8 @@ poligini/o	poligini/o	poliginio	poliginio
 poliglot/o	poliglot/o	poligloto	poligloto
 poligon/o	多角/o	poligono	多角o
 poliklinik/o	多ᴾ诊/o	polikliniko	多ᴾ诊o
-polikromi/a	彩ᴾ/a	polikromia	彩ᴾa
-polikromi/o	彩ᴾ/o	polikromio	彩ᴾo
+polikromi/a	多ᴾ色ᴷᴵ/a	polikromia	多ᴾ色ᴷᴵa
+polikromi/o	多ᴾ色ᴷᴵ/o	polikromio	多ᴾ色ᴷᴵo
 polimer/ig/i	多ᴾ链节/使/i	polimerigi	多ᴾ链节使i
 polimer/ig^/i	多ᴾ链节/成/i	polimerig^i	多ᴾ链节成i
 polimer/o	多ᴾ链节/o	polimero	多ᴾ链节o
@@ -32926,7 +32926,7 @@ radi/o/amator/a	射ᴿ/o/好/a	radioamatora	射ᴿo好a
 radi/o/amator/a staci/o	射ᴿ/o/好/a 站/o	radioamatora stacio	射ᴿo好a 站o
 radi/o/amator/o	射ᴿ/o/好/o	radioamatoro	射ᴿo好o
 radi/o/aparat/o	射ᴿ/o/器ᴬ/o	radioaparato	射ᴿo器ᴬo
-radi/o/astronomi/o	射ᴿ/o/天ᴬ/o	radioastronomio	射ᴿo天ᴬo
+radi/o/astronomi/o	射ᴿ/o/星ᴬ学ᴺ/o	radioastronomio	射ᴿo星ᴬ学ᴺo
 radi/o/el/send/o	射ᴿ/o/出/送/o	radioelsendo	射ᴿo出送o
 radiofoni/o	射ᴿ声ᶠᴼᴿᴵ/o	radiofonio	射ᴿ声ᶠᴼᴿᴵo
 radiofon/o	射ᴿ声ᶠᴼ/o	radiofono	射ᴿ声ᶠᴼo
@@ -51317,7 +51317,7 @@ latimeri/o	鱼ᴸᵀ/o	latimerio	鱼ᴸᵀo
 latin/e	latin/e	latine	latine
 latin/ec/o	latin/性/o	latineco	latin性o
 Latin/uj/o	Latin/uj/o	Latinujo	Latinujo
-latir/ism/o	香豌豆/主义/o	latirismo	香豌豆主义o
+latir/ism/o	豆ᴸᵀ/主义/o	latirismo	豆ᴸᵀ主义o
 latisim/o	latisim/o	latisimo	latisimo
 latre/o	草ᴸᵀ/o	latreo	草ᴸᵀo
 latron/o	latron/o	latrono	latrono
@@ -51771,7 +51771,7 @@ marimb/o	marimb/o	marimbo	marimbo
 Mark-Au^reli/o	Mark-Au^reli/o	Mark-Au^relio	Mark-Au^relio
 mark/hav/a	标ᴹ/有/a	markhava	标ᴹ有a
 markgraf/o	markgraf/o	markgrafo	markgrafo
-marki/o	疆/o	markio	疆o
+marki/o	边区/o	markio	边区o
 markiz/ec/o	侯ᴹ/性/o	markizeco	侯ᴹ性o
 marmor/i	大理石/i	marmori	大理石i
 marmoz/o	兽ᴹᴿ/o	marmozo	兽ᴹᴿo
@@ -60093,8 +60093,8 @@ mikroond/o	微波/o	mikroondo	微波o
 port/ond/o	运/波/o	portondo	运波o
 s^ok/ond/o	震/波/o	s^okondo	震波o
 oksi/oni/o	氧/oni/o	oksionio	氧onio
-jasp/oniks/o	玉ᴶˢ/玛瑙/o	jasponikso	玉ᴶˢ玛瑙o
-sard/oniks/o	sard/玛瑙/o	sardonikso	sard玛瑙o
+jasp/oniks/o	玉ᴶˢ/玉ᴼ/o	jasponikso	玉ᴶˢ玉ᴼo
+sard/oniks/o	sard/玉ᴼ/o	sardonikso	sard玉ᴼo
 kovr/operac/o	盖/作战/o	kovroperaco	盖作战o
 sistem/operator/o	系/算子/o	sistemoperatoro	系算子o
 jes/opini/a	对ᴶ/想/a	jesopinia	对ᴶ想a

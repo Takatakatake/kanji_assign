@@ -1,0 +1,751 @@
+{
+  "approval": "レンリソウ属・多色・女性の権利・辺境領・天文学・縞瑪瑙・闘う。レンリソウ属の語釈を修正し分解を維持",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-13",
+  "changes": [
+    {
+      "root": "latir",
+      "old_k": "香豌豆",
+      "new_k": "豆",
+      "old_disp": "香豌豆",
+      "new_disp": "豆ᴸᵀ",
+      "old_row": {
+        "root": "latir",
+        "kanji": "香豌豆",
+        "id": "",
+        "id_super": "",
+        "disp": "香豌豆",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "香豌豆"
+      },
+      "new_row": {
+        "root": "latir",
+        "kanji": "豆",
+        "id": "lt",
+        "id_super": "ᴸᵀ",
+        "disp": "豆ᴸᵀ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "豆"
+      },
+      "new_id": "lt",
+      "k_changed": true
+    },
+    {
+      "root": "polikromi",
+      "old_k": "彩",
+      "new_k": "多ᴾ色ᴷᴵ",
+      "old_disp": "彩ᴾ",
+      "new_disp": "多ᴾ色ᴷᴵ",
+      "old_row": {
+        "root": "polikromi",
+        "kanji": "彩",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "彩ᴾ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "彩"
+      },
+      "new_row": {
+        "root": "polikromi",
+        "kanji": "多ᴾ色ᴷᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "多ᴾ色ᴷᴵ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "多ᴾ色ᴷᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "feminism",
+      "old_k": "女",
+      "new_k": "女ᶠᴱ主义",
+      "old_disp": "女ᶠ",
+      "new_disp": "女ᶠᴱ主义",
+      "old_row": {
+        "root": "feminism",
+        "kanji": "女",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "女ᶠ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "女"
+      },
+      "new_row": {
+        "root": "feminism",
+        "kanji": "女ᶠᴱ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "女ᶠᴱ主义",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "女ᶠᴱ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "marki",
+      "old_k": "疆",
+      "new_k": "边区",
+      "old_disp": "疆",
+      "new_disp": "边区",
+      "old_row": {
+        "root": "marki",
+        "kanji": "疆",
+        "id": "",
+        "id_super": "",
+        "disp": "疆",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "疆"
+      },
+      "new_row": {
+        "root": "marki",
+        "kanji": "边区",
+        "id": "",
+        "id_super": "",
+        "disp": "边区",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "边区"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "astronomi",
+      "old_k": "天",
+      "new_k": "星ᴬ学ᴺ",
+      "old_disp": "天ᴬ",
+      "new_disp": "星ᴬ学ᴺ",
+      "old_row": {
+        "root": "astronomi",
+        "kanji": "天",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "天ᴬ",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "天"
+      },
+      "new_row": {
+        "root": "astronomi",
+        "kanji": "星ᴬ学ᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "星ᴬ学ᴺ",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "星ᴬ学ᴺ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "oniks",
+      "old_k": "玛瑙",
+      "new_k": "玉",
+      "old_disp": "玛瑙",
+      "new_disp": "玉ᴼ",
+      "old_row": {
+        "root": "oniks",
+        "kanji": "玛瑙",
+        "id": "",
+        "id_super": "",
+        "disp": "玛瑙",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "玛瑙"
+      },
+      "new_row": {
+        "root": "oniks",
+        "kanji": "玉",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "玉ᴼ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "玉"
+      },
+      "new_id": "o",
+      "k_changed": true
+    },
+    {
+      "root": "lukt",
+      "old_k": "搏",
+      "new_k": "斗",
+      "old_disp": "搏",
+      "new_disp": "斗",
+      "old_row": {
+        "root": "lukt",
+        "kanji": "搏",
+        "id": "",
+        "id_super": "",
+        "disp": "搏",
+        "band": "basic",
+        "F": "7",
+        "groupkey": "搏"
+      },
+      "new_row": {
+        "root": "lukt",
+        "kanji": "斗",
+        "id": "",
+        "id_super": "",
+        "disp": "斗",
+        "band": "basic",
+        "F": "7",
+        "groupkey": "斗"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "latir",
+    "polikromi",
+    "feminism",
+    "marki",
+    "astronomi",
+    "oniks",
+    "lukt"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {
+    "termometr": "计ᵀ",
+    "safran": "藏红花",
+    "fonetik": "音ᶠ",
+    "kambi": "汇ᴷ"
+  },
+  "expected_priority_rows": {
+    "latir": {
+      "root": "latir",
+      "k": "豆",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "7",
+      "lat": "5",
+      "E": "0.7143",
+      "D": "7",
+      "P": "-1.306"
+    },
+    "polikromi": {
+      "root": "polikromi",
+      "k": "多ᴾ色ᴷᴵ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "-0.124"
+    },
+    "feminism": {
+      "root": "feminism",
+      "k": "女ᶠᴱ主义",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "0.882"
+    },
+    "marki": {
+      "root": "marki",
+      "k": "边区",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "-0.365"
+    },
+    "astronomi": {
+      "root": "astronomi",
+      "k": "星ᴬ学ᴺ",
+      "band": "basic",
+      "br": "0",
+      "F": "1",
+      "st": "17",
+      "lat": "9",
+      "E": "0.5294",
+      "D": "17",
+      "P": "0.848"
+    },
+    "oniks": {
+      "root": "oniks",
+      "k": "玉",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "5",
+      "lat": "5",
+      "E": "1",
+      "D": "5",
+      "P": "-1.186"
+    },
+    "lukt": {
+      "root": "lukt",
+      "k": "斗",
+      "band": "basic",
+      "br": "0",
+      "F": "7",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-1.979"
+    }
+  },
+  "expected_master_classification": {
+    "latir": "pejvo",
+    "polikromi": "content",
+    "feminism": "content",
+    "marki": "content",
+    "astronomi": "content",
+    "oniks": "content",
+    "lukt": "content"
+  },
+  "verification_controls": {
+    "fab": "豆",
+    "legumen": "豆ᴸ",
+    "gem": "玉",
+    "jasp": "玉ᴶˢ",
+    "trikromi": "三色ᴷᴵ",
+    "nomi": "学ᴺ",
+    "antinomi": "反ᴬ律ᴺ",
+    "paradiz": "天",
+    "izopropil": "等丙",
+    "simetri": "称ˢ",
+    "astr": "星ᴬ",
+    "feminist": "女ᶠᴱ家",
+    "femin": "女ᶠᴱ",
+    "televid": "视",
+    "poli": "多ᴾ",
+    "kromi": "金ᴷᴿ",
+    "ism": "主义",
+    "termometr": "计ᵀ",
+    "safran": "藏红花",
+    "fonetik": "音ᶠ",
+    "kambi": "汇ᴷ"
+  },
+  "explicit_keep": {
+    "trikromi": "三色ᴷᴵ",
+    "nomi": "学ᴺ",
+    "paradiz": "天",
+    "simetri": "称ˢ",
+    "izopropil": "等丙"
+  },
+  "retained_reasons": {
+    "trikromi": "三つの色の表現を保つ。強制変換の金属義への取り違えを直す。",
+    "nomi": "学問名での意味を示す。語源上の「法・規則」の直訳は文脈に合わせる。",
+    "paradiz": "楽園・天国に無印を残す。空を表す ĉielo の天ᶜ̂o とも区別できる。",
+    "simetri": "つり合う意味を「称」の一字から読み取れる。",
+    "izopropil": "izo の「等」をほかの語とそろえ、分解を残す。"
+  },
+  "fixed_identifier_group": "豆",
+  "retained_group_identifiers": [
+    {
+      "root": "fazeol",
+      "new_k": "豆",
+      "new_id": "fz"
+    },
+    {
+      "root": "legumen",
+      "new_k": "豆",
+      "new_id": "l"
+    },
+    {
+      "root": "gus^",
+      "new_k": "豆",
+      "new_id": "g"
+    },
+    {
+      "root": "lent",
+      "new_k": "豆",
+      "new_id": "ln"
+    },
+    {
+      "root": "citiz",
+      "new_k": "豆",
+      "new_id": "c"
+    },
+    {
+      "root": "kiker",
+      "new_k": "豆",
+      "new_id": "k"
+    },
+    {
+      "root": "lupen",
+      "new_k": "豆",
+      "new_id": "lp"
+    },
+    {
+      "root": "uleks",
+      "new_k": "豆",
+      "new_id": "u"
+    },
+    {
+      "root": "genist",
+      "new_k": "豆",
+      "new_id": "gn"
+    },
+    {
+      "root": "kampec^",
+      "new_k": "豆",
+      "new_id": "km"
+    },
+    {
+      "root": "desmodi",
+      "new_k": "豆",
+      "new_id": "d"
+    },
+    {
+      "root": "hedisar",
+      "new_k": "豆",
+      "new_id": "h"
+    },
+    {
+      "root": "melilot",
+      "new_k": "豆",
+      "new_id": "m"
+    },
+    {
+      "root": "onobrik",
+      "new_k": "豆",
+      "new_id": "o"
+    },
+    {
+      "root": "vistari",
+      "new_k": "豆",
+      "new_id": "v"
+    },
+    {
+      "root": "visteri",
+      "new_k": "豆",
+      "new_id": "ve"
+    },
+    {
+      "root": "astragal",
+      "new_k": "豆",
+      "new_id": "a"
+    },
+    {
+      "root": "indigofer",
+      "new_k": "豆",
+      "new_id": "i"
+    },
+    {
+      "root": "leguminoz",
+      "new_k": "豆",
+      "new_id": "lz"
+    },
+    {
+      "root": "galg",
+      "new_k": "豆",
+      "new_id": "gl"
+    },
+    {
+      "root": "vign",
+      "new_k": "豆",
+      "new_id": "vg"
+    },
+    {
+      "root": "apios",
+      "new_k": "豆",
+      "new_id": "ap"
+    },
+    {
+      "root": "azuki",
+      "new_k": "豆",
+      "new_id": "az"
+    },
+    {
+      "root": "ononid",
+      "new_k": "豆",
+      "new_id": "on"
+    },
+    {
+      "root": "antilid",
+      "new_k": "豆",
+      "new_id": "an"
+    },
+    {
+      "root": "hedizar",
+      "new_k": "豆",
+      "new_id": "hz"
+    },
+    {
+      "root": "klitori",
+      "new_k": "豆",
+      "new_id": "kl"
+    },
+    {
+      "root": "koronil",
+      "new_k": "豆",
+      "new_id": "kr"
+    },
+    {
+      "root": "voandze",
+      "new_k": "豆",
+      "new_id": "vn"
+    },
+    {
+      "root": "fazeolus",
+      "new_k": "豆",
+      "new_id": "fs"
+    },
+    {
+      "root": "fenugrek",
+      "new_k": "豆",
+      "new_id": "fn"
+    },
+    {
+      "root": "skorpiur",
+      "new_k": "豆",
+      "new_id": "s"
+    },
+    {
+      "root": "trigonel",
+      "new_k": "豆",
+      "new_id": "t"
+    },
+    {
+      "root": "krotalari",
+      "new_k": "豆",
+      "new_id": "kt"
+    }
+  ],
+  "base_owners": {
+    "豆": "fab",
+    "玉": "gem",
+    "天": "paradiz"
+  },
+  "retired_identifiers": {
+    "polikromi": {
+      "k": "彩",
+      "id": "p",
+      "band": "pejvo",
+      "F": 2,
+      "P": -0.244
+    },
+    "feminism": {
+      "k": "女",
+      "id": "f",
+      "band": "basic",
+      "F": 0,
+      "P": -0.5
+    },
+    "astronomi": {
+      "k": "天",
+      "id": "a",
+      "band": "basic",
+      "F": 1,
+      "P": -0.968
+    }
+  },
+  "retired_whole_displays": {
+    "香豌豆": "latir",
+    "疆": "marki",
+    "玛瑙": "oniks",
+    "搏": "lukt"
+  },
+  "reverse_compatibility": {
+    "香豌豆": "latir",
+    "彩ᴾ": "polikromi",
+    "女ᶠ": "feminism",
+    "疆": "marki",
+    "天ᴬ": "astronomi",
+    "玛瑙": "oniks",
+    "搏": "lukt"
+  },
+  "edition_proofs": [
+    {
+      "line": 2452,
+      "learner_rendered_head": "arom/a latir/o⟦香ᴬ/a 豆ᴸᵀ/o⟧",
+      "academic_rendered_head": "arom/a latir/o⟦香ᴬ/a 豆ᴸᵀ/o⟧"
+    },
+    {
+      "line": 2624,
+      "learner_rendered_head": "astr/o/nomi/a⟦星ᴬ/o/学ᴺ/a⟧",
+      "academic_rendered_head": "astronomi/a⟦星ᴬ学ᴺ/a⟧"
+    },
+    {
+      "line": 2625,
+      "learner_rendered_head": "astr/o/nomi/a almanak/o⟦星ᴬ/o/学ᴺ/a 历书/o⟧",
+      "academic_rendered_head": "astronomi/a almanak/o⟦星ᴬ学ᴺ/a 历书/o⟧"
+    },
+    {
+      "line": 2626,
+      "learner_rendered_head": "astr/o/nomi/aj cifer/oj⟦星ᴬ/o/学ᴺ/aj 数ᶜ/oj⟧",
+      "academic_rendered_head": "astronomi/aj cifer/oj⟦星ᴬ学ᴺ/aj 数ᶜ/oj⟧"
+    },
+    {
+      "line": 2627,
+      "learner_rendered_head": "astr/o/nomi/a latitud/o⟦星ᴬ/o/学ᴺ/a 纬/o⟧",
+      "academic_rendered_head": "astronomi/a latitud/o⟦星ᴬ学ᴺ/a 纬/o⟧"
+    },
+    {
+      "line": 2628,
+      "learner_rendered_head": "astr/o/nomi/a map/o⟦星ᴬ/o/学ᴺ/a 图/o⟧",
+      "academic_rendered_head": "astronomi/a map/o⟦星ᴬ学ᴺ/a 图/o⟧"
+    },
+    {
+      "line": 2629,
+      "learner_rendered_head": "astr/o/nomi/a observatori/o⟦星ᴬ/o/学ᴺ/a 观台/o⟧",
+      "academic_rendered_head": "astronomi/a observatori/o⟦星ᴬ学ᴺ/a 观台/o⟧"
+    },
+    {
+      "line": 2630,
+      "learner_rendered_head": "astr/o/nomi/a tele/skop/o⟦星ᴬ/o/学ᴺ/a 远/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "astronomi/a teleskop/o⟦星ᴬ学ᴺ/a 远镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 2631,
+      "learner_rendered_head": "astr/o/nomi/o⟦星ᴬ/o/学ᴺ/o⟧",
+      "academic_rendered_head": "astronomi/o⟦星ᴬ学ᴺ/o⟧"
+    },
+    {
+      "line": 4099,
+      "learner_rendered_head": "bon/odor/a latir/o⟦良/气ᴼ/a 豆ᴸᵀ/o⟧",
+      "academic_rendered_head": "bon/odor/a latir/o⟦良/气ᴼ/a 豆ᴸᵀ/o⟧"
+    },
+    {
+      "line": 10713,
+      "learner_rendered_head": "femin/ism/o⟦女ᶠᴱ/主义/o⟧",
+      "academic_rendered_head": "feminism/o⟦女ᶠᴱ主义/o⟧"
+    },
+    {
+      "line": 20582,
+      "learner_rendered_head": "kultiv/a latir/o⟦栽/a 豆ᴸᵀ/o⟧",
+      "academic_rendered_head": "kultiv/a latir/o⟦栽/a 豆ᴸᵀ/o⟧"
+    },
+    {
+      "line": 21582,
+      "learner_rendered_head": "latir/o⟦豆ᴸᵀ/o⟧",
+      "academic_rendered_head": "latir/o⟦豆ᴸᵀ/o⟧"
+    },
+    {
+      "line": 22651,
+      "learner_rendered_head": "lukt/art/o⟦斗/艺/o⟧",
+      "academic_rendered_head": "lukt/art/o⟦斗/艺/o⟧"
+    },
+    {
+      "line": 22652,
+      "learner_rendered_head": "lukt/ej/o⟦斗/所/o⟧",
+      "academic_rendered_head": "lukt/ej/o⟦斗/所/o⟧"
+    },
+    {
+      "line": 22653,
+      "learner_rendered_head": "lukt/i⟦斗/i⟧",
+      "academic_rendered_head": "lukt/i⟦斗/i⟧"
+    },
+    {
+      "line": 22654,
+      "learner_rendered_head": "lukt/ist/o⟦斗/家/o⟧",
+      "academic_rendered_head": "lukt/ist/o⟦斗/家/o⟧"
+    },
+    {
+      "line": 22655,
+      "learner_rendered_head": "lukt/o⟦斗/o⟧",
+      "academic_rendered_head": "lukt/o⟦斗/o⟧"
+    },
+    {
+      "line": 22656,
+      "learner_rendered_head": "lukt/o por viv/o⟦斗/o 为 活/o⟧",
+      "academic_rendered_head": "lukt/o por viv/o⟦斗/o 为 活/o⟧"
+    },
+    {
+      "line": 22657,
+      "learner_rendered_head": "lukt/o/sport/o⟦斗/o/体ˢ/o⟧",
+      "academic_rendered_head": "lukt/o/sport/o⟦斗/o/体ˢ/o⟧"
+    },
+    {
+      "line": 28462,
+      "learner_rendered_head": "oniks/o⟦玉ᴼ/o⟧",
+      "academic_rendered_head": "oniks/o⟦玉ᴼ/o⟧"
+    },
+    {
+      "line": 31060,
+      "learner_rendered_head": "poli/kromi/a⟦多ᴾ/色ᴷᴵ/a⟧",
+      "academic_rendered_head": "polikromi/a⟦多ᴾ色ᴷᴵ/a⟧"
+    },
+    {
+      "line": 31061,
+      "learner_rendered_head": "poli/kromi/o⟦多ᴾ/色ᴷᴵ/o⟧",
+      "academic_rendered_head": "polikromi/o⟦多ᴾ色ᴷᴵ/o⟧"
+    },
+    {
+      "line": 32926,
+      "learner_rendered_head": "radi/o/astr/o/nomi/o⟦射ᴿ/o/星ᴬ/o/学ᴺ/o⟧",
+      "academic_rendered_head": "radi/o/astronomi/o⟦射ᴿ/o/星ᴬ学ᴺ/o⟧"
+    },
+    {
+      "line": 51321,
+      "learner_rendered_head": "latir/ism/o⟦豆ᴸᵀ/主义/o⟧",
+      "academic_rendered_head": "latir/ism/o⟦豆ᴸᵀ/主义/o⟧"
+    },
+    {
+      "line": 51775,
+      "learner_rendered_head": "marki/o⟦边区/o⟧",
+      "academic_rendered_head": "marki/o⟦边区/o⟧"
+    },
+    {
+      "line": 60131,
+      "learner_rendered_head": "jasp/oniks/o⟦玉ᴶˢ/玉ᴼ/o⟧",
+      "academic_rendered_head": "jasp/oniks/o⟦玉ᴶˢ/玉ᴼ/o⟧"
+    },
+    {
+      "line": 60132,
+      "learner_rendered_head": "sard/oniks/o⟦sard/玉ᴼ/o⟧",
+      "academic_rendered_head": "sard/oniks/o⟦sard/玉ᴼ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "latir": "レンリソウ属全体を表す。香豌豆はその一種スイートピーを連想させる。マメ科であることを「豆」で示し、無印の fab と豆ᴸ の legumen を保ち、種の違いは修飾語と注釈で示す。",
+    "polikromi": "多色による彩色。「多ᴾ」は poli、「色ᴷᴵ」は色彩を表す kromi に対応する。三色の trikromi と統一し、金属のクロムを表す「金ᴷᴿ」と区別する。",
+    "feminism": "女性の権利と平等を求める思想・運動。「女ᶠᴱ」は femin、「主义」は ism に対応する。feminist＝女ᶠᴱ家 と並べると、思想とその支持者を読み分けられる。",
+    "marki": "帝国の国境に置かれた辺境領。「边」は国境、「区」はその一帯の領域。専用字の「疆」を減らし、19画から9画に収める。イタリアの地名 Markio は原綴りを保つ。",
+    "astronomi": "天文学。星・天体を指す astr と、学問名を作る -nomi の役割を示す。ギリシャ語の法・秩序に由来する後半は、ここでは学問分野を表す「学ᴺ」とする。法則の対立を表す antinomi＝反ᴬ律ᴺ との違いを保つ。",
+    "oniks": "縞瑪瑙（オニキス）。宝石・飾り石を示す「玉」を gem、jasp と共用して専用字「玛」「瑙」を減らす。無印の gem を保ち、縞瑪瑙の意味は語釈で示す。",
+    "lukt": "組み合って争うことから、困難に立ち向かうことまで表す。決闘の「斗」を共用し、専用字の「搏」を減らす。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "latir": 68302,
+      "polikromi": 92840,
+      "feminism": 31872,
+      "marki": 73872,
+      "astronomi": 8904,
+      "oniks": 84014,
+      "lukt": 71669
+    },
+    "latir": "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/common-name/sweet-pea/",
+    "polikromi": "https://www.metmuseum.org/exhibitions/chroma",
+    "feminism": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=58912",
+    "marki": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=18790",
+    "astronomi": "https://www.etymonline.com/word/astronomy",
+    "lukt": "https://zdic.net/hans/斗",
+    "oniks": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5193124/content.html"
+  },
+  "reviewed_ja_glosses": {
+    "latir": "【植】レンリソウ（属）"
+  },
+  "preserved_ledger_sha256": {
+    "_megateri_telegraf_followup_20261213.json": "bcc81c68913c3424a0749409bef2ed37c547cfacc3145cf37d81f01982df2a2f"
+  },
+  "mirror_proof_updates": []
+}
