@@ -1817,7 +1817,7 @@ Ann/et/o:（女子名）アネット
 ann/o:【料】あん（餡）,=dolc^a fabopasto
 Ann/o:{Ｏ}（女子名）アンナ,アンヌ
 an/o⟦员/o⟧:会員
-anobi/o⟦虫ᴬᴺ/o⟧:【虫】アノビウム（シバンムシ科の一属、幼虫が家具・建材の害虫）
+anobi/o⟦甲ᴬ/o⟧:【虫】アノビウム（シバンムシ科の一属、幼虫が家具・建材の害虫）
 anod/o⟦阳ᴬ/o⟧:【理】アノード,陽極,><katodo,>>elektrodo
 anofel/o⟦蚊ᴬ/o⟧:【虫】ハマダラカ（属）,>>moskito
 anomali/a⟦异ᴬ/a⟧:異例の
@@ -2023,7 +2023,7 @@ antilop/o⟦羚ᴬ/o⟧:{Ｏ}【動】レイヨウ,アンテロープ（総称�
 anti/materi/o⟦反ᴬ/质ᴹ/o⟧:【理】反物質
 antimon/o⟦矿ᴬᴺ/o⟧:{Ｏ}【化】アンチモン（金属、５１番元素）
 antineu^trin/o⟦反ᴬ中微子/o⟧:【理】反ニュートリノ
-antinomi/o⟦抗ᴬ律ᴺ/o⟧:【哲】二律背反
+antinomi/o⟦反ᴬ律ᴺ/o⟧:【哲】二律背反
 antipartikl/o⟦反ᴬ粒ᴾ/o⟧:【理】=kontrau^partiklo（反粒子）
 antipati/a⟦抗ᴬ情/a⟧:反感を覚えさせる,虫の好かない
 antipati/i⟦抗ᴬ情/i⟧:［他］反感をもつ,毛嫌いする
@@ -20499,7 +20499,7 @@ kugl/et/o⟦弹ᴷ/小/o⟧:散弾
 kugl/ing/o⟦弹ᴷ/座/o⟧:（銃弾の）薬きょう,>>kartoc^o
 kugl/o⟦弹ᴷ/o⟧:{Ｂ}弾丸,たま,小銃弾
 kugl/obus/o⟦弹ᴷ/弹ᴼ/o⟧:【軍】榴散弾（りゅうさんだん）
-kugl/o/ves^t/o⟦弹ᴷ/o/坎/o⟧:防弾チョッキ
+kugl/o/ves^t/o⟦弹ᴷ/o/衣ⱽˢ̂/o⟧:防弾チョッキ
 kugl/uj/o⟦弹ᴷ/器/o⟧:弾薬入れ,=kartoc^ujo
 kuir/a⟦烹/a⟧:料理の,調理の
 kuir/ad/o⟦烹/行/o⟧:料理,調理
@@ -26641,7 +26641,7 @@ nag^/membran/o⟦游/膜/o⟧:【動】【鳥】水かき
 nag^/o⟦游/o⟧:水泳
 nag^/o/barel/o⟦游/o/桶ᴮ/o⟧:【海】ブイ,浮標,=buo
 nag^/vest/o⟦游/衣/o⟧:水着,>>bankostumo
-nag^/ves^t/o⟦游/坎/o⟧:救命胴衣,=savjako
+nag^/ves^t/o⟦游/衣ⱽˢ̂/o⟧:救命胴衣,=savjako
 nag^/vetur/il/o⟦游/乘/具/o⟧:《古》=boato（ボート）
 nag^/vezik/o⟦游/囊/o⟧:【魚】浮袋,=flosveziko
 nag^/zon/o⟦游/带/o⟧:救命帯
@@ -40119,16 +40119,16 @@ tele/fot/a lens/o⟦远/拍/a 镜ᴸᴺ/o⟧:【写】望遠レンズ
 tele/fot/a objekt/iv/o⟦远/拍/a 物ᴼ/能ᴵ/o⟧:【写】望遠レンズ
 tele/fot/o⟦远/拍/o⟧:【写】望遠写真
 telefotograf/i⟦远拍记ᴳ/i⟧:［他］望遠で写真撮影する
-telegraf/a⟦报ᵀ/a⟧:電報の,電信の
-telegraf/ad/o⟦报ᵀ/行/o⟧:打電
-telegraf/aj^/o⟦报ᵀ/物/o⟧:電報,=telegramo
-telegraf/drat/o⟦报ᵀ/线ᴰ/o⟧:電信線,電線
-telegraf/e⟦报ᵀ/e⟧:電報で
-telegraf/i⟦报ᵀ/i⟧:［他］電報で知らせる
+telegraf/a⟦远记ᴳ/a⟧:電報の,電信の
+telegraf/ad/o⟦远记ᴳ/行/o⟧:打電
+telegraf/aj^/o⟦远记ᴳ/物/o⟧:電報,=telegramo
+telegraf/drat/o⟦远记ᴳ/线ᴰ/o⟧:電信線,電線
+telegraf/e⟦远记ᴳ/e⟧:電報で
+telegraf/i⟦远记ᴳ/i⟧:［他］電報で知らせる
 telegrafi/o⟦远志ᴳ/o⟧:電信術
-telegraf/ist/o⟦报ᵀ/家/o⟧:電信技手
-telegraf/o⟦报ᵀ/o⟧:{Ｂ}電信機
-telegraf/ret/o⟦报ᵀ/网/o⟧:電信網
+telegraf/ist/o⟦远记ᴳ/家/o⟧:電信技手
+telegraf/o⟦远记ᴳ/o⟧:{Ｂ}電信機
+telegraf/ret/o⟦远记ᴳ/网/o⟧:電信網
 telegram/kod/o⟦报ᵀᴹ/码/o⟧:電信略号
 telegram/o⟦报ᵀᴹ/o⟧:{Ｂ}電報
 telegram/port/ist/o⟦报ᵀᴹ/运/家/o⟧:電報配達人
@@ -41386,7 +41386,7 @@ trikot/aj^/o⟦织ᵀᵀ/物/o⟧:ニット製品,メリヤス製品
 trikot/c^emiz/o⟦织ᵀᵀ/衫/o⟧:【服】ニットシャツ
 trikot/jak/o⟦织ᵀᵀ/服ᴶ/o⟧:【服】ニットジャケット
 trikot/o⟦织ᵀᵀ/o⟧:{Ｂ}【服】編地,ニット,=trikos^tofo
-trikot/ves^t/o⟦织ᵀᵀ/坎/o⟧:【服】ニットベスト
+trikot/ves^t/o⟦织ᵀᵀ/衣ⱽˢ̂/o⟧:【服】ニットベスト
 trikromi/o⟦三色ᴷᴵ/o⟧:【写】三色写真法;【印】三色製版法
 triktrak/o:【遊】トリックトラック,バックギャモン（西洋すごろく）
 tri/kvar/on/e⟦三/四/分/e⟧:四分の三で;《転》大部分,おおかた
@@ -43207,7 +43207,7 @@ Vest/o:【神】ウェスタ（ローマ神話のかまどの女神）
 vest/oj⟦衣/oj⟧:衣服,衣類
 vest/o/s^ang^/o⟦衣/o/变/o⟧:更衣,着替え
 vest/o/s^rank/o⟦衣/o/柜/o⟧:衣装ダンス
-ves^t/o⟦坎/o⟧:{Ｂ}【服】ベスト,チョッキ
+ves^t/o⟦衣ⱽˢ̂/o⟧:{Ｂ}【服】ベスト,チョッキ
 vet/aj^/o⟦赌/物/o⟧:賭け金,賭けられたもの
 vet/arm/ad/o⟦赌/武/行/o⟧:軍拡競争
 vet/e⟦赌/e⟧:賭をして;競争で
@@ -45072,7 +45072,7 @@ ankr/iz/it/a⟦锚/化/受/a⟧:【PIV】(pp (se paroli pri) figuro) Havanta sia
 ankr/um/i⟦锚/um/i⟧:【PIV】(ntr (netransitiva)) Esti ankrita c^e ankrejo.
 anksi/o⟦忧ᴬᴷ/o⟧:【医】【PIV】Stato de psika perturbo k agitig^o: maltrankvileco, anksio k angoro estas tri gradoj de unu sama stato.
 anksi/a⟦忧ᴬᴷ/a⟧:【PIV】1 Rilata al anksio. 2 Sentanta au^ prezentanta anksion.
-anobi/ed/oj⟦虫ᴬᴺ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Anobiidae) de insektoj el la ordo de koleopteroj, kies larvoj k plenkreskuloj boras en morta ligno, k al kiu apartenas i.a. (interalie, inter aliaj) anobio k ksestobio.
+anobi/ed/oj⟦甲ᴬ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Anobiidae) de insektoj el la ordo de koleopteroj, kies larvoj k plenkreskuloj boras en morta ligno, k al kiu apartenas i.a. (interalie, inter aliaj) anobio k ksestobio.
 anodont/o⟦蚌ᴬ/o⟧:【動】【PIV】G. (Genro) (Anodonta) de duvalvaj moluskoj kun maldikaj, sendentaj konkovalvoj, k vivantaj en sensalaj akvoj.
 anoksemi/o⟦无ᴬ氧ᴼᴷ血ᴱ/o⟧:【生】【医】【PIV】Manko de oksigeno en sango.
 anoksi/o⟦无ᴬ氧/o⟧:【生】【医】【PIV】Manko de oksigeno en histoj.
@@ -45111,7 +45111,7 @@ antiklinal/o⟦背斜/o⟧:【地質】【PIV】Konveksa parto de falto. Vd sink
 Antil/an/o:【PIV】Log^anto de iu el la Antiloj.
 antilid/o⟦豆ᴬᴺ/o⟧:【植】【PIV】G. (Genro) (Anthyllis el fabacoj) de unu-k plur-jaraj herboj k de tufarbustoj kun diverskoloraj floroj en densaj kapoj, pli malofte unuopaj au^ en grapoloj, k kun malgrandaj gus^oj plejofte nedehiskaj; c^. (c^irkau^) 20 sp-oj (specioj) el S Eu^ropo, Makaronezio, NE Afriko k U Azio.
 Antino/o:【史】【PIV】Juna, tre bela sklavo, kiu ig^is la favorato de Hadriano.
-antinomi/a⟦抗ᴬ律ᴺ/a⟧:【PIV】Formanta antinomion: antinomiaj konceptoj.
+antinomi/a⟦反ᴬ律ᴺ/a⟧:【PIV】Formanta antinomion: antinomiaj konceptoj.
 Antioh^/o:【史】【PIV】Nomo de pluraj reg^oj heleno-siriaj.
 Antioh^i/o:【史】【PIV】C^efurbo de la antikva Sirio k lulilo de la helena kristanismo (36°10′E, 36°14′N).
 Antiop/o:【PIV】1 Reg^idino, kiun Zeu^so amoris sub formo de satiruso. 2 Reg^ino de la Amazonoj, patrino de Hipolito.
@@ -47114,7 +47114,7 @@ ekzorc/o⟦驱魔/o⟧:【PIV】Ago ekzorci.
 ekzoter/a:【PIV】(pp (se paroli pri) doktrino) Publike instruata al c^iuj. -> esotera.
 el/ig/o⟦出/使/o⟧:【PIV】Ago eligi.
 el/ig/aj^/o⟦出/使/物/o⟧:【PIV】Io eligata, precipe signaloj el cirkvito au^ datenoj el komputilo.
-elafr/o⟦虫ᴱᶠ/o⟧:【動】【PIV】G. (Genro) (Elaphrus) de malgrandaj insektoj el la ordo de koleopteroj, kun grandaj okuloj k mallarg^a talio; vivas sur la N duonglobo. Vd karabo.
+elafr/o⟦甲ᴱ/o⟧:【動】【PIV】G. (Genro) (Elaphrus) de malgrandaj insektoj el la ordo de koleopteroj, kun grandaj okuloj k mallarg^a talio; vivas sur la N duonglobo. Vd karabo.
 elaidat/o:【PIV】(evi (evitinda)) = eleato (Vd (vidu) eleo).
 elan/o⟦冲ᴱ/o⟧:【PIV】Movo, per kiu la korpo svingas sin antau^en, por ekkuri, salti, transsalti ks (kaj simile, kaj similaj): lia elano estis nesufic^a, tro frua. Vd impeto.
 elan/i⟦冲ᴱ/i⟧:【PIV】(ntr (netransitiva)) Fari elanon.
@@ -50001,8 +50001,8 @@ kar/ig^/o⟦亲/成/o⟧:【PIV】Altig^o de la prezo de varo, de la vivbezonaj^
 kara/o⟦藻ᴷ/o⟧:【植】【PIV】G. (Genro) (Chara el karaacoj) de dolc^akvaj verdalgoj kun regulaj, verticilaj disbranc^aj^oj aspektantaj kiel folioj; kosmopolita g. (genro) de pli ol 30 sp-oj (specioj) (k pli ol 100 infraspeciaj taksonoj), iuj kultivataj en akvarioj. Vd nitelo.
 karafic/oj⟦藻ᴷ藻ᶠᶜ/oj⟧:【植】【PIV】Klaso (Charophyceae el klorofitoj) au^ filumo (Charophyta) de verdalgoj; 250 sp-oj (specioj) el c^. (c^irkau^) 5−6 g-oj (genroj).
 karafit/oj⟦藻ᴷ植ᶠ/oj⟧:【植】【PIV】Klaso (Charophyceae el klorofitoj) au^ filumo (Charophyta) de verdalgoj; 250 sp-oj (specioj) el c^. (c^irkau^) 5−6 g-oj (genroj).
-karab/o⟦虫ᴷᴮ/o⟧:【動】【PIV】G. (Genro) (Carabus) de insektoj el la ordo de koleopteroj, rapidkuraj, kun kvarartikaj antau^aj tarsoj. Vd elafro.
-karab/ed/oj⟦虫ᴷᴮ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Carabidae) de koleopteroj, al kiu apartenas i.a. (interalie, inter aliaj) karabo k kalosomo.
+karab/o⟦甲ᴷᴮ/o⟧:【動】【PIV】G. (Genro) (Carabus) de insektoj el la ordo de koleopteroj, rapidkuraj, kun kvarartikaj antau^aj tarsoj. Vd elafro.
+karab/ed/oj⟦甲ᴷᴮ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Carabidae) de koleopteroj, al kiu apartenas i.a. (interalie, inter aliaj) karabo k kalosomo.
 karadri/o⟦鸟ᴷᴵ/o⟧:【動】【PIV】G. (Genro) (Charadrius) de vadbirdoj el la ordo de karadriformaj, mezgrandaj kun nur 3 piedfingroj, helaj tarsoj, blanka k nigra ringo c^irkau^ la kolo k mallonga forta beko. Vd pluvio.
 karadri/ed/oj⟦鸟ᴷᴵ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Charadriidae) de karadriformaj birdoj, al kiu apartenas hematopodo, karadrio, pluvio, vanelo.
 karadri/form/aj⟦鸟ᴷᴵ/形/aj⟧:【動】【PIV】Ordo (Charadriiformes) de birdoj, ampleksanta la plej multajn vadbirdojn, la mevojn k la au^kojn.
@@ -51254,7 +51254,7 @@ lamen/ar/o⟦片ᴸ/群/o⟧:【電】【PIV】Arang^o de lamenoj: lamenara ferk
 lamen/ig^/i⟦片ᴸ/成/i⟧:【PIV】Apartig^i sub formo de lamenoj (pp (se paroli pri) roko ktp (kaj tiel plu)).
 lament/ad/o⟦哀ᴸ/行/o⟧:【PIV】Ago de tiu, kiu lamentas: sur g^i (la skribrulaj^o) estis skribitaj lamentoj, g^emoj k veoj ; la kantoj de la palaco farig^os lamentoj ; granda lamentado el la lando de la H^aldeoj ; la Lamentadoj (katolika nomo de la Plorkantoj de Jeremio).
 lament/ind/a⟦哀ᴸ/值/a⟧:【PIV】Tia, ke oni devas lamenti pri g^i: lamentinda sorto de juna mortintino.
-lamn/o⟦鱼ᴸᴹ/o⟧:【動】【PIV】G. (Genro) (Lamna) de mang^eblaj s^arkoj el N Atlantiko k N Pacifiko, povantaj atingi longon de 6 m, kun kilo supre k malsupre de la vosto. Vd skvalo.
+lamn/o⟦鲨ᴸ/o⟧:【動】【PIV】G. (Genro) (Lamna) de mang^eblaj s^arkoj el N Atlantiko k N Pacifiko, povantaj atingi longon de 6 m, kun kilo supre k malsupre de la vosto. Vd skvalo.
 lampetr/o⟦鱼ᴸᴾ/o⟧:【動】【PIV】G. (Genro) (Lampetra) de senmakzeluloj parencaj al petromizo, iuj vivantaj parte en maro parte en riveroj, aliaj nur en rivero.
 lamprid/o⟦月鱼/o⟧:【動】【PIV】Granda mara fis^o (unuspecia g. (genro) Lampris guttatus), pelage vivanta en varmaj maroj; tre bongusta.
 lamprid/o/form/aj⟦月鱼/o/形/aj⟧:【動】【PIV】Ordo (Lampridiformes) el teleosteoj, al kiu apartenas i.a. (interalie, inter aliaj) lamprido.
@@ -51845,7 +51845,7 @@ medolektomi/o⟦髓ᴹᴰ除ᴱᴷ/o⟧:【医】【PIV】Desekco de la medola h
 medolpati/o⟦髓ᴹᴰ病ᴾ/o⟧:【医】【PIV】Kn (Kolektiva nomo) de la afekcioj de la osta medolo. -> mjelopatio.
 medolopati/o⟦髓ᴹᴰ病ᴾᴹᴼ/o⟧:【医】【PIV】Kn (Kolektiva nomo) de la afekcioj de la osta medolo. -> mjelopatio.
 megalo/⟦巨ᴹ/⟧:【医】【PIV】Pref. (Prefikso), signanta la patologian plivolumenig^on de dukto, organo k (f (figurasence)) psiko: megaloezofago, megalokojlo, megalohepato, megalotimuso, megalomanio.
-megateri/o⟦兽ᴹᴳ/o⟧:【動】【PIV】G. (Genro) (Megatherium), parenca al bradipo, de gigantaj mamuloj, kiuj vivis dum kvaternaro en Ameriko.
+megateri/o⟦巨ᴹᴱ兽ᵀ/o⟧:【動】【PIV】G. (Genro) (Megatherium), parenca al bradipo, de gigantaj mamuloj, kiuj vivis dum kvaternaro en Ameriko.
 meger/i⟦恶女/i⟧:【PIV】Konduti kiel megero: post c^iu fama viro staras virino, kiu lin megeras al c^iam nova, granda venkakiro (lin trude instigas).
 megommetr/o⟦兆ᴹ计ᴹ/o⟧:【PIV】Aparato por mezuri tre altajn rezistancojn. Vd izolmetro.
 mehar/o⟦赛驼/o⟧:【PIV】Kurdromedaro.
@@ -60406,7 +60406,7 @@ sal/plant/o⟦盐/植/o⟧:【生態】【PIV】Saleja planto (Vd (vidu) eja).
 sek/plant/o⟦干/植/o⟧:【PIV】Sekeja planto (Vd (vidu) eja).
 sem/plant/oj⟦种/植/oj⟧:【植】【PIV】Spermatofitoj.
 tal/plant/oj⟦tal/植/oj⟧:【植】【PIV】Talofitoj.
-telegraf/plant/o⟦报ᵀ/植/o⟧:【PIV】Oscila desmodio.
+telegraf/plant/o⟦远记ᴳ/植/o⟧:【PIV】Oscila desmodio.
 vaskul/plant/oj⟦脉ⱽˢ/植/oj⟧:【植】【PIV】Vaskulohavaj plantoj, t.e. (tio estas) sem plantoj k pteridofitoj. Sin. (sinonimo) trakeofitoj.
 akv/o/plantag/o⟦水/o/车前/o⟧:【PIV】Plantag-alismo.
 vitr/o/plast/o⟦玻/o/塑/o⟧:【技】【PIV】Malmola k travidebla plasto, varmastate aliformebla, ofte uzata anst. (anstatau^) vitro pro nerompebleco.
