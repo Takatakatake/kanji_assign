@@ -2449,7 +2449,7 @@ arok/i:［自］【遊】（チェスで）キャスリングする
 arom/a⟦香ᴬ/a⟧:芳香のある,香りのよい,>>bonodora
 arom/a herb/o⟦香ᴬ/a 草/o⟧:香草
 arom/aj^/o⟦香ᴬ/物/o⟧:香料,芳香剤
-arom/a latir/o⟦香ᴬ/a 香豌豆/o⟧:【植】スイートピー（種）
+arom/a latir/o⟦香ᴬ/a 豆ᴸᵀ/o⟧:【植】スイートピー（種）
 arom/herb/o⟦香ᴬ/草/o⟧:【料】香草,>>spicherbo
 arom/i⟦香ᴬ/i⟧:［自］かおる,芳香を放つ
 arom/ig/i⟦香ᴬ/使/i⟧:［他］香料を入れる,香りを添える
@@ -2621,14 +2621,14 @@ astrolab/o:【天】アストロラーベ（天体観測儀）
 astrologi/o⟦星ᴬ学ᴸᴳ/o⟧:{Ｏ}占星術,=stelau^gurado
 astrolog/o⟦星ᴬ学家/o⟧:{Ｏ}占星術師,=stelau^guristo
 astronau^t/o⟦星ᴬ航ᴺᴬ/o⟧:宇宙飛行士,=kosmonau^to
-astronomi/a⟦天ᴬ/a⟧:天文学の;《転》天文学的な
-astronomi/a almanak/o⟦天ᴬ/a 历书/o⟧:天文年鑑
-astronomi/aj cifer/oj⟦天ᴬ/aj 数ᶜ/oj⟧:天文学的数字（日常的な範囲を超えた大きな数）
-astronomi/a latitud/o⟦天ᴬ/a 纬/o⟧:【地理】天文緯度
-astronomi/a map/o⟦天ᴬ/a 图/o⟧:天体図
-astronomi/a observatori/o⟦天ᴬ/a 观台/o⟧:【天】天文台
-astronomi/a teleskop/o⟦天ᴬ/a 远镜ˢᴷ/o⟧:【天】天体望遠鏡
-astronomi/o⟦天ᴬ/o⟧:{Ｏ}天文学
+astronomi/a⟦星ᴬ学ᴺ/a⟧:天文学の;《転》天文学的な
+astronomi/a almanak/o⟦星ᴬ学ᴺ/a 历书/o⟧:天文年鑑
+astronomi/aj cifer/oj⟦星ᴬ学ᴺ/aj 数ᶜ/oj⟧:天文学的数字（日常的な範囲を超えた大きな数）
+astronomi/a latitud/o⟦星ᴬ学ᴺ/a 纬/o⟧:【地理】天文緯度
+astronomi/a map/o⟦星ᴬ学ᴺ/a 图/o⟧:天体図
+astronomi/a observatori/o⟦星ᴬ学ᴺ/a 观台/o⟧:【天】天文台
+astronomi/a teleskop/o⟦星ᴬ学ᴺ/a 远镜ˢᴷ/o⟧:【天】天体望遠鏡
+astronomi/o⟦星ᴬ学ᴺ/o⟧:{Ｏ}天文学
 astronom/o⟦星ᴬ学ᴺᴼ/o⟧:{Ｏ}天文学者
 Asturi/o:【地名】アストゥーリアス地方（スペイン）
 Asuncion/o:【地名】アスンシオン（パラグアイの首都）
@@ -4096,7 +4096,7 @@ bon/manier/a⟦良/式/a⟧:礼儀正しい
 Bonn/o:【地名】ボン（ドイツ）
 bon/o⟦良/o⟧:善,ため
 bon/odor/a⟦良/气ᴼ/a⟧:香りのよい,>>aroma
-bon/odor/a latir/o⟦良/气ᴼ/a 香豌豆/o⟧:【植】スイートピー（種）
+bon/odor/a latir/o⟦良/气ᴼ/a 豆ᴸᵀ/o⟧:【植】スイートピー（種）
 bon/odor/fum/aj^/o⟦良/气ᴼ/烟/物/o⟧:=incenso（香）
 bon/odor/fum/ig/i⟦良/气ᴼ/烟/使/i⟧:［他］=incensi（香をささげる）
 bon/odor/i⟦良/气ᴼ/i⟧:［自］いいにおいがする
@@ -10710,7 +10710,7 @@ felt/o⟦毡/o⟧:{Ｂ}【織】フェルト
 felt/o/garn/i⟦毡/o/装ᴳ/i⟧:［他］フェルトを張る
 femal/a⟦雌/a⟧:《稀》=ina（雌の）
 femal/o⟦雌/o⟧:《稀》【生】=ino（雌）
-feminism/o⟦女ᶠ/o⟧:{Ｏ}フェミニズム
+feminism/o⟦女ᶠᴱ主义/o⟧:{Ｏ}フェミニズム
 feminist/o⟦女ᶠᴱ家/o⟧:{Ｏ}フェミニスト
 femur/a biceps/o⟦股ᶠ/a 二头肌/o⟧:【解】大腿二頭筋
 femur/aj^/o⟦股ᶠ/物/o⟧:【料】もも肉
@@ -20579,7 +20579,7 @@ kult/i⟦拜ᴷ/i⟧:［他］【宗】祭る,礼拝する;崇拝する,礼賛�
 kultiv/ad/o⟦栽/行/o⟧:耕作,栽培;培養,養殖,>>kulturado
 kultiv/a koriandr/o⟦栽/a 香菜/o⟧:【植】コリアンダー（セリ科の香草）
 kultiv/a laktuk/o⟦栽/a 生菜/o⟧:【植】レタス,チシャ
-kultiv/a latir/o⟦栽/a 香豌豆/o⟧:【植】グラスピー（種）,ガラスマメ
+kultiv/a latir/o⟦栽/a 豆ᴸᵀ/o⟧:【植】グラスピー（種）,ガラスマメ
 kultiv/a medikag/o⟦栽/a 牧草ᴹ/o⟧:【植】=luzerno（ムラサキウマゴヤシ）
 kultiv/arb/ar/o⟦栽/树/群/o⟧:【農】育成林
 kultiv/at/a kamp/o⟦栽/被/a 田/o⟧:農地,耕地
@@ -21579,7 +21579,7 @@ latin/o:【史】ラテン人（古代イタリアの一種族）
 latin/o:ラテン語
 Latin/o-3:【情】国際規格ISO8859-3（Latin-3）の文字集合
 latin/skrib/a⟦latin/书ˢ/a⟧:ラテン文字表記の,ローマ字表記の
-latir/o⟦香豌豆/o⟧:【植】レンリソウ（属）
+latir/o⟦豆ᴸᵀ/o⟧:【植】レンリソウ（属）
 latis/fenestr/o⟦格ᴸ/窗/o⟧:【建】格子窓,連子窓（れんじまど）
 latis/mast/o⟦格ᴸ/柱/o⟧:【電】（送電線用の）鉄塔
 latis/o⟦格ᴸ/o⟧:【建】格子,網格子,ラチス,（目の粗い）金網;格子状の構造;【理】格子
@@ -22648,13 +22648,13 @@ luks/impost/o⟦奢/税/o⟧:奢侈税（しゃしぜい）
 luks/o⟦奢/o⟧:{Ｂ}ぜいたく,豪華,華美
 luks/o⟦照ᴸ/o⟧:【理】ルクス（照度の単位）
 Luksor/o:【地名】ルクソール（エジプト，古代テーベの遺跡がある）
-lukt/art/o⟦搏/艺/o⟧:格闘技
-lukt/ej/o⟦搏/所/o⟧:【運】リング
-lukt/i⟦搏/i⟧:{Ｂ}［自］格闘する;【運】レスリングをする;《転》闘う
-lukt/ist/o⟦搏/家/o⟧:格闘家;【運】レスラー
-lukt/o⟦搏/o⟧:格闘;【運】レスリング;《転》闘い
-lukt/o por viv/o⟦搏/o 为 活/o⟧:【生】生存競争
-lukt/o/sport/o⟦搏/o/体ˢ/o⟧:格闘技
+lukt/art/o⟦斗/艺/o⟧:格闘技
+lukt/ej/o⟦斗/所/o⟧:【運】リング
+lukt/i⟦斗/i⟧:{Ｂ}［自］格闘する;【運】レスリングをする;《転》闘う
+lukt/ist/o⟦斗/家/o⟧:格闘家;【運】レスラー
+lukt/o⟦斗/o⟧:格闘;【運】レスリング;《転》闘い
+lukt/o por viv/o⟦斗/o 为 活/o⟧:【生】生存競争
+lukt/o/sport/o⟦斗/o/体ˢ/o⟧:格闘技
 lul/a⟦摇ᴸ/a⟧:ゆりかごのように揺れる
 lul/c^eval/o⟦摇ᴸ/马/o⟧:【遊】木馬,=balancc^evalo
 lul/e⟦摇ᴸ/e⟧:静かに揺れ動いて
@@ -28459,7 +28459,7 @@ oni/a⟦人ᴼ/a⟧:（一般・不特定の）人の,世人の
 oni/dir/e⟦人ᴼ/说/e⟧:うわさでは,俗説によれば
 oni/dir/o⟦人ᴼ/说/o⟧:うわさ,世評,>>famo
 on/ig/i⟦分/使/i⟧:［他］（数学的に）割る,分ける
-oniks/o⟦玛瑙/o⟧:{Ｏ}【鉱】シマメノウ（縞瑪瑙）,オニックス
+oniks/o⟦玉ᴼ/o⟧:{Ｏ}【鉱】シマメノウ（縞瑪瑙）,オニックス
 oni/n⟦人ᴼ/n⟧:（一般・不特定の）人を
 onisk/o⟦虾ᴼ/o⟧:【動】ワラジムシ（草鞋虫）（の類）
 onj/o:おばちゃん,>>onklino
@@ -31057,8 +31057,8 @@ poligini/o:一夫多妻,=pluredzineco;【動】一雄多雌
 poliglot/o:{Ｏ}ポリグロット（多言語を話す人）,博言家,=plurlingvulo
 poligon/o⟦多角/o⟧:{Ｏ}【植】タデ（蓼）（属）;【数】多角形,=plurangulo;《古》=fagopiro（ソバ）
 poliklinik/o⟦多ᴾ诊/o⟧:総合病院
-polikromi/a⟦彩ᴾ/a⟧:【美】多色装飾の;《稀》=>multkolora（多色の）
-polikromi/o⟦彩ᴾ/o⟧:【美】多色装飾,多色画法,ポリクロミー
+polikromi/a⟦多ᴾ色ᴷᴵ/a⟧:【美】多色装飾の;《稀》=>multkolora（多色の）
+polikromi/o⟦多ᴾ色ᴷᴵ/o⟧:【美】多色装飾,多色画法,ポリクロミー
 polimer/ig/i⟦多ᴾ链节/使/i⟧:［他］【化】重合させる
 polimer/ig^/i⟦多ᴾ链节/成/i⟧:［自］【化】重合する
 polimer/o⟦多ᴾ链节/o⟧:【化】重合体,ポリマー
@@ -32923,7 +32923,7 @@ radi/o/amator/a⟦射ᴿ/o/好/a⟧:アマチュア無線の
 radi/o/amator/a staci/o⟦射ᴿ/o/好/a 站/o⟧:アマチュア無線局
 radi/o/amator/o⟦射ᴿ/o/好/o⟧:アマチュア無線家
 radi/o/aparat/o⟦射ᴿ/o/器ᴬ/o⟧:ラジオ受信機;放射線装置
-radi/o/astronomi/o⟦射ᴿ/o/天ᴬ/o⟧:【天】電波天文学
+radi/o/astronomi/o⟦射ᴿ/o/星ᴬ学ᴺ/o⟧:【天】電波天文学
 radi/o/el/send/o⟦射ᴿ/o/出/送/o⟧:ラジオ放送
 radiofoni/o⟦射ᴿ声ᶠᴼᴿᴵ/o⟧:ラジオ放送,=radioelsendo;【通】無線電話
 radiofon/o⟦射ᴿ声ᶠᴼ/o⟧:=radioricevilo（ラジオ受信機）
@@ -51318,7 +51318,7 @@ latimeri/o⟦鱼ᴸᵀ/o⟧:【動】【PIV】La sola nun vivanta fis^o (Latimer
 latin/e:【PIV】En la latino.
 latin/ec/o⟦latin/性/o⟧:【PIV】1 Maniero, kiel iu persono skribas la latinon; kvalito de latina stilo. 2 La latina civilizacio.
 Latin/uj/o:【PIV】Latio.
-latir/ism/o⟦香豌豆/主义/o⟧:【医】【PIV】Paralizo, kau^zata de la venenaj semoj de kelkaj sp-oj (specioj) de latiro.
+latir/ism/o⟦豆ᴸᵀ/主义/o⟧:【医】【PIV】Paralizo, kau^zata de la venenaj semoj de kelkaj sp-oj (specioj) de latiro.
 latisim/o:【解】【PIV】Dorsa muskolo, la plej larg^a en la homa korpo (M. latissimus dorsi).
 latre/o⟦草ᴸᵀ/o⟧:【植】【PIV】G. (Genro) (Lathraea el skrofulariacoj) de senklorofilaj herboj, parazitantaj la radikojn de diversaspeciaj arboj; 7 sp-oj (specioj) el Eu^ropo k Azio.
 latron/o:【PIV】Krimemulo, rabisto.
@@ -51772,7 +51772,7 @@ marimb/o:【楽】【PIV】1 Primitiva ksilofono, konsistanta el objektoj skale 
 Mark-Au^reli/o:【PIV】Roma imperiestro k filozofo (121−180).
 mark/hav/a⟦标ᴹ/有/a⟧:【PIV】Surhavanta markon de firmo, garantiita, bonkvalita: markhava vino.
 markgraf/o:【PIV】= margrafo.
-marki/o⟦疆/o⟧:【史】【PIV】Regiono au^ provinco, kiu konsistigis limparton de imperio: la markio de Brandenburgio. -> markizo.
+marki/o⟦边区/o⟧:【史】【PIV】Regiono au^ provinco, kiu konsistigis limparton de imperio: la markio de Brandenburgio. -> markizo.
 markiz/ec/o⟦侯ᴹ/性/o⟧:【PIV】Titolo de markizo.
 marmor/i⟦大理石/i⟧:【PIV】(tr (transitiva)) Imiti per farboj la marmorajn vejnojn sur io: marmorumi murbazojn, paperon; volumo kun marmorumitaj tranc^partoj. Vd jaspi, vejni.
 marmoz/o⟦兽ᴹᴿ/o⟧:【動】【PIV】G. (Genro) (Marmosa) de malgrandaj mamuloj el la ordo de marsupiuloj, fam. (familio) de didelfedoj, kun longa vosto tre prenpova, k sen vera marsupio, aspektantaj kiel ratoj; vivas en S k C Ameriko k Meksiko. Vd didelfo.
@@ -60128,8 +60128,8 @@ mikroond/o⟦微波/o⟧:【理】【PIV】Elektromagneta ondo kun ondlongo inte
 port/ond/o⟦运/波/o⟧:【PIV】Altfrekvenca ondo 5, modulita per telegrafaj signaloj au^ telefoniaj kurentoj.
 s^ok/ond/o⟦震/波/o⟧:【理】【PIV】Ondo, kau^zata de objekto movig^anta pli rapide ol ondoj en la c^irkau^a medio. Vd mah^o.
 oksi/oni/o⟦氧/oni/o⟧:【PIV】Kvarvalenta oksigeno, -O ^+ ≺, trovig^anta en kelkaj kombinaj^oj.
-jasp/oniks/o⟦玉ᴶˢ/玛瑙/o⟧:【PIV】La plej pura kornokolora onikso, kun belaj verdaj strioj.
-sard/oniks/o⟦sard/玛瑙/o⟧:【地質】【PIV】Var. (Vari(aj^)o) de kalcedono lau^strukture simila al onikso, sed kun rug^ete brunaj paralelaj strioj de sardo, alternantaj kun alikoloraj strioj de alia mineralo. Vd agato, karneolo.
+jasp/oniks/o⟦玉ᴶˢ/玉ᴼ/o⟧:【PIV】La plej pura kornokolora onikso, kun belaj verdaj strioj.
+sard/oniks/o⟦sard/玉ᴼ/o⟧:【地質】【PIV】Var. (Vari(aj^)o) de kalcedono lau^strukture simila al onikso, sed kun rug^ete brunaj paralelaj strioj de sardo, alternantaj kun alikoloraj strioj de alia mineralo. Vd agato, karneolo.
 kovr/operac/o⟦盖/作战/o⟧:【PIV】Aera protektado de regiono per c^asaviadilaj patroloj por malebligi entrudig^on de malamikaj aviadiloj.
 sistem/operator/o⟦系/算子/o⟧:【PIV】(pp (se paroli pri) paketradio) Respondeculo de la mesag^kesto; mll (mallongigo): sisopo.
 jes/opini/a⟦对ᴶ/想/a⟧:【PIV】Havanta jesan opinion: krom escepto de unu, ili c^iuj estis jesopiniaj pri tio .

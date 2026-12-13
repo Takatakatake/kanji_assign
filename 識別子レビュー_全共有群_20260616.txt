@@ -1266,9 +1266,10 @@
   skunk          鼠ˢᴷ        F=1     piv     
   tuku           鼠ᵀ         F=1     piv     
 
-【豆】 35件
+【豆】 36件
   fab            豆          F=9     basic   
   fazeol         豆ᶠᶻ        F=3     basic   
+  latir          豆ᴸᵀ        F=5     pejvo   
   astragal       豆ᴬ         F=1     pejvo   
   citiz          豆ᶜ         F=1     pejvo   
   desmodi        豆ᴰ         F=1     pejvo   
@@ -3055,6 +3056,13 @@
   didaktik       教ᴰ         F=2     pejvo   
   pedagog        教ᴾ         F=2     pejvo   
 
+【玉】 5件
+  gem            玉          F=2     pejvo   
+  jasp           玉ᴶˢ        F=4     pejvo   
+  oniks          玉ᴼ         F=3     pejvo   
+  jad            玉ᴶ         F=2     pejvo   
+  jaspis         玉ᴶᴾ        F=1     pejvo   
+
 【禁】 5件
   tabu           禁          F=6     basic   
   prohibici      禁ᴾ         F=3     pejvo   
@@ -3124,13 +3132,6 @@
   ceremoni       式ᶜ         F=12    basic   
   formul         式ᶠ         F=6     basic   
   modal          式ᴹᴸ        F=3     pejvo   
-
-【女】 5件
-  in             女          F=359   suf     
-  feminism       女ᶠ         F=0     basic   
-  femin          女ᶠᴱ        F=4     pejvo   
-  ginek          女ᴳ         F=2     pejvo   
-  nj             女ᴺ         F=2     pejvo   【接尾】女性名や親族名から女性の愛称を作る
 
 【植】 5件
   plant          植          F=75    basic   
@@ -3860,12 +3861,6 @@
   hiperbol       曲ᴴ         F=3     pejvo   
   romanc         曲ᴿ         F=2     pejvo   
 
-【玉】 4件
-  gem            玉          F=2     pejvo   
-  jasp           玉ᴶˢ        F=4     pejvo   
-  jad            玉ᴶ         F=2     pejvo   
-  jaspis         玉ᴶᴾ        F=1     pejvo   
-
 【空】 4件
   spac           空          F=29    basic   
   vak            空ⱽ         F=12    basic   
@@ -4003,6 +3998,12 @@
   patrol         巡ᴾ         F=7     pejvo   
   turne          巡ᵀ         F=2     pejvo   
   rund           巡ᴿ         F=2     piv     巡回・見回り
+
+【女】 4件
+  in             女          F=359   suf     
+  femin          女ᶠᴱ        F=4     pejvo   
+  ginek          女ᴳ         F=2     pejvo   
+  nj             女ᴺ         F=2     pejvo   【接尾】女性名や親族名から女性の愛称を作る
 
 【商】 4件
   komerc         商          F=48    basic   
@@ -5257,11 +5258,6 @@
   ing            座          F=63    suf     
   tron           座ᵀ         F=11    pejvo   
   katedr         座ᴷ         F=3     pejvo   
-
-【彩】 3件
-  bunt           彩          F=4     pejvo   
-  loteri         彩ᴸ         F=3     pejvo   
-  polikromi      彩ᴾ         F=2     pejvo   
 
 【罪】 3件
   kulp           罪          F=22    basic   
@@ -7089,6 +7085,10 @@
   kork           塞          F=7     basic   
   plosiv         塞ᴾ         F=2     pejvo   
 
+【彩】 2件
+  bunt           彩          F=4     pejvo   
+  loteri         彩ᴸ         F=3     pejvo   
+
 【犀】 2件
   rinocer        犀          F=1     pejvo   
   tapir          犀ᵀ         F=1     pejvo   
@@ -7740,10 +7740,6 @@
 【哲】 2件
   filozof        哲          F=2     pejvo   
   filozofi       哲ᶠᴵ        F=4     basic   
-
-【天】 2件
-  paradiz        天          F=7     basic   
-  astronomi      天ᴬ         F=1     basic   
 
 【天使】 2件
   anĝel          天使         F=9     basic   
