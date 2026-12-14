@@ -20408,7 +20408,7 @@ krud/a kau^c^uk/o	粗/a 胶ᴷ/o	kruda kau^c^uko	粗a 胶ᴷo
 krud/a kolor/o	粗/a 色/o	kruda koloro	粗a 色o
 krud/a legom/o	粗/a 菜/o	kruda legomo	粗a 菜o
 krud/a ne/sci/o	粗/a 不/知/o	kruda nescio	粗a 不知o
-krud/a petrol/o	粗/a 油ᴾ/o	kruda petrolo	粗a 油ᴾo
+krud/a petrol/o	粗/a 岩ᴾ油/o	kruda petrolo	粗a 岩ᴾ油o
 krud/a silk/o	粗/a 丝/o	kruda silko	粗a 丝o
 krud/a stil/o	粗/a 风ˢ/o	kruda stilo	粗a 风ˢo
 krud/a suker/o	粗/a 糖/o	kruda sukero	粗a 糖o
@@ -21399,7 +21399,7 @@ laminat/il/ar/o	轧ᴸ/具/群/o	laminatilaro	轧ᴸ具群o
 laminat/il/o	轧ᴸ/具/o	laminatilo	轧ᴸ具o
 lami/o	野芝麻/o	lamio	野芝麻o
 lam/o	跛/o	lamo	跛o
-lamp/a petrol/o	灯/a 油ᴾ/o	lampa petrolo	灯a 油ᴾo
+lamp/a petrol/o	灯/a 岩ᴾ油/o	lampa petrolo	灯a 岩ᴾ油o
 lamp/et/o	灯/小/o	lampeto	灯小o
 lamp/ing/o	灯/座/o	lampingo	灯座o
 lampion/o	lampion/o	lampiono	lampiono
@@ -22165,7 +22165,7 @@ likv/a/kristal/a ekran/o	液/a/晶/a 屏/o	likvakristala ekrano	液a晶a 屏o
 likv/a/kristal/a televid/il/o	液/a/晶/a 视/具/o	likvakristala televidilo	液a晶a 视具o
 likv/a kristal/o	液/a 晶/o	likva kristalo	液a 晶o
 likv/a natur/a gas/o	液/a 然/a 气ᴳ/o	likva natura gaso	液a 然a 气ᴳo
-likv/a petrol/a gas/o	液/a 油ᴾ/a 气ᴳ/o	likva petrola gaso	液a 油ᴾa 气ᴳo
+likv/a petrol/a gas/o	液/a 岩ᴾ油/a 气ᴳ/o	likva petrola gaso	液a 岩ᴾ油a 气ᴳo
 likv/a stat/o	液/a 态/o	likva stato	液a 态o
 likvid/ad/o	清ᴸ/行/o	likvidado	清ᴸ行o
 likvid/ant/o	清ᴸ/在/o	likvidanto	清ᴸ在o
@@ -27251,7 +27251,7 @@ ne/obe/em/a	不/服/倾/a	neobeema	不服倾a
 ne/oficial/a	不/官/a	neoficiala	不官a
 ne/oksid/ebl/a	不/氧化/可/a	neoksidebla	不氧化可a
 ne/okup/it/a	不/占/受/a	neokupita	不占受a
-neo/lit/ik/o	新ᴺᴱ/石ᴸᵀ/学ᴵ/o	neolitiko	新ᴺᴱ石ᴸᵀ学ᴵo
+neo/lit/ik/o	新ᴺᴱ/石ᴸᵀ/纪/o	neolitiko	新ᴺᴱ石ᴸᵀ纪o
 neo/log/ism/o	新ᴺᴱ/话ᴸ/主义/o	neologismo	新ᴺᴱ话ᴸ主义o
 neon/lamp/o	气ᴺ/灯/o	neonlampo	气ᴺ灯o
 neon/lum/o	气ᴺ/光/o	neonlumo	气ᴺ光o
@@ -29073,7 +29073,7 @@ pal/eg/a	苍/巨/a	palega	苍巨a
 paleocen/o	paleocen/o	paleoceno	paleoceno
 pale/o/grafi/o	古ᴾᴬ/o/志ᴳ/o	paleografio	古ᴾᴬo志ᴳo
 pale/o/graf/o	古ᴾᴬ/o/记ᴳ/o	paleografo	古ᴾᴬo记ᴳo
-paleo/lit/ik/o	古ᴾ/石ᴸᵀ/学ᴵ/o	paleolitiko	古ᴾ石ᴸᵀ学ᴵo
+paleo/lit/ik/o	古ᴾ/石ᴸᵀ/纪/o	paleolitiko	古ᴾ石ᴸᵀ纪o
 paleont/o/logi/o	古ᴾ在ᴼ/o/学ᴸᴳ/o	paleontologio	古ᴾ在ᴼo学ᴸᴳo
 paleont/o/log/o	古ᴾ在ᴼ/o/学家/o	paleontologo	古ᴾ在ᴼo学家o
 paleozoik/a	古生/a	paleozoika	古生a
@@ -30171,23 +30171,23 @@ petol/ul/o	玩ᴾ/者/o	petolulo	玩ᴾ者o
 pet/o/skrib/o	求/o/书ˢ/o	petoskribo	求o书ˢo
 Petrark/o	Petrark/o	Petrarko	Petrarko
 Petr/o	Petr/o	Petro	Petro
-petrol/a	油ᴾ/a	petrola	油ᴾa
-petrol/a cistern/o	油ᴾ/a 池/o	petrola cisterno	油ᴾa 池o
-petrol/a eter/o	油ᴾ/a eter/o	petrola etero	油ᴾa etero
-petrol/aj^/o	油ᴾ/物/o	petrolaj^o	油ᴾ物o
-petrol/a kriz/o	油ᴾ/a 危ᴷ/o	petrola krizo	油ᴾa 危ᴷo
-petrol/a rezerv/o/kvant/o	油ᴾ/a 储/o/量/o	petrola rezervokvanto	油ᴾa 储o量o
-petrol/don/a	油ᴾ/给/a	petroldona	油ᴾ给a
-petrol/font/o	油ᴾ/泉/o	petrolfonto	油ᴾ泉o
-petrol/industri/o	油ᴾ/业/o	petrolindustrio	油ᴾ业o
-petrol/kamp/o	油ᴾ/田/o	petrolkampo	油ᴾ田o
-petrol/lamp/o	油ᴾ/灯/o	petrollampo	油ᴾ灯o
-petrol/o	油ᴾ/o	petrolo	油ᴾo
-petrol/proviz/o	油ᴾ/供ᴾ/o	petrolprovizo	油ᴾ供ᴾo
-petrol/put/o	油ᴾ/井/o	petrolputo	油ᴾ井o
-petrol/rafin/ej/o	油ᴾ/精ᴿ/所/o	petrolrafinejo	油ᴾ精ᴿ所o
-petrol/ric^/a	油ᴾ/富/a	petrolric^a	油ᴾ富a
-petrol/s^ip/o	油ᴾ/船/o	petrols^ipo	油ᴾ船o
+petrol/a	岩ᴾ油/a	petrola	岩ᴾ油a
+petrol/a cistern/o	岩ᴾ油/a 池/o	petrola cisterno	岩ᴾ油a 池o
+petrol/a eter/o	岩ᴾ油/a eter/o	petrola etero	岩ᴾ油a etero
+petrol/aj^/o	岩ᴾ油/物/o	petrolaj^o	岩ᴾ油物o
+petrol/a kriz/o	岩ᴾ油/a 危ᴷ/o	petrola krizo	岩ᴾ油a 危ᴷo
+petrol/a rezerv/o/kvant/o	岩ᴾ油/a 储/o/量/o	petrola rezervokvanto	岩ᴾ油a 储o量o
+petrol/don/a	岩ᴾ油/给/a	petroldona	岩ᴾ油给a
+petrol/font/o	岩ᴾ油/泉/o	petrolfonto	岩ᴾ油泉o
+petrol/industri/o	岩ᴾ油/业/o	petrolindustrio	岩ᴾ油业o
+petrol/kamp/o	岩ᴾ油/田/o	petrolkampo	岩ᴾ油田o
+petrol/lamp/o	岩ᴾ油/灯/o	petrollampo	岩ᴾ油灯o
+petrol/o	岩ᴾ油/o	petrolo	岩ᴾ油o
+petrol/proviz/o	岩ᴾ油/供ᴾ/o	petrolprovizo	岩ᴾ油供ᴾo
+petrol/put/o	岩ᴾ油/井/o	petrolputo	岩ᴾ油井o
+petrol/rafin/ej/o	岩ᴾ油/精ᴿ/所/o	petrolrafinejo	岩ᴾ油精ᴿ所o
+petrol/ric^/a	岩ᴾ油/富/a	petrolric^a	岩ᴾ油富a
+petrol/s^ip/o	岩ᴾ油/船/o	petrols^ipo	岩ᴾ油船o
 petromiz/o	鱼ᴾᵀ/o	petromizo	鱼ᴾᵀo
 petrosel/i	香芹/i	petroseli	香芹i
 petrosel/o	香芹/o	petroselo	香芹o
@@ -33487,7 +33487,7 @@ reg^/land/o	王/国/o	reg^lando	王国o
 reg^/o	王/o	reg^o	王o
 reg^/o de la best/oj	王/o 从 la 兽/oj	reg^o de la bestoj	王o 从 la 兽oj
 reg^/o de la bird/oj	王/o 从 la 鸟/oj	reg^o de la birdoj	王o 从 la 鸟oj
-reg^/o de petrol/o	王/o 从 油ᴾ/o	reg^o de petrolo	王o 从 油ᴾo
+reg^/o de petrol/o	王/o 从 岩ᴾ油/o	reg^o de petrolo	王o 从 岩ᴾ油o
 reg^/o/filik/o	王/o/羊齿/o	reg^ofiliko	王o羊齿o
 reg^/o/krab/o	王/o/蟹/o	reg^okrabo	王o蟹o
 re/g^ust/ig/i	再/正/使/i	reg^ustigi	再正使i
@@ -38328,7 +38328,7 @@ sub/log^/at/ec/o	下/住/被/性/o	sublog^ateco	下住被性o
 sub/majstr/o	下/师/o	submajstro	下师o
 sub/mar/a	下/海/a	submara	下海a
 sub/mar/a kabl/o	下/海/a 缆/o	submara kablo	下海a 缆o
-sub/mar/a petrol/kamp/o	下/海/a 油ᴾ/田/o	submara petrolkampo	下海a 油ᴾ田o
+sub/mar/a petrol/kamp/o	下/海/a 岩ᴾ油/田/o	submara petrolkampo	下海a 岩ᴾ油田o
 sub/mar/a vulkan/o	下/海/a 火山/o	submara vulkano	下海a 火山o
 sub mar/nivel/o	下 海/平ᴺ/o	sub marnivelo	下 海平ᴺo
 sub/mar/s^ip/o	下/海/船/o	submars^ipo	下海船o
@@ -40501,7 +40501,7 @@ testud/o	龟/o	testudo	龟o
 testud/s^el/o	龟/壳/o	testuds^elo	龟壳o
 tetan/o	强直/o	tetano	强直o
 te/tas/o	茶/杯ᵀ/o	tetaso	茶杯ᵀo
-tetra/o	野鸡/o	tetrao	野鸡o
+tetra/o	野鸡ᵀ/o	tetrao	野鸡ᵀo
 tetraon/o	鸟ᵀᵀ/o	tetraono	鸟ᵀᵀo
 tetr/o	琴鸡/o	tetro	琴鸡o
 te/uj/o	茶/器/o	teujo	茶器o
@@ -45954,7 +45954,7 @@ bombicil/o	鸟ᴮᴹ/o	bombicilo	鸟ᴮᴹo
 bombinator/o	蛙ᴮᵀ/o	bombinatoro	蛙ᴮᵀo
 Bonapart/ist/o	Bonapart/ist/o	Bonapartisto	Bonapartisto
 Bonaventur/o	Bonaventur/o	Bonaventuro	Bonaventuro
-bonazi/o	鸟ᴮᶻ/o	bonazio	鸟ᴮᶻo
+bonazi/o	野鸡/o	bonazio	野鸡o
 boned/o	boned/o	bonedo	bonedo
 Bon/esper/a	Bon/esper/a	Bonespera	Bonespera
 bong/oj	bong/oj	bongoj	bongoj
@@ -47325,7 +47325,7 @@ epinefrin/o	epinefrin/o	epinefrino	epinefrino
 nor-epinefrin/o	nor-epinefrin/o	nor-epinefrino	nor-epinefrino
 epiornit/o/form/aj	隆鸟/o/形/aj	epiornitoformaj	隆鸟o形aj
 epipaktid/o	兰ᴱᴾ/o	epipaktido	兰ᴱᴾo
-epi/paleo/lit/ik/o	后ᴱ/古ᴾ/石ᴸᵀ/学ᴵ/o	epipaleolitiko	后ᴱ古ᴾ石ᴸᵀ学ᴵo
+epi/paleo/lit/ik/o	后ᴱ/古ᴾ/石ᴸᵀ/纪/o	epipaleolitiko	后ᴱ古ᴾ石ᴸᵀ纪o
 epiplo/o	epiplo/o	epiploo	epiploo
 epir/o/genez/o	epir/o/源ᴳ/o	epirogenezo	epiro源ᴳo
 epir/o/genez/a	epir/o/源ᴳ/a	epirogeneza	epiro源ᴳa
@@ -47962,7 +47962,7 @@ fortik/ec/o	坚ᶠᵀ/性/o	fortikeco	坚ᶠᵀ性o
 fortik/ig^/i	坚ᶠᵀ/成/i	fortikig^i	坚ᶠᵀ成i
 fortun/a	运ᶠ/a	fortuna	运ᶠa
 Fortunat/o	Fortunat/o	Fortunato	Fortunato
-fortunel/o	木ᶠᴿ/o	fortunelo	木ᶠᴿo
+fortunel/o	柑ᶠ/o	fortunelo	柑ᶠo
 foru/o	foru/o	foruo	foruo
 fos/eg/o	掘/巨/o	fosego	掘巨o
 fos/et/o	掘/小/o	foseto	掘小o
@@ -51733,7 +51733,7 @@ mang^/o/met/o	食/o/置/o	mang^ometo	食o置o
 manier/a	式/a	maniera	式a
 manier/e	式/e	maniere	式e
 manier/ist/o	式/家/o	manieristo	式家o
-manihot/o	草ᴹᴴ/o	manihoto	草ᴹᴴo
+manihot/o	薯ᴹᴴ/o	manihoto	薯ᴹᴴo
 Manih^e/o	Manih^e/o	Manih^eo	Manih^eo
 Manih^e/an/o	Manih^e/an/o	Manih^eano	Manih^eano
 Manih^e/ism/o	Manih^e/ism/o	Manih^eismo	Manih^eismo
@@ -51987,7 +51987,7 @@ mezere/o	木ᴹᶻ/o	mezereo	木ᴹᶻo
 mez/o/cefal/o	中/o/头ᶜ/o	mezocefalo	中o头ᶜo
 mez/o/derm/o	中/o/皮ᴰ/o	mezodermo	中o皮ᴰo
 mezokarp/o	mezokarp/o	mezokarpo	mezokarpo
-mez/o/lit/ik/o	中/o/石ᴸᵀ/学ᴵ/o	mezolitiko	中o石ᴸᵀ学ᴵo
+mez/o/lit/ik/o	中/o/石ᴸᵀ/纪/o	mezolitiko	中o石ᴸᵀ纪o
 mez/o/mer/o	中/o/链节/o	mezomero	中o链节o
 mez/o/mer/ec/o	中/o/链节/性/o	mezomereco	中o链节性o
 mez/o/mer/ism/o	中/o/链节/主义/o	mezomerismo	中o链节主义o
@@ -53661,7 +53661,7 @@ poli/morf/ec/o	多ᴾ/形ᴹ/性/o	polimorfeco	多ᴾ形ᴹ性o
 poli/morf/ism/o	多ᴾ/形ᴹ/主义/o	polimorfismo	多ᴾ形ᴹ主义o
 Polinik/o	Polinik/o	Poliniko	Poliniko
 poli/nukle/a	多ᴾ/核ᴺ/a	polinuklea	多ᴾ核ᴺa
-poliplektr/o	鸟ᴾᴼᴸ/o	poliplektro	鸟ᴾᴼᴸo
+poliplektr/o	野鸡ᴾ/o	poliplektro	野鸡ᴾo
 poli/ploid/a	多ᴾ/倍ᴾ/a	poliploida	多ᴾ倍ᴾa
 poli/pod/i/o	多ᴾ/足ᴾᴼ/i/o	polipodio	多ᴾ足ᴾᴼio
 polipor/o	茸ᴾᴾ/o	poliporo	茸ᴾᴾo
@@ -60292,7 +60292,7 @@ ne/pet/eg/ebl/a	不/求/巨/可/a	nepetegebla	不求巨可a
 ne/el/pet/ebl/a	不/出/求/可/a	neelpetebla	不出求可a
 help/pet/i	助/求/i	helppeti	助求i
 sen/petal/ul/oj	无/瓣ᴾ/者/oj	senpetaluloj	无瓣ᴾ者oj
-dizel/petrol/o	柴油/油ᴾ/o	dizelpetrolo	柴油油ᴾo
+dizel/petrol/o	柴油/岩ᴾ油/o	dizelpetrolo	柴油岩ᴾ油o
 radik/petrosel/o	根/香芹/o	radikpetroselo	根香芹o
 lau^/pez/e	按/重/e	lau^peze	按重e
 karg/o/pez/o	货ᴷ/o/重/o	kargopezo	货ᴷo重o

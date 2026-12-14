@@ -35,6 +35,12 @@ if(((DispGet 'tri') + (DispGet 'lob') + (DispGet 'insekt')) -cne (DispGet 'trilo
   throw 'Learner trilobite display or the ordinary participle changed'
 }
 $hsep['tri/lob/it/oj'] = @{it=(DispGet 'insekt')}
+# Four period names only. Keep the original ik segment and the linking o in mez/o/lit/ik/o.
+if((DispGet 'ik') -cne '学ᴵ' -or (DispGet 'epok') -cne '纪'){ throw 'Period marker or ordinary ik changed' }
+foreach($age in @('neo/lit/ik/o','paleo/lit/ik/o','epi/paleo/lit/ik/o','mez/o/lit/ik/o')){
+  if($hsep[$age]['lit'] -cne '石ᴸᵀ' -or $hsep[$age].ContainsKey('ik')){ throw "Conflicting period exception: $age" }
+  $hsep[$age]['ik'] = (DispGet 'epok')
+}
 # Preserve each dictionary's segmentation. Only the reviewed opposite and antiparticle readings share 反ᴬ.
 foreach($oppositeHead in @('anti/korpuskl/o','anti/materi/o','anti/nomi/o','anti/nomi/a','anti/neu^trin/o','anti/partikl/o',
     'anti/pod/a','anti/pod/o','anti/pod/ul/oj','anti/prot/on/o','anti/tez/o','anti/neu^tr/on/o','anti/neu^tron/o')){

@@ -102,6 +102,11 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                 owners = disp2root.get(k)
                 if not owners or s in owners:
                     continue
+                # 2026-12-14　時代名の4語だけは ik の位置に epok の字を置く。
+                if ed == '学習者版' and (s, k) == ('ik', '纪') and owners == {'epok'} and head in {
+                    'neo/lit/ik/o', 'paleo/lit/ik/o', 'epi/paleo/lit/ik/o', 'mez/o/lit/ik/o'
+                }:
+                    continue
                 key = (s, k)
                 if key in seen:
                     continue
