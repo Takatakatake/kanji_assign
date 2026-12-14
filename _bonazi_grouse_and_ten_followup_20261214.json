@@ -1,0 +1,871 @@
+{
+  "approval": "11語根の採用と鳥の tetra の識別子調整",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-14",
+  "changes": [
+    {
+      "root": "trigonometri",
+      "old_k": "三角",
+      "new_k": "三角ᵀᴿ测ᴹᵀ",
+      "old_disp": "三角",
+      "new_disp": "三角ᵀᴿ测ᴹᵀ",
+      "old_row": {
+        "root": "trigonometri",
+        "kanji": "三角",
+        "id": "",
+        "id_super": "",
+        "disp": "三角",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "三角"
+      },
+      "new_row": {
+        "root": "trigonometri",
+        "kanji": "三角ᵀᴿ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "三角ᵀᴿ测ᴹᵀ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "三角ᵀᴿ测ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "petrol",
+      "old_k": "油",
+      "new_k": "岩ᴾ油",
+      "old_disp": "油ᴾ",
+      "new_disp": "岩ᴾ油",
+      "old_row": {
+        "root": "petrol",
+        "kanji": "油",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "油ᴾ",
+        "band": "basic",
+        "F": "23",
+        "groupkey": "油"
+      },
+      "new_row": {
+        "root": "petrol",
+        "kanji": "岩ᴾ油",
+        "id": "",
+        "id_super": "",
+        "disp": "岩ᴾ油",
+        "band": "basic",
+        "F": "23",
+        "groupkey": "岩ᴾ油"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ideologi",
+      "old_k": "观",
+      "new_k": "意学ᴸᴳ",
+      "old_disp": "观ᴵ",
+      "new_disp": "意学ᴸᴳ",
+      "old_row": {
+        "root": "ideologi",
+        "kanji": "观",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "观ᴵ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "观"
+      },
+      "new_row": {
+        "root": "ideologi",
+        "kanji": "意学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "意学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "意学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fortunel",
+      "old_k": "木",
+      "new_k": "柑",
+      "old_disp": "木ᶠᴿ",
+      "new_disp": "柑ᶠ",
+      "old_row": {
+        "root": "fortunel",
+        "kanji": "木",
+        "id": "fr",
+        "id_super": "ᶠᴿ",
+        "disp": "木ᶠᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "fortunel",
+        "kanji": "柑",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "柑ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柑"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "manihot",
+      "old_k": "草",
+      "new_k": "薯",
+      "old_disp": "草ᴹᴴ",
+      "new_disp": "薯ᴹᴴ",
+      "old_row": {
+        "root": "manihot",
+        "kanji": "草",
+        "id": "mh",
+        "id_super": "ᴹᴴ",
+        "disp": "草ᴹᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "manihot",
+        "kanji": "薯",
+        "id": "mh",
+        "id_super": "ᴹᴴ",
+        "disp": "薯ᴹᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "薯"
+      },
+      "new_id": "mh",
+      "k_changed": true
+    },
+    {
+      "root": "paleolitik",
+      "old_k": "古ᴾ石ᴸᵀ学ᴵ",
+      "new_k": "古ᴾ石ᴸᵀ纪",
+      "old_disp": "古ᴾ石ᴸᵀ学ᴵ",
+      "new_disp": "古ᴾ石ᴸᵀ纪",
+      "old_row": {
+        "root": "paleolitik",
+        "kanji": "古ᴾ石ᴸᵀ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ石ᴸᵀ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾ石ᴸᵀ学ᴵ"
+      },
+      "new_row": {
+        "root": "paleolitik",
+        "kanji": "古ᴾ石ᴸᵀ纪",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ石ᴸᵀ纪",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "古ᴾ石ᴸᵀ纪"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mezolitik",
+      "old_k": "中石ᴸᵀ学ᴵ",
+      "new_k": "中石ᴸᵀ纪",
+      "old_disp": "中石ᴸᵀ学ᴵ",
+      "new_disp": "中石ᴸᵀ纪",
+      "old_row": {
+        "root": "mezolitik",
+        "kanji": "中石ᴸᵀ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "中石ᴸᵀ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "中石ᴸᵀ学ᴵ"
+      },
+      "new_row": {
+        "root": "mezolitik",
+        "kanji": "中石ᴸᵀ纪",
+        "id": "",
+        "id_super": "",
+        "disp": "中石ᴸᵀ纪",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "中石ᴸᵀ纪"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "neolitik",
+      "old_k": "新ᴺᴱ石ᴸᵀ学ᴵ",
+      "new_k": "新ᴺᴱ石ᴸᵀ纪",
+      "old_disp": "新ᴺᴱ石ᴸᵀ学ᴵ",
+      "new_disp": "新ᴺᴱ石ᴸᵀ纪",
+      "old_row": {
+        "root": "neolitik",
+        "kanji": "新ᴺᴱ石ᴸᵀ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "新ᴺᴱ石ᴸᵀ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新ᴺᴱ石ᴸᵀ学ᴵ"
+      },
+      "new_row": {
+        "root": "neolitik",
+        "kanji": "新ᴺᴱ石ᴸᵀ纪",
+        "id": "",
+        "id_super": "",
+        "disp": "新ᴺᴱ石ᴸᵀ纪",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新ᴺᴱ石ᴸᵀ纪"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "epipaleolitik",
+      "old_k": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+      "new_k": "后ᴱ古ᴾ石ᴸᵀ纪",
+      "old_disp": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+      "new_disp": "后ᴱ古ᴾ石ᴸᵀ纪",
+      "old_row": {
+        "root": "epipaleolitik",
+        "kanji": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "后ᴱ古ᴾ石ᴸᵀ学ᴵ"
+      },
+      "new_row": {
+        "root": "epipaleolitik",
+        "kanji": "后ᴱ古ᴾ石ᴸᵀ纪",
+        "id": "",
+        "id_super": "",
+        "disp": "后ᴱ古ᴾ石ᴸᵀ纪",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "后ᴱ古ᴾ石ᴸᵀ纪"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "poliplektr",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᴾᴼᴸ",
+      "new_disp": "野鸡ᴾ",
+      "old_row": {
+        "root": "poliplektr",
+        "kanji": "鸟",
+        "id": "pol",
+        "id_super": "ᴾᴼᴸ",
+        "disp": "鸟ᴾᴼᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "poliplektr",
+        "kanji": "野鸡",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "野鸡ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "野鸡"
+      },
+      "new_id": "p",
+      "k_changed": true
+    },
+    {
+      "root": "bonazi",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᴮᶻ",
+      "new_disp": "野鸡",
+      "old_row": {
+        "root": "bonazi",
+        "kanji": "鸟",
+        "id": "bz",
+        "id_super": "ᴮᶻ",
+        "disp": "鸟ᴮᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "bonazi",
+        "kanji": "野鸡",
+        "id": "",
+        "id_super": "",
+        "disp": "野鸡",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "野鸡"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tetra",
+      "old_k": "野鸡",
+      "new_k": "野鸡",
+      "old_disp": "野鸡",
+      "new_disp": "野鸡ᵀ",
+      "old_row": {
+        "root": "tetra",
+        "kanji": "野鸡",
+        "id": "",
+        "id_super": "",
+        "disp": "野鸡",
+        "band": "pejvo",
+        "F": "7",
+        "groupkey": "野鸡"
+      },
+      "new_row": {
+        "root": "tetra",
+        "kanji": "野鸡",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "野鸡ᵀ",
+        "band": "pejvo",
+        "F": "7",
+        "groupkey": "野鸡"
+      },
+      "new_id": "t",
+      "k_changed": false
+    }
+  ],
+  "assignment_roots": [
+    "trigonometri",
+    "petrol",
+    "ideologi",
+    "fortunel",
+    "manihot",
+    "paleolitik",
+    "mezolitik",
+    "neolitik",
+    "epipaleolitik",
+    "poliplektr",
+    "bonazi"
+  ],
+  "identifier_only_roots": [
+    "tetra"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "trigonometri": {
+      "root": "trigonometri",
+      "k": "三角ᵀᴿ测ᴹᵀ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "19",
+      "lat": "12",
+      "E": "0.6316",
+      "D": "19",
+      "P": "0.324"
+    },
+    "petrol": {
+      "root": "petrol",
+      "k": "岩ᴾ油",
+      "band": "basic",
+      "br": "0",
+      "F": "23",
+      "st": "16",
+      "lat": "6",
+      "E": "0.375",
+      "D": "16",
+      "P": "-1.691"
+    },
+    "ideologi": {
+      "root": "ideologi",
+      "k": "意学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "21",
+      "lat": "8",
+      "E": "0.381",
+      "D": "21",
+      "P": "1.986"
+    },
+    "fortunel": {
+      "root": "fortunel",
+      "k": "柑",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.060"
+    },
+    "manihot": {
+      "root": "manihot",
+      "k": "薯",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "0.776"
+    },
+    "paleolitik": {
+      "root": "paleolitik",
+      "k": "古ᴾ石ᴸᵀ纪",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "5"
+    },
+    "mezolitik": {
+      "root": "mezolitik",
+      "k": "中石ᴸᵀ纪",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "9",
+      "E": "0.6",
+      "D": "15",
+      "P": "5"
+    },
+    "neolitik": {
+      "root": "neolitik",
+      "k": "新ᴺᴱ石ᴸᵀ纪",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "8",
+      "E": "0.3333",
+      "D": "24",
+      "P": "5"
+    },
+    "epipaleolitik": {
+      "root": "epipaleolitik",
+      "k": "后ᴱ古ᴾ石ᴸᵀ纪",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "22",
+      "lat": "13",
+      "E": "0.5909",
+      "D": "22",
+      "P": "5"
+    },
+    "poliplektr": {
+      "root": "poliplektr",
+      "k": "野鸡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "10",
+      "E": "0.5556",
+      "D": "18",
+      "P": "0.940"
+    },
+    "bonazi": {
+      "root": "bonazi",
+      "k": "野鸡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "6",
+      "E": "0.3333",
+      "D": "18",
+      "P": "1.007"
+    },
+    "tetra": {
+      "root": "tetra",
+      "k": "野鸡",
+      "band": "pejvo",
+      "br": "1",
+      "F": "7",
+      "st": "18",
+      "lat": "5",
+      "E": "0.278",
+      "D": "18",
+      "P": "-0.363"
+    }
+  },
+  "expected_master_classification": {
+    "trigonometri": "content",
+    "petrol": "content",
+    "ideologi": "content",
+    "fortunel": "piv",
+    "manihot": "piv",
+    "paleolitik": "piv",
+    "mezolitik": "piv",
+    "neolitik": "piv",
+    "epipaleolitik": "piv",
+    "poliplektr": "piv",
+    "bonazi": "piv",
+    "tetra": "pejvo"
+  },
+  "verification_controls": {
+    "trigon": "三角ᵀᴿ",
+    "fazan": "野鸡ᶠ",
+    "urogal": "野鸡ᵁ",
+    "tajfun": "风ᵀ",
+    "tifon": "风ᵀᶠ",
+    "recit": "再引",
+    "akronim": "锐名ᴼ",
+    "ideolog": "意学家",
+    "logi": "学ᴸᴳ",
+    "epok": "纪",
+    "petr": "岩ᴾ",
+    "ol": "比",
+    "ole": "油",
+    "maniok": "薯",
+    "citrus": "柑",
+    "tetr": "琴鸡",
+    "tetraon": "鸟ᵀᵀ",
+    "bantam": "鸡ᴮ"
+  },
+  "explicit_keep": {
+    "tifon": "风ᵀᶠ",
+    "tajfun": "风ᵀ",
+    "recit": "再引",
+    "akronim": "锐名ᴼ"
+  },
+  "retained_reasons": {
+    "tifon": "台風を表す。音に寄る「台」を省き、同義の tajfun と風の字を共用する。",
+    "tajfun": "台風を表す。短い識別子のまま tifon と区別できる。",
+    "recit": "再び引用する意味と暗唱する意味を一つの表記で受け、re＋cit の字との対応を保つ。",
+    "akronim": "頭字語。7月19日の判断を引き継ぎ、akro 系で锐を共用する。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "野鸡": "bonazi"
+  },
+  "versioned_readings": {
+    "野鸡o": {
+      "current": "bonazio",
+      "fixed": "tetrao"
+    },
+    "三角o": {
+      "current": "triangulo",
+      "fixed": "trigonometrio"
+    }
+  },
+  "decision_history": [
+    "2026-12-14　11語根を採用。鳥の tetra の識別子1件を連動調整。",
+    "「三角ᵀᴿ」は既存識別子を継承する。独立語根と複合語の字面が重なることだけでは識別子を追加しない。",
+    "石器時代の4見出しに限り、分解を変えず ik の位置を纪とする。ik 一般の学ᴵと epok＝纪 は維持する。"
+  ],
+  "retired_identifiers": {
+    "petrol": {
+      "k": "油",
+      "id": "p",
+      "band": "basic",
+      "F": 23,
+      "P": -2.603
+    },
+    "ideologi": {
+      "k": "观",
+      "id": "i",
+      "band": "basic",
+      "F": 0,
+      "P": 0.2
+    },
+    "fortunel": {
+      "k": "木",
+      "id": "fr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "manihot": {
+      "k": "草",
+      "id": "mh",
+      "band": "piv",
+      "F": 1,
+      "P": -0.026
+    },
+    "poliplektr": {
+      "k": "鸟",
+      "id": "pol",
+      "band": "piv",
+      "F": 1,
+      "P": -0.793
+    },
+    "bonazi": {
+      "k": "鸟",
+      "id": "bz",
+      "band": "piv",
+      "F": 1,
+      "P": -0.553
+    }
+  },
+  "retired_whole_displays": {
+    "三角": "trigonometri",
+    "古ᴾ石ᴸᵀ学ᴵ": "paleolitik",
+    "中石ᴸᵀ学ᴵ": "mezolitik",
+    "新ᴺᴱ石ᴸᵀ学ᴵ": "neolitik",
+    "后ᴱ古ᴾ石ᴸᵀ学ᴵ": "epipaleolitik"
+  },
+  "reverse_compatibility": {
+    "油ᴾ": "petrol",
+    "观ᴵ": "ideologi",
+    "木ᶠᴿ": "fortunel",
+    "草ᴹᴴ": "manihot",
+    "古ᴾ石ᴸᵀ学ᴵ": "paleolitik",
+    "中石ᴸᵀ学ᴵ": "mezolitik",
+    "新ᴺᴱ石ᴸᵀ学ᴵ": "neolitik",
+    "后ᴱ古ᴾ石ᴸᵀ学ᴵ": "epipaleolitik",
+    "鸟ᴾᴼᴸ": "poliplektr",
+    "鸟ᴮᶻ": "bonazi"
+  },
+  "edition_proofs": [
+    {
+      "line": 14881,
+      "learner_rendered_head": "ide/o/logi/a⟦意/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "ideologi/a⟦意学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 14882,
+      "learner_rendered_head": "ide/o/logi/o⟦意/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "ideologi/o⟦意学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 20408,
+      "learner_rendered_head": "krud/a petrol/o⟦粗/a 岩ᴾ油/o⟧",
+      "academic_rendered_head": "krud/a petrol/o⟦粗/a 岩ᴾ油/o⟧"
+    },
+    {
+      "line": 21399,
+      "learner_rendered_head": "lamp/a petrol/o⟦灯/a 岩ᴾ油/o⟧",
+      "academic_rendered_head": "lamp/a petrol/o⟦灯/a 岩ᴾ油/o⟧"
+    },
+    {
+      "line": 22165,
+      "learner_rendered_head": "likv/a petrol/a gas/o⟦液/a 岩ᴾ油/a 气ᴳ/o⟧",
+      "academic_rendered_head": "likv/a petrol/a gas/o⟦液/a 岩ᴾ油/a 气ᴳ/o⟧"
+    },
+    {
+      "line": 27251,
+      "learner_rendered_head": "neo/lit/ik/o⟦新ᴺᴱ/石ᴸᵀ/纪/o⟧",
+      "academic_rendered_head": "neolitik/o⟦新ᴺᴱ石ᴸᵀ纪/o⟧"
+    },
+    {
+      "line": 29073,
+      "learner_rendered_head": "paleo/lit/ik/o⟦古ᴾ/石ᴸᵀ/纪/o⟧",
+      "academic_rendered_head": "paleolitik/o⟦古ᴾ石ᴸᵀ纪/o⟧"
+    },
+    {
+      "line": 30171,
+      "learner_rendered_head": "petrol/a⟦岩ᴾ油/a⟧",
+      "academic_rendered_head": "petrol/a⟦岩ᴾ油/a⟧"
+    },
+    {
+      "line": 30172,
+      "learner_rendered_head": "petrol/a cistern/o⟦岩ᴾ油/a 池/o⟧",
+      "academic_rendered_head": "petrol/a cistern/o⟦岩ᴾ油/a 池/o⟧"
+    },
+    {
+      "line": 30173,
+      "learner_rendered_head": "petrol/a eter/o⟦岩ᴾ油/a eter/o⟧",
+      "academic_rendered_head": "petrol/a eter/o⟦岩ᴾ油/a eter/o⟧"
+    },
+    {
+      "line": 30174,
+      "learner_rendered_head": "petrol/aj^/o⟦岩ᴾ油/物/o⟧",
+      "academic_rendered_head": "petrol/aj^/o⟦岩ᴾ油/物/o⟧"
+    },
+    {
+      "line": 30175,
+      "learner_rendered_head": "petrol/a kriz/o⟦岩ᴾ油/a 危ᴷ/o⟧",
+      "academic_rendered_head": "petrol/a kriz/o⟦岩ᴾ油/a 危ᴷ/o⟧"
+    },
+    {
+      "line": 30176,
+      "learner_rendered_head": "petrol/a rezerv/o/kvant/o⟦岩ᴾ油/a 储/o/量/o⟧",
+      "academic_rendered_head": "petrol/a rezerv/o/kvant/o⟦岩ᴾ油/a 储/o/量/o⟧"
+    },
+    {
+      "line": 30177,
+      "learner_rendered_head": "petrol/don/a⟦岩ᴾ油/给/a⟧",
+      "academic_rendered_head": "petrol/don/a⟦岩ᴾ油/给/a⟧"
+    },
+    {
+      "line": 30178,
+      "learner_rendered_head": "petrol/font/o⟦岩ᴾ油/泉/o⟧",
+      "academic_rendered_head": "petrol/font/o⟦岩ᴾ油/泉/o⟧"
+    },
+    {
+      "line": 30179,
+      "learner_rendered_head": "petrol/industri/o⟦岩ᴾ油/业/o⟧",
+      "academic_rendered_head": "petrol/industri/o⟦岩ᴾ油/业/o⟧"
+    },
+    {
+      "line": 30180,
+      "learner_rendered_head": "petrol/kamp/o⟦岩ᴾ油/田/o⟧",
+      "academic_rendered_head": "petrol/kamp/o⟦岩ᴾ油/田/o⟧"
+    },
+    {
+      "line": 30181,
+      "learner_rendered_head": "petrol/lamp/o⟦岩ᴾ油/灯/o⟧",
+      "academic_rendered_head": "petrol/lamp/o⟦岩ᴾ油/灯/o⟧"
+    },
+    {
+      "line": 30182,
+      "learner_rendered_head": "petrol/o⟦岩ᴾ油/o⟧",
+      "academic_rendered_head": "petrol/o⟦岩ᴾ油/o⟧"
+    },
+    {
+      "line": 30183,
+      "learner_rendered_head": "petrol/proviz/o⟦岩ᴾ油/供ᴾ/o⟧",
+      "academic_rendered_head": "petrol/proviz/o⟦岩ᴾ油/供ᴾ/o⟧"
+    },
+    {
+      "line": 30184,
+      "learner_rendered_head": "petrol/put/o⟦岩ᴾ油/井/o⟧",
+      "academic_rendered_head": "petrol/put/o⟦岩ᴾ油/井/o⟧"
+    },
+    {
+      "line": 30185,
+      "learner_rendered_head": "petrol/rafin/ej/o⟦岩ᴾ油/精ᴿ/所/o⟧",
+      "academic_rendered_head": "petrol/rafin/ej/o⟦岩ᴾ油/精ᴿ/所/o⟧"
+    },
+    {
+      "line": 30186,
+      "learner_rendered_head": "petrol/ric^/a⟦岩ᴾ油/富/a⟧",
+      "academic_rendered_head": "petrol/ric^/a⟦岩ᴾ油/富/a⟧"
+    },
+    {
+      "line": 30187,
+      "learner_rendered_head": "petrol/s^ip/o⟦岩ᴾ油/船/o⟧",
+      "academic_rendered_head": "petrol/s^ip/o⟦岩ᴾ油/船/o⟧"
+    },
+    {
+      "line": 33487,
+      "learner_rendered_head": "reg^/o de petrol/o⟦王/o 从 岩ᴾ油/o⟧",
+      "academic_rendered_head": "reg^/o de petrol/o⟦王/o 从 岩ᴾ油/o⟧"
+    },
+    {
+      "line": 38328,
+      "learner_rendered_head": "sub/mar/a petrol/kamp/o⟦下/海/a 岩ᴾ油/田/o⟧",
+      "academic_rendered_head": "sub/mar/a petrol/kamp/o⟦下/海/a 岩ᴾ油/田/o⟧"
+    },
+    {
+      "line": 40501,
+      "learner_rendered_head": "tetra/o⟦野鸡ᵀ/o⟧",
+      "academic_rendered_head": "tetra/o⟦野鸡ᵀ/o⟧"
+    },
+    {
+      "line": 41363,
+      "learner_rendered_head": "trigon/o/metri/a funkci/o⟦三角ᵀᴿ/o/测ᴹᵀ/a 功/o⟧",
+      "academic_rendered_head": "trigonometri/a funkci/o⟦三角ᵀᴿ测ᴹᵀ/a 功/o⟧"
+    },
+    {
+      "line": 41364,
+      "learner_rendered_head": "trigon/o/metri/o⟦三角ᵀᴿ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "trigonometri/o⟦三角ᵀᴿ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45955,
+      "learner_rendered_head": "bonazi/o⟦野鸡/o⟧",
+      "academic_rendered_head": "bonazi/o⟦野鸡/o⟧"
+    },
+    {
+      "line": 47327,
+      "learner_rendered_head": "epi/paleo/lit/ik/o⟦后ᴱ/古ᴾ/石ᴸᵀ/纪/o⟧",
+      "academic_rendered_head": "epipaleolitik/o⟦后ᴱ古ᴾ石ᴸᵀ纪/o⟧"
+    },
+    {
+      "line": 47964,
+      "learner_rendered_head": "fortunel/o⟦柑ᶠ/o⟧",
+      "academic_rendered_head": "fortunel/o⟦柑ᶠ/o⟧"
+    },
+    {
+      "line": 51737,
+      "learner_rendered_head": "manihot/o⟦薯ᴹᴴ/o⟧",
+      "academic_rendered_head": "manihot/o⟦薯ᴹᴴ/o⟧"
+    },
+    {
+      "line": 51991,
+      "learner_rendered_head": "mez/o/lit/ik/o⟦中/o/石ᴸᵀ/纪/o⟧",
+      "academic_rendered_head": "mezolitik/o⟦中石ᴸᵀ纪/o⟧"
+    },
+    {
+      "line": 53666,
+      "learner_rendered_head": "poliplektr/o⟦野鸡ᴾ/o⟧",
+      "academic_rendered_head": "poliplektr/o⟦野鸡ᴾ/o⟧"
+    },
+    {
+      "line": 56435,
+      "learner_rendered_head": "trigon/o/metri/a⟦三角ᵀᴿ/o/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "trigonometri/a⟦三角ᵀᴿ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 60330,
+      "learner_rendered_head": "dizel/petrol/o⟦柴油/岩ᴾ油/o⟧",
+      "academic_rendered_head": "dizel/petrol/o⟦柴油/岩ᴾ油/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "bonazi": "エゾライチョウ。PIV 2020 では鳥の tetrao に避けるべき語の印があり、bonazio を参照させている。推奨語に無印を渡し、キジの仲間だと分かる「野鸡」を使う。",
+    "tetra": "鳥を表す tetrao は bonazio の別名。同じ「野鸡」を残し、頭文字の ᵀ で綴りを区別する。数詞接頭辞 tetra- は別義のため四ᵀᴬを保つ。",
+    "poliplektr": "コクジャク属。PIV の同義語 pavofazano と既存の fazan＝野鸡ᶠ が手掛かりになる。「野」を残すと、家禽の kok や bantam の「鸡」と区別できる。",
+    "fortunel": "キンカンの旧属名 Fortunella。柑橘類だと分かるよう citrus＝柑 と共用し、頭文字の ᶠ を添える。",
+    "manihot": "キャッサバを含むマニホット属。中国名「木薯属」と代表種の maniok＝薯 を手掛かりにした。ここでの薯は食用にする塊根の連想を表す。属全体の食用性やヤマノイモ科との同一性を意味しない。",
+    "trigonometri": "三角法。trigon＝三角ᵀᴿ と metri＝测ᴹᵀ を並べて「三角」と「測る」を示す。通常の trigon/o/metri/o は連結母音 o を保つ。",
+    "petrol": "石油。語源の「岩」と「油」を petr＝岩ᴾ と ole＝油 で示す。単独の ol＝比 や、既存の ŝton/ole/o の読みを保つ。",
+    "ideologi": "思想体系、観念学。ide＝意 と logi＝学ᴸᴳ が見え、ideolog＝意学家 とも結び付く。「学」は語の成り立ちを示し、学問に限る意味はない。通常形は ide/o/logi/o のまま。",
+    "paleolitik": "旧石器時代。古ᴾ と石ᴸᵀ が示す時代なので、語末を epok＝纪 に合わせる。",
+    "mezolitik": "中石器時代。中と石ᴸᵀ に纪を添える。学習者版は mez/o/lit/ik/o の o を保つ。",
+    "neolitik": "新石器時代。新ᴺᴱ と石ᴸᵀ に纪を添え、旧・中石器時代とそろえる。",
+    "epipaleolitik": "後旧石器時代。後続を示す后ᴱ と古ᴾ石ᴸᵀ纪を合わせ、同じ時代名の系列が読めるようにする。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "bonazi": 14374,
+      "tetra (bird)": 118346,
+      "poliplektr": 92895,
+      "fortunel": 35199,
+      "manihot": 73372
+    },
+    "controls": [
+      "trigon/o/metri/o",
+      "tri/angul/o",
+      "ide/o/logi/o",
+      "tetra/o",
+      "tetra/gram/o",
+      "mez/o/lit/ik/o",
+      "tri/lob/it/oj"
+    ]
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_sequoia_pterodactyl_followup_20261213.json": "d339f862cce67144deeb96f25b0758a32334cbebef066b49c6364b01d65879b2"
+  }
+}

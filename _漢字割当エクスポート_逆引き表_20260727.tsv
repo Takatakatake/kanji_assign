@@ -31,8 +31,8 @@ kuri疗	kuriterapi	語根表
 三硝	trinitr	語根表	
 三色ᴷᴵ	trikromi	語根表	
 三蔗子	trisakarid	語根表	
-三角	trigonometri	語根表	
 三角ᵀᴿ	trigon	語根表	
+三角ᵀᴿ测ᴹᵀ	trigonometri	語根表	
 三角洲	delt	語根表	
 三角洲似ᴼ	deltoid	語根表	
 三角龙	triceratop	語根表	
@@ -124,7 +124,7 @@ kuri疗	kuriterapi	語根表
 中微子	neu^trin	語根表	
 中爬虫	mezosau^r	語根表	
 中皮ᴰ	mezoderm	語根表	
-中石ᴸᵀ学ᴵ	mezolitik	語根表	
+中石ᴸᵀ纪	mezolitik	語根表	
 中肠ᴱ	mesenter	語根表	
 中肠ᴱᴹᴼ	mesoenter	語根表	
 中肠ᴱᴹᶻ	mezenter	語根表	
@@ -1589,7 +1589,7 @@ kuri疗	kuriterapi	語根表
 古ᴾ在ᴼ	paleont	語根表	
 古ᴾ在ᴼ学ᴸᴳ	paleontologi	語根表	
 古ᴾ在ᴼ学家	paleontolog	語根表	
-古ᴾ石ᴸᵀ学ᴵ	paleolitik	語根表	
+古ᴾ石ᴸᵀ纪	paleolitik	語根表	
 古生	paleozoik	語根表	
 句	fraz	語根表	
 句ᴾ	propozici	語根表	
@@ -1673,7 +1673,7 @@ kuri疗	kuriterapi	語根表
 后	post	語根表	
 后ᴬ	aposterior	語根表	
 后ᴱ	epi	同綴異義台帳(sep)	
-后ᴱ古ᴾ石ᴸᵀ学ᴵ	epipaleolitik	語根表	
+后ᴱ古ᴾ石ᴸᵀ纪	epipaleolitik	語根表	
 后ᴱ话ᴸ	epilog	語根表	
 后ᴹ	met	同綴異義台帳(sep)	
 后ᴹ脑ᴱ	metencefal	語根表	
@@ -2736,6 +2736,7 @@ kuri疗	kuriterapi	語根表
 岩ᴾ学ᴸᴳ	petrologi	語根表	
 岩ᴾ学家	petrolog	語根表	
 岩ᴾ志ᴳ	petrografi	語根表	
+岩ᴾ油	petrol	語根表	
 岩浆	magm	語根表	
 岸	bord	語根表	
 峡	istm	語根表	
@@ -3270,6 +3271,7 @@ kuri疗	kuriterapi	語根表
 意ˢᴳ	signif	語根表	
 意ᴵᴺ	intenc	語根表	
 意字ᴳᴹ	ideogram	語根表	
+意学ᴸᴳ	ideologi	語根表	
 意学家	ideolog	語根表	
 愚	stult	語根表	
 愚ᴵ	idiot	語根表	
@@ -3760,7 +3762,7 @@ kuri疗	kuriterapi	語根表
 新ᴺᴱ	neo	語根表	
 新ᴺᴱ浆	neoplasm	語根表	
 新ᴺᴱ生ᴾᴸ	neoplazi	語根表	
-新ᴺᴱ石ᴸᵀ学ᴵ	neolitik	語根表	
+新ᴺᴱ石ᴸᵀ纪	neolitik	語根表	
 新ᴺᴱ话ᴸ	neolog	語根表	
 新ᴺᴸ	neologism	語根表	
 新兵	rekrut	語根表	
@@ -4257,7 +4259,6 @@ kuri疗	kuriterapi	語根表
 木ᶠᴰ	foradendr	語根表	
 木ᶠᴳ	frangol	語根表	
 木ᶠᴼ	forsiti	語根表	
-木ᶠᴿ	fortunel	語根表	
 木ᶠᵀ	fatsi	語根表	
 木ᶻ	zelkov	語根表	
 木ᶻᴺ	zantoksil	語根表	
@@ -4458,6 +4459,7 @@ kuri疗	kuriterapi	語根表
 某量	iom	語根表	
 柑	citr	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 柑	citrus	語根表	曖昧(候補複数)
+柑ᶠ	fortunel	語根表	
 柑盐ᴬ	citrat	語根表	
 染	infekt	語根表	
 染ᴷ	kontag^	語根表	
@@ -5026,7 +5028,6 @@ kuri疗	kuriterapi	語根表
 沸	bol	語根表	
 沸计ᴹ	bolometr	語根表	
 油	ole	語根表	
-油ᴾ	petrol	語根表	
 油体ˢᴹ	oleosom	語根表	
 油棕	ele	語根表	
 油菜	nap	語根表	
@@ -6796,7 +6797,8 @@ kuri疗	kuriterapi	語根表
 级ᴴᴴ̂	hierarh^i	語根表	
 级ᴷˢ	kaskad	語根表	
 级ᴿ	rang	語根表	
-纪	epok	語根表	
+纪	epok	語根表	曖昧(候補複数)
+纪	ik	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 纪ᴱᴿ	er	同綴異義台帳(amb)	
 纬	latitud	語根表	
 纬ⱽ	veft	語根表	
@@ -7916,7 +7918,6 @@ kuri疗	kuriterapi	語根表
 草ᴹᴮ	marubi	語根表	
 草ᴹᴰ	moldavik	語根表	
 草ᴹᴱ	meniant	語根表	
-草ᴹᴴ	manihot	語根表	
 草ᴹᴵ	mirabil	語根表	
 草ᴹᴵᴼ	miozot	語根表	
 草ᴹᴷ	miskant	語根表	
@@ -8310,6 +8311,7 @@ kuri疗	kuriterapi	語根表
 薯	maniok	語根表	
 薯ᴰ	dioskore	語根表	
 薯ᴵ	ignam	語根表	
+薯ᴹᴴ	manihot	語根表	
 藏	kas^	語根表	
 藤	heder	語根表	
 藤壶	balan	語根表	
@@ -8724,7 +8726,6 @@ kuri疗	kuriterapi	語根表
 观	observ	語根表	
 观ˢ	spekt	語根表	
 观ˢ员ᴬᵀ	spektator	語根表	
-观ᴵ	ideologi	語根表	
 观台	observatori	語根表	
 规	regul	語根表	
 规ᴾ	preskrib	語根表	
@@ -9497,7 +9498,9 @@ kuri疗	kuriterapi	語根表
 野芝麻	lami	語根表	
 野豌豆	vici	語根表	
 野餐	piknik	語根表	
-野鸡	tetra	語根表	
+野鸡	bonazi	語根表	
+野鸡ᴾ	poliplektr	語根表	
+野鸡ᵀ	tetra	語根表	
 野鸡ᵁ	urogal	語根表	
 野鸡ᶠ	fazan	語根表	
 量	kvant	語根表	
@@ -10395,7 +10398,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴮᵀ	botau^r	語根表	
 鸟ᴮᶜ	bucer	語根表	
 鸟ᴮᶠ	bufag	語根表	
-鸟ᴮᶻ	bonazi	語根表	
 鸟ᴰ	did	語根表	
 鸟ᴰᴶ	dromaj	語根表	
 鸟ᴰᴹ	diomede	語根表	
@@ -10472,7 +10474,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴾᴹ	palmiped	語根表	
 鸟ᴾᴺ	pronel	語根表	
 鸟ᴾᴼ	porfiri	語根表	
-鸟ᴾᴼᴸ	poliplektr	語根表	
 鸟ᴾᴾ	pipi	語根表	
 鸟ᴾᴿ	pirul	語根表	
 鸟ᴾᵀ	petrel	語根表	

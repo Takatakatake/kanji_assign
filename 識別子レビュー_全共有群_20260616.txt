@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 367件
+【草】 366件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -254,7 +254,6 @@
   marubi         草ᴹᴮ        F=1     piv     
   moldavik       草ᴹᴰ        F=1     piv     
   meniant        草ᴹᴱ        F=1     piv     
-  manihot        草ᴹᴴ        F=1     piv     
   mirabil        草ᴹᴵ        F=1     piv     
   molini         草ᴹᴸ        F=1     piv     
   monard         草ᴹᴺ        F=1     piv     
@@ -369,7 +368,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 245件
+【木】 244件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -482,7 +481,6 @@
   flog           木ᶠ         F=1     piv     
   foradendr      木ᶠᴰ        F=1     piv     
   forsiti        木ᶠᴼ        F=1     piv     
-  fortunel       木ᶠᴿ        F=1     piv     
   garcini        木ᴳᶜ        F=1     piv     
   gardeni        木ᴳᴱ        F=1     piv     
   gink           木ᴳᴷ        F=1     piv     
@@ -616,7 +614,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 133件
+【鸟】 131件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -666,7 +664,6 @@
   bukorak        鸟ᴮᴷ        F=1     piv     
   bombicil       鸟ᴮᴹ        F=1     piv     
   bernikl        鸟ᴮᴿ        F=1     piv     
-  bonazi         鸟ᴮᶻ        F=1     piv     
   c^eti          鸟ᶜ̂        F=1     piv     
   c^ifc^af       鸟ᶜ̂ᶠ       F=1     piv     
   cinkl          鸟ᶜᴺ        F=1     piv     
@@ -730,7 +727,6 @@
   pinikol        鸟ᴾᴷ        F=1     piv     
   pronel         鸟ᴾᴺ        F=1     piv     
   porfiri        鸟ᴾᴼ        F=1     piv     
-  poliplektr     鸟ᴾᴼᴸ       F=1     piv     
   pipi           鸟ᴾᴾ        F=1     piv     
   pirul          鸟ᴾᴿ        F=1     piv     
   perisore       鸟ᴾˢ        F=1     piv     
@@ -3470,6 +3466,13 @@
   demokrat       民ᴰᴱ        F=12    pejvo   
   pleb           民ᴾᴸ        F=2     pejvo   
 
+【野鸡】 5件
+  bonazi         野鸡         F=1     piv     
+  tetra          野鸡ᵀ        F=7     pejvo   
+  fazan          野鸡ᶠ        F=3     pejvo   
+  urogal         野鸡ᵁ        F=1     pejvo   
+  poliplektr     野鸡ᴾ        F=1     piv     
+
 【理】 5件
   prav           理          F=12    basic   
   trakt          理ᵀ         F=17    basic   
@@ -4000,6 +4003,12 @@
   patrol         巡ᴾ         F=7     pejvo   
   turne          巡ᵀ         F=2     pejvo   
   rund           巡ᴿ         F=2     piv     巡回・見回り
+
+【薯】 4件
+  maniok         薯          F=4     pejvo   
+  ignam          薯ᴵ         F=1     pejvo   
+  dioskore       薯ᴰ         F=1     piv     
+  manihot        薯ᴹᴴ        F=1     piv     
 
 【女】 4件
   in             女          F=359   suf     
@@ -5345,11 +5354,6 @@
   novic          初ᴺ         F=3     pejvo   
   rudiment       初ᴿ         F=2     pejvo   
 
-【薯】 3件
-  maniok         薯          F=4     pejvo   
-  ignam          薯ᴵ         F=1     pejvo   
-  dioskore       薯ᴰ         F=1     piv     
-
 【除】 3件
   escept         除          F=8     basic   
   ektomi         除ᴱᴷ        F=24    suf     【医】切除
@@ -5864,11 +5868,6 @@
   papaj          木瓜         F=3     pejvo   
   cidoni         木瓜ᶜ        F=6     pejvo   
   karik          木瓜ᴷ        F=2     pejvo   
-
-【野鸡】 3件
-  tetra          野鸡         F=7     pejvo   
-  fazan          野鸡ᶠ        F=3     pejvo   
-  urogal         野鸡ᵁ        F=1     pejvo   
 
 【容】 3件
   mien           容          F=16    basic   
@@ -6415,11 +6414,6 @@
   kau^stik       蚀ᴷᵁ̆       F=9     pejvo   
   erozi          蚀ᴱ         F=3     pejvo   
 
-【观】 3件
-  observ         观          F=17    basic   
-  ideologi       观ᴵ         F=0     basic   
-  spekt          观ˢ         F=14    pejvo   
-
 【让】 3件
   ced            让          F=22    basic   
   konced         让ᴷ         F=3     pejvo   
@@ -6778,6 +6772,10 @@
   revu           刊          F=4     basic   
   magazin        刊ᴹ         F=1     pejvo   
 
+【柑】 2件
+  citrus         柑          F=3     pejvo   
+  fortunel       柑ᶠ         F=1     piv     
+
 【棺】 2件
   ĉerk           棺          F=8     basic   
   sarkofag       棺ˢ         F=1     pejvo   
@@ -7113,10 +7111,6 @@
 【三】 2件
   tri            三          F=128   num     
   terciar        三ᵀᶜ        F=3     pejvo   
-
-【三角】 2件
-  trigonometri   三角         F=3     pejvo   
-  trigon         三角ᵀᴿ       F=2     piv     【解】三角
 
 【山核桃】 2件
   karj           山核桃        F=2     piv     【植】ヒッコリー
@@ -8174,10 +8168,6 @@
   gajak          愈疮木        F=2     pejvo   
   gvajak         愈疮木ᴳⱽ      F=2     pejvo   
 
-【油】 2件
-  ole            油          F=73    basic   
-  petrol         油ᴾ         F=23    basic   
-
 【油菜】 2件
   nap            油菜         F=5     pejvo   
   kolz           油菜ᴷ        F=2     pejvo   
@@ -9145,6 +9135,10 @@
 【萤】 2件
   lampir         萤          F=2     pejvo   
   luciol         萤ᴸᶜ        F=1     pejvo   
+
+【观】 2件
+  observ         观          F=17    basic   
+  spekt          观ˢ         F=14    pejvo   
 
 【订】 2件
   mend           订          F=21    basic   
