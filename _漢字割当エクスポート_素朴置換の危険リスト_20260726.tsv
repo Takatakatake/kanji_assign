@@ -207,7 +207,7 @@
 学習者版	4394	別の字になる	brom/id/o	卤ᴮ/化ᴵᴰ/o	卤ᴮ/子/o	【化】臭化物##偽分解
 学習者版	4395	別の字になる	brom/id/paper/o	卤ᴮ/化ᴵᴰ/纸/o	卤ᴮ/子/纸/o	【写】ブロマイド印画紙##偽分解
 学習者版	4401	別の字になる	bronk/it/o	支ᴮ/炎ᵀ/o	支ᴮ/受/o	{Ｏ}【病】気管支炎##偽分解
-学習者版	4500	別の字になる	brust/a peri/metr/o	胸/a 围ᴾ/测ᴹᴱ/o	胸/a 围ᴾ/米/o	胸囲##偽分解
+学習者版	4500	別の字になる	brust/a peri/metr/o	胸/a 围ᴾ/计ᴹ/o	胸/a 围ᴾ/米/o	胸囲##偽分解
 学習者版	4543	別の字になる	budh/an/a nom/o	佛/员/a 名/o	佛/an/a 名/o	【仏】戒名,法名
 学習者版	4544	別の字になる	budh/an/a templ/o	佛/员/a 庙/o	佛/an/a 庙/o	仏教寺院,寺
 学習者版	4545	別の字になる	budh/an/o	佛/员/o	佛/an/o	【仏】仏教徒
@@ -312,9 +312,9 @@
 学習者版	6694	別の字になる	dia/log/o	通ᴰ/话ᴸ/o	通ᴰ/学家/o	{Ｂ}対話,問答,><monologo;【文】対話体の作品（劇・小説）##偽分解
 学習者版	6695	別の字になる	dia/log/oj de Platon/o	通ᴰ/话ᴸ/oj 从 Platon/o	通ᴰ/学家/oj 从 Platon/o	（la 〜）【文】プラトンの対話篇##偽分解
 学習者版	6696	別の字になる	dia/log/uj/o	通ᴰ/话ᴸ/器/o	通ᴰ/学家/器/o	【情】ダイアログボックス##偽分解
-学習者版	6703	別の字になる	dia/metr/a	通ᴰ/测ᴹᴱ/a	通ᴰ/米/a	直径の;対蹠的な,正反対の##偽分解
-学習者版	6704	別の字になる	dia/metr/a diferenc/o	通ᴰ/测ᴹᴱ/a 异ᴰ/o	通ᴰ/米/a 异ᴰ/o	対蹠的な違い##偽分解
-学習者版	6705	別の字になる	dia/metr/o	通ᴰ/测ᴹᴱ/o	通ᴰ/米/o	{Ｏ}【数】直径##偽分解
+学習者版	6703	別の字になる	dia/metr/a	通ᴰ/计ᴹ/a	通ᴰ/米/a	直径の;対蹠的な,正反対の##偽分解
+学習者版	6704	別の字になる	dia/metr/a diferenc/o	通ᴰ/计ᴹ/a 异ᴰ/o	通ᴰ/米/a 异ᴰ/o	対蹠的な違い##偽分解
+学習者版	6705	別の字になる	dia/metr/o	通ᴰ/计ᴹ/o	通ᴰ/米/o	{Ｏ}【数】直径##偽分解
 学習者版	6747	別の字になる	diet/an/o	节/员/o	节/an/o	（日本の）国会議員,>>parlamentano
 学習者版	6807	別の字になる	digital/in/o	草ᴰᴵ/in/o	草ᴰᴵ/女/o	【化】ジギタリン##偽分解(PIV正式分解)
 学習者版	6838	別の字になる	di/klor/id/o	二ᴰᴵ/氯/化ᴵᴰ/o	神/氯/子/o	【化】二塩化物##偽分解(PIV正式分解)##過細分解 d/i/klor/id/o
@@ -344,7 +344,7 @@
 学習者版	7842	別の字になる	du/on/cirkl/a	二/分/圆ᶜ/a	二/on/圆ᶜ/a	半円形の
 学習者版	7843	別の字になる	du/on/cirkl/o	二/分/圆ᶜ/o	二/on/圆ᶜ/o	半円,半円形
 学習者版	7844	別の字になる	du/on/cirk/o	二/分/圈ᶜ/o	二/on/圈ᶜ/o	（階段式の）半円形会議室,半円形劇場
-学習者版	7845	別の字になる	du/on/dia/metr/o	二/分/通ᴰ/测ᴹᴱ/o	二/on/通ᴰ/米/o	【数】=radiuso##偽分解
+学習者版	7845	別の字になる	du/on/dia/metr/o	二/分/通ᴰ/计ᴹ/o	二/on/通ᴰ/米/o	【数】=radiuso##偽分解
 学習者版	7846	別の字になる	du/on/di/o	二/分/神/o	二/on/神/o	神人,神のような人
 学習者版	7847	別の字になる	du/on/dir/i	二/分/说/i	二/on/说/i	［他］言葉を濁す,=aludi
 学習者版	7848	別の字になる	du/on/dorm/i	二/分/睡/i	二/on/睡/i	［自］仮眠をとる
@@ -788,8 +788,8 @@
 学習者版	11909	別の字になる	fot/o/kemi/o	光ᶠ/o/化学/o	拍/o/化学/o	光化学##偽分解
 学習者版	11919	別の字になる	fot/o/kromi/o	拍/o/色ᴷᴵ/o	拍/o/金ᴷᴿ/o	【写】天然色写真術##偽分解
 学習者版	11920	別の字になる	fot/o/lit/o/grafi/o	拍/o/石ᴸᵀ/o/志ᴳ/o	拍/o/床/o/志ᴳ/o	【印】写真石版術,写真平版術##偽分解##過細分解 fot/o/l/i/t/o/grafi/o
-学習者版	11921	別の字になる	fot/o/metri/i	光ᶠ/o/测ᴹᵀ/i	拍/o/测ᴹᵀ/i	［他］【理】測光する##偽分解
-学習者版	11922	別の字になる	fot/o/metri/o	光ᶠ/o/测ᴹᵀ/o	拍/o/测ᴹᵀ/o	【理】測光##偽分解
+学習者版	11921	別の字になる	fot/o/metri/i	光ᶠ/o/计ᴹᵀ/i	拍/o/计ᴹᵀ/i	［他］【理】測光する##偽分解
+学習者版	11922	別の字になる	fot/o/metri/o	光ᶠ/o/计ᴹᵀ/o	拍/o/计ᴹᵀ/o	【理】測光##偽分解
 学習者版	11923	別の字になる	fot/o/metr/o	光ᶠ/o/计ᴹ/o	拍/o/米/o	【理】測光器,光度計;【写】露光計##偽分解
 学習者版	11925	別の字になる	fot/on/o	光ᶠ/子ᴼ/o	拍/on/o	【理】光子##偽分解
 学習者版	11927	別の字になる	fot/o/sfer/o	光ᶠ/o/球ˢ/o	拍/o/球ˢ/o	【天】（太陽の）光球##偽分解
@@ -810,9 +810,9 @@
 学習者版	12677	別の字になる	gastr/o/nom/o	胃ᴳ/o/学ᴺᴼ/o	胃ᴳ/o/名/o	食通,美食家##偽分解##過細分解 gastr/o/n/o/m/o
 学習者版	12719	取りこぼし(注入は漢字だが素朴置換は引けない)	ge-	双	ge-	{Ｂ}［接頭辞］（男女を併称する）,>>gepatroj,>>geknaboj
 学習者版	12772	取りこぼし(注入は漢字だが素朴置換は引けない)	general-leu^tenant/o	将ᴳ-尉/o	general-leu^tenant/o	【軍】中将
-学習者版	12826	別の字になる	geo/metr/ed/oj	地ᴳ/测ᴹᴱ/科ᴱ/oj	地ᴳ/米/科ᴱ/oj	【虫】シャクガ科##偽分解
-学習者版	12835	別の字になる	geo/metr/o	地ᴳ/测ᴹᴱ/o	地ᴳ/米/o	{Ｏ}幾何学者,測量技師##偽分解
-学習者版	12836	別の字になる	geo/metr/o	地ᴳ/测ᴹᴱ/o	地ᴳ/米/o	【虫】シャクガ（属）;シャクトリムシ（尺取虫）（シャクガの幼虫）##偽分解
+学習者版	12826	別の字になる	geo/metr/ed/oj	地ᴳ/计ᴹ/科ᴱ/oj	地ᴳ/米/科ᴱ/oj	【虫】シャクガ科##偽分解
+学習者版	12835	別の字になる	geo/metr/o	地ᴳ/计ᴹ/o	地ᴳ/米/o	{Ｏ}幾何学者,測量技師##偽分解
+学習者版	12836	別の字になる	geo/metr/o	地ᴳ/计ᴹ/o	地ᴳ/米/o	【虫】シャクガ（属）;シャクトリムシ（尺取虫）（シャクガの幼虫）##偽分解
 学習者版	12850	別の字になる	geril/an/o	游击/员/o	游击/an/o	【軍】ゲリラ隊員
 学習者版	12887	別の字になる	giga/elektr/on/volt/o	giga/电/子ᴼ/volt/o	giga/电/on/volt/o	【理】ギガ電子ボルト（エネルギーの単位，GeV）##偽分解
 学習者版	12893	別の字になる	giga/vat/o	giga/瓦ⱽ/o	giga/棉/o	【理】ギガワット（GW）##偽分解
@@ -1047,7 +1047,7 @@
 学習者版	20353	別の字になる	kron/o/logi/a tabel/o	时ᴷ/o/学ᴸᴳ/a 表/o	冠/o/学ᴸᴳ/a 表/o	年表##偽分解##過細分解 k/r/o/n/o/logi/a tabel/o
 学習者版	20354	別の字になる	kron/o/logi/o	时ᴷ/o/学ᴸᴳ/o	冠/o/学ᴸᴳ/o	{Ｏ}年代学##偽分解##過細分解 k/r/o/n/o/logi/o
 学習者版	20355	別の字になる	kron/o/metr/i	时ᴷ/o/计ᴹ/i	冠/o/米/i	［他］クロノメーターで測定する##偽分解##過細分解 k/r/o/n/o/metr/i
-学習者版	20356	別の字になる	kron/o/metri/o	时ᴷ/o/测ᴹᵀ/o	冠/o/测ᴹᵀ/o	【理】時間測定（法）##偽分解##過細分解 k/r/o/n/o/metri/o
+学習者版	20356	別の字になる	kron/o/metri/o	时ᴷ/o/计ᴹᵀ/o	冠/o/计ᴹᵀ/o	【理】時間測定（法）##偽分解##過細分解 k/r/o/n/o/metri/o
 学習者版	20357	別の字になる	kron/o/metr/o	时ᴷ/o/计ᴹ/o	冠/o/米/o	{Ｏ}【理】クロノメーター;ストップウォッチ##偽分解##過細分解 k/r/o/n/o/metr/o
 学習者版	20456	別の字になる	ksil/o/fon/o	木ᴷ/o/声ᶠᴼ/o	木ᴷ/o/底ᶠᴼ/o	{Ｏ}【楽】シロホン,木琴##偽分解(PIV正式分解)
 学習者版	20465	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	kub/a	kub/a	方ᴷ/a	キューバの
@@ -1190,9 +1190,10 @@
 学習者版	25215	別の字になる	met/il/klor/id/o	甲/基/氯/化ᴵᴰ/o	置/具/氯/子/o	【化】塩化メチル##偽分解(PIV正式分解)##過細分解 m/e/t/il/klor/id/o
 学習者版	25216	別の字になる	met/il/o	甲/基/o	置/具/o	【化】メチル基##偽分解(PIV正式分解)##過細分解 m/e/t/il/o
 学習者版	25217	別の字になる	met/il/viol/o	甲/基/紫花/o	置/具/紫花/o	【化】メチルバイオレット（染料）##偽分解(PIV正式分解)##過細分解 m/e/t/il/viol/o
-学習者版	25228	取りこぼし(注入は漢字だが素朴置換は引けない)	-metr-	米	-metr-	［学術接尾辞］（計測器を示す）,>>ampermetro
-学習者版	25232	取りこぼし(注入は漢字だが素朴置換は引けない)	-metri-	测ᴹᵀ	-metri-	［学術接尾辞］（測定法を示す）
+学習者版	25228	取りこぼし(注入は漢字だが素朴置換は引けない)	-metr-	计ᴹ	-metr-	［学術接尾辞］（計測器を示す）,>>ampermetro
+学習者版	25232	取りこぼし(注入は漢字だが素朴置換は引けない)	-metri-	计ᴹᵀ	-metri-	［学術接尾辞］（測定法を示す）
 学習者版	25236	別の字になる	metr/o en sekund/o	米/o 内 秒/o	米/o en 秒/o	【理】メートル毎秒（速度の単位，m/s）
+学習者版	25238	別の字になる	metr/o/logi/o	计ᴹ/o/学ᴸᴳ/o	米/o/学ᴸᴳ/o	【学】度量衡学,計測学##偽分解
 学習者版	25239	別の字になる	metr/o/nom/o	计ᴹ/o/律ᴺᴼ/o	米/o/名/o	{Ｏ}【楽】メトロノーム##偽分解##過細分解 metr/o/n/o/m/o
 学習者版	25278	別の字になる	mez/lern/ej/an/o	中/学/所/员/o	中/学/所/an/o	中学生,高校生
 学習者版	25285	別の字になる	mez/on/o	中/子ᴼ/o	中/on/o	【理】中間子##偽分解
@@ -1362,7 +1363,7 @@
 学習者版	29896	取りこぼし(注入は漢字だが素朴置換は引けない)	per-	以	per-	［接頭辞］（手段であることを示す）,>>perlabori,>>perflati
 学習者版	29965	別の字になる	peri/heli/o	围ᴾ/日ᴴᴱ/o	围ᴾ/气ᴴ/o	【天】近日点,><afelio##偽分解
 学習者版	29967	別の字になる	peri/kard/o	围ᴾ/心ᴷᴬ/o	围ᴾ/刺草/o	【解】=perikardio（心膜）##偽分解
-学習者版	29970	別の字になる	peri/metr/o	围ᴾ/测ᴹᴱ/o	围ᴾ/米/o	{Ｏ}【数】（平面図形の）周囲の長さ##偽分解
+学習者版	29970	別の字になる	peri/metr/o	围ᴾ/计ᴹ/o	围ᴾ/米/o	{Ｏ}【数】（平面図形の）周囲の長さ##偽分解
 学習者版	29980	別の字になる	peri/ost/it/o	围ᴾ/骨/炎ᵀ/o	围ᴾ/骨/受/o	【病】骨膜炎##偽分解
 学習者版	29986	別の字になる	peritone/it/o	腹膜/炎ᵀ/o	腹膜/受/o	【病】腹膜炎
 学習者版	30019	別の字になる	per/mangan/at/o	过ᴾᴱᴿ/锰/盐ᴬ/o	以/锰/被/o	【化】過マンガン酸塩##偽分解(PIV正式分解)##過細分解 p/e/r/mangan/at/o
@@ -1377,7 +1378,7 @@
 学習者版	30412	別の字になる	pir/o/teknik/ist/o	火ᴾ/o/技/家/o	梨/o/技/家/o	花火師,=fajraj^isto##偽分解##過細分解 p/i/r/o/teknik/ist/o
 学習者版	30413	別の字になる	pir/o/teknik/o	火ᴾ/o/技/o	梨/o/技/o	花火製造術##偽分解##過細分解 p/i/r/o/teknik/o
 学習者版	30414	別の字になる	pir/oz/o	火ᴾ/症ᴼ/o	梨/富ᴼ/o	{Ｏ}【病】胸やけ##偽分解##過細分解 p/i/r/oz/o
-学習者版	30492	別の字になる	plan/i/metri/o	平ᴾ/i/测ᴹᵀ/o	划/i/测ᴹᵀ/o	【数】面積測定法##偽分解##過細分解 p/l/a/n/i/metri/o
+学習者版	30492	別の字になる	plan/i/metri/o	平ᴾ/i/计ᴹᵀ/o	划/i/计ᴹᵀ/o	【数】面積測定法##偽分解##過細分解 p/l/a/n/i/metri/o
 学習者版	30577	別の字になる	pleb/an/o	民ᴾᴸ/员/o	民ᴾᴸ/an/o	平民,>>popolano
 学習者版	30659	別の字になる	plen/meta/morf/oz/a	满/超ᴹ/形ᴹ/症ᴼ/a	满/超ᴹ/形ᴹ/富ᴼ/a	【虫】完全変態の##偽分解
 学習者版	30687	別の字になる	pleu^r/it/o	胸膜/炎ᵀ/o	胸膜/受/o	【病】胸膜炎,（旧用語で）肋膜炎（ろくまくえん）##偽分解
@@ -1897,7 +1898,7 @@
 学習者版	45653	別の字になる	bapt/an/in/o	洗ᴮ/员/女/o	洗ᴮ/an/女/o	【PIV】Ina baptano (virino, kiun oni baptas au^ kiu estas bapt
 学習者版	45680	取りこぼし(注入は漢字だが素朴置換は引けない)	bar-micv/o	障-micv/o	bar-micv/o	【聖】【PIV】Ceremonio por festi la atingon de la 13-jara ag^o, k
 学習者版	45708	別の字になる	bat/o/metr/o	深ᴮ/o/计ᴹ/o	打/o/米/o	【PIV】Instrumento servanta por mezuri la profundon de akvujoj
-学習者版	45709	別の字になる	bat/o/metri/o	深ᴮ/o/测ᴹᵀ/o	打/o/测ᴹᵀ/o	【PIV】Scienco pri la mezuro de la profundoj.##偽分解##強語根分解##過細分
+学習者版	45709	別の字になる	bat/o/metri/o	深ᴮ/o/计ᴹᵀ/o	打/o/计ᴹᵀ/o	【PIV】Scienco pri la mezuro de la profundoj.##偽分解##強語根分解##過細分
 学習者版	45771	別の字になる	bent/an/o	底栖/员/o	底栖/an/o	【PIV】Benta vivulo.
 学習者版	45775	別の字になる	benzin/o/metr/o	汽油/o/计ᴹ/o	汽油/o/米/o	【PIV】En veturilo, indikilo pri la nivelo de la benzino.##偽分解
 学習者版	45778	別の字になる	benzo/il/o	安息香/基ᴵ/o	安息香/具/o	【化】【PIV】Radiko C 6 H 5-CO-: benzoilaj kombinaj^oj; dibenzoil
@@ -2050,7 +2051,7 @@
 学習者版	47922	別の字になる	folikl/in/o	囊ᶠ/in/o	囊ᶠ/女/o	【生】【PIV】Oestrono.##偽分解(PIV正式分解)
 学習者版	47923	別の字になる	folikl/it/o	囊ᶠ/炎ᵀ/o	囊ᶠ/受/o	【医】【PIV】Inflamo de foliklo.##偽分解
 学習者版	47936	別の字になる	fon/o/logi/o	声ᶠᴼ/o/学ᴸᴳ/o	底ᶠᴼ/o/学ᴸᴳ/o	【語】【PIV】1 Studo de la sonoj de lingvo, kiel konsistigantaj u
-学習者版	47937	別の字になる	fon/o/metri/o	声ᶠᴼ/o/测ᴹᵀ/o	底ᶠᴼ/o/测ᴹᵀ/o	【PIV】Scienco studanta tian intenson.##偽分解
+学習者版	47937	別の字になる	fon/o/metri/o	声ᶠᴼ/o/计ᴹᵀ/o	底ᶠᴼ/o/计ᴹᵀ/o	【PIV】Scienco studanta tian intenson.##偽分解
 学習者版	47948	別の字になる	form/i/at/o	形/i/盐ᴬ/o	形/i/被/o	【化】【PIV】Salo de formiata acido, H-COOH.##偽分解(PIV正式分解)##過細分解 
 学習者版	47949	別の字になる	form/i/il/o	形/i/基ᴵ/o	形/i/具/o	【化】【PIV】Radikalo de formiata acido, H-C=O·. Vd bromoformo, k
 学習者版	47969	別の字になる	fosf/at/emi/o	磷/盐ᴬ/血ᴱ/o	磷/被/血ᴱ/o	【生】【医】【PIV】Kvanto de fosfatoj en la sango.##偽分解(PIV正式分解)
@@ -2174,6 +2175,8 @@
 学習者版	49566	取りこぼし(注入は漢字だが素朴置換は引けない)	ismail/an/o	ismail/员/o	ismail/an/o	【イスラム】【PIV】Ano de ekstrema s^ijaismo.
 学習者版	49584	別の字になる	izo/glos/o	等ᴵ/语ᴳ/o	等ᴵ/注ᴳ/o	【語】【PIV】En la teritorio de lingvo au^ dialekto, linio divida
 学習者版	49590	別の字になる	izol/metr/o	隔/计ᴹ/o	隔/米/o	【電】【PIV】Aparato por mezuri la izolitecon de konduktilo. Vd o
+学習者版	49594	別の字になる	izo/metr/a	等ᴵ/计ᴹ/a	等ᴵ/米/a	【数】【PIV】(pp (se paroli pri) metrika spaco) Tia, ke c^iuj g^i
+学習者版	49595	別の字になる	izo/metr/o	等ᴵ/计ᴹ/o	等ᴵ/米/o	【PIV】La eco esti izometra.##偽分解(PIV正式分解)
 学習者版	49606	別の字になる	izo/spin/o	等ᴵ/旋ˢᴺ/o	等ᴵ/脊/o	【理】【PIV】Kvantuma nombro de nukleaj partikloj k distingiga in
 学習者版	49675	別の字になる	jod/at/o	碘/盐ᴬ/o	碘/被/o	【化】【PIV】Salo de jodata acido.##偽分解(PIV正式分解)
 学習者版	49676	別の字になる	jod/il/o	碘/基ᴵ/o	碘/具/o	【化】【PIV】Radiko (IO): jodila sulfato, (IO) 2 SO 4. Vd jodozo.
@@ -2247,7 +2250,7 @@
 学習者版	50990	別の字になる	kromi/at/o	金ᴷᴿ/盐ᴬ/o	金ᴷᴿ/被/o	【化】【PIV】Salo de kromiata acido, H 2 CrO 4.##偽分解(PIV正式分解)
 学習者版	50991	別の字になる	kromi/il/o	金ᴷᴿ/基ᴵ/o	金ᴷᴿ/具/o	【化】【PIV】La radikalo CrO 2, trovig^anta en diversaj kombinaj^
 学習者版	50998	別の字になる	krom/o/sfer/o	色ᴷᴹ/o/球ˢ/o	外/o/球ˢ/o	【天】【PIV】Tavolo kelkmil km (kilometro) dika, transig^a inter 
-学習者版	51006	別の字になる	kron/o/metri/a	时ᴷ/o/测ᴹᵀ/a	冠/o/测ᴹᵀ/a	【PIV】Rilata al kronometrio.##偽分解##過細分解 k/r/o/n/o/metri/a
+学習者版	51006	別の字になる	kron/o/metri/a	时ᴷ/o/计ᴹᵀ/a	冠/o/计ᴹᵀ/a	【PIV】Rilata al kronometrio.##偽分解##過細分解 k/r/o/n/o/metri/a
 学習者版	51007	別の字になる	kron/o/metr/ist/o	时ᴷ/o/计ᴹ/家/o	冠/o/米/家/o	【PIV】Persono komisiita kronometri rekordon, labortempojn ktp
 学習者版	51008	別の字になる	kron/o/strat/i/grafi/o	时ᴷ/o/层ˢᵀ/i/志ᴳ/o	冠/o/街/i/志ᴳ/o	【地質】【PIV】Stratigrafio pri la ag^o de la tavoloj k iliaj temp
 学習者版	51012	別の字になる	kroton/al/o	草ᴷᴿᴼ/al/o	草ᴷᴿᴼ/向/o	【化】【PIV】2-butenalo.##偽分解(PIV正式分解)##過細分解 kroton/a/l/o
@@ -3263,7 +3266,7 @@
 学術版	7842	別の字になる	du/on/cirkl/a	二/分/圆ᶜ/a	二/on/圆ᶜ/a	半円形の
 学術版	7843	別の字になる	du/on/cirkl/o	二/分/圆ᶜ/o	二/on/圆ᶜ/o	半円,半円形
 学術版	7844	別の字になる	du/on/cirk/o	二/分/圈ᶜ/o	二/on/圈ᶜ/o	（階段式の）半円形会議室,半円形劇場
-学術版	7845	別の字になる	du/on/diametr/o	二/分/通ᴰ测ᴹᴱ/o	二/on/通ᴰ测ᴹᴱ/o	【数】=radiuso
+学術版	7845	別の字になる	du/on/diametr/o	二/分/通ᴰ计ᴹ/o	二/on/通ᴰ计ᴹ/o	【数】=radiuso
 学術版	7846	別の字になる	du/on/di/o	二/分/神/o	二/on/神/o	神人,神のような人
 学術版	7847	別の字になる	du/on/dir/i	二/分/说/i	二/on/说/i	［他］言葉を濁す,=aludi
 学術版	7848	別の字になる	du/on/dorm/i	二/分/睡/i	二/on/睡/i	［自］仮眠をとる
@@ -3871,8 +3874,8 @@
 学術版	24873	取りこぼし(注入は漢字だが素朴置換は引けない)	mem-	自	mem-	［接頭辞］（自己・独力を示す）,>>memamo,>>memlerninto
 学術版	25133	別の字になる	mesi/an/ism/o	救世/员/主义/o	救世/an/主义/o	【宗】メシア信仰
 学術版	25206	別の字になる	met/i en prez/konkur/ad/o	置/i 内 价/竞/行/o	置/i en 价/竞/行/o	［他］競争入札にかける
-学術版	25228	取りこぼし(注入は漢字だが素朴置換は引けない)	-metr-	米	-metr-	［学術接尾辞］（計測器を示す）,>>ampermetro
-学術版	25232	取りこぼし(注入は漢字だが素朴置換は引けない)	-metri-	测ᴹᵀ	-metri-	［学術接尾辞］（測定法を示す）
+学術版	25228	取りこぼし(注入は漢字だが素朴置換は引けない)	-metr-	计ᴹ	-metr-	［学術接尾辞］（計測器を示す）,>>ampermetro
+学術版	25232	取りこぼし(注入は漢字だが素朴置換は引けない)	-metri-	计ᴹᵀ	-metri-	［学術接尾辞］（測定法を示す）
 学術版	25236	別の字になる	metr/o en sekund/o	米/o 内 秒/o	米/o en 秒/o	【理】メートル毎秒（速度の単位，m/s）
 学術版	25278	別の字になる	mez/lern/ej/an/o	中/学/所/员/o	中/学/所/an/o	中学生,高校生
 学術版	25295	別の字になる	mez/proporci/a term/o	中/比ᴾ/a 项ᵀ/o	中/比ᴾ/a 热ᵀ/o	【数】比例中項,等比中項

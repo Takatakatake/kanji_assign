@@ -2695,7 +2695,7 @@ suf	pati	情
 sci	graf	记
 sci	grafi	志
 sci	skop	镜
-sci	metri	测
+sci	metri	计
 sci	terapi	疗
 sci	gen	生
 sci	genez	源
@@ -4429,7 +4429,7 @@ content	j^argon	黑话
 content	kopul	交配
 content	kontener	箱
 content	depes^	报
-content	trigonometri	三角ᵀᴿ测ᴹᵀ
+content	trigonometri	三角ᵀᴿ计ᴹᵀ
 content	ektopi	异位
 content	providenc	神
 content	peristalt	蠕
@@ -8323,7 +8323,7 @@ suf	aci	态
 piv	abiogenez	无ᴬ生ᴮᴼ源ᴳ
 piv	acetat	醋盐ᴬ
 piv	acidimetr	酸计ᴹ
-piv	adaptometri	适ᴬ测ᴹᵀ
+piv	adaptometri	适ᴬ计ᴹᵀ
 piv	adenoidit	腺ᴬ似ᴼ炎ᵀ
 piv	adenom	腺ᴬ瘤
 piv	adenpati	腺ᴬ病ᴾ
@@ -8336,7 +8336,7 @@ piv	aerolit	气石ᴸᵀ
 piv	aerolog	气学家
 piv	aerologi	气学ᴸᴳ
 piv	aerometr	气计ᴹ
-piv	aerometri	气测ᴹᵀ
+piv	aerometri	气计ᴹᵀ
 piv	aeronau^t	气航ᴺᴬ
 piv	aeronau^tik	气航ᴺᴬ学ᴵ
 piv	aeroplan	气划
@@ -8364,7 +8364,7 @@ piv	algiologi	痛ᴬ学ᴸᴳ
 piv	algolog	藻学家
 piv	algologi	藻学ᴸᴳ
 piv	alkaloid	碱ᴬ似ᴼ
-piv	alkalometri	碱ᴬ测ᴹᵀ
+piv	alkalometri	碱ᴬ计ᴹᵀ
 piv	alkoholat	醇盐ᴬ
 piv	alkoholemi	醇血ᴱ
 piv	alkoholometr	醇计ᴹ
@@ -8375,7 +8375,7 @@ piv	alotrofi	异ᴬᴸ养ᵀ
 piv	alternator	替具ᴬ
 piv	altimetr	高计ᴹ
 piv	altometr	高计ᴹ
-piv	altometri	高测ᴹᵀ
+piv	altometri	高计ᴹᵀ
 piv	altruism	他ᴬ主义
 piv	altruist	他ᴬ家
 piv	aluminiat	铝盐ᴬ
@@ -8387,7 +8387,7 @@ piv	anarkist	无政家
 piv	aneksit	并ᴬ炎ᵀ
 piv	anemogram	风ᴬ图ᴳᴹ
 piv	anemometr	风ᴬ计ᴹ
-piv	anemometri	风ᴬ测ᴹᵀ
+piv	anemometri	风ᴬ计ᴹᵀ
 piv	angiologi	脉ᴬᴺ学ᴸᴳ
 piv	angiosperm	脉ᴬᴺ种ˢᴿ
 piv	anhidr	无ᴬ水ᴴ
@@ -8415,7 +8415,7 @@ piv	antropocentr	人ᴬ央
 piv	antropoid	人ᴬ似ᴼ
 piv	antropolog	人ᴬ学家
 piv	antropologi	人ᴬ学ᴸᴳ
-piv	antropometri	人ᴬ测ᴹᵀ
+piv	antropometri	人ᴬ计ᴹᵀ
 piv	antropomorf	人ᴬ形ᴹ
 piv	antropomorfism	人ᴬ形ᴹ主义
 piv	anuri	无ᴬ尿
@@ -8477,7 +8477,7 @@ piv	barograf	压ᴮ记ᴳ
 piv	barometr	压ᴮ计ᴹ
 piv	baroskop	压ᴮ镜ˢᴷ
 piv	batometr	深ᴮ计ᴹ
-piv	batometri	深ᴮ测ᴹᵀ
+piv	batometri	深ᴮ计ᴹᵀ
 piv	bazidimicet	担子菌ᴹᶜ
 piv	bazidimikot	担子菌ᴹᴵ
 piv	bazidiomicet	担子菌ᴹᶜ
@@ -8499,7 +8499,7 @@ piv	biograf	生ᴮᴼ记ᴳ
 piv	biokemi	生ᴮᴼ化学
 piv	biolog	生ᴮᴼ学家
 piv	biomas	生ᴮᴼ团ᴹ
-piv	biometri	生ᴮᴼ测ᴹᵀ
+piv	biometri	生ᴮᴼ计ᴹᵀ
 piv	biont	生ᴮᴵ在ᴼ
 piv	biontologi	生ᴮᴵ在ᴼ学ᴸᴳ
 piv	biosfer	生ᴮᴼ球ˢ
@@ -8536,7 +8536,7 @@ piv	cianid	青化ᴵᴰ
 piv	cianofit	青植ᶠ
 piv	cikadomorf	蝉形ᴹ
 piv	ciklometr	环ᶜ计ᴹ
-piv	ciklometri	环ᶜ测ᴹᵀ
+piv	ciklometri	环ᶜ计ᴹᵀ
 piv	citolog	胞ᶜᵀ学家
 piv	citologi	胞ᶜᵀ学ᴸᴳ
 piv	citoplasm	胞ᶜᵀ浆
@@ -8565,7 +8565,7 @@ piv	demonstrativ	证ᴰᴹ被能ᴵ
 piv	dendrokronolog	树ᴰ时ᴷ学家
 piv	dendrokronologi	树ᴰ时ᴷ学ᴸᴳ
 piv	dendrologi	树ᴰ学ᴸᴳ
-piv	densometri	密测ᴹᵀ
+piv	densometri	密计ᴹᵀ
 piv	deontologi	义ᴰ学ᴸᴳ
 piv	dermapter	皮ᴰ翅
 piv	dermatit	皮ᴰᵀ炎ᵀ
@@ -8734,7 +8734,7 @@ piv	fonetist	音ᶠᴼ家
 piv	fonogram	声ᶠᴼ字ᴳᴹ
 piv	fonologi	声ᶠᴼ学ᴸᴳ
 piv	fonometr	声ᶠᴼ计ᴹ
-piv	fonometri	声ᶠᴼ测ᴹᵀ
+piv	fonometri	声ᶠᴼ计ᴹᵀ
 piv	fonon	声子
 piv	fonoskop	声ᶠᴼ镜ˢᴷ
 piv	formiat	形盐ᴬ
@@ -8749,7 +8749,7 @@ piv	fotogravur	拍刻ᴳ
 piv	fotokemi	光ᶠ化学
 piv	fotokromi	拍色ᴷᴵ
 piv	fotolitografi	拍石ᴸᵀ志ᴳ
-piv	fotometri	光ᶠ测ᴹᵀ
+piv	fotometri	光ᶠ计ᴹᵀ
 piv	fotosfer	光ᶠ球ˢ
 piv	fotosintez	光ᶠ合ˢ
 piv	fotostat	拍态
@@ -8805,7 +8805,7 @@ piv	geokemi	地ᴳ化学
 piv	geokronologi	地ᴳ时ᴷ学ᴸᴳ
 piv	geolog	地ᴳ学家
 piv	geologi	地ᴳ学ᴸᴳ
-piv	geometri	地ᴳ测ᴹᵀ
+piv	geometri	地ᴳ计ᴹᵀ
 piv	geomorfologi	地ᴳ形ᴹ学ᴸᴳ
 piv	geopolitik	地ᴳ政
 piv	geosfer	地ᴳ球ˢ
@@ -8833,16 +8833,16 @@ piv	glukozemi	糖ᴳ血ᴱ
 piv	glukozuri	糖ᴳ尿
 piv	glukuri	糖ᴳᴸ尿
 piv	glutamat	谷氨盐ᴬ
-piv	goniometri	角ᴳ测ᴹᵀ
+piv	goniometri	角ᴳ计ᴹᵀ
 piv	gonokokemi	淋菌血ᴱ
 piv	grafism	记ᴳ主义
 piv	grafolog	记ᴳ学家
 piv	grafologi	记ᴳ学ᴸᴳ
 piv	grafospasm	记ᴳ抽筋
 piv	granulocit	粒ᴳᴺ胞ᶜᴵ
-piv	gravimetri	重ᴳ测ᴹᵀ
+piv	gravimetri	重ᴳ计ᴹᵀ
 piv	gravitometr	引ᴳ计ᴹ
-piv	gravitometri	引ᴳ测ᴹᵀ
+piv	gravitometri	引ᴳ计ᴹᵀ
 piv	grundgenez	土源ᴳ
 piv	grundolog	土学家
 piv	grundologi	土学ᴸᴳ
@@ -8901,7 +8901,7 @@ piv	hidroliz	水ᴴ解ᴸ
 piv	hidrolog	水ᴴ学家
 piv	hidrologi	水ᴴ学ᴸᴳ
 piv	hidrometr	水ᴴ计ᴹ
-piv	hidrometri	水ᴴ测ᴹᵀ
+piv	hidrometri	水ᴴ计ᴹᵀ
 piv	hidroplan	水ᴴ划
 piv	hidrosfer	水ᴴ球ˢ
 piv	hidrostatik	水ᴴ静ˢ
@@ -8909,7 +8909,7 @@ piv	hidrosulfit	水ᴴ硫盐ᴵ
 piv	hidroterapi	水ᴴ疗
 piv	higrograf	湿ᴴᴳ记ᴳ
 piv	higrometr	湿ᴴᴳ计ᴹ
-piv	higrometri	湿ᴴᴳ测ᴹᵀ
+piv	higrometri	湿ᴴᴳ计ᴹᵀ
 piv	higroskop	湿ᴴᴳ镜ˢᴷ
 piv	himenomicet	膜菌ᴹᶜ
 piv	himenopter	膜翅
@@ -8939,7 +8939,7 @@ piv	hipotensi	亚压ᵀ
 piv	hipotez	亚题ᵀᶻ
 piv	hipsogram	高ᴴ图ᴳᴹ
 piv	hipsometr	高ᴴ计ᴹ
-piv	hipsometri	高ᴴ测ᴹᵀ
+piv	hipsometri	高ᴴ计ᴹᵀ
 piv	histogenez	织ᴴ源ᴳ
 piv	histolog	织ᴴ学家
 piv	historiograf	史记ᴳ
@@ -8979,7 +8979,7 @@ piv	insekticid	虫杀
 piv	insulinoterapi	胰岛素疗
 piv	interfac	间面
 piv	interferometr	涉ᴵ计ᴹ
-piv	interferometri	涉ᴵ测ᴹᵀ
+piv	interferometri	涉ᴵ计ᴹᵀ
 piv	interfon	间声ᶠᴼ
 piv	interlingvist	间语家
 piv	interlingvistik	间学ᴸᴺ
@@ -8995,8 +8995,8 @@ piv	izoglos	等ᴵ语ᴳ
 piv	izoklin	等ᴵ斜
 piv	izoleu^cin	等ᴵ亮ᴸ
 piv	izolmetr	隔计ᴹ
-piv	izometr	等ᴵ米
-piv	izometri	等ᴵ测ᴹᵀ
+piv	izometr	等ᴵ计ᴹ
+piv	izometri	等ᴵ计ᴹᵀ
 piv	izomorfi	等ᴵ形ᴹᴵ
 piv	izopod	等ᴵ足ᴾᴼ
 piv	izopter	等ᴵ翅
@@ -9008,7 +9008,7 @@ piv	jodat	碘盐ᴬ
 piv	jodid	碘化ᴵᴰ
 piv	jodil	碘基ᴵ
 piv	jodoform	碘形
-piv	jodometri	碘测ᴹᵀ
+piv	jodometri	碘计ᴹᵀ
 piv	jonosfer	离子球ˢ
 piv	kablogram	缆图ᴳᴹ
 piv	kakografi	劣ᴷ志ᴳ
@@ -9060,9 +9060,9 @@ piv	kolecistit	胆ᴷ囊ᶜ炎ᵀ
 piv	koleemi	胆ᴷ血ᴱ
 piv	kolesterolemi	胆醇血ᴱ
 piv	kolormetr	色计ᴹ
-piv	kolormetri	色测ᴹᵀ
+piv	kolormetri	色计ᴹᵀ
 piv	kolorometr	色计ᴹ
-piv	kolorometri	色测ᴹᵀ
+piv	kolorometri	色计ᴹᵀ
 piv	komatogen	昏ᴷᴹ生ᴳ
 piv	kompensator	补ᴷ具ᴬ
 piv	komutator	换具ᴬ
@@ -9086,12 +9086,12 @@ piv	kosmologi	宇学ᴸᴳ
 piv	kosmonau^t	宇航ᴺᴬ
 piv	kosmonau^tik	宇航ᴺᴬ学ᴵ
 piv	kraniologi	颅学ᴸᴳ
-piv	kraniometri	颅测ᴹᵀ
+piv	kraniometri	颅计ᴹᵀ
 piv	kremometr	酪计ᴹ
 piv	krimolog	罪ᴷᴿ学家
 piv	krimologi	罪ᴷᴿ学ᴸᴳ
 piv	kriogenik	冻生ᴳ学ᴵ
-piv	kriometri	冻测ᴹᵀ
+piv	kriometri	冻计ᴹᵀ
 piv	krioskopi	冻镜ˢᴷ
 piv	kriostat	冻态
 piv	krioterapi	冻疗
@@ -9105,7 +9105,7 @@ piv	kromolitografi	色ᴷᴹ石ᴸᵀ志ᴳ
 piv	kromosfer	色ᴷᴹ球ˢ
 piv	kronograf	时ᴷ记ᴳ
 piv	kronologi	时ᴷ学ᴸᴳ
-piv	kronometri	时ᴷ测ᴹᵀ
+piv	kronometri	时ᴷ计ᴹᵀ
 piv	kronostratigrafi	时ᴷ层ˢᵀ志ᴳ
 piv	ksenofob	外ᴷˢ怕ᶠᴼ
 piv	ksenofobi	外ᴷˢ怕ᶠ
@@ -9202,7 +9202,7 @@ piv	meteorism	陨主义
 piv	meteorolog	气ᴹᴿ学家
 piv	meteorologi	气ᴹᴿ学ᴸᴳ
 piv	metodologi	法学
-piv	metrologi	米学ᴸᴳ
+piv	metrologi	计ᴹ学ᴸᴳ
 piv	metronom	计ᴹ律ᴺᴼ
 piv	mezenter	中肠ᴱ
 piv	mezocefal	中头ᶜ
@@ -9334,7 +9334,7 @@ piv	ontologi	在学
 piv	optimism	乐ᴼᴾ主义
 piv	optimist	乐ᴼᴾ家
 piv	optometr	视ᴼ计ᴹ
-piv	optometri	视ᴼ测ᴹᵀ
+piv	optometri	视ᴼ计ᴹᵀ
 piv	orat	金盐ᴬ
 piv	organism	器ᴼ主义
 piv	orientalism	东ᴼᴸ主义
@@ -9410,7 +9410,7 @@ piv	patrologi	父学ᴸᴳ
 piv	pedofili	童ᴾ爱ᶠ
 piv	pedolog	土ᴾ学家
 piv	pedologi	童ᴾ学ᴸᴳ
-piv	pelvometri	盆测ᴹᵀ
+piv	pelvometri	盆计ᴹᵀ
 piv	penicilinoterapi	青霉素疗
 piv	penisit	阴茎炎ᵀ
 piv	pentagram	五ᴾ图ᴳᴹ
@@ -9422,7 +9422,7 @@ piv	periheli	围ᴾ日ᴴᴱ
 piv	perikard	围ᴾ心ᴷᴬ
 piv	perikardi	围ᴾ心ᴷᴰ
 piv	perikardiit	围ᴾ心ᴷᴰ炎ᵀ
-piv	perimetr	围ᴾ测ᴹᴱ
+piv	perimetr	围ᴾ计ᴹ
 piv	periskop	围ᴾ镜ˢᴷ
 piv	perisperm	围ᴾ种ˢᴿ
 piv	perispirit	围ᴾ灵
@@ -9456,7 +9456,7 @@ piv	pizolit	豌石ᴸᵀ
 piv	pjelit	肾盆炎ᵀ
 piv	plakoderm	板ᴾᴷ皮ᴰ
 piv	planimetr	平ᴾ计ᴹ
-piv	planimetri	平ᴾ测ᴹᵀ
+piv	planimetri	平ᴾ计ᴹᵀ
 piv	plantolog	植学家
 piv	plantologi	植学ᴸᴳ
 piv	plasmogami	浆配ᴳ
@@ -9567,7 +9567,7 @@ piv	rosometr	露计ᴹ
 piv	s^arg^ator	载具ᴬ
 piv	sakarat	蔗盐ᴬ
 piv	sakarometr	蔗计ᴹ
-piv	sakarometri	蔗测ᴹᵀ
+piv	sakarometri	蔗计ᴹᵀ
 piv	sakaromicet	蔗菌ᴹᶜ
 piv	salikat	柳盐ᴬ
 piv	saprofit	腐ˢᴿ植ᶠ
@@ -9587,7 +9587,7 @@ piv	selenat	矿ˢ盐ᴬ
 piv	selenid	矿ˢ化ᴵᴰ
 piv	selenit	矿ˢ盐ᴵ
 piv	semiologi	符ˢᴱ学ᴸᴳ
-piv	sensometri	感ˢˢ测ᴹᵀ
+piv	sensometri	感ˢˢ计ᴹᵀ
 piv	sepsemi	腐ˢ血ᴱ
 piv	serologi	血清学ᴸᴳ
 piv	serpentolog	蛇学家
@@ -9623,7 +9623,7 @@ piv	sonmetr	声计ᴹ
 piv	spektator	观ˢ员ᴬᵀ
 piv	spektrogram	谱图ᴳᴹ
 piv	spektrometr	谱计ᴹ
-piv	spektrometri	谱测ᴹᵀ
+piv	spektrometri	谱计ᴹᵀ
 piv	spektroskop	谱镜ˢᴷ
 piv	spektroskopi	谱镜ˢᴷ
 piv	speleolog	洞ˢᴾ学家
@@ -9636,16 +9636,16 @@ piv	spermogoni	精液源ᴳᴼ
 piv	spiritualism	灵ˢᴸ主义
 piv	spiritualist	灵ˢᴸ家
 piv	spirometr	息计ᴹ
-piv	spirometri	息测ᴹᵀ
+piv	spirometri	息计ᴹᵀ
 piv	sporofit	胞子植ᶠ
 piv	sporogoni	胞子源ᴳᴼ
 piv	stanat	锡盐ᴬ
 piv	stanit	锡盐ᴵ
-piv	stekiometri	配比测ᴹᵀ
+piv	stekiometri	配比计ᴹᵀ
 piv	stereofon	立体声ᶠᴼ
 piv	stereofoni	立体声ᶠᴼ
 piv	stereografi	立体志ᴳ
-piv	stereometri	立体测ᴹᵀ
+piv	stereometri	立体计ᴹᵀ
 piv	stereoplanigraf	立体划记ᴳ
 piv	stereoskop	立体镜ˢᴷ
 piv	stereoskopi	立体镜ˢᴷ
@@ -9691,14 +9691,14 @@ piv	telekinez	远动ᴷᶻ
 piv	telekomand	远令ᴷ
 piv	telekopi	远复
 piv	telemetr	远计ᴹ
-piv	telemetri	远测ᴹᵀ
+piv	telemetri	远计ᴹᵀ
 piv	telepati	远情
 piv	telurit	矿ᵀ盐ᴵ
 piv	tendenit	筋ᵀ炎ᵀ
 piv	tendenotomi	筋ᵀ切ᵀᴹ
 piv	teniicid	条虫杀
 piv	tensimetr	压ᵀ计ᴹ
-piv	tensimetri	压ᵀ测ᴹᵀ
+piv	tensimetri	压ᵀ计ᴹᵀ
 piv	tensiometr	压ᵀ计ᴹ
 piv	teogoni	神ᵀ源ᴳᴼ
 piv	teokrat	神ᵀ治ᴷ
@@ -9721,7 +9721,7 @@ piv	termograf	热ᵀ记ᴳ
 piv	termokau^ter	热ᵀ灼
 piv	termokupl	热ᵀ连ᴷ
 piv	termologi	热ᵀ学ᴸᴳ
-piv	termometri	热ᵀ测ᴹᵀ
+piv	termometri	热ᵀ计ᴹᵀ
 piv	termonukle	热ᵀ核ᴺ
 piv	termopar	热ᵀ偶
 piv	termoregulig	热ᵀ规使
@@ -9859,7 +9859,7 @@ piv	bromid	卤ᴮ化ᴵᴰ
 piv	demoraliz	从德ᴹ化
 piv	densometr	密计ᴹ
 piv	deoksi	从氧
-piv	diametr	通ᴰ测ᴹᴱ
+piv	diametr	通ᴰ计ᴹ
 piv	dimorf	二ᴰᴵ形ᴹ
 piv	dioksid	二ᴰᴵ氧化
 piv	dipod	二ᴰᴵ足ᴾᴼ
@@ -10008,7 +10008,7 @@ piv	duodenit	十二指肠炎ᵀ
 piv	endokrinolog	内分泌学家
 piv	treponemicid	密螺旋体杀
 piv	neologismem	新话主义倾
-piv	geometr	地ᴳ测ᴹᴱ
+piv	geometr	地ᴳ计ᴹ
 piv	dinamometr	力ᴰᴵ计ᴹ
 piv	elektrodinamism	电力主义
 piv	kaset	盒

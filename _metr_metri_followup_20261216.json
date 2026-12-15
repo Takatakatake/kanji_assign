@@ -1,0 +1,3033 @@
+{
+  "approval": "単位の米と計測の计を整理し、測定法の metri に计ᴹᵀを継承する",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-16",
+  "changes": [
+    {
+      "root": "geometr",
+      "old_k": "地ᴳ测ᴹᴱ",
+      "new_k": "地ᴳ计ᴹ",
+      "old_disp": "地ᴳ测ᴹᴱ",
+      "new_disp": "地ᴳ计ᴹ",
+      "old_row": {
+        "root": "geometr",
+        "kanji": "地ᴳ测ᴹᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ测ᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地ᴳ测ᴹᴱ"
+      },
+      "new_row": {
+        "root": "geometr",
+        "kanji": "地ᴳ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ计ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地ᴳ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "perimetr",
+      "old_k": "围ᴾ测ᴹᴱ",
+      "new_k": "围ᴾ计ᴹ",
+      "old_disp": "围ᴾ测ᴹᴱ",
+      "new_disp": "围ᴾ计ᴹ",
+      "old_row": {
+        "root": "perimetr",
+        "kanji": "围ᴾ测ᴹᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "围ᴾ测ᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "围ᴾ测ᴹᴱ"
+      },
+      "new_row": {
+        "root": "perimetr",
+        "kanji": "围ᴾ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "围ᴾ计ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "围ᴾ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "diametr",
+      "old_k": "通ᴰ测ᴹᴱ",
+      "new_k": "通ᴰ计ᴹ",
+      "old_disp": "通ᴰ测ᴹᴱ",
+      "new_disp": "通ᴰ计ᴹ",
+      "old_row": {
+        "root": "diametr",
+        "kanji": "通ᴰ测ᴹᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "通ᴰ测ᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "通ᴰ测ᴹᴱ"
+      },
+      "new_row": {
+        "root": "diametr",
+        "kanji": "通ᴰ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "通ᴰ计ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "通ᴰ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "metrologi",
+      "old_k": "米学ᴸᴳ",
+      "new_k": "计ᴹ学ᴸᴳ",
+      "old_disp": "米学ᴸᴳ",
+      "new_disp": "计ᴹ学ᴸᴳ",
+      "old_row": {
+        "root": "metrologi",
+        "kanji": "米学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "米学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "米学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "metrologi",
+        "kanji": "计ᴹ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "计ᴹ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "计ᴹ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "izometr",
+      "old_k": "等ᴵ米",
+      "new_k": "等ᴵ计ᴹ",
+      "old_disp": "等ᴵ米",
+      "new_disp": "等ᴵ计ᴹ",
+      "old_row": {
+        "root": "izometr",
+        "kanji": "等ᴵ米",
+        "id": "",
+        "id_super": "",
+        "disp": "等ᴵ米",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等ᴵ米"
+      },
+      "new_row": {
+        "root": "izometr",
+        "kanji": "等ᴵ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "等ᴵ计ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等ᴵ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "metri",
+      "old_k": "测",
+      "new_k": "计",
+      "old_disp": "测ᴹᵀ",
+      "new_disp": "计ᴹᵀ",
+      "old_row": {
+        "root": "metri",
+        "kanji": "测",
+        "id": "mt",
+        "id_super": "ᴹᵀ",
+        "disp": "测ᴹᵀ",
+        "band": "sci",
+        "F": "60",
+        "groupkey": "测"
+      },
+      "new_row": {
+        "root": "metri",
+        "kanji": "计",
+        "id": "mt",
+        "id_super": "ᴹᵀ",
+        "disp": "计ᴹᵀ",
+        "band": "sci",
+        "F": "60",
+        "groupkey": "计"
+      },
+      "new_id": "mt",
+      "k_changed": true
+    },
+    {
+      "root": "trigonometri",
+      "old_k": "三角ᵀᴿ测ᴹᵀ",
+      "new_k": "三角ᵀᴿ计ᴹᵀ",
+      "old_disp": "三角ᵀᴿ测ᴹᵀ",
+      "new_disp": "三角ᵀᴿ计ᴹᵀ",
+      "old_row": {
+        "root": "trigonometri",
+        "kanji": "三角ᵀᴿ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "三角ᵀᴿ测ᴹᵀ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "三角ᵀᴿ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "trigonometri",
+        "kanji": "三角ᵀᴿ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "三角ᵀᴿ计ᴹᵀ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "三角ᵀᴿ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "adaptometri",
+      "old_k": "适ᴬ测ᴹᵀ",
+      "new_k": "适ᴬ计ᴹᵀ",
+      "old_disp": "适ᴬ测ᴹᵀ",
+      "new_disp": "适ᴬ计ᴹᵀ",
+      "old_row": {
+        "root": "adaptometri",
+        "kanji": "适ᴬ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "适ᴬ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "适ᴬ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "adaptometri",
+        "kanji": "适ᴬ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "适ᴬ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "适ᴬ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "aerometri",
+      "old_k": "气测ᴹᵀ",
+      "new_k": "气计ᴹᵀ",
+      "old_disp": "气测ᴹᵀ",
+      "new_disp": "气计ᴹᵀ",
+      "old_row": {
+        "root": "aerometri",
+        "kanji": "气测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "气测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "aerometri",
+        "kanji": "气计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "气计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "alkalometri",
+      "old_k": "碱ᴬ测ᴹᵀ",
+      "new_k": "碱ᴬ计ᴹᵀ",
+      "old_disp": "碱ᴬ测ᴹᵀ",
+      "new_disp": "碱ᴬ计ᴹᵀ",
+      "old_row": {
+        "root": "alkalometri",
+        "kanji": "碱ᴬ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "碱ᴬ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "碱ᴬ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "alkalometri",
+        "kanji": "碱ᴬ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "碱ᴬ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "碱ᴬ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "altometri",
+      "old_k": "高测ᴹᵀ",
+      "new_k": "高计ᴹᵀ",
+      "old_disp": "高测ᴹᵀ",
+      "new_disp": "高计ᴹᵀ",
+      "old_row": {
+        "root": "altometri",
+        "kanji": "高测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "高测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "高测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "altometri",
+        "kanji": "高计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "高计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "高计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hipsometri",
+      "old_k": "高ᴴ测ᴹᵀ",
+      "new_k": "高ᴴ计ᴹᵀ",
+      "old_disp": "高ᴴ测ᴹᵀ",
+      "new_disp": "高ᴴ计ᴹᵀ",
+      "old_row": {
+        "root": "hipsometri",
+        "kanji": "高ᴴ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "高ᴴ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "高ᴴ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "hipsometri",
+        "kanji": "高ᴴ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "高ᴴ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "高ᴴ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anemometri",
+      "old_k": "风ᴬ测ᴹᵀ",
+      "new_k": "风ᴬ计ᴹᵀ",
+      "old_disp": "风ᴬ测ᴹᵀ",
+      "new_disp": "风ᴬ计ᴹᵀ",
+      "old_row": {
+        "root": "anemometri",
+        "kanji": "风ᴬ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "风ᴬ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "风ᴬ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "anemometri",
+        "kanji": "风ᴬ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "风ᴬ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "风ᴬ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antropometri",
+      "old_k": "人ᴬ测ᴹᵀ",
+      "new_k": "人ᴬ计ᴹᵀ",
+      "old_disp": "人ᴬ测ᴹᵀ",
+      "new_disp": "人ᴬ计ᴹᵀ",
+      "old_row": {
+        "root": "antropometri",
+        "kanji": "人ᴬ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "人ᴬ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "人ᴬ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "antropometri",
+        "kanji": "人ᴬ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "人ᴬ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "人ᴬ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "batometri",
+      "old_k": "深ᴮ测ᴹᵀ",
+      "new_k": "深ᴮ计ᴹᵀ",
+      "old_disp": "深ᴮ测ᴹᵀ",
+      "new_disp": "深ᴮ计ᴹᵀ",
+      "old_row": {
+        "root": "batometri",
+        "kanji": "深ᴮ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "深ᴮ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "深ᴮ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "batometri",
+        "kanji": "深ᴮ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "深ᴮ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "深ᴮ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "biometri",
+      "old_k": "生ᴮᴼ测ᴹᵀ",
+      "new_k": "生ᴮᴼ计ᴹᵀ",
+      "old_disp": "生ᴮᴼ测ᴹᵀ",
+      "new_disp": "生ᴮᴼ计ᴹᵀ",
+      "old_row": {
+        "root": "biometri",
+        "kanji": "生ᴮᴼ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴼ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴼ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "biometri",
+        "kanji": "生ᴮᴼ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴼ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴼ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ciklometri",
+      "old_k": "环ᶜ测ᴹᵀ",
+      "new_k": "环ᶜ计ᴹᵀ",
+      "old_disp": "环ᶜ测ᴹᵀ",
+      "new_disp": "环ᶜ计ᴹᵀ",
+      "old_row": {
+        "root": "ciklometri",
+        "kanji": "环ᶜ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "环ᶜ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "环ᶜ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "ciklometri",
+        "kanji": "环ᶜ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "环ᶜ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "环ᶜ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "densometri",
+      "old_k": "密测ᴹᵀ",
+      "new_k": "密计ᴹᵀ",
+      "old_disp": "密测ᴹᵀ",
+      "new_disp": "密计ᴹᵀ",
+      "old_row": {
+        "root": "densometri",
+        "kanji": "密测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "密测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "密测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "densometri",
+        "kanji": "密计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "密计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "密计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fonometri",
+      "old_k": "声ᶠᴼ测ᴹᵀ",
+      "new_k": "声ᶠᴼ计ᴹᵀ",
+      "old_disp": "声ᶠᴼ测ᴹᵀ",
+      "new_disp": "声ᶠᴼ计ᴹᵀ",
+      "old_row": {
+        "root": "fonometri",
+        "kanji": "声ᶠᴼ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "声ᶠᴼ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "声ᶠᴼ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "fonometri",
+        "kanji": "声ᶠᴼ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "声ᶠᴼ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "声ᶠᴼ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fotometri",
+      "old_k": "光ᶠ测ᴹᵀ",
+      "new_k": "光ᶠ计ᴹᵀ",
+      "old_disp": "光ᶠ测ᴹᵀ",
+      "new_disp": "光ᶠ计ᴹᵀ",
+      "old_row": {
+        "root": "fotometri",
+        "kanji": "光ᶠ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "光ᶠ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "光ᶠ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "fotometri",
+        "kanji": "光ᶠ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "光ᶠ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "光ᶠ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "geometri",
+      "old_k": "地ᴳ测ᴹᵀ",
+      "new_k": "地ᴳ计ᴹᵀ",
+      "old_disp": "地ᴳ测ᴹᵀ",
+      "new_disp": "地ᴳ计ᴹᵀ",
+      "old_row": {
+        "root": "geometri",
+        "kanji": "地ᴳ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地ᴳ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "geometri",
+        "kanji": "地ᴳ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "地ᴳ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "goniometri",
+      "old_k": "角ᴳ测ᴹᵀ",
+      "new_k": "角ᴳ计ᴹᵀ",
+      "old_disp": "角ᴳ测ᴹᵀ",
+      "new_disp": "角ᴳ计ᴹᵀ",
+      "old_row": {
+        "root": "goniometri",
+        "kanji": "角ᴳ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "角ᴳ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "角ᴳ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "goniometri",
+        "kanji": "角ᴳ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "角ᴳ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "角ᴳ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "gravimetri",
+      "old_k": "重ᴳ测ᴹᵀ",
+      "new_k": "重ᴳ计ᴹᵀ",
+      "old_disp": "重ᴳ测ᴹᵀ",
+      "new_disp": "重ᴳ计ᴹᵀ",
+      "old_row": {
+        "root": "gravimetri",
+        "kanji": "重ᴳ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "重ᴳ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "重ᴳ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "gravimetri",
+        "kanji": "重ᴳ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "重ᴳ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "重ᴳ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "gravitometri",
+      "old_k": "引ᴳ测ᴹᵀ",
+      "new_k": "引ᴳ计ᴹᵀ",
+      "old_disp": "引ᴳ测ᴹᵀ",
+      "new_disp": "引ᴳ计ᴹᵀ",
+      "old_row": {
+        "root": "gravitometri",
+        "kanji": "引ᴳ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "引ᴳ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "引ᴳ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "gravitometri",
+        "kanji": "引ᴳ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "引ᴳ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "引ᴳ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hidrometri",
+      "old_k": "水ᴴ测ᴹᵀ",
+      "new_k": "水ᴴ计ᴹᵀ",
+      "old_disp": "水ᴴ测ᴹᵀ",
+      "new_disp": "水ᴴ计ᴹᵀ",
+      "old_row": {
+        "root": "hidrometri",
+        "kanji": "水ᴴ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "hidrometri",
+        "kanji": "水ᴴ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "higrometri",
+      "old_k": "湿ᴴᴳ测ᴹᵀ",
+      "new_k": "湿ᴴᴳ计ᴹᵀ",
+      "old_disp": "湿ᴴᴳ测ᴹᵀ",
+      "new_disp": "湿ᴴᴳ计ᴹᵀ",
+      "old_row": {
+        "root": "higrometri",
+        "kanji": "湿ᴴᴳ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "湿ᴴᴳ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "湿ᴴᴳ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "higrometri",
+        "kanji": "湿ᴴᴳ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "湿ᴴᴳ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "湿ᴴᴳ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "interferometri",
+      "old_k": "涉ᴵ测ᴹᵀ",
+      "new_k": "涉ᴵ计ᴹᵀ",
+      "old_disp": "涉ᴵ测ᴹᵀ",
+      "new_disp": "涉ᴵ计ᴹᵀ",
+      "old_row": {
+        "root": "interferometri",
+        "kanji": "涉ᴵ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "涉ᴵ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "涉ᴵ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "interferometri",
+        "kanji": "涉ᴵ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "涉ᴵ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "涉ᴵ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "izometri",
+      "old_k": "等ᴵ测ᴹᵀ",
+      "new_k": "等ᴵ计ᴹᵀ",
+      "old_disp": "等ᴵ测ᴹᵀ",
+      "new_disp": "等ᴵ计ᴹᵀ",
+      "old_row": {
+        "root": "izometri",
+        "kanji": "等ᴵ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "等ᴵ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等ᴵ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "izometri",
+        "kanji": "等ᴵ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "等ᴵ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "等ᴵ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "jodometri",
+      "old_k": "碘测ᴹᵀ",
+      "new_k": "碘计ᴹᵀ",
+      "old_disp": "碘测ᴹᵀ",
+      "new_disp": "碘计ᴹᵀ",
+      "old_row": {
+        "root": "jodometri",
+        "kanji": "碘测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "碘测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "碘测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "jodometri",
+        "kanji": "碘计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "碘计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "碘计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kolormetri",
+      "old_k": "色测ᴹᵀ",
+      "new_k": "色计ᴹᵀ",
+      "old_disp": "色测ᴹᵀ",
+      "new_disp": "色计ᴹᵀ",
+      "old_row": {
+        "root": "kolormetri",
+        "kanji": "色测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "色测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "色测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "kolormetri",
+        "kanji": "色计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "色计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "色计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kolorometri",
+      "old_k": "色测ᴹᵀ",
+      "new_k": "色计ᴹᵀ",
+      "old_disp": "色测ᴹᵀᴷᴼ",
+      "new_disp": "色计ᴹᵀᴷᴼ",
+      "old_row": {
+        "root": "kolorometri",
+        "kanji": "色测ᴹᵀ",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "色测ᴹᵀᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "色测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "kolorometri",
+        "kanji": "色计ᴹᵀ",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "色计ᴹᵀᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "色计ᴹᵀ"
+      },
+      "new_id": "ko",
+      "k_changed": true
+    },
+    {
+      "root": "kraniometri",
+      "old_k": "颅测ᴹᵀ",
+      "new_k": "颅计ᴹᵀ",
+      "old_disp": "颅测ᴹᵀ",
+      "new_disp": "颅计ᴹᵀ",
+      "old_row": {
+        "root": "kraniometri",
+        "kanji": "颅测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "颅测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "颅测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "kraniometri",
+        "kanji": "颅计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "颅计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "颅计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kriometri",
+      "old_k": "冻测ᴹᵀ",
+      "new_k": "冻计ᴹᵀ",
+      "old_disp": "冻测ᴹᵀ",
+      "new_disp": "冻计ᴹᵀ",
+      "old_row": {
+        "root": "kriometri",
+        "kanji": "冻测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "冻测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "冻测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "kriometri",
+        "kanji": "冻计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "冻计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "冻计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kronometri",
+      "old_k": "时ᴷ测ᴹᵀ",
+      "new_k": "时ᴷ计ᴹᵀ",
+      "old_disp": "时ᴷ测ᴹᵀ",
+      "new_disp": "时ᴷ计ᴹᵀ",
+      "old_row": {
+        "root": "kronometri",
+        "kanji": "时ᴷ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "时ᴷ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "时ᴷ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "kronometri",
+        "kanji": "时ᴷ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "时ᴷ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "时ᴷ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "optometri",
+      "old_k": "视ᴼ测ᴹᵀ",
+      "new_k": "视ᴼ计ᴹᵀ",
+      "old_disp": "视ᴼ测ᴹᵀ",
+      "new_disp": "视ᴼ计ᴹᵀ",
+      "old_row": {
+        "root": "optometri",
+        "kanji": "视ᴼ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "视ᴼ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "视ᴼ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "optometri",
+        "kanji": "视ᴼ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "视ᴼ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "视ᴼ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "pelvometri",
+      "old_k": "盆测ᴹᵀ",
+      "new_k": "盆计ᴹᵀ",
+      "old_disp": "盆测ᴹᵀ",
+      "new_disp": "盆计ᴹᵀ",
+      "old_row": {
+        "root": "pelvometri",
+        "kanji": "盆测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "盆测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "盆测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "pelvometri",
+        "kanji": "盆计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "盆计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "盆计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "planimetri",
+      "old_k": "平ᴾ测ᴹᵀ",
+      "new_k": "平ᴾ计ᴹᵀ",
+      "old_disp": "平ᴾ测ᴹᵀ",
+      "new_disp": "平ᴾ计ᴹᵀ",
+      "old_row": {
+        "root": "planimetri",
+        "kanji": "平ᴾ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "平ᴾ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "平ᴾ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "planimetri",
+        "kanji": "平ᴾ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "平ᴾ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "平ᴾ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "sakarometri",
+      "old_k": "蔗测ᴹᵀ",
+      "new_k": "蔗计ᴹᵀ",
+      "old_disp": "蔗测ᴹᵀ",
+      "new_disp": "蔗计ᴹᵀ",
+      "old_row": {
+        "root": "sakarometri",
+        "kanji": "蔗测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "蔗测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蔗测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "sakarometri",
+        "kanji": "蔗计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "蔗计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蔗计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "sensometri",
+      "old_k": "感ˢˢ测ᴹᵀ",
+      "new_k": "感ˢˢ计ᴹᵀ",
+      "old_disp": "感ˢˢ测ᴹᵀ",
+      "new_disp": "感ˢˢ计ᴹᵀ",
+      "old_row": {
+        "root": "sensometri",
+        "kanji": "感ˢˢ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "感ˢˢ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "感ˢˢ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "sensometri",
+        "kanji": "感ˢˢ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "感ˢˢ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "感ˢˢ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "spektrometri",
+      "old_k": "谱测ᴹᵀ",
+      "new_k": "谱计ᴹᵀ",
+      "old_disp": "谱测ᴹᵀ",
+      "new_disp": "谱计ᴹᵀ",
+      "old_row": {
+        "root": "spektrometri",
+        "kanji": "谱测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "谱测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "谱测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "spektrometri",
+        "kanji": "谱计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "谱计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "谱计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "spirometri",
+      "old_k": "息测ᴹᵀ",
+      "new_k": "息计ᴹᵀ",
+      "old_disp": "息测ᴹᵀ",
+      "new_disp": "息计ᴹᵀ",
+      "old_row": {
+        "root": "spirometri",
+        "kanji": "息测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "息测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "息测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "spirometri",
+        "kanji": "息计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "息计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "息计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stekiometri",
+      "old_k": "配比测ᴹᵀ",
+      "new_k": "配比计ᴹᵀ",
+      "old_disp": "配比测ᴹᵀ",
+      "new_disp": "配比计ᴹᵀ",
+      "old_row": {
+        "root": "stekiometri",
+        "kanji": "配比测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "配比测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "配比测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "stekiometri",
+        "kanji": "配比计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "配比计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "配比计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stereometri",
+      "old_k": "立体测ᴹᵀ",
+      "new_k": "立体计ᴹᵀ",
+      "old_disp": "立体测ᴹᵀ",
+      "new_disp": "立体计ᴹᵀ",
+      "old_row": {
+        "root": "stereometri",
+        "kanji": "立体测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "立体测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "stereometri",
+        "kanji": "立体计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "立体计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "telemetri",
+      "old_k": "远测ᴹᵀ",
+      "new_k": "远计ᴹᵀ",
+      "old_disp": "远测ᴹᵀ",
+      "new_disp": "远计ᴹᵀ",
+      "old_row": {
+        "root": "telemetri",
+        "kanji": "远测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "远测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "telemetri",
+        "kanji": "远计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "远计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tensimetri",
+      "old_k": "压ᵀ测ᴹᵀ",
+      "new_k": "压ᵀ计ᴹᵀ",
+      "old_disp": "压ᵀ测ᴹᵀ",
+      "new_disp": "压ᵀ计ᴹᵀ",
+      "old_row": {
+        "root": "tensimetri",
+        "kanji": "压ᵀ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "压ᵀ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "压ᵀ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "tensimetri",
+        "kanji": "压ᵀ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "压ᵀ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "压ᵀ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "termometri",
+      "old_k": "热ᵀ测ᴹᵀ",
+      "new_k": "热ᵀ计ᴹᵀ",
+      "old_disp": "热ᵀ测ᴹᵀ",
+      "new_disp": "热ᵀ计ᴹᵀ",
+      "old_row": {
+        "root": "termometri",
+        "kanji": "热ᵀ测ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "热ᵀ测ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "热ᵀ测ᴹᵀ"
+      },
+      "new_row": {
+        "root": "termometri",
+        "kanji": "热ᵀ计ᴹᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "热ᵀ计ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "热ᵀ计ᴹᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "geometr",
+    "perimetr",
+    "diametr",
+    "metrologi",
+    "izometr",
+    "metri",
+    "trigonometri",
+    "adaptometri",
+    "aerometri",
+    "alkalometri",
+    "altometri",
+    "hipsometri",
+    "anemometri",
+    "antropometri",
+    "batometri",
+    "biometri",
+    "ciklometri",
+    "densometri",
+    "fonometri",
+    "fotometri",
+    "geometri",
+    "goniometri",
+    "gravimetri",
+    "gravitometri",
+    "hidrometri",
+    "higrometri",
+    "interferometri",
+    "izometri",
+    "jodometri",
+    "kolormetri",
+    "kolorometri",
+    "kraniometri",
+    "kriometri",
+    "kronometri",
+    "optometri",
+    "pelvometri",
+    "planimetri",
+    "sakarometri",
+    "sensometri",
+    "spektrometri",
+    "spirometri",
+    "stekiometri",
+    "stereometri",
+    "telemetri",
+    "tensimetri",
+    "termometri"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "geometr": {
+      "root": "geometr",
+      "k": "地ᴳ计ᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "5"
+    },
+    "perimetr": {
+      "root": "perimetr",
+      "k": "围ᴾ计ᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "5"
+    },
+    "diametr": {
+      "root": "diametr",
+      "k": "通ᴰ计ᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "7",
+      "E": "0.5",
+      "D": "14",
+      "P": "5"
+    },
+    "metrologi": {
+      "root": "metrologi",
+      "k": "计ᴹ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "5"
+    },
+    "izometr": {
+      "root": "izometr",
+      "k": "等ᴵ计ᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "5"
+    },
+    "metri": {
+      "root": "metri",
+      "k": "计",
+      "band": "sci",
+      "br": "1",
+      "F": "60",
+      "st": "4",
+      "lat": "5",
+      "E": "1.25",
+      "D": "4",
+      "P": "-4.086"
+    },
+    "trigonometri": {
+      "root": "trigonometri",
+      "k": "三角ᵀᴿ计ᴹᵀ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "14",
+      "lat": "12",
+      "E": "0.8571",
+      "D": "14",
+      "P": "-0.243"
+    },
+    "adaptometri": {
+      "root": "adaptometri",
+      "k": "适ᴬ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "11",
+      "E": "0.8462",
+      "D": "13",
+      "P": "5"
+    },
+    "aerometri": {
+      "root": "aerometri",
+      "k": "气计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "9",
+      "E": "1.125",
+      "D": "8",
+      "P": "5"
+    },
+    "alkalometri": {
+      "root": "alkalometri",
+      "k": "碱ᴬ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "11",
+      "E": "0.6111",
+      "D": "18",
+      "P": "5"
+    },
+    "altometri": {
+      "root": "altometri",
+      "k": "高计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "9",
+      "E": "0.6429",
+      "D": "14",
+      "P": "5"
+    },
+    "hipsometri": {
+      "root": "hipsometri",
+      "k": "高ᴴ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "10",
+      "E": "0.7143",
+      "D": "14",
+      "P": "5"
+    },
+    "anemometri": {
+      "root": "anemometri",
+      "k": "风ᴬ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "10",
+      "E": "1.25",
+      "D": "8",
+      "P": "5"
+    },
+    "antropometri": {
+      "root": "antropometri",
+      "k": "人ᴬ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "6",
+      "lat": "12",
+      "E": "2",
+      "D": "6",
+      "P": "5"
+    },
+    "batometri": {
+      "root": "batometri",
+      "k": "深ᴮ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "9",
+      "E": "0.6",
+      "D": "15",
+      "P": "5"
+    },
+    "biometri": {
+      "root": "biometri",
+      "k": "生ᴮᴼ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "5"
+    },
+    "ciklometri": {
+      "root": "ciklometri",
+      "k": "环ᶜ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "10",
+      "E": "0.8333",
+      "D": "12",
+      "P": "5"
+    },
+    "densometri": {
+      "root": "densometri",
+      "k": "密计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "10",
+      "E": "0.6667",
+      "D": "15",
+      "P": "5"
+    },
+    "fonometri": {
+      "root": "fonometri",
+      "k": "声ᶠᴼ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "fotometri": {
+      "root": "fotometri",
+      "k": "光ᶠ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "9",
+      "E": "0.9",
+      "D": "10",
+      "P": "5"
+    },
+    "geometri": {
+      "root": "geometri",
+      "k": "地ᴳ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "8",
+      "E": "0.8",
+      "D": "10",
+      "P": "5"
+    },
+    "goniometri": {
+      "root": "goniometri",
+      "k": "角ᴳ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "10",
+      "E": "0.9091",
+      "D": "11",
+      "P": "5"
+    },
+    "gravimetri": {
+      "root": "gravimetri",
+      "k": "重ᴳ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "10",
+      "E": "0.7692",
+      "D": "13",
+      "P": "5"
+    },
+    "gravitometri": {
+      "root": "gravitometri",
+      "k": "引ᴳ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "12",
+      "E": "1.5",
+      "D": "8",
+      "P": "5"
+    },
+    "hidrometri": {
+      "root": "hidrometri",
+      "k": "水ᴴ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "10",
+      "E": "1.25",
+      "D": "8",
+      "P": "5"
+    },
+    "higrometri": {
+      "root": "higrometri",
+      "k": "湿ᴴᴳ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "5"
+    },
+    "interferometri": {
+      "root": "interferometri",
+      "k": "涉ᴵ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "14",
+      "E": "1",
+      "D": "14",
+      "P": "5"
+    },
+    "izometri": {
+      "root": "izometri",
+      "k": "等ᴵ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "5"
+    },
+    "jodometri": {
+      "root": "jodometri",
+      "k": "碘计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "9",
+      "E": "0.5294",
+      "D": "17",
+      "P": "5"
+    },
+    "kolormetri": {
+      "root": "kolormetri",
+      "k": "色计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "10",
+      "E": "1",
+      "D": "10",
+      "P": "5"
+    },
+    "kolorometri": {
+      "root": "kolorometri",
+      "k": "色计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "11",
+      "E": "1.1",
+      "D": "10",
+      "P": "5"
+    },
+    "kraniometri": {
+      "root": "kraniometri",
+      "k": "颅计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "11",
+      "E": "0.7333",
+      "D": "15",
+      "P": "5"
+    },
+    "kriometri": {
+      "root": "kriometri",
+      "k": "冻计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "kronometri": {
+      "root": "kronometri",
+      "k": "时ᴷ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "10",
+      "E": "0.9091",
+      "D": "11",
+      "P": "5"
+    },
+    "optometri": {
+      "root": "optometri",
+      "k": "视ᴼ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "5"
+    },
+    "pelvometri": {
+      "root": "pelvometri",
+      "k": "盆计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "10",
+      "E": "0.7692",
+      "D": "13",
+      "P": "5"
+    },
+    "planimetri": {
+      "root": "planimetri",
+      "k": "平ᴾ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "10",
+      "E": "1.1111",
+      "D": "9",
+      "P": "5"
+    },
+    "sakarometri": {
+      "root": "sakarometri",
+      "k": "蔗计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "11",
+      "E": "0.6111",
+      "D": "18",
+      "P": "5"
+    },
+    "sensometri": {
+      "root": "sensometri",
+      "k": "感ˢˢ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "10",
+      "E": "0.5882",
+      "D": "17",
+      "P": "5"
+    },
+    "spektrometri": {
+      "root": "spektrometri",
+      "k": "谱计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "12",
+      "E": "0.6667",
+      "D": "18",
+      "P": "5"
+    },
+    "spirometri": {
+      "root": "spirometri",
+      "k": "息计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "10",
+      "E": "0.7143",
+      "D": "14",
+      "P": "5"
+    },
+    "stekiometri": {
+      "root": "stekiometri",
+      "k": "配比计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "11",
+      "E": "0.6111",
+      "D": "18",
+      "P": "5"
+    },
+    "stereometri": {
+      "root": "stereometri",
+      "k": "立体计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "11",
+      "E": "0.6875",
+      "D": "16",
+      "P": "5"
+    },
+    "telemetri": {
+      "root": "telemetri",
+      "k": "远计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "tensimetri": {
+      "root": "tensimetri",
+      "k": "压ᵀ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "10",
+      "E": "1",
+      "D": "10",
+      "P": "5"
+    },
+    "termometri": {
+      "root": "termometri",
+      "k": "热ᵀ计ᴹᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "10",
+      "E": "0.7143",
+      "D": "14",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "geometr": "piv",
+    "perimetr": "piv",
+    "diametr": "piv",
+    "metrologi": "piv",
+    "izometr": "piv",
+    "metri": "sci",
+    "trigonometri": "content",
+    "adaptometri": "piv",
+    "aerometri": "piv",
+    "alkalometri": "piv",
+    "altometri": "piv",
+    "hipsometri": "piv",
+    "anemometri": "piv",
+    "antropometri": "piv",
+    "batometri": "piv",
+    "biometri": "piv",
+    "ciklometri": "piv",
+    "densometri": "piv",
+    "fonometri": "piv",
+    "fotometri": "piv",
+    "geometri": "piv",
+    "goniometri": "piv",
+    "gravimetri": "piv",
+    "gravitometri": "piv",
+    "hidrometri": "piv",
+    "higrometri": "piv",
+    "interferometri": "piv",
+    "izometri": "piv",
+    "jodometri": "piv",
+    "kolormetri": "piv",
+    "kolorometri": "piv",
+    "kraniometri": "piv",
+    "kriometri": "piv",
+    "kronometri": "piv",
+    "optometri": "piv",
+    "pelvometri": "piv",
+    "planimetri": "piv",
+    "sakarometri": "piv",
+    "sensometri": "piv",
+    "spektrometri": "piv",
+    "spirometri": "piv",
+    "stekiometri": "piv",
+    "stereometri": "piv",
+    "telemetri": "piv",
+    "tensimetri": "piv",
+    "termometri": "piv"
+  },
+  "verification_controls": {
+    "metr": "米",
+    "kilometr": "千ᴷᴵ米",
+    "centimetr": "厘米",
+    "termometr": "热ᵀ计ᴹ",
+    "statistik": "计",
+    "mezur": "测",
+    "simetri": "称ˢ",
+    "dezajn": "设计",
+    "heksametr": "六ᴴ米",
+    "pentametr": "五ᴾ米",
+    "mikrometr": "微米",
+    "manometr": "压计",
+    "altometr": "高计ᴹ",
+    "rapidometr": "速计ᴹ"
+  },
+  "explicit_keep": {
+    "metr": "米",
+    "kilometr": "千ᴷᴵ米",
+    "centimetr": "厘米",
+    "termometr": "热ᵀ计ᴹ",
+    "statistik": "计",
+    "mezur": "测",
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "metr": "長さの単位メートルは米。計測器・計測の語中の読みには计ᴹを使う。",
+    "kilometr": "長さの単位を表す米を保つ。",
+    "centimetr": "長さの単位を表す米を保つ。",
+    "termometr": "温度計を表す原則に一致する。",
+    "statistik": "統計の意味で無印の计を継承。",
+    "mezur": "一般的な測るという意味は無印の测を継承。",
+    "simetri": "つり合いを表す称を維持。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {
+    "地ᴳ计ᴹᵀ": "geometri"
+  },
+  "reserved_component_identifiers": {
+    "计": [
+      "m"
+    ],
+    "测": [
+      "me"
+    ]
+  },
+  "component_readings": {
+    "计ᴹ": "metr",
+    "测ᴹᴱ": "metr"
+  },
+  "prior_edition_proofs": [
+    {
+      "line": 1118,
+      "learner_rendered_head": "algebr/a geo/metri/o⟦代数/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "algebr/a geometri/o⟦代数/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 1654,
+      "learner_rendered_head": "analitik/a geo/metri/o⟦析ᴬᵀ/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "analitik/a geometri/o⟦析ᴬᵀ/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 2056,
+      "learner_rendered_head": "antrop/o/metri/o⟦人ᴬ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "antropometri/o⟦人ᴬ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 4500,
+      "learner_rendered_head": "brust/a peri/metr/o⟦胸/a 围ᴾ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "brust/a perimetr/o⟦胸/a 围ᴾ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 6703,
+      "learner_rendered_head": "dia/metr/a⟦通ᴰ/测ᴹᴱ/a⟧",
+      "academic_rendered_head": "diametr/a⟦通ᴰ测ᴹᴱ/a⟧"
+    },
+    {
+      "line": 6704,
+      "learner_rendered_head": "dia/metr/a diferenc/o⟦通ᴰ/测ᴹᴱ/a 异ᴰ/o⟧",
+      "academic_rendered_head": "diametr/a diferenc/o⟦通ᴰ测ᴹᴱ/a 异ᴰ/o⟧"
+    },
+    {
+      "line": 6705,
+      "learner_rendered_head": "dia/metr/o⟦通ᴰ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "diametr/o⟦通ᴰ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 7845,
+      "learner_rendered_head": "du/on/dia/metr/o⟦二/分/通ᴰ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "du/on/diametr/o⟦二/分/通ᴰ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 7971,
+      "learner_rendered_head": "eben/a geo/metri/o⟦平/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "eben/a geometri/o⟦平/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 10105,
+      "learner_rendered_head": "eu^klid/a geo/metri/o⟦eu^klid/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "eu^klid/a geometri/o⟦eu^klid/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 11921,
+      "learner_rendered_head": "fot/o/metri/i⟦光ᶠ/o/测ᴹᵀ/i⟧",
+      "academic_rendered_head": "fotometri/i⟦光ᶠ测ᴹᵀ/i⟧"
+    },
+    {
+      "line": 11922,
+      "learner_rendered_head": "fot/o/metri/o⟦光ᶠ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "fotometri/o⟦光ᶠ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 12826,
+      "learner_rendered_head": "geo/metr/ed/oj⟦地ᴳ/测ᴹᴱ/科ᴱ/oj⟧",
+      "academic_rendered_head": "geometr/ed/oj⟦地ᴳ测ᴹᴱ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 12827,
+      "learner_rendered_head": "geo/metri/a⟦地ᴳ/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "geometri/a⟦地ᴳ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 12828,
+      "learner_rendered_head": "geo/metri/a desegn/aj^/o⟦地ᴳ/测ᴹᵀ/a 描ᴰ/物/o⟧",
+      "academic_rendered_head": "geometri/a desegn/aj^/o⟦地ᴳ测ᴹᵀ/a 描ᴰ/物/o⟧"
+    },
+    {
+      "line": 12829,
+      "learner_rendered_head": "geo/metri/a mez/nombr/o⟦地ᴳ/测ᴹᵀ/a 中/数/o⟧",
+      "academic_rendered_head": "geometri/a mez/nombr/o⟦地ᴳ测ᴹᵀ/a 中/数/o⟧"
+    },
+    {
+      "line": 12830,
+      "learner_rendered_head": "geo/metri/a optik/o⟦地ᴳ/测ᴹᵀ/a 光学/o⟧",
+      "academic_rendered_head": "geometri/a optik/o⟦地ᴳ测ᴹᵀ/a 光学/o⟧"
+    },
+    {
+      "line": 12831,
+      "learner_rendered_head": "geo/metri/a progres/i/o⟦地ᴳ/测ᴹᵀ/a 进/i/o⟧",
+      "academic_rendered_head": "geometri/a progres/i/o⟦地ᴳ测ᴹᵀ/a 进/i/o⟧"
+    },
+    {
+      "line": 12832,
+      "learner_rendered_head": "geo/metri/a seri/o⟦地ᴳ/测ᴹᵀ/a 列ˢ/o⟧",
+      "academic_rendered_head": "geometri/a seri/o⟦地ᴳ测ᴹᵀ/a 列ˢ/o⟧"
+    },
+    {
+      "line": 12833,
+      "learner_rendered_head": "geo/metri/a vic/o⟦地ᴳ/测ᴹᵀ/a 列/o⟧",
+      "academic_rendered_head": "geometri/a vic/o⟦地ᴳ测ᴹᵀ/a 列/o⟧"
+    },
+    {
+      "line": 12834,
+      "learner_rendered_head": "geo/metri/o⟦地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "geometri/o⟦地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 12835,
+      "learner_rendered_head": "geo/metr/o⟦地ᴳ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "geometr/o⟦地ᴳ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 12836,
+      "learner_rendered_head": "geo/metr/o⟦地ᴳ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "geometr/o⟦地ᴳ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 14334,
+      "learner_rendered_head": "hidr/o/metri/o⟦水ᴴ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "hidrometri/o⟦水ᴴ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 14435,
+      "learner_rendered_head": "hips/o/metri/o⟦高ᴴ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "hipsometri/o⟦高ᴴ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 16801,
+      "learner_rendered_head": "kalori/metri/o⟦kalori/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kalorimetri/o"
+    },
+    {
+      "line": 20038,
+      "learner_rendered_head": "krani/o/metri/o⟦颅/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kraniometri/o⟦颅测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 20356,
+      "learner_rendered_head": "kron/o/metri/o⟦时ᴷ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kronometri/o⟦时ᴷ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 25228,
+      "learner_rendered_head": "-metr-⟦米⟧",
+      "academic_rendered_head": "-metr-⟦米⟧"
+    },
+    {
+      "line": 25232,
+      "learner_rendered_head": "-metri-⟦测ᴹᵀ⟧",
+      "academic_rendered_head": "-metri-⟦测ᴹᵀ⟧"
+    },
+    {
+      "line": 25238,
+      "learner_rendered_head": "metr/o/logi/o⟦米/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "metrologi/o⟦米学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 29970,
+      "learner_rendered_head": "peri/metr/o⟦围ᴾ/测ᴹᴱ/o⟧",
+      "academic_rendered_head": "perimetr/o⟦围ᴾ测ᴹᴱ/o⟧"
+    },
+    {
+      "line": 30492,
+      "learner_rendered_head": "plan/i/metri/o⟦平ᴾ/i/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "planimetri/o⟦平ᴾ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 32044,
+      "learner_rendered_head": "pri/skrib/a geo/metri/o⟦于/书ˢ/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "pri/skrib/a geometri/o⟦于/书ˢ/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37465,
+      "learner_rendered_head": "spac/a geo/metri/o⟦空/a 地ᴳ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "spac/a geometri/o⟦空/a 地ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37560,
+      "learner_rendered_head": "spektr/o/metri/o⟦谱/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "spektrometri/o⟦谱测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37934,
+      "learner_rendered_head": "stereo/metri/o⟦立体/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "stereometri/o⟦立体测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 40149,
+      "learner_rendered_head": "tele/metri/o⟦远/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "telemetri/o⟦远测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 40415,
+      "learner_rendered_head": "term/o/metri/o⟦热ᵀ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "termometri/o⟦热ᵀ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 41363,
+      "learner_rendered_head": "trigon/o/metri/a funkci/o⟦三角ᵀᴿ/o/测ᴹᵀ/a 功/o⟧",
+      "academic_rendered_head": "trigonometri/a funkci/o⟦三角ᵀᴿ测ᴹᵀ/a 功/o⟧"
+    },
+    {
+      "line": 41364,
+      "learner_rendered_head": "trigon/o/metri/o⟦三角ᵀᴿ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "trigonometri/o⟦三角ᵀᴿ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44487,
+      "learner_rendered_head": "adapt/o/metri/o⟦适ᴬ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "adaptometri/o⟦适ᴬ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44531,
+      "learner_rendered_head": "aer/o/metri/o⟦气/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "aerometri/o⟦气测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44794,
+      "learner_rendered_head": "alkal/o/metri/o⟦碱ᴬ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "alkalometri/o⟦碱ᴬ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44836,
+      "learner_rendered_head": "alt/o/metri/o⟦高/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "altometri/o⟦高测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45021,
+      "learner_rendered_head": "anem/o/metri/o⟦风ᴬ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "anemometri/o⟦风ᴬ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45709,
+      "learner_rendered_head": "bat/o/metri/o⟦深ᴮ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "batometri/o⟦深ᴮ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45840,
+      "learner_rendered_head": "bio/metri/o⟦生ᴮᴼ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "biometri/o⟦生ᴮᴼ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 46316,
+      "learner_rendered_head": "cikl/o/metri/a⟦环ᶜ/o/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "ciklometri/a⟦环ᶜ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 46617,
+      "learner_rendered_head": "dens/o/metri/o⟦密/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "densometri/o⟦密测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 47937,
+      "learner_rendered_head": "fon/o/metri/o⟦声ᶠᴼ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "fonometri/o⟦声ᶠᴼ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 47982,
+      "learner_rendered_head": "fot/o/gra/metri/o⟦拍/o/gra/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "fotogrametri/o"
+    },
+    {
+      "line": 48473,
+      "learner_rendered_head": "goni/o/metri/o⟦角ᴳ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "goniometri/o⟦角ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48536,
+      "learner_rendered_head": "grav/i/metri/o⟦重ᴳ/i/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "gravimetri/o⟦重ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48542,
+      "learner_rendered_head": "gravit/o/metri/o⟦引ᴳ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "gravitometri/o⟦引ᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48985,
+      "learner_rendered_head": "higr/o/metri/o⟦湿ᴴᴳ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "higrometri/o⟦湿ᴴᴳ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48986,
+      "learner_rendered_head": "higr/o/metri/a⟦湿ᴴᴳ/o/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "higrometri/a⟦湿ᴴᴳ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 49496,
+      "learner_rendered_head": "interfer/o/metri/o⟦涉ᴵ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "interferometri/o⟦涉ᴵ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 49594,
+      "learner_rendered_head": "izo/metr/a⟦等ᴵ/米/a⟧",
+      "academic_rendered_head": "izometr/a⟦等ᴵ米/a⟧"
+    },
+    {
+      "line": 49595,
+      "learner_rendered_head": "izo/metr/o⟦等ᴵ/米/o⟧",
+      "academic_rendered_head": "izometr/o⟦等ᴵ米/o⟧"
+    },
+    {
+      "line": 49596,
+      "learner_rendered_head": "izo/metri/o⟦等ᴵ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "izometri/o⟦等ᴵ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 49597,
+      "learner_rendered_head": "izo/metri/a⟦等ᴵ/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "izometri/a⟦等ᴵ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 49677,
+      "learner_rendered_head": "jod/o/metri/o⟦碘/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "jodometri/o⟦碘测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 50564,
+      "learner_rendered_head": "kolor/metri/o⟦色/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kolormetri/o⟦色测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 50565,
+      "learner_rendered_head": "kolor/o/metri/o⟦色/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kolorometri/o⟦色测ᴹᵀᴷᴼ/o⟧"
+    },
+    {
+      "line": 50952,
+      "learner_rendered_head": "krio/metri/o⟦冻/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "kriometri/o⟦冻测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 51006,
+      "learner_rendered_head": "kron/o/metri/a⟦时ᴷ/o/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "kronometri/a⟦时ᴷ测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 51974,
+      "learner_rendered_head": "metri/o⟦测ᴹᵀ/o⟧",
+      "academic_rendered_head": "metri/o⟦测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 52771,
+      "learner_rendered_head": "opt/o/metri/o⟦视ᴼ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "optometri/o⟦视ᴼ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 53213,
+      "learner_rendered_head": "pelv/o/metri/o⟦盆/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "pelvometri/o⟦盆测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 54601,
+      "learner_rendered_head": "sakar/o/metri/o⟦蔗/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "sakarometri/o⟦蔗测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 54842,
+      "learner_rendered_head": "sens/o/metri/o⟦感ˢˢ/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "sensometri/o⟦感ˢˢ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55312,
+      "learner_rendered_head": "spir/o/metri/o⟦息/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "spirometri/o⟦息测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55408,
+      "learner_rendered_head": "stekio/metri/o⟦配比/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "stekiometri/o⟦配比测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55409,
+      "learner_rendered_head": "stekio/metri/a⟦配比/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "stekiometri/a⟦配比测ᴹᵀ/a⟧"
+    },
+    {
+      "line": 55448,
+      "learner_rendered_head": "stih^/o/metri/o⟦stih^/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "stih^ometri/o"
+    },
+    {
+      "line": 55873,
+      "learner_rendered_head": "take/o/metri/o⟦take/o/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "takeometri/o"
+    },
+    {
+      "line": 56060,
+      "learner_rendered_head": "tensi/metri/o⟦压ᵀ/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "tensimetri/o⟦压ᵀ测ᴹᵀ/o⟧"
+    },
+    {
+      "line": 56419,
+      "learner_rendered_head": "tribo/metri/o⟦tribo/测ᴹᵀ/o⟧",
+      "academic_rendered_head": "tribometri/o"
+    },
+    {
+      "line": 56435,
+      "learner_rendered_head": "trigon/o/metri/a⟦三角ᵀᴿ/o/测ᴹᵀ/a⟧",
+      "academic_rendered_head": "trigonometri/a⟦三角ᵀᴿ测ᴹᵀ/a⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "2026年12月16日　長さの単位は米、測定を表す metr は计ᴹ、測定法の metri は计ᴹᵀ。計器と測定法を同じ字でつなぎ、46語根を一度ずつ数えて計224画を減らす。",
+    "上付き文字は画数に含めない。計器に使う 计ᴹ と従来の読みの 测ᴹᴱ を独立語根の再採番から保護する。"
+  ],
+  "retired_identifiers": {
+    "metri": {
+      "k": "测",
+      "id": "mt",
+      "band": "sci",
+      "F": 60,
+      "P": -3.378
+    },
+    "kolorometri": {
+      "k": "色测ᴹᵀ",
+      "id": "ko",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "地ᴳ测ᴹᴱ": "geometr",
+    "围ᴾ测ᴹᴱ": "perimetr",
+    "通ᴰ测ᴹᴱ": "diametr",
+    "米学ᴸᴳ": "metrologi",
+    "等ᴵ米": "izometr",
+    "三角ᵀᴿ测ᴹᵀ": "trigonometri",
+    "适ᴬ测ᴹᵀ": "adaptometri",
+    "气测ᴹᵀ": "aerometri",
+    "碱ᴬ测ᴹᵀ": "alkalometri",
+    "高测ᴹᵀ": "altometri",
+    "高ᴴ测ᴹᵀ": "hipsometri",
+    "风ᴬ测ᴹᵀ": "anemometri",
+    "人ᴬ测ᴹᵀ": "antropometri",
+    "深ᴮ测ᴹᵀ": "batometri",
+    "生ᴮᴼ测ᴹᵀ": "biometri",
+    "环ᶜ测ᴹᵀ": "ciklometri",
+    "密测ᴹᵀ": "densometri",
+    "声ᶠᴼ测ᴹᵀ": "fonometri",
+    "光ᶠ测ᴹᵀ": "fotometri",
+    "地ᴳ测ᴹᵀ": "geometri",
+    "角ᴳ测ᴹᵀ": "goniometri",
+    "重ᴳ测ᴹᵀ": "gravimetri",
+    "引ᴳ测ᴹᵀ": "gravitometri",
+    "水ᴴ测ᴹᵀ": "hidrometri",
+    "湿ᴴᴳ测ᴹᵀ": "higrometri",
+    "涉ᴵ测ᴹᵀ": "interferometri",
+    "等ᴵ测ᴹᵀ": "izometri",
+    "碘测ᴹᵀ": "jodometri",
+    "色测ᴹᵀ": "kolormetri",
+    "颅测ᴹᵀ": "kraniometri",
+    "冻测ᴹᵀ": "kriometri",
+    "时ᴷ测ᴹᵀ": "kronometri",
+    "视ᴼ测ᴹᵀ": "optometri",
+    "盆测ᴹᵀ": "pelvometri",
+    "平ᴾ测ᴹᵀ": "planimetri",
+    "蔗测ᴹᵀ": "sakarometri",
+    "感ˢˢ测ᴹᵀ": "sensometri",
+    "谱测ᴹᵀ": "spektrometri",
+    "息测ᴹᵀ": "spirometri",
+    "配比测ᴹᵀ": "stekiometri",
+    "立体测ᴹᵀ": "stereometri",
+    "远测ᴹᵀ": "telemetri",
+    "压ᵀ测ᴹᵀ": "tensimetri",
+    "热ᵀ测ᴹᵀ": "termometri"
+  },
+  "reverse_compatibility": {
+    "地ᴳ测ᴹᴱ": "geometr",
+    "围ᴾ测ᴹᴱ": "perimetr",
+    "通ᴰ测ᴹᴱ": "diametr",
+    "米学ᴸᴳ": "metrologi",
+    "等ᴵ米": "izometr",
+    "测ᴹᵀ": "metri",
+    "三角ᵀᴿ测ᴹᵀ": "trigonometri",
+    "适ᴬ测ᴹᵀ": "adaptometri",
+    "气测ᴹᵀ": "aerometri",
+    "碱ᴬ测ᴹᵀ": "alkalometri",
+    "高测ᴹᵀ": "altometri",
+    "高ᴴ测ᴹᵀ": "hipsometri",
+    "风ᴬ测ᴹᵀ": "anemometri",
+    "人ᴬ测ᴹᵀ": "antropometri",
+    "深ᴮ测ᴹᵀ": "batometri",
+    "生ᴮᴼ测ᴹᵀ": "biometri",
+    "环ᶜ测ᴹᵀ": "ciklometri",
+    "密测ᴹᵀ": "densometri",
+    "声ᶠᴼ测ᴹᵀ": "fonometri",
+    "光ᶠ测ᴹᵀ": "fotometri",
+    "地ᴳ测ᴹᵀ": "geometri",
+    "角ᴳ测ᴹᵀ": "goniometri",
+    "重ᴳ测ᴹᵀ": "gravimetri",
+    "引ᴳ测ᴹᵀ": "gravitometri",
+    "水ᴴ测ᴹᵀ": "hidrometri",
+    "湿ᴴᴳ测ᴹᵀ": "higrometri",
+    "涉ᴵ测ᴹᵀ": "interferometri",
+    "等ᴵ测ᴹᵀ": "izometri",
+    "碘测ᴹᵀ": "jodometri",
+    "色测ᴹᵀ": "kolormetri",
+    "色测ᴹᵀᴷᴼ": "kolorometri",
+    "颅测ᴹᵀ": "kraniometri",
+    "冻测ᴹᵀ": "kriometri",
+    "时ᴷ测ᴹᵀ": "kronometri",
+    "视ᴼ测ᴹᵀ": "optometri",
+    "盆测ᴹᵀ": "pelvometri",
+    "平ᴾ测ᴹᵀ": "planimetri",
+    "蔗测ᴹᵀ": "sakarometri",
+    "感ˢˢ测ᴹᵀ": "sensometri",
+    "谱测ᴹᵀ": "spektrometri",
+    "息测ᴹᵀ": "spirometri",
+    "配比测ᴹᵀ": "stekiometri",
+    "立体测ᴹᵀ": "stereometri",
+    "远测ᴹᵀ": "telemetri",
+    "压ᵀ测ᴹᵀ": "tensimetri",
+    "热ᵀ测ᴹᵀ": "termometri"
+  },
+  "edition_proofs": [
+    {
+      "line": 1118,
+      "learner_rendered_head": "algebr/a geo/metri/o⟦代数/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "algebr/a geometri/o⟦代数/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 1654,
+      "learner_rendered_head": "analitik/a geo/metri/o⟦析ᴬᵀ/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "analitik/a geometri/o⟦析ᴬᵀ/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 2056,
+      "learner_rendered_head": "antrop/o/metri/o⟦人ᴬ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "antropometri/o⟦人ᴬ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 4500,
+      "learner_rendered_head": "brust/a peri/metr/o⟦胸/a 围ᴾ/计ᴹ/o⟧",
+      "academic_rendered_head": "brust/a perimetr/o⟦胸/a 围ᴾ计ᴹ/o⟧"
+    },
+    {
+      "line": 6703,
+      "learner_rendered_head": "dia/metr/a⟦通ᴰ/计ᴹ/a⟧",
+      "academic_rendered_head": "diametr/a⟦通ᴰ计ᴹ/a⟧"
+    },
+    {
+      "line": 6704,
+      "learner_rendered_head": "dia/metr/a diferenc/o⟦通ᴰ/计ᴹ/a 异ᴰ/o⟧",
+      "academic_rendered_head": "diametr/a diferenc/o⟦通ᴰ计ᴹ/a 异ᴰ/o⟧"
+    },
+    {
+      "line": 6705,
+      "learner_rendered_head": "dia/metr/o⟦通ᴰ/计ᴹ/o⟧",
+      "academic_rendered_head": "diametr/o⟦通ᴰ计ᴹ/o⟧"
+    },
+    {
+      "line": 7845,
+      "learner_rendered_head": "du/on/dia/metr/o⟦二/分/通ᴰ/计ᴹ/o⟧",
+      "academic_rendered_head": "du/on/diametr/o⟦二/分/通ᴰ计ᴹ/o⟧"
+    },
+    {
+      "line": 7971,
+      "learner_rendered_head": "eben/a geo/metri/o⟦平/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "eben/a geometri/o⟦平/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 10105,
+      "learner_rendered_head": "eu^klid/a geo/metri/o⟦eu^klid/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "eu^klid/a geometri/o⟦eu^klid/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 11921,
+      "learner_rendered_head": "fot/o/metri/i⟦光ᶠ/o/计ᴹᵀ/i⟧",
+      "academic_rendered_head": "fotometri/i⟦光ᶠ计ᴹᵀ/i⟧"
+    },
+    {
+      "line": 11922,
+      "learner_rendered_head": "fot/o/metri/o⟦光ᶠ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "fotometri/o⟦光ᶠ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 12826,
+      "learner_rendered_head": "geo/metr/ed/oj⟦地ᴳ/计ᴹ/科ᴱ/oj⟧",
+      "academic_rendered_head": "geometr/ed/oj⟦地ᴳ计ᴹ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 12827,
+      "learner_rendered_head": "geo/metri/a⟦地ᴳ/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "geometri/a⟦地ᴳ计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 12828,
+      "learner_rendered_head": "geo/metri/a desegn/aj^/o⟦地ᴳ/计ᴹᵀ/a 描ᴰ/物/o⟧",
+      "academic_rendered_head": "geometri/a desegn/aj^/o⟦地ᴳ计ᴹᵀ/a 描ᴰ/物/o⟧"
+    },
+    {
+      "line": 12829,
+      "learner_rendered_head": "geo/metri/a mez/nombr/o⟦地ᴳ/计ᴹᵀ/a 中/数/o⟧",
+      "academic_rendered_head": "geometri/a mez/nombr/o⟦地ᴳ计ᴹᵀ/a 中/数/o⟧"
+    },
+    {
+      "line": 12830,
+      "learner_rendered_head": "geo/metri/a optik/o⟦地ᴳ/计ᴹᵀ/a 光学/o⟧",
+      "academic_rendered_head": "geometri/a optik/o⟦地ᴳ计ᴹᵀ/a 光学/o⟧"
+    },
+    {
+      "line": 12831,
+      "learner_rendered_head": "geo/metri/a progres/i/o⟦地ᴳ/计ᴹᵀ/a 进/i/o⟧",
+      "academic_rendered_head": "geometri/a progres/i/o⟦地ᴳ计ᴹᵀ/a 进/i/o⟧"
+    },
+    {
+      "line": 12832,
+      "learner_rendered_head": "geo/metri/a seri/o⟦地ᴳ/计ᴹᵀ/a 列ˢ/o⟧",
+      "academic_rendered_head": "geometri/a seri/o⟦地ᴳ计ᴹᵀ/a 列ˢ/o⟧"
+    },
+    {
+      "line": 12833,
+      "learner_rendered_head": "geo/metri/a vic/o⟦地ᴳ/计ᴹᵀ/a 列/o⟧",
+      "academic_rendered_head": "geometri/a vic/o⟦地ᴳ计ᴹᵀ/a 列/o⟧"
+    },
+    {
+      "line": 12834,
+      "learner_rendered_head": "geo/metri/o⟦地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "geometri/o⟦地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 12835,
+      "learner_rendered_head": "geo/metr/o⟦地ᴳ/计ᴹ/o⟧",
+      "academic_rendered_head": "geometr/o⟦地ᴳ计ᴹ/o⟧"
+    },
+    {
+      "line": 12836,
+      "learner_rendered_head": "geo/metr/o⟦地ᴳ/计ᴹ/o⟧",
+      "academic_rendered_head": "geometr/o⟦地ᴳ计ᴹ/o⟧"
+    },
+    {
+      "line": 14334,
+      "learner_rendered_head": "hidr/o/metri/o⟦水ᴴ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "hidrometri/o⟦水ᴴ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 14435,
+      "learner_rendered_head": "hips/o/metri/o⟦高ᴴ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "hipsometri/o⟦高ᴴ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 16801,
+      "learner_rendered_head": "kalori/metri/o⟦kalori/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kalorimetri/o"
+    },
+    {
+      "line": 20038,
+      "learner_rendered_head": "krani/o/metri/o⟦颅/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kraniometri/o⟦颅计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 20356,
+      "learner_rendered_head": "kron/o/metri/o⟦时ᴷ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kronometri/o⟦时ᴷ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 25228,
+      "learner_rendered_head": "-metr-⟦计ᴹ⟧",
+      "academic_rendered_head": "-metr-⟦计ᴹ⟧"
+    },
+    {
+      "line": 25232,
+      "learner_rendered_head": "-metri-⟦计ᴹᵀ⟧",
+      "academic_rendered_head": "-metri-⟦计ᴹᵀ⟧"
+    },
+    {
+      "line": 25238,
+      "learner_rendered_head": "metr/o/logi/o⟦计ᴹ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "metrologi/o⟦计ᴹ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 29970,
+      "learner_rendered_head": "peri/metr/o⟦围ᴾ/计ᴹ/o⟧",
+      "academic_rendered_head": "perimetr/o⟦围ᴾ计ᴹ/o⟧"
+    },
+    {
+      "line": 30492,
+      "learner_rendered_head": "plan/i/metri/o⟦平ᴾ/i/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "planimetri/o⟦平ᴾ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 32044,
+      "learner_rendered_head": "pri/skrib/a geo/metri/o⟦于/书ˢ/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "pri/skrib/a geometri/o⟦于/书ˢ/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37465,
+      "learner_rendered_head": "spac/a geo/metri/o⟦空/a 地ᴳ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "spac/a geometri/o⟦空/a 地ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37560,
+      "learner_rendered_head": "spektr/o/metri/o⟦谱/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "spektrometri/o⟦谱计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 37934,
+      "learner_rendered_head": "stereo/metri/o⟦立体/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "stereometri/o⟦立体计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 40149,
+      "learner_rendered_head": "tele/metri/o⟦远/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "telemetri/o⟦远计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 40415,
+      "learner_rendered_head": "term/o/metri/o⟦热ᵀ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "termometri/o⟦热ᵀ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 41363,
+      "learner_rendered_head": "trigon/o/metri/a funkci/o⟦三角ᵀᴿ/o/计ᴹᵀ/a 功/o⟧",
+      "academic_rendered_head": "trigonometri/a funkci/o⟦三角ᵀᴿ计ᴹᵀ/a 功/o⟧"
+    },
+    {
+      "line": 41364,
+      "learner_rendered_head": "trigon/o/metri/o⟦三角ᵀᴿ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "trigonometri/o⟦三角ᵀᴿ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44487,
+      "learner_rendered_head": "adapt/o/metri/o⟦适ᴬ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "adaptometri/o⟦适ᴬ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44531,
+      "learner_rendered_head": "aer/o/metri/o⟦气/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "aerometri/o⟦气计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44794,
+      "learner_rendered_head": "alkal/o/metri/o⟦碱ᴬ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "alkalometri/o⟦碱ᴬ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 44836,
+      "learner_rendered_head": "alt/o/metri/o⟦高/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "altometri/o⟦高计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45021,
+      "learner_rendered_head": "anem/o/metri/o⟦风ᴬ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "anemometri/o⟦风ᴬ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45709,
+      "learner_rendered_head": "bat/o/metri/o⟦深ᴮ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "batometri/o⟦深ᴮ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 45840,
+      "learner_rendered_head": "bio/metri/o⟦生ᴮᴼ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "biometri/o⟦生ᴮᴼ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 46316,
+      "learner_rendered_head": "cikl/o/metri/a⟦环ᶜ/o/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "ciklometri/a⟦环ᶜ计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 46617,
+      "learner_rendered_head": "dens/o/metri/o⟦密/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "densometri/o⟦密计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 47937,
+      "learner_rendered_head": "fon/o/metri/o⟦声ᶠᴼ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "fonometri/o⟦声ᶠᴼ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 47982,
+      "learner_rendered_head": "fot/o/gra/metri/o⟦拍/o/gra/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "fotogrametri/o"
+    },
+    {
+      "line": 48473,
+      "learner_rendered_head": "goni/o/metri/o⟦角ᴳ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "goniometri/o⟦角ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48536,
+      "learner_rendered_head": "grav/i/metri/o⟦重ᴳ/i/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "gravimetri/o⟦重ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48542,
+      "learner_rendered_head": "gravit/o/metri/o⟦引ᴳ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "gravitometri/o⟦引ᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48985,
+      "learner_rendered_head": "higr/o/metri/o⟦湿ᴴᴳ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "higrometri/o⟦湿ᴴᴳ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 48986,
+      "learner_rendered_head": "higr/o/metri/a⟦湿ᴴᴳ/o/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "higrometri/a⟦湿ᴴᴳ计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 49496,
+      "learner_rendered_head": "interfer/o/metri/o⟦涉ᴵ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "interferometri/o⟦涉ᴵ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 49594,
+      "learner_rendered_head": "izo/metr/a⟦等ᴵ/计ᴹ/a⟧",
+      "academic_rendered_head": "izometr/a⟦等ᴵ计ᴹ/a⟧"
+    },
+    {
+      "line": 49595,
+      "learner_rendered_head": "izo/metr/o⟦等ᴵ/计ᴹ/o⟧",
+      "academic_rendered_head": "izometr/o⟦等ᴵ计ᴹ/o⟧"
+    },
+    {
+      "line": 49596,
+      "learner_rendered_head": "izo/metri/o⟦等ᴵ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "izometri/o⟦等ᴵ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 49597,
+      "learner_rendered_head": "izo/metri/a⟦等ᴵ/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "izometri/a⟦等ᴵ计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 49677,
+      "learner_rendered_head": "jod/o/metri/o⟦碘/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "jodometri/o⟦碘计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 50564,
+      "learner_rendered_head": "kolor/metri/o⟦色/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kolormetri/o⟦色计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 50565,
+      "learner_rendered_head": "kolor/o/metri/o⟦色/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kolorometri/o⟦色计ᴹᵀᴷᴼ/o⟧"
+    },
+    {
+      "line": 50952,
+      "learner_rendered_head": "krio/metri/o⟦冻/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "kriometri/o⟦冻计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 51006,
+      "learner_rendered_head": "kron/o/metri/a⟦时ᴷ/o/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "kronometri/a⟦时ᴷ计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 51974,
+      "learner_rendered_head": "metri/o⟦计ᴹᵀ/o⟧",
+      "academic_rendered_head": "metri/o⟦计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 52771,
+      "learner_rendered_head": "opt/o/metri/o⟦视ᴼ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "optometri/o⟦视ᴼ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 53213,
+      "learner_rendered_head": "pelv/o/metri/o⟦盆/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "pelvometri/o⟦盆计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 54601,
+      "learner_rendered_head": "sakar/o/metri/o⟦蔗/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "sakarometri/o⟦蔗计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 54842,
+      "learner_rendered_head": "sens/o/metri/o⟦感ˢˢ/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "sensometri/o⟦感ˢˢ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55312,
+      "learner_rendered_head": "spir/o/metri/o⟦息/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "spirometri/o⟦息计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55408,
+      "learner_rendered_head": "stekio/metri/o⟦配比/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "stekiometri/o⟦配比计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 55409,
+      "learner_rendered_head": "stekio/metri/a⟦配比/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "stekiometri/a⟦配比计ᴹᵀ/a⟧"
+    },
+    {
+      "line": 55448,
+      "learner_rendered_head": "stih^/o/metri/o⟦stih^/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "stih^ometri/o"
+    },
+    {
+      "line": 55873,
+      "learner_rendered_head": "take/o/metri/o⟦take/o/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "takeometri/o"
+    },
+    {
+      "line": 56060,
+      "learner_rendered_head": "tensi/metri/o⟦压ᵀ/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "tensimetri/o⟦压ᵀ计ᴹᵀ/o⟧"
+    },
+    {
+      "line": 56419,
+      "learner_rendered_head": "tribo/metri/o⟦tribo/计ᴹᵀ/o⟧",
+      "academic_rendered_head": "tribometri/o"
+    },
+    {
+      "line": 56435,
+      "learner_rendered_head": "trigon/o/metri/a⟦三角ᵀᴿ/o/计ᴹᵀ/a⟧",
+      "academic_rendered_head": "trigonometri/a⟦三角ᵀᴿ计ᴹᵀ/a⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "geometr": "幾何学者・測量技師。語源の「地を測る」を保ち、測定の metr を计ᴹに統一。シャクガの同形語にも同じ形を使う。",
+    "perimetr": "周長。周りを測ることを围ᴾと计ᴹで示す。",
+    "diametr": "直径。通り抜けて測ることを通ᴰと计ᴹで示す。半径にも同じ変更が及ぶ。",
+    "metrologi": "計測学。長さの単位に限らない測定を表すので、计ᴹ と logi＝学ᴸᴳを組み合わせる。",
+    "izometr": "等距離である性質。距離の単位を指定しないため米を計測の计ᴹへ移す。",
+    "metri": "PIV の計測器の metr の項に ⁓io〈科学的測定法〉とある。共通の计を使い、metr 用の m を予約して、次の子音 t を加えた mt を継承する。",
+    "trigonometri": "三角法。12月14日に採用した三角ᵀᴿと測定法の組み合わせを保つ。今回の統一で後半のみ计ᴹᵀとし、通常形では連結母音oを残す。",
+    "adaptometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "aerometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "alkalometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "altometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "hipsometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "anemometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "antropometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "batometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "biometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "ciklometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "densometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "fonometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "fotometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "geometri": "幾何学。地に関する測定を表す。geometr の计ᴹとは计ᴹᵀで区別する。",
+    "goniometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "gravimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "gravitometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "hidrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "higrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "interferometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "izometri": "距離を保つ写像。等距離を表す izometr との対応を保ち、末尾の i を含む metri は计ᴹᵀとする。",
+    "jodometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kolormetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kolorometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kraniometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kriometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kronometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "optometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "pelvometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "planimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "sakarometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "sensometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "spektrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "spirometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "stekiometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "stereometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "telemetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "tensimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "termometri": "温度測定。termometr〈温度計〉の计ᴹと同じ字を用い、測定法の末尾を计ᴹᵀにする。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "metr": 76125,
+      "metri": 76126,
+      "metrologi": 76127
+    },
+    "controls": [
+      "metr/o",
+      "-metr-",
+      "-metri-",
+      "metr/o/logi/o",
+      "term/o/metr/o",
+      "term/o/metri/o",
+      "izo/metr/o",
+      "izo/metri/o"
+    ]
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_bonazi_grouse_and_ten_followup_20261214.json": "272d1912558ee47ccbb1feb5cb9683dfb858fe29958af2e6827b5b3521ab23fb"
+  }
+}

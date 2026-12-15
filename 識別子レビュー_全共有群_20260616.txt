@@ -3613,13 +3613,6 @@
   balustrad      栏ᴮᴸ        F=1     pejvo   
   parapet        栏ᴾ         F=1     pejvo   
 
-【测】 5件
-  mezur          测          F=57    basic   
-  metri          测ᴹᵀ        F=60    sci     
-  bir            测ᴮ         F=6     pejvo   
-  gau^g^         测ᴳ         F=5     pejvo   
-  test           测ᵀ         F=4     pejvo   
-
 【环】 5件
   ring           环          F=49    basic   
   cikl           环ᶜ         F=42    basic   
@@ -4645,6 +4638,12 @@
   sediment       沉ˢ         F=10    pejvo   
   precipit       沉ᴾ         F=4     pejvo   
   sink           沉ˢᴺ        F=3     pejvo   
+
+【测】 4件
+  mezur          测          F=57    basic   
+  bir            测ᴮ         F=6     pejvo   
+  gau^g^         测ᴳ         F=5     pejvo   
+  test           测ᵀ         F=4     pejvo   
 
 【涉】 4件
   vad            涉          F=7     basic   
@@ -7360,13 +7359,13 @@
   viŝ            拭          F=16    basic   
   s^vabr         拭ˢ̂        F=3     pejvo   
 
-【色测ᴹᵀ】 2件
-  kolormetri     色测ᴹᵀ       F=1     piv     
-  kolorometri    色测ᴹᵀᴷᴼ     F=1     piv     
-
 【色计ᴹ】 2件
   kolormetr      色计ᴹ        F=1     piv     
   kolorometr     色计ᴹᴷᴼ      F=1     piv     
+
+【色计ᴹᵀ】 2件
+  kolormetri     色计ᴹᵀ       F=1     piv     
+  kolorometri    色计ᴹᵀᴷᴼ     F=1     piv     
 
 【触】 2件
   tuŝ            触          F=40    basic   
@@ -9139,6 +9138,10 @@
 【观】 2件
   observ         观          F=17    basic   
   spekt          观ˢ         F=14    pejvo   
+
+【计】 2件
+  statistik      计          F=9     basic   
+  metri          计ᴹᵀ        F=60    sci     
 
 【订】 2件
   mend           订          F=21    basic   
