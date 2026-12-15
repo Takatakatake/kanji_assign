@@ -1118,7 +1118,7 @@ al/front/i	向/前ᶠ/i	alfronti	向前ᶠi
 al/frost/ig^/i	向/霜/成/i	alfrostig^i	向霜成i
 al/fund/ig^/i	向/底/成/i	alfundig^i	向底成i
 algebr/a ekvaci/o	代数/a 方程/o	algebra ekvacio	代数a 方程o
-algebr/a geo/metri/o	代数/a 地ᴳ/测ᴹᵀ/o	algebra geometrio	代数a 地ᴳ测ᴹᵀo
+algebr/a geo/metri/o	代数/a 地ᴳ/计ᴹᵀ/o	algebra geometrio	代数a 地ᴳ计ᴹᵀo
 algebr/o	代数/o	algebro	代数o
 al/glu/i	向/胶/i	alglui	向胶i
 al/glu/ig^/em/a	向/胶/成/倾/a	algluig^ema	向胶成倾a
@@ -1654,7 +1654,7 @@ Anaksagor/o	Anaksagor/o	Anaksagoro	Anaksagoro
 an/alfabet/ec/o	无ᴬ/字ᴬ/性/o	analfabeteco	无ᴬ字ᴬ性o
 an/alfabet/o	无ᴬ/字ᴬ/o	analfabeto	无ᴬ字ᴬo
 analgezi/o	analgezi/o	analgezio	analgezio
-analitik/a geo/metri/o	析ᴬᵀ/a 地ᴳ/测ᴹᵀ/o	analitika geometrio	析ᴬᵀa 地ᴳ测ᴹᵀo
+analitik/a geo/metri/o	析ᴬᵀ/a 地ᴳ/计ᴹᵀ/o	analitika geometrio	析ᴬᵀa 地ᴳ计ᴹᵀo
 analitik/o	析ᴬᵀ/o	analitiko	析ᴬᵀo
 analiz/a	析/a	analiza	析a
 analiz/i	析/i	analizi	析i
@@ -2056,7 +2056,7 @@ antrop/oid/a	人ᴬ/似ᴼ/a	antropoida	人ᴬ似ᴼa
 antrop/oid/oj	人ᴬ/似ᴼ/oj	antropoidoj	人ᴬ似ᴼoj
 antrop/o/logi/o	人ᴬ/o/学ᴸᴳ/o	antropologio	人ᴬo学ᴸᴳo
 antrop/o/log/o	人ᴬ/o/学家/o	antropologo	人ᴬo学家o
-antrop/o/metri/o	人ᴬ/o/测ᴹᵀ/o	antropometrio	人ᴬo测ᴹᵀo
+antrop/o/metri/o	人ᴬ/o/计ᴹᵀ/o	antropometrio	人ᴬo计ᴹᵀo
 antrop/o/morf/ism/o	人ᴬ/o/形ᴹ/主义/o	antropomorfismo	人ᴬo形ᴹ主义o
 Antverpen/o	Antverpen/o	Antverpeno	Antverpeno
 Anub/o	Anub/o	Anubo	Anubo
@@ -4500,7 +4500,7 @@ Brusel/o	Brusel/o	Bruselo	Bruselo
 brust/aj^/o	胸/物/o	brustaj^o	胸物o
 brust/a nag^/il/o	胸/a 游/具/o	brusta nag^ilo	胸a 游具o
 brust/angor/o	胸/忧/o	brustangoro	胸忧o
-brust/a peri/metr/o	胸/a 围ᴾ/测ᴹᴱ/o	brusta perimetro	胸a 围ᴾ测ᴹᴱo
+brust/a peri/metr/o	胸/a 围ᴾ/计ᴹ/o	brusta perimetro	胸a 围ᴾ计ᴹo
 brust/dolor/o	胸/痛/o	brustdoloro	胸痛o
 brust/inflam/o	胸/炎ᴵ/o	brustinflamo	胸炎ᴵo
 brust/kiras/o	胸/甲/o	brustkiraso	胸甲o
@@ -6703,9 +6703,9 @@ dia/magnet/o	通ᴰ/磁/o	diamagneto	通ᴰ磁o
 diamant/a	钻ᴰ/a	diamanta	钻ᴰa
 diamant/ist/o	钻ᴰ/家/o	diamantisto	钻ᴰ家o
 diamant/o	钻ᴰ/o	diamanto	钻ᴰo
-dia/metr/a	通ᴰ/测ᴹᴱ/a	diametra	通ᴰ测ᴹᴱa
-dia/metr/a diferenc/o	通ᴰ/测ᴹᴱ/a 异ᴰ/o	diametra diferenco	通ᴰ测ᴹᴱa 异ᴰo
-dia/metr/o	通ᴰ/测ᴹᴱ/o	diametro	通ᴰ测ᴹᴱo
+dia/metr/a	通ᴰ/计ᴹ/a	diametra	通ᴰ计ᴹa
+dia/metr/a diferenc/o	通ᴰ/计ᴹ/a 异ᴰ/o	diametra diferenco	通ᴰ计ᴹa 异ᴰo
+dia/metr/o	通ᴰ/计ᴹ/o	diametro	通ᴰ计ᴹo
 Dian/o	Dian/o	Diano	Diano
 diant/o	石ᴰ/o	dianto	石ᴰo
 diapazon/o	diapazon/o	diapazono	diapazono
@@ -7845,7 +7845,7 @@ du/on/bot/oj	二/分/靴/oj	duonbotoj	二分靴oj
 du/on/cirkl/a	二/分/圆ᶜ/a	duoncirkla	二分圆ᶜa
 du/on/cirkl/o	二/分/圆ᶜ/o	duoncirklo	二分圆ᶜo
 du/on/cirk/o	二/分/圈ᶜ/o	duoncirko	二分圈ᶜo
-du/on/dia/metr/o	二/分/通ᴰ/测ᴹᴱ/o	duondiametro	二分通ᴰ测ᴹᴱo
+du/on/dia/metr/o	二/分/通ᴰ/计ᴹ/o	duondiametro	二分通ᴰ计ᴹo
 du/on/di/o	二/分/神/o	duondio	二分神o
 du/on/dir/i	二/分/说/i	duondiri	二分说i
 du/on/dorm/i	二/分/睡/i	duondormi	二分睡i
@@ -7971,7 +7971,7 @@ e	e	e	e
 E.	E.	E.	E.
 -e	-e	-e	-e
 eben/a	平/a	ebena	平a
-eben/a geo/metri/o	平/a 地ᴳ/测ᴹᵀ/o	ebena geometrio	平a 地ᴳ测ᴹᵀo
+eben/a geo/metri/o	平/a 地ᴳ/计ᴹᵀ/o	ebena geometrio	平a 地ᴳ计ᴹᵀo
 eben/aj^/a goril/o	平/物/a 猩/o	ebenaj^a gorilo	平物a 猩o
 eben/aj^/o	平/物/o	ebenaj^o	平物o
 eben/a ond/o	平/a 波/o	ebena ondo	平a 波o
@@ -10105,7 +10105,7 @@ Eu^frat/o	Eu^frat/o	Eu^frato	Eu^frato
 eu^genik/o	优生/o	eu^geniko	优生o
 eu^kalipt/o	木ᴱᵀ/o	eu^kalipto	木ᴱᵀo
 eu^karisti/o	圣餐ᴱ/o	eu^karistio	圣餐ᴱo
-eu^klid/a geo/metri/o	eu^klid/a 地ᴳ/测ᴹᵀ/o	eu^klida geometrio	eu^klida 地ᴳ测ᴹᵀo
+eu^klid/a geo/metri/o	eu^klid/a 地ᴳ/计ᴹᵀ/o	eu^klida geometrio	eu^klida 地ᴳ计ᴹᵀo
 Eu^klid/o	Eu^klid/o	Eu^klido	Eu^klido
 eu^nuk/o	eu^nuk/o	eu^nuko	eu^nuko
 Eu^razi/o	Eu^razi/o	Eu^razio	Eu^razio
@@ -11921,8 +11921,8 @@ fot/o/kopi/il/o	拍/o/复ᴷ/具/o	fotokopiilo	拍o复ᴷ具o
 fot/o/kopi/o	拍/o/复ᴷ/o	fotokopio	拍o复ᴷo
 fot/o/kromi/o	拍/o/色ᴷᴵ/o	fotokromio	拍o色ᴷᴵo
 fot/o/lit/o/grafi/o	拍/o/石ᴸᵀ/o/志ᴳ/o	fotolitografio	拍o石ᴸᵀo志ᴳo
-fot/o/metri/i	光ᶠ/o/测ᴹᵀ/i	fotometrii	光ᶠo测ᴹᵀi
-fot/o/metri/o	光ᶠ/o/测ᴹᵀ/o	fotometrio	光ᶠo测ᴹᵀo
+fot/o/metri/i	光ᶠ/o/计ᴹᵀ/i	fotometrii	光ᶠo计ᴹᵀi
+fot/o/metri/o	光ᶠ/o/计ᴹᵀ/o	fotometrio	光ᶠo计ᴹᵀo
 fot/o/metr/o	光ᶠ/o/计ᴹ/o	fotometro	光ᶠo计ᴹo
 fot/o/munt/aj^/o	拍/o/装ᴹ/物/o	fotomuntaj^o	拍o装ᴹ物o
 fot/on/o	光ᶠ/子ᴼ/o	fotono	光ᶠ子ᴼo
@@ -12826,17 +12826,17 @@ geo/logi/a epok/o	地ᴳ/学ᴸᴳ/a 纪/o	geologia epoko	地ᴳ学ᴸᴳa 纪o
 geo/logi/a map/o	地ᴳ/学ᴸᴳ/a 图/o	geologia mapo	地ᴳ学ᴸᴳa 图o
 geo/logi/o	地ᴳ/学ᴸᴳ/o	geologio	地ᴳ学ᴸᴳo
 geo/log/o	地ᴳ/学家/o	geologo	地ᴳ学家o
-geo/metr/ed/oj	地ᴳ/测ᴹᴱ/科ᴱ/oj	geometredoj	地ᴳ测ᴹᴱ科ᴱoj
-geo/metri/a	地ᴳ/测ᴹᵀ/a	geometria	地ᴳ测ᴹᵀa
-geo/metri/a desegn/aj^/o	地ᴳ/测ᴹᵀ/a 描ᴰ/物/o	geometria desegnaj^o	地ᴳ测ᴹᵀa 描ᴰ物o
-geo/metri/a mez/nombr/o	地ᴳ/测ᴹᵀ/a 中/数/o	geometria meznombro	地ᴳ测ᴹᵀa 中数o
-geo/metri/a optik/o	地ᴳ/测ᴹᵀ/a 光学/o	geometria optiko	地ᴳ测ᴹᵀa 光学o
-geo/metri/a progres/i/o	地ᴳ/测ᴹᵀ/a 进/i/o	geometria progresio	地ᴳ测ᴹᵀa 进io
-geo/metri/a seri/o	地ᴳ/测ᴹᵀ/a 列ˢ/o	geometria serio	地ᴳ测ᴹᵀa 列ˢo
-geo/metri/a vic/o	地ᴳ/测ᴹᵀ/a 列/o	geometria vico	地ᴳ测ᴹᵀa 列o
-geo/metri/o	地ᴳ/测ᴹᵀ/o	geometrio	地ᴳ测ᴹᵀo
-geo/metr/o	地ᴳ/测ᴹᴱ/o	geometro	地ᴳ测ᴹᴱo
-geo/metr/o	地ᴳ/测ᴹᴱ/o	geometro	地ᴳ测ᴹᴱo
+geo/metr/ed/oj	地ᴳ/计ᴹ/科ᴱ/oj	geometredoj	地ᴳ计ᴹ科ᴱoj
+geo/metri/a	地ᴳ/计ᴹᵀ/a	geometria	地ᴳ计ᴹᵀa
+geo/metri/a desegn/aj^/o	地ᴳ/计ᴹᵀ/a 描ᴰ/物/o	geometria desegnaj^o	地ᴳ计ᴹᵀa 描ᴰ物o
+geo/metri/a mez/nombr/o	地ᴳ/计ᴹᵀ/a 中/数/o	geometria meznombro	地ᴳ计ᴹᵀa 中数o
+geo/metri/a optik/o	地ᴳ/计ᴹᵀ/a 光学/o	geometria optiko	地ᴳ计ᴹᵀa 光学o
+geo/metri/a progres/i/o	地ᴳ/计ᴹᵀ/a 进/i/o	geometria progresio	地ᴳ计ᴹᵀa 进io
+geo/metri/a seri/o	地ᴳ/计ᴹᵀ/a 列ˢ/o	geometria serio	地ᴳ计ᴹᵀa 列ˢo
+geo/metri/a vic/o	地ᴳ/计ᴹᵀ/a 列/o	geometria vico	地ᴳ计ᴹᵀa 列o
+geo/metri/o	地ᴳ/计ᴹᵀ/o	geometrio	地ᴳ计ᴹᵀo
+geo/metr/o	地ᴳ/计ᴹ/o	geometro	地ᴳ计ᴹo
+geo/metr/o	地ᴳ/计ᴹ/o	geometro	地ᴳ计ᴹo
 georgin/o	菊ᴳ/o	georgino	菊ᴳo
 Georgi/o	Georgi/o	Georgio	Georgio
 Georg/o	Georg/o	Georgo	Georgo
@@ -14334,7 +14334,7 @@ hidr/o/gen/o	水ᴴ/o/生ᴳ/o	hidrogeno	水ᴴo生ᴳo
 hidr/o/karb/id/o	水ᴴ/o/炭/子/o	hidrokarbido	水ᴴo炭子o
 hidr/o/karbon/o	水ᴴ/o/碳/o	hidrokarbono	水ᴴo碳o
 hidr/oksid/o	水ᴴ/氧化/o	hidroksido	水ᴴ氧化o
-hidr/o/metri/o	水ᴴ/o/测ᴹᵀ/o	hidrometrio	水ᴴo测ᴹᵀo
+hidr/o/metri/o	水ᴴ/o/计ᴹᵀ/o	hidrometrio	水ᴴo计ᴹᵀo
 hidr/o/metr/o	水ᴴ/o/计ᴹ/o	hidrometro	水ᴴo计ᴹo
 hidr/o/plan/o	水ᴴ/o/划/o	hidroplano	水ᴴo划o
 hidrops/o	hidrops/o	hidropso	hidropso
@@ -14435,7 +14435,7 @@ hipo/tez/a	亚/题ᵀᶻ/a	hipoteza	亚题ᵀᶻa
 hipo/tez/i	亚/题ᵀᶻ/i	hipotezi	亚题ᵀᶻi
 hipo/tez/o	亚/题ᵀᶻ/o	hipotezo	亚题ᵀᶻo
 hipsipet/o	鸟ᴴˢ/o	hipsipeto	鸟ᴴˢo
-hips/o/metri/o	高ᴴ/o/测ᴹᵀ/o	hipsometrio	高ᴴo测ᴹᵀo
+hips/o/metri/o	高ᴴ/o/计ᴹᵀ/o	hipsometrio	高ᴴo计ᴹᵀo
 hips/o/metr/o	高ᴴ/o/计ᴹ/o	hipsometro	高ᴴo计ᴹo
 Hirkani/o	Hirkani/o	Hirkanio	Hirkanio
 Hiros^im/o	Hiros^im/o	Hiros^imo	Hiros^imo
@@ -16801,7 +16801,7 @@ Kalkut/o	Kalkut/o	Kalkuto	Kalkuto
 kal/o	茧/o	kalo	茧o
 Kaloc^aj/o	Kaloc^aj/o	Kaloc^ajo	Kaloc^ajo
 kalomel/o	kalomel/o	kalomelo	kalomelo
-kalori/metri/o	kalori/测ᴹᵀ/o	kalorimetrio	kalori测ᴹᵀo
+kalori/metri/o	kalori/计ᴹᵀ/o	kalorimetrio	kalori计ᴹᵀo
 kalori/metr/o	kalori/计ᴹ/o	kalorimetro	kalori计ᴹo
 kalori/o	kalori/o	kalorio	kalorio
 kalson/et/o	内裤/小/o	kalsoneto	内裤小o
@@ -20038,7 +20038,7 @@ krani/a hau^t/o	颅/a 皮/o	krania hau^to	颅a 皮o
 krani/aj ost/oj	颅/aj 骨/oj	kraniaj ostoj	颅aj 骨oj
 krani/hau^t/o	颅/皮/o	kranihau^to	颅皮o
 krani/o	颅/o	kranio	颅o
-krani/o/metri/o	颅/o/测ᴹᵀ/o	kraniometrio	颅o测ᴹᵀo
+krani/o/metri/o	颅/o/计ᴹᵀ/o	kraniometrio	颅o计ᴹᵀo
 krank/aks/o	曲柄/轴/o	krankakso	曲柄轴o
 krank/o	曲柄/o	kranko	曲柄o
 krank/o/bor/il/o	曲柄/o/钻/具/o	krankoborilo	曲柄o钻具o
@@ -20356,7 +20356,7 @@ kron/o/logi/a	时ᴷ/o/学ᴸᴳ/a	kronologia	时ᴷo学ᴸᴳa
 kron/o/logi/a tabel/o	时ᴷ/o/学ᴸᴳ/a 表/o	kronologia tabelo	时ᴷo学ᴸᴳa 表o
 kron/o/logi/o	时ᴷ/o/学ᴸᴳ/o	kronologio	时ᴷo学ᴸᴳo
 kron/o/metr/i	时ᴷ/o/计ᴹ/i	kronometri	时ᴷo计ᴹi
-kron/o/metri/o	时ᴷ/o/测ᴹᵀ/o	kronometrio	时ᴷo测ᴹᵀo
+kron/o/metri/o	时ᴷ/o/计ᴹᵀ/o	kronometrio	时ᴷo计ᴹᵀo
 kron/o/metr/o	时ᴷ/o/计ᴹ/o	kronometro	时ᴷo计ᴹo
 kron/princ/o	冠/侯/o	kronprinco	冠侯o
 Krons^tad/o	Krons^tad/o	Krons^tado	Krons^tado
@@ -25228,17 +25228,17 @@ metod/o	法ᴹ/o	metodo	法ᴹo
 Metod/o	Metod/o	Metodo	Metodo
 metod/o/logi/o	法ᴹ/o/学ᴸᴳ/o	metodologio	法ᴹo学ᴸᴳo
 metonimi/o	喻ᴹᴺ/o	metonimio	喻ᴹᴺo
--metr-	米	-metr-	米
+-metr-	计ᴹ	-metr-	计ᴹ
 metr/a	米/a	metra	米a
 metr/a sistem/o	米/a 系/o	metra sistemo	米a 系o
 metr/a tun/o	米/a 吨/o	metra tuno	米a 吨o
--metri-	测ᴹᵀ	-metri-	测ᴹᵀ
+-metri-	计ᴹᵀ	-metri-	计ᴹᵀ
 metr/ik/a	米/学ᴵ/a	metrika	米学ᴵa
 metr/ik/o	米/学ᴵ/o	metriko	米学ᴵo
 metr/o	米/o	metro	米o
 metr/o en sekund/o	米/o 内 秒/o	metro en sekundo	米o 内 秒o
 metro/lini/o	地铁/线/o	metrolinio	地铁线o
-metr/o/logi/o	米/o/学ᴸᴳ/o	metrologio	米o学ᴸᴳo
+metr/o/logi/o	计ᴹ/o/学ᴸᴳ/o	metrologio	计ᴹo学ᴸᴳo
 metr/o/nom/o	计ᴹ/o/律ᴺᴼ/o	metronomo	计ᴹo律ᴺᴼo
 metro/o	地铁/o	metroo	地铁o
 metropol/o	都/o	metropolo	都o
@@ -29970,7 +29970,7 @@ peri/kardi/o	围ᴾ/心ᴷᴰ/o	perikardio	围ᴾ心ᴷᴰo
 peri/kard/o	围ᴾ/心ᴷᴬ/o	perikardo	围ᴾ心ᴷᴬo
 perikarp/o	perikarp/o	perikarpo	perikarpo
 per/il/o	以/具/o	perilo	以具o
-peri/metr/o	围ᴾ/测ᴹᴱ/o	perimetro	围ᴾ测ᴹᴱo
+peri/metr/o	围ᴾ/计ᴹ/o	perimetro	围ᴾ计ᴹo
 perine/o	perine/o	perineo	perineo
 period/a	期ᴾ/a	perioda	期ᴾa
 period/a febr/o	期ᴾ/a 烧/o	perioda febro	期ᴾa 烧o
@@ -30492,7 +30492,7 @@ planed/o	星ᴾ/o	planedo	星ᴾo
 plan/ekonomi/o	划/经济/o	planekonomio	划经济o
 plane/o	翼/o	planeo	翼o
 plan/i	划/i	plani	划i
-plan/i/metri/o	平ᴾ/i/测ᴹᵀ/o	planimetrio	平ᴾi测ᴹᵀo
+plan/i/metri/o	平ᴾ/i/计ᴹᵀ/o	planimetrio	平ᴾi计ᴹᵀo
 plan/ism/o	划/主义/o	planismo	划主义o
 plan/it/a ekonomi/o	划/受/a 经济/o	planita ekonomio	划受a 经济o
 plank/i	板/i	planki	板i
@@ -32044,7 +32044,7 @@ pri/sem/i	于/种/i	prisemi	于种i
 pri/serc^/i	于/寻/i	priserc^i	于寻i
 pri/serv/i	于/务/i	priservi	于务i
 pri/silent/i	于/默/i	prisilenti	于默i
-pri/skrib/a geo/metri/o	于/书ˢ/a 地ᴳ/测ᴹᵀ/o	priskriba geometrio	于书ˢa 地ᴳ测ᴹᵀo
+pri/skrib/a geo/metri/o	于/书ˢ/a 地ᴳ/计ᴹᵀ/o	priskriba geometrio	于书ˢa 地ᴳ计ᴹᵀo
 pri/skrib/a gramatik/o	于/书ˢ/a 语法/o	priskriba gramatiko	于书ˢa 语法o
 pri/skrib/i	于/书ˢ/i	priskribi	于书ˢi
 pri/skrib/it/a	于/书ˢ/受/a	priskribita	于书ˢ受a
@@ -37465,7 +37465,7 @@ Sovet/uj/o	Sovet/uj/o	Sovetujo	Sovetujo
 Sovet/uni/o	Sovet/uni/o	Sovetunio	Sovetunio
 Sovet-Uni/o	Sovet-Uni/o	Sovet-Unio	Sovet-Unio
 sozi/o	肖ˢ/o	sozio	肖ˢo
-spac/a geo/metri/o	空/a 地ᴳ/测ᴹᵀ/o	spaca geometrio	空a 地ᴳ测ᴹᵀo
+spac/a geo/metri/o	空/a 地ᴳ/计ᴹᵀ/o	spaca geometrio	空a 地ᴳ计ᴹᵀo
 spac/eg/o	空/巨/o	spacego	空巨o
 spac/et/o	空/小/o	spaceto	空小o
 spac/kajut/o	空/舱/o	spackajuto	空舱o
@@ -37560,7 +37560,7 @@ spektr/o	谱/o	spektro	谱o
 spektr/o/graf/o	谱/o/记ᴳ/o	spektrografo	谱o记ᴳo
 spektr/o/gram/o	谱/o/图ᴳᴹ/o	spektrogramo	谱o图ᴳᴹo
 spektr/o/lini/o	谱/o/线/o	spektrolinio	谱o线o
-spektr/o/metri/o	谱/o/测ᴹᵀ/o	spektrometrio	谱o测ᴹᵀo
+spektr/o/metri/o	谱/o/计ᴹᵀ/o	spektrometrio	谱o计ᴹᵀo
 spektr/o/metr/o	谱/o/计ᴹ/o	spektrometro	谱o计ᴹo
 spektr/o/seri/o	谱/o/列ˢ/o	spektroserio	谱o列ˢo
 spektr/o/skop/i/a analiz/o	谱/o/镜ˢᴷ/i/a 析/o	spektroskopia analizo	谱o镜ˢᴷia 析o
@@ -37934,7 +37934,7 @@ stereo/fon/i/o	立体/声ᶠᴼ/i/o	stereofonio	立体声ᶠᴼio
 stereo/fon/o	立体/声ᶠᴼ/o	stereofono	立体声ᶠᴼo
 stereo/grafi/a projekci/o	立体/志ᴳ/a 射ᴾᴿ/o	stereografia projekcio	立体志ᴳa 射ᴾᴿo
 stereo/grafi/o	立体/志ᴳ/o	stereografio	立体志ᴳo
-stereo/metri/o	立体/测ᴹᵀ/o	stereometrio	立体测ᴹᵀo
+stereo/metri/o	立体/计ᴹᵀ/o	stereometrio	立体计ᴹᵀo
 stereo/skop/i/o	立体/镜ˢᴷ/i/o	stereoskopio	立体镜ˢᴷio
 stereo/skop/o	立体/镜ˢᴷ/o	stereoskopo	立体镜ˢᴷo
 stereotip/a	套ˢ/a	stereotipa	套ˢa
@@ -40149,7 +40149,7 @@ tele/kopi/o	远/复ᴷ/o	telekopio	远复ᴷo
 tele/labor/i	远/劳/i	telelabori	远劳i
 telematik/o	telematik/o	telematiko	telematiko
 tele/metr/i	远/计ᴹ/i	telemetri	远计ᴹi
-tele/metri/o	远/测ᴹᵀ/o	telemetrio	远测ᴹᵀo
+tele/metri/o	远/计ᴹᵀ/o	telemetrio	远计ᴹᵀo
 tele/metr/o	远/计ᴹ/o	telemetro	远计ᴹo
 tele/objekt/iv/o	远/物ᴼ/能ᴵ/o	teleobjektivo	远物ᴼ能ᴵo
 teleo/logi/o	teleo/学ᴸᴳ/o	teleologio	teleo学ᴸᴳo
@@ -40415,7 +40415,7 @@ term/o/elektr/o/mov/a fort/o	热ᵀ/o/电/o/动/a 强/o	termoelektromova forto	�
 term/o/elektr/on/o	热ᵀ/o/电/子ᴼ/o	termoelektrono	热ᵀo电子ᴼo
 term/o/kupl/o	热ᵀ/o/连ᴷ/o	termokuplo	热ᵀo连ᴷo
 term/o/logi/o	热ᵀ/o/学ᴸᴳ/o	termologio	热ᵀo学ᴸᴳo
-term/o/metri/o	热ᵀ/o/测ᴹᵀ/o	termometrio	热ᵀo测ᴹᵀo
+term/o/metri/o	热ᵀ/o/计ᴹᵀ/o	termometrio	热ᵀo计ᴹᵀo
 term/o/metr/o	热ᵀ/o/计ᴹ/o	termometro	热ᵀo计ᴹo
 term/o/nukle/a	热ᵀ/o/核ᴺ/a	termonuklea	热ᵀo核ᴺa
 term/o/nukle/a reakci/o	热ᵀ/o/核ᴺ/a 反应/o	termonuklea reakcio	热ᵀo核ᴺa 反应o
@@ -41363,8 +41363,8 @@ tri/foj/a	三/次/a	trifoja	三次a
 tri/foj/e	三/次/e	trifoje	三次e
 tri/foli/o	三/叶/o	trifolio	三叶o
 trifori/o	trifori/o	triforio	triforio
-trigon/o/metri/a funkci/o	三角ᵀᴿ/o/测ᴹᵀ/a 功/o	trigonometria funkcio	三角ᵀᴿo测ᴹᵀa 功o
-trigon/o/metri/o	三角ᵀᴿ/o/测ᴹᵀ/o	trigonometrio	三角ᵀᴿo测ᴹᵀo
+trigon/o/metri/a funkci/o	三角ᵀᴿ/o/计ᴹᵀ/a 功/o	trigonometria funkcio	三角ᵀᴿo计ᴹᵀa 功o
+trigon/o/metri/o	三角ᵀᴿ/o/计ᴹᵀ/o	trigonometrio	三角ᵀᴿo计ᴹᵀo
 tri/g^emel/oj	三/双胎/oj	trig^emeloj	三双胎oj
 trih^in/o	trih^in/o	trih^ino	trih^ino
 tri/ilion/o	三/ilion/o	triiliono	三iliono
@@ -44486,7 +44486,7 @@ acipenser/o/form/aj	鱼ᴬᴾ/o/形/aj	acipenseroformaj	鱼ᴬᴾo形aj
 Acis/o	Acis/o	Aciso	Aciso
 ad/substantiv/o	行/名ˢ/o	adsubstantivo	行名ˢo
 adamantin/o	adamantin/o	adamantino	adamantino
-adapt/o/metri/o	适ᴬ/o/测ᴹᵀ/o	adaptometrio	适ᴬo测ᴹᵀo
+adapt/o/metri/o	适ᴬ/o/计ᴹᵀ/o	adaptometrio	适ᴬo计ᴹᵀo
 aden/it/o	腺ᴬ/炎ᵀ/o	adenito	腺ᴬ炎ᵀo
 aden/oid/a	腺ᴬ/似ᴼ/a	adenoida	腺ᴬ似ᴼa
 aden/oid/ism/o	腺ᴬ/似ᴼ/主义/o	adenoidismo	腺ᴬ似ᴼ主义o
@@ -44530,7 +44530,7 @@ aer/o/fram/o	气/o/框ᶠ/o	aeroframo	气o框ᶠo
 aer/o/gram/o	气/o/图ᴳᴹ/o	aerogramo	气o图ᴳᴹo
 aer/o/log/o	气/o/学家/o	aerologo	气o学家o
 aer/o/logi/o	气/o/学ᴸᴳ/o	aerologio	气o学ᴸᴳo
-aer/o/metri/o	气/o/测ᴹᵀ/o	aerometrio	气o测ᴹᵀo
+aer/o/metri/o	气/o/计ᴹᵀ/o	aerometrio	气o计ᴹᵀo
 afanipter/oj	afanipter/oj	afanipteroj	afanipteroj
 Afar/o	Afar/o	Afaro	Afaro
 afekt/ul/in/o	装ᴬ/者/女/o	afektulino	装ᴬ者女o
@@ -44793,7 +44793,7 @@ Alkaj/o	Alkaj/o	Alkajo	Alkajo
 alkaj/a	alkaj/a	alkaja	alkaja
 alkal/ec/o	碱ᴬ/性/o	alkaleco	碱ᴬ性o
 alkal/oz/o	碱ᴬ/症ᴼ/o	alkalozo	碱ᴬ症ᴼo
-alkal/o/metri/o	碱ᴬ/o/测ᴹᵀ/o	alkalometrio	碱ᴬo测ᴹᵀo
+alkal/o/metri/o	碱ᴬ/o/计ᴹᵀ/o	alkalometrio	碱ᴬo计ᴹᵀo
 alkali/o	alkali/o	alkalio	alkalio
 alkaraz/o	alkaraz/o	alkarazo	alkarazo
 alkazab/o	alkazab/o	alkazabo	alkazabo
@@ -44835,7 +44835,7 @@ alt	高	alt	高
 alt/ej/o	高/所/o	altejo	高所o
 alt/ig/il/o	高/使/具/o	altigilo	高使具o
 alt/ig^/i	高/成/i	altig^i	高成i
-alt/o/metri/o	高/o/测ᴹᵀ/o	altometrio	高o测ᴹᵀo
+alt/o/metri/o	高/o/计ᴹᵀ/o	altometrio	高o计ᴹᵀo
 alteraci/o	蚀变/o	alteracio	蚀变o
 alteraci/i	蚀变/i	alteracii	蚀变i
 alteraci/ig^/i	蚀变/成/i	alteraciig^i	蚀变成i
@@ -45020,7 +45020,7 @@ aneks/it/o	并ᴬ/炎ᵀ/o	aneksito	并ᴬ炎ᵀo
 an/emi/i	无ᴬ/血ᴱ/i	anemii	无ᴬ血ᴱi
 an/emi/ig^/i	无ᴬ/血ᴱ/成/i	anemiig^i	无ᴬ血ᴱ成i
 anem/o/gram/o	风ᴬ/o/图ᴳᴹ/o	anemogramo	风ᴬo图ᴳᴹo
-anem/o/metri/o	风ᴬ/o/测ᴹᵀ/o	anemometrio	风ᴬo测ᴹᵀo
+anem/o/metri/o	风ᴬ/o/计ᴹᵀ/o	anemometrio	风ᴬo计ᴹᵀo
 aneroid/a	无液/a	aneroida	无液a
 an/estez/a	无ᴬ/感ᴱ/a	anesteza	无ᴬ感ᴱa
 an/estez/ant/o	无ᴬ/感ᴱ/在/o	anestezanto	无ᴬ感ᴱ在o
@@ -45708,7 +45708,7 @@ batisfer/o	batisfer/o	batisfero	batisfero
 batokrom/a	batokrom/a	batokroma	batokroma
 batolit/o	batolit/o	batolito	batolito
 bat/o/metr/o	深ᴮ/o/计ᴹ/o	batometro	深ᴮo计ᴹo
-bat/o/metri/o	深ᴮ/o/测ᴹᵀ/o	batometrio	深ᴮo测ᴹᵀo
+bat/o/metri/o	深ᴮ/o/计ᴹᵀ/o	batometrio	深ᴮo计ᴹᵀo
 batrak/o	蛙ᴮ/o	batrako	蛙ᴮo
 batu/o	围猎/o	batuo	围猎o
 batu/i	围猎/i	batui	围猎i
@@ -45839,7 +45839,7 @@ bilharzi/oz/o	血虫/症ᴼ/o	bilharziozo	血虫症ᴼo
 bi/metal/a	二ᴮ/金ᴹ/a	bimetala	二ᴮ金ᴹa
 biocid/o	biocid/o	biocido	biocido
 biom/o	biom/o	biomo	biomo
-bio/metri/o	生ᴮᴼ/测ᴹᵀ/o	biometrio	生ᴮᴼ测ᴹᵀo
+bio/metri/o	生ᴮᴼ/计ᴹᵀ/o	biometrio	生ᴮᴼ计ᴹᵀo
 bi/ont/o	生ᴮᴵ/在ᴼ/o	bionto	生ᴮᴵ在ᴼo
 biopsi/o	biopsi/o	biopsio	biopsio
 biotin/o	biotin/o	biotino	biotino
@@ -46314,7 +46314,7 @@ cikl/ig^/i	环ᶜ/成/i	ciklig^i	环ᶜ成i
 ciklan/o	ciklan/o	ciklano	ciklano
 ciklogir/o	直升机ᶜ/o	ciklogiro	直升机ᶜo
 cikl/o/metr/o	环ᶜ/o/计ᴹ/o	ciklometro	环ᶜo计ᴹo
-cikl/o/metri/a	环ᶜ/o/测ᴹᵀ/a	ciklometria	环ᶜo测ᴹᵀa
+cikl/o/metri/a	环ᶜ/o/计ᴹᵀ/a	ciklometria	环ᶜo计ᴹᵀa
 ciklosporin/o	ciklosporin/o	ciklosporino	ciklosporino
 ciklostil/i	ciklostil/i	ciklostili	ciklostili
 ciklostom/oj	ciklostom/oj	ciklostomoj	ciklostomoj
@@ -46615,7 +46615,7 @@ deng/o	deng/o	dengo	dengo
 Deniz/o	Deniz/o	Denizo	Denizo
 denotaci/o	denotaci/o	denotacio	denotacio
 dens/korp/a	密/体/a	denskorpa	密体a
-dens/o/metri/o	密/o/测ᴹᵀ/o	densometrio	密o测ᴹᵀo
+dens/o/metri/o	密/o/计ᴹᵀ/o	densometrio	密o计ᴹᵀo
 densteti/o	羊齿ᴰᴺ/o	denstetio	羊齿ᴰᴺo
 dent/oj	齿/oj	dentoj	齿oj
 dent/in/o	齿/in/o	dentino	齿ino
@@ -47935,7 +47935,7 @@ foni/o	声ᶠᴵ/o	fonio	声ᶠᴵo
 fonofor/o	fonofor/o	fonoforo	fonoforo
 fonolit/o	fonolit/o	fonolito	fonolito
 fon/o/logi/o	声ᶠᴼ/o/学ᴸᴳ/o	fonologio	声ᶠᴼo学ᴸᴳo
-fon/o/metri/o	声ᶠᴼ/o/测ᴹᵀ/o	fonometrio	声ᶠᴼo测ᴹᵀo
+fon/o/metri/o	声ᶠᴼ/o/计ᴹᵀ/o	fonometrio	声ᶠᴼo计ᴹᵀo
 font/a	泉/a	fonta	泉a
 for/i	离/i	fori	离i
 foradendr/o	木ᶠᴰ/o	foradendro	木ᶠᴰo
@@ -47980,7 +47980,7 @@ fosfor/il/ad/o	磷ᶠᴿ/基ᴵ/行/o	fosforilado	磷ᶠᴿ基ᴵ行o
 fosgen/o	fosgen/o	fosgeno	fosgeno
 fot/o/graf/a	拍/o/记ᴳ/a	fotografa	拍o记ᴳa
 iks/fot/o/graf/aj^/o	iks/拍/o/记ᴳ/物/o	iksfotografaj^o	iks拍o记ᴳ物o
-fot/o/gra/metri/o	拍/o/gra/测ᴹᵀ/o	fotogrametrio	拍ogra测ᴹᵀo
+fot/o/gra/metri/o	拍/o/gra/计ᴹᵀ/o	fotogrametrio	拍ogra计ᴹᵀo
 fot/o/terapi/o	光ᶠ/o/疗/o	fototerapio	光ᶠo疗o
 fot/o/tip/o	拍/o/型/o	fototipo	拍o型o
 fot/o/trop/ism/o	光ᶠ/o/向ᵀ/主义/o	fototropismo	光ᶠo向ᵀ主义o
@@ -48469,7 +48469,7 @@ gonidi/o	藻ᴳ/o	gonidio	藻ᴳo
 goni/o/metr/o	角ᴳ/o/计ᴹ/o	goniometro	角ᴳo计ᴹo
 goni/o/metr/a	角ᴳ/o/计ᴹ/a	goniometra	角ᴳo计ᴹa
 goni/o/metr/i	角ᴳ/o/计ᴹ/i	goniometri	角ᴳo计ᴹi
-goni/o/metri/o	角ᴳ/o/测ᴹᵀ/o	goniometrio	角ᴳo测ᴹᵀo
+goni/o/metri/o	角ᴳ/o/计ᴹᵀ/o	goniometrio	角ᴳo计ᴹᵀo
 gonokok/oz/o	淋菌/症ᴼ/o	gonokokozo	淋菌症ᴼo
 gonokok/emi/o	淋菌/血ᴱ/o	gonokokemio	淋菌血ᴱo
 Gontran/o	Gontran/o	Gontrano	Gontrano
@@ -48532,13 +48532,13 @@ Grau^bind/o	Grau^bind/o	Grau^bindo	Grau^bindo
 grau^l/i	grau^l/i	grau^li	grau^li
 grau^vak/o	grau^vak/o	grau^vako	grau^vako
 graveti/o	graveti/o	gravetio	gravetio
-grav/i/metri/o	重ᴳ/i/测ᴹᵀ/o	gravimetrio	重ᴳi测ᴹᵀo
+grav/i/metri/o	重ᴳ/i/计ᴹᵀ/o	gravimetrio	重ᴳi计ᴹᵀo
 graviol/o	果ᴳᴸ/o	graviolo	果ᴳᴸo
 graviol/uj/o	果ᴳᴸ/器/o	graviolujo	果ᴳᴸ器o
 graviol/arb/o	果ᴳᴸ/树/o	graviolarbo	果ᴳᴸ树o
 graviol/ber/o	果ᴳᴸ/浆果/o	graviolbero	果ᴳᴸ浆果o
 gravit/o/metr/o	引ᴳ/o/计ᴹ/o	gravitometro	引ᴳo计ᴹo
-gravit/o/metri/o	引ᴳ/o/测ᴹᵀ/o	gravitometrio	引ᴳo测ᴹᵀo
+gravit/o/metri/o	引ᴳ/o/计ᴹᵀ/o	gravitometrio	引ᴳo计ᴹᵀo
 graviton/o	graviton/o	gravitono	gravitono
 greb/o	潜鸟ᴳᴿ/o	grebo	潜鸟ᴳᴿo
 greft/ad/o	移植/行/o	greftado	移植行o
@@ -48981,8 +48981,8 @@ hifolom/o	茸ᴴᶠ/o	hifolomo	茸ᴴᶠo
 higrocib/o	茸ᴴᴳ/o	higrocibo	茸ᴴᴳo
 higrofor/o	茸ᴴᴿ/o	higroforo	茸ᴴᴿo
 higr/o/graf/o	湿ᴴᴳ/o/记ᴳ/o	higrografo	湿ᴴᴳo记ᴳo
-higr/o/metri/o	湿ᴴᴳ/o/测ᴹᵀ/o	higrometrio	湿ᴴᴳo测ᴹᵀo
-higr/o/metri/a	湿ᴴᴳ/o/测ᴹᵀ/a	higrometria	湿ᴴᴳo测ᴹᵀa
+higr/o/metri/o	湿ᴴᴳ/o/计ᴹᵀ/o	higrometrio	湿ᴴᴳo计ᴹᵀo
+higr/o/metri/a	湿ᴴᴳ/o/计ᴹᵀ/a	higrometria	湿ᴴᴳo计ᴹᵀa
 hihi	嘻	hihi	嘻
 hihi/i	嘻/i	hihii	嘻i
 hik!	hik!	hik!	hik!
@@ -49492,7 +49492,7 @@ inteligenci/o	inteligenci/o	inteligencio	inteligencio
 intendant/ej/o	管ᴵ/所/o	intendantejo	管ᴵ所o
 intens/ig^/o	烈/成/o	intensig^o	烈成o
 inter/e	间/e	intere	间e
-interfer/o/metri/o	涉ᴵ/o/测ᴹᵀ/o	interferometrio	涉ᴵo测ᴹᵀo
+interfer/o/metri/o	涉ᴵ/o/计ᴹᵀ/o	interferometrio	涉ᴵo计ᴹᵀo
 inter/fon/o	间/声ᶠᴼ/o	interfono	间声ᶠᴼo
 interior/o	interior/o	interioro	interioro
 interkom/o	interkom/o	interkomo	interkomo
@@ -49590,10 +49590,10 @@ izol/metr/o	隔/计ᴹ/o	izolmetro	隔计ᴹo
 Izold/o	Izold/o	Izoldo	Izoldo
 izolepid/o	草ᴵᴸ/o	izolepido	草ᴵᴸo
 izo/mer/ec/o	等ᴵ/链节/性/o	izomereco	等ᴵ链节性o
-izo/metr/a	等ᴵ/米/a	izometra	等ᴵ米a
-izo/metr/o	等ᴵ/米/o	izometro	等ᴵ米o
-izo/metri/o	等ᴵ/测ᴹᵀ/o	izometrio	等ᴵ测ᴹᵀo
-izo/metri/a	等ᴵ/测ᴹᵀ/a	izometria	等ᴵ测ᴹᵀa
+izo/metr/a	等ᴵ/计ᴹ/a	izometra	等ᴵ计ᴹa
+izo/metr/o	等ᴵ/计ᴹ/o	izometro	等ᴵ计ᴹo
+izo/metri/o	等ᴵ/计ᴹᵀ/o	izometrio	等ᴵ计ᴹᵀo
+izo/metri/a	等ᴵ/计ᴹᵀ/a	izometria	等ᴵ计ᴹᵀa
 izo/morf/o	等ᴵ/形ᴹ/o	izomorfo	等ᴵ形ᴹo
 izo/morf/ec/o	等ᴵ/形ᴹ/性/o	izomorfeco	等ᴵ形ᴹ性o
 izo/morfi/o	等ᴵ/形ᴹᴵ/o	izomorfio	等ᴵ形ᴹᴵo
@@ -49673,7 +49673,7 @@ Jo/c^j/o	Jo/c^j/o	Joc^jo	Joc^jo
 jod/i	碘/i	jodi	碘i
 jod/at/o	碘/盐ᴬ/o	jodato	碘盐ᴬo
 jod/il/o	碘/基ᴵ/o	jodilo	碘基ᴵo
-jod/o/metri/o	碘/o/测ᴹᵀ/o	jodometrio	碘o测ᴹᵀo
+jod/o/metri/o	碘/o/计ᴹᵀ/o	jodometrio	碘o计ᴹᵀo
 jodl/i	假声/i	jodli	假声i
 jodl/o	假声/o	jodlo	假声o
 jod/oz/o	碘/oz/o	jodozo	碘ozo
@@ -50560,8 +50560,8 @@ koloni/an/o	殖/员/o	koloniano	殖员o
 kolor/oj	色/oj	koloroj	色oj
 kolor/konserv/a	色/存ᴷ/a	kolorkonserva	色存ᴷa
 kolor/metr/o	色/计ᴹ/o	kolormetro	色计ᴹo
-kolor/metri/o	色/测ᴹᵀ/o	kolormetrio	色测ᴹᵀo
-kolor/o/metri/o	色/o/测ᴹᵀ/o	kolorometrio	色o测ᴹᵀo
+kolor/metri/o	色/计ᴹᵀ/o	kolormetrio	色计ᴹᵀo
+kolor/o/metri/o	色/o/计ᴹᵀ/o	kolorometrio	色o计ᴹᵀo
 Kolorad/o/land/o	Kolorad/o/land/o	Koloradolando	Koloradolando
 Kolose/o	Kolose/o	Koloseo	Koloseo
 koltr/o	koltr/o	koltro	koltro
@@ -50948,7 +50948,7 @@ krinum/o	草ᴷᵁ/o	krinumo	草ᴷᵁo
 kriofor/o	kriofor/o	krioforo	krioforo
 krio/gen/ik/o	冻/生ᴳ/学ᴵ/o	kriogeniko	冻生ᴳ学ᴵo
 kriolit/o	kriolit/o	kriolito	kriolito
-krio/metri/o	冻/测ᴹᵀ/o	kriometrio	冻测ᴹᵀo
+krio/metri/o	冻/计ᴹᵀ/o	kriometrio	冻计ᴹᵀo
 krio/skop/i/o	冻/镜ˢᴷ/i/o	krioskopio	冻镜ˢᴷio
 krio/stat/o	冻/态/o	kriostato	冻态o
 krio/terapi/o	冻/疗/o	krioterapio	冻疗o
@@ -51002,7 +51002,7 @@ kron/et/o	冠/小/o	kroneto	冠小o
 kron/ig^/i	冠/成/i	kronig^i	冠成i
 Kron/id/o	Kron/id/o	Kronido	Kronido
 kronaksi/o	kronaksi/o	kronaksio	kronaksio
-kron/o/metri/a	时ᴷ/o/测ᴹᵀ/a	kronometria	时ᴷo测ᴹᵀa
+kron/o/metri/a	时ᴷ/o/计ᴹᵀ/a	kronometria	时ᴷo计ᴹᵀa
 kron/o/metr/ist/o	时ᴷ/o/计ᴹ/家/o	kronometristo	时ᴷo计ᴹ家o
 kron/o/strat/i/grafi/o	时ᴷ/o/层ˢᵀ/i/志ᴳ/o	kronostratigrafio	时ᴷo层ˢᵀi志ᴳo
 krosopterig/oj	krosopterig/oj	krosopterigoj	krosopterigoj
@@ -51970,7 +51970,7 @@ metod/ar/o	法ᴹ/群/o	metodaro	法ᴹ群o
 metod/ik/ist/o	法ᴹ/学ᴵ/家/o	metodikisto	法ᴹ学ᴵ家o
 met/oksi/l/o	甲/氧/l/o	metoksilo	甲氧lo
 metop/o	metop/o	metopo	metopo
-metri/o	测ᴹᵀ/o	metrio	测ᴹᵀo
+metri/o	计ᴹᵀ/o	metrio	计ᴹᵀo
 metret/o	metret/o	metreto	metreto
 metrit/o	metrit/o	metrito	metrito
 metroksil/o	棕ᴹ/o	metroksilo	棕ᴹo
@@ -52766,7 +52766,7 @@ opresi/o	opresi/o	opresio	opresio
 opt/o	视ᴼ/o	opto	视ᴼo
 opt/a	视ᴼ/a	opta	视ᴼa
 opt/o/metr/o	视ᴼ/o/计ᴹ/o	optometro	视ᴼo计ᴹo
-opt/o/metri/o	视ᴼ/o/测ᴹᵀ/o	optometrio	视ᴼo测ᴹᵀo
+opt/o/metri/o	视ᴼ/o/计ᴹᵀ/o	optometrio	视ᴼo计ᴹᵀo
 optimum/a	优ᴼ/a	optimuma	优ᴼa
 opul/o	木ᴼᴾ/o	opulo	木ᴼᴾo
 opunti/o	草ᴼᴾ/o	opuntio	草ᴼᴾo
@@ -53208,7 +53208,7 @@ pelmel/a	乱ᴾ/a	pelmela	乱ᴾa
 Pelops/o	Pelops/o	Pelopso	Pelopso
 pelot/o	pelot/o	peloto	peloto
 pelv/a	盆/a	pelva	盆a
-pelv/o/metri/o	盆/o/测ᴹᵀ/o	pelvometrio	盆o测ᴹᵀo
+pelv/o/metri/o	盆/o/计ᴹᵀ/o	pelvometrio	盆o计ᴹᵀo
 pemfig/o	pemfig/o	pemfigo	pemfigo
 pemikan/o	干肉/o	pemikano	干肉o
 pemikan/ig/i	干肉/使/i	pemikanigi	干肉使i
@@ -54596,7 +54596,7 @@ sakar/at/o	蔗/盐ᴬ/o	sakarato	蔗盐ᴬo
 sakar/az/o	蔗/az/o	sakarazo	蔗azo
 sakar/id/o	蔗/子/o	sakarido	蔗子o
 sakar/o/metr/o	蔗/o/计ᴹ/o	sakarometro	蔗o计ᴹo
-sakar/o/metri/o	蔗/o/测ᴹᵀ/o	sakarometrio	蔗o测ᴹᵀo
+sakar/o/metri/o	蔗/o/计ᴹᵀ/o	sakarometrio	蔗o计ᴹᵀo
 sakar/o/micet/o	蔗/o/菌ᴹᶜ/o	sakaromiceto	蔗o菌ᴹᶜo
 sakr/a	荐ˢ/a	sakra	荐ˢa
 sakral/a	圣ˢᴷ/a	sakrala	圣ˢᴷa
@@ -54837,7 +54837,7 @@ senjor/ec/o	主ˢᴺ/性/o	senjoreco	主ˢᴺ性o
 senjor/i/o	主ˢᴺ/i/o	senjorio	主ˢᴺio
 sens/iv/ec/o	感ˢˢ/能ᴵ/性/o	sensiveco	感ˢˢ能ᴵ性o
 sens/am/a	感ˢˢ/爱/a	sensama	感ˢˢ爱a
-sens/o/metri/o	感ˢˢ/o/测ᴹᵀ/o	sensometrio	感ˢˢo测ᴹᵀo
+sens/o/metri/o	感ˢˢ/o/计ᴹᵀ/o	sensometrio	感ˢˢo计ᴹᵀo
 sensitiv/o	草ˢⱽ/o	sensitivo	草ˢⱽo
 sensor/a	sensor/a	sensora	sensora
 sensori/o	sensori/o	sensorio	sensorio
@@ -55307,7 +55307,7 @@ spir/a	息/a	spira	息a
 spir/aj^/o	息/物/o	spiraj^o	息物o
 spir/o/mank/a	息/o/缺/a	spiromanka	息o缺a
 spir/o/metr/o	息/o/计ᴹ/o	spirometro	息o计ᴹo
-spir/o/metri/o	息/o/测ᴹᵀ/o	spirometrio	息o测ᴹᵀo
+spir/o/metri/o	息/o/计ᴹᵀ/o	spirometrio	息o计ᴹᵀo
 spiral/i	旋ˢ/i	spirali	旋ˢi
 spirantes/o	兰ˢ/o	spiranteso	兰ˢo
 spire/o	木ˢᴾ/o	spireo	木ˢᴾo
@@ -55403,8 +55403,8 @@ steg/i	支ˢ/i	stegi	支ˢi
 stegocefal/oj	stegocefal/oj	stegocefaloj	stegocefaloj
 stegosau^r/o	龙ˢᴳ/o	stegosau^ro	龙ˢᴳo
 stek/o	肉排/o	steko	肉排o
-stekio/metri/o	配比/测ᴹᵀ/o	stekiometrio	配比测ᴹᵀo
-stekio/metri/a	配比/测ᴹᵀ/a	stekiometria	配比测ᴹᵀa
+stekio/metri/o	配比/计ᴹᵀ/o	stekiometrio	配比计ᴹᵀo
+stekio/metri/a	配比/计ᴹᵀ/a	stekiometria	配比计ᴹᵀa
 stel/it/a	星/受/a	stelita	星受a
 stelari/o	草ˢᴱ/o	stelario	草ˢᴱo
 stelion/o	龙ˢᵀ/o	steliono	龙ˢᵀo
@@ -55443,7 +55443,7 @@ steto/skop/i/o	胸ˢ/镜ˢᴷ/i/o	stetoskopio	胸ˢ镜ˢᴷio
 stift/a	销/a	stifta	销a
 stigmat/a	痕/a	stigmata	痕a
 stigmat/iz/i	痕/化/i	stigmatizi	痕化i
-stih^/o/metri/o	stih^/o/测ᴹᵀ/o	stih^ometrio	stih^o测ᴹᵀo
+stih^/o/metri/o	stih^/o/计ᴹᵀ/o	stih^ometrio	stih^o计ᴹᵀo
 stik/o	插/o	stiko	插o
 Stiks/o	Stiks/o	Stikso	Stikso
 stil/ig/i	风ˢ/使/i	stiligi	风ˢ使i
@@ -55868,7 +55868,7 @@ tajp/ist/in/o	打ᵀ/家/女/o	tajpistino	打ᵀ家女o
 tak/i	倾ᵀᴷ/i	taki	倾ᵀᴷi
 tak/o	币ᵀ/o	tako	币ᵀo
 take/o/metr/o	take/o/计ᴹ/o	takeometro	takeo计ᴹo
-take/o/metri/o	take/o/测ᴹᵀ/o	takeometrio	takeo测ᴹᵀo
+take/o/metri/o	take/o/计ᴹᵀ/o	takeometrio	takeo计ᴹᵀo
 taki/graf/o	速ᵀ/记ᴳ/o	takigrafo	速ᵀ记ᴳo
 taki/kardi/o	速ᵀ/心ᴷᴰ/o	takikardio	速ᵀ心ᴷᴰo
 taki/metr/o	速ᵀ/计ᴹ/o	takimetro	速ᵀ计ᴹo
@@ -56055,7 +56055,7 @@ teni/oz/o	条虫/症ᴼ/o	teniozo	条虫症ᴼo
 tens/o	tens/o	tenso	tenso
 tensi/a	压ᵀ/a	tensia	压ᵀa
 tensi/metr/o	压ᵀ/计ᴹ/o	tensimetro	压ᵀ计ᴹo
-tensi/metri/o	压ᵀ/测ᴹᵀ/o	tensimetrio	压ᵀ测ᴹᵀo
+tensi/metri/o	压ᵀ/计ᴹᵀ/o	tensimetrio	压ᵀ计ᴹᵀo
 tent/ig^/o	诱/成/o	tentig^o	诱成o
 tenur/o	封ᵀ/o	tenuro	封ᵀo
 tenur/an/o	封ᵀ/员/o	tenurano	封ᵀ员o
@@ -56414,7 +56414,7 @@ tri/ul/o	三/者/o	triulo	三者o
 triad/o	triad/o	triado	triado
 triakontan/o	triakontan/o	triakontano	triakontano
 tribadism/o	tribadism/o	tribadismo	tribadismo
-tribo/metri/o	tribo/测ᴹᵀ/o	tribometrio	tribo测ᴹᵀo
+tribo/metri/o	tribo/计ᴹᵀ/o	tribometrio	tribo计ᴹᵀo
 tribord/an/oj	船右/员/oj	tribordanoj	船右员oj
 tribrak/o	tribrak/o	tribrako	tribrako
 tribunus/o	官ᵀ/o	tribunuso	官ᵀo
@@ -56430,7 +56430,7 @@ triglif/o	triglif/o	triglifo	triglifo
 trigon/o	三角ᵀᴿ/o	trigono	三角ᵀᴿo
 trigon/a	三角ᵀᴿ/a	trigona	三角ᵀᴿa
 trigonel/o	豆ᵀ/o	trigonelo	豆ᵀo
-trigon/o/metri/a	三角ᵀᴿ/o/测ᴹᵀ/a	trigonometria	三角ᵀᴿo测ᴹᵀa
+trigon/o/metri/a	三角ᵀᴿ/o/计ᴹᵀ/a	trigonometria	三角ᵀᴿo计ᴹᵀa
 trih^/o	trih^/o	trih^o	trih^o
 trih^ofit/o	毛癣菌ᵀᴴ̂/o	trih^ofito	毛癣菌ᵀᴴ̂o
 trih^/o/pter/oj	trih^/o/翅/oj	trih^opteroj	trih^o翅oj
