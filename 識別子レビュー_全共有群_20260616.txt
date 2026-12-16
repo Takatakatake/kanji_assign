@@ -368,7 +368,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 244件
+【木】 243件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -469,7 +469,6 @@
   drimis         木ᴰᴿ        F=1     piv     
   dipterokarp    木ᴰᵀ        F=1     piv     
   duri           木ᴰᵁ        F=1     piv     
-  efedr          木ᴱᶠ        F=1     piv     
   eritroksil     木ᴱᴷ        F=1     piv     
   empetr         木ᴱᴹ        F=1     piv     
   eritren        木ᴱᴺ        F=1     piv     
@@ -1378,32 +1377,6 @@
   nekrofor       甲ᴺ         F=1     piv     
   tenebri        甲ᵀ         F=1     piv     
 
-【果】 24件
-  frukt          果          F=65    basic   
-  nuks           果ᴺ         F=14    basic   
-  rezult         果ᴿ         F=14    basic   
-  konsekvenc     果ᴷ         F=11    basic   
-  frag           果ᶠᴳ        F=9     basic   
-  framb          果ᶠᴹ        F=2     basic   
-  mirtel         果ᴹ         F=2     basic   
-  aniz           果ᴬ         F=6     pejvo   
-  mespil         果ᴹˢ        F=5     pejvo   
-  aliz           果ᴬᴸ        F=3     pejvo   
-  grapfrukt      果ᴳᴿ        F=3     pejvo   
-  pampelmus      果ᴾ         F=3     pejvo   
-  lici           果ᴸ         F=2     pejvo   
-  rubus          果ᴿᴮ        F=2     pejvo   
-  sorp           果ˢᴿ        F=2     pejvo   
-  eriobotri      果ᴱ         F=1     pejvo   
-  flakurti       果ᶠᴸ        F=1     pejvo   
-  gujav          果ᴳ         F=1     pejvo   
-  oksikok        果ᴼ         F=1     pejvo   
-  silikv         果ˢ         F=1     pejvo   
-  kurm           果ᴷᴿ        F=2     piv     【植】ナナカマドの実
-  c^erimoli      果ᶜ̂        F=1     piv     
-  graviol        果ᴳᴸ        F=1     piv     
-  loganber       果ᴸᴳ        F=1     piv     
-
 【藻】 23件
   alg            藻          F=14    basic   
   hiziki         藻ᴴ         F=1     basic   
@@ -1428,6 +1401,30 @@
   undari         藻ᵁᴺ        F=1     piv     
   vakame         藻ⱽ         F=1     piv     
   volvok         藻ⱽᴸ        F=1     piv     
+
+【果】 22件
+  frukt          果          F=65    basic   
+  nuks           果ᴺ         F=14    basic   
+  rezult         果ᴿ         F=14    basic   
+  konsekvenc     果ᴷ         F=11    basic   
+  frag           果ᶠᴳ        F=9     basic   
+  framb          果ᶠᴹ        F=2     basic   
+  mirtel         果ᴹ         F=2     basic   
+  aniz           果ᴬ         F=6     pejvo   
+  mespil         果ᴹˢ        F=5     pejvo   
+  aliz           果ᴬᴸ        F=3     pejvo   
+  lici           果ᴸ         F=2     pejvo   
+  rubus          果ᴿᴮ        F=2     pejvo   
+  sorp           果ˢᴿ        F=2     pejvo   
+  eriobotri      果ᴱ         F=1     pejvo   
+  flakurti       果ᶠᴸ        F=1     pejvo   
+  gujav          果ᴳ         F=1     pejvo   
+  oksikok        果ᴼ         F=1     pejvo   
+  silikv         果ˢ         F=1     pejvo   
+  kurm           果ᴷᴿ        F=2     piv     【植】ナナカマドの実
+  c^erimoli      果ᶜ̂        F=1     piv     
+  graviol        果ᴳᴸ        F=1     piv     
+  loganber       果ᴸᴳ        F=1     piv     
 
 【龙】 21件
   drak           龙          F=9     pejvo   
@@ -2848,14 +2845,6 @@
   pagaj          划ᴾᴳ        F=2     pejvo   
   hac^           划ᴴ         F=4     piv     ハッチング線
 
-【剧】 6件
-  teatr          剧          F=21    basic   
-  dram           剧ᴰ         F=10    basic   
-  komedi         剧ᴷ         F=9     basic   
-  skeĉ           剧ˢ         F=1     basic   
-  fars           剧ᶠ         F=6     pejvo   
-  melodram       剧ᴹ         F=1     pejvo   
-
 【压】 6件
   prem           压          F=102   basic   
   tensi          压ᵀ         F=17    pejvo   
@@ -3389,13 +3378,6 @@
   negaci         否ᴺᶜ        F=1     pejvo   
   neg            否ᴺᴱ        F=3     piv     否定する
 
-【悲】 5件
-  aflikt         悲          F=4     basic   
-  tragedi        悲ᵀ         F=4     basic   
-  tragik         悲ᵀᴷ        F=3     basic   
-  pesim          悲ᴾ         F=3     pejvo   
-  trist          悲ᵀˢ        F=3     pejvo   
-
 【比目鱼】 5件
   pleu^ronekt    比目鱼        F=3     pejvo   
   fles           比目鱼ᶠ       F=1     pejvo   
@@ -3542,6 +3524,13 @@
   invent         创ᴵ         F=8     basic   
   trau^mat       创ᵀ         F=6     pejvo   
   trau^m         创ᵀᴿ        F=1     pejvo   
+
+【剧】 5件
+  teatr          剧          F=21    basic   
+  dram           剧ᴰ         F=10    basic   
+  skeĉ           剧ˢ         F=1     basic   
+  fars           剧ᶠ         F=6     pejvo   
+  melodram       剧ᴹ         F=1     pejvo   
 
 【动】 5件
   mov            动          F=100   basic   
@@ -3828,6 +3817,12 @@
   solv           解ˢ         F=31    basic   
   liz            解ᴸ         F=19    suf     【化】溶解・分解
   disoci         解ᴰ         F=5     pejvo   
+
+【柑】 4件
+  citrus         柑          F=3     pejvo   
+  grapfrukt      柑ᴳ         F=3     pejvo   
+  pampelmus      柑ᴾ         F=3     pejvo   
+  fortunel       柑ᶠ         F=1     piv     
 
 【奇】 4件
   strang         奇          F=8     basic   
@@ -4200,6 +4195,12 @@
   ironi          反ᴵ         F=7     basic   
   opon           反ᴼ         F=6     basic   
   kontra         反ᴷ         F=2     piv     【楽】コントラファゴット
+
+【悲】 4件
+  aflikt         悲          F=4     basic   
+  tragik         悲ᵀᴷ        F=3     basic   
+  pesim          悲ᴾ         F=3     pejvo   
+  trist          悲ᵀˢ        F=3     pejvo   
 
 【微】 4件
   mikro          微          F=50    pref    
@@ -5533,6 +5534,11 @@
   gel            霜ᴳ         F=1     basic   
   prujn          霜ᴾ         F=5     pejvo   
 
+【像】 3件
+  ŝajn           像          F=34    basic   
+  statu          像ˢ         F=5     basic   
+  ikon           像ᴵ         F=10    pejvo   
+
 【促】 3件
   akcel          促          F=15    basic   
   instig         促ᴵ         F=8     basic   
@@ -6771,10 +6777,6 @@
   revu           刊          F=4     basic   
   magazin        刊ᴹ         F=1     pejvo   
 
-【柑】 2件
-  citrus         柑          F=3     pejvo   
-  fortunel       柑ᶠ         F=1     piv     
-
 【棺】 2件
   ĉerk           棺          F=8     basic   
   sarkofag       棺ˢ         F=1     pejvo   
@@ -7534,10 +7536,6 @@
 【送】 2件
   send           送          F=41    basic   
   eksped         送ᴱ         F=6     basic   
-
-【像】 2件
-  ŝajn           像          F=34    basic   
-  statu          像ˢ         F=5     basic   
 
 【即】 2件
   tuj            即          F=15    func    

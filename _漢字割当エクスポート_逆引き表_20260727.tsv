@@ -670,6 +670,12 @@ kuri疗	kuriterapi	語根表
 傲ᴼ	orgojl	語根表	
 像	s^ajn	語根表	
 像ˢ	statu	語根表	
+像ᴵ	ikon	語根表	
+像ᴵ学ᴸᴳ	ikonologi	語根表	
+像ᴵ屑	ikonoklast	語根表	
+像ᴵ志ᴳ	ikonografi	語根表	
+像ᴵ滞ˢᶻ	ikonostaz	語根表	
+像ᴵ镜ˢᴷ	ikonoskop	語根表	
 僧	monah^	語根表	
 僧ᴮ	bonz	語根表	
 僧ᴹᴷ	monak	語根表	
@@ -1156,7 +1162,6 @@ kuri疗	kuriterapi	語根表
 剧	teatr	語根表	
 剧ˢ	skec^	語根表	
 剧ᴰ	dram	語根表	
-剧ᴷ	komedi	語根表	
 剧ᴹ	melodram	語根表	
 剧ᶠ	fars	語根表	
 剧作	dramaturg	語根表	
@@ -1853,6 +1858,7 @@ kuri疗	kuriterapi	語根表
 喜	g^oj	語根表	
 喜ˢ̂	s^at	語根表	
 喜ᴶ	jubil	語根表	
+喜剧	komedi	語根表	
 喷	s^pruc	語根表	
 喷ᴱ	erupci	語根表	
 喷ᴱᵀ	erupt	語根表	
@@ -1998,12 +2004,6 @@ kuri疗	kuriterapi	語根表
 圣ᴴ志ᴳ	hagiografi	語根表	
 圣ᴴ记ᴳ	hagiograf	語根表	
 圣ᴷ	kanoniz	語根表	
-圣像	ikon	語根表	
-圣像学ᴸᴳ	ikonologi	語根表	
-圣像屑	ikonoklast	語根表	
-圣像志ᴳ	ikonografi	語根表	
-圣像滞ˢᶻ	ikonostaz	語根表	
-圣像镜ˢᴷ	ikonoskop	語根表	
 圣公	anglikan	語根表	
 圣器室	sakristi	語根表	
 圣礼	sakrament	語根表	
@@ -3238,9 +3238,9 @@ kuri疗	kuriterapi	語根表
 悲ᴾ	pesim	語根表	
 悲ᴾ主义	pesimism	語根表	
 悲ᴾ家	pesimist	語根表	
-悲ᵀ	tragedi	語根表	
 悲ᵀˢ	trist	語根表	
 悲ᵀᴷ	tragik	語根表	
+悲剧	tragedi	語根表	
 情	pati	語根表	
 情ᴬ	afekci	語根表	
 情ᴱ	emoci	語根表	
@@ -4094,7 +4094,6 @@ kuri疗	kuriterapi	語根表
 木ᴱᴿ	ereti	語根表	
 木ᴱᵀ	eu^kalipt	語根表	
 木ᴱᵁ̆	eu^geni	語根表	
-木ᴱᶠ	efedr	語根表	
 木ᴳ	gnet	語根表	
 木ᴳᴱ	gardeni	語根表	
 木ᴳᴷ	gink	語根表	
@@ -4402,7 +4401,6 @@ kuri疗	kuriterapi	語根表
 果ᴱ	eriobotri	語根表	
 果ᴳ	gujav	語根表	
 果ᴳᴸ	graviol	語根表	
-果ᴳᴿ	grapfrukt	語根表	
 果ᴷ	konsekvenc	語根表	
 果ᴷᴿ	kurm	語根表	
 果ᴸ	lici	語根表	
@@ -4411,7 +4409,6 @@ kuri疗	kuriterapi	語根表
 果ᴹˢ	mespil	語根表	
 果ᴺ	nuks	語根表	
 果ᴼ	oksikok	語根表	
-果ᴾ	pampelmus	語根表	
 果ᴿ	rezult	語根表	
 果ᴿᴮ	rubus	語根表	
 果ᴿ被	rezultat	語根表	
@@ -4459,6 +4456,8 @@ kuri疗	kuriterapi	語根表
 某量	iom	語根表	
 柑	citr	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 柑	citrus	語根表	曖昧(候補複数)
+柑ᴳ	grapfrukt	語根表	
+柑ᴾ	pampelmus	語根表	
 柑ᶠ	fortunel	語根表	
 柑盐ᴬ	citrat	語根表	
 染	infekt	語根表	
@@ -6319,6 +6318,7 @@ kuri疗	kuriterapi	語根表
 碱ᴬ	alkal	語根表	
 碱ᴬ似ᴼ	alkaloid	語根表	
 碱ᴬ计ᴹᵀ	alkalometri	語根表	
+碱ᴵ	in	文脈トークン表	
 碳	karbon	語根表	
 碳ᴷᴵ	karboni	語根表	
 碳ᴷᴿ	karbur	語根表	
@@ -7028,6 +7028,8 @@ kuri疗	kuriterapi	語根表
 翅ᴾᴳ	pterig	語根表	
 翅指ᴰ	pterodaktil	語根表	
 翅爬虫	pterosau^r	語根表	
+翅甲	pteraspid	語根表	
+翅甲形ᴹ	pteraspidmorf	語根表	
 翅足ᴾᴼ	pteropod	語根表	
 翔	s^veb	語根表	
 翘嘴	pau^t	語根表	
@@ -7037,8 +7039,6 @@ kuri疗	kuriterapi	語根表
 翼	plane	語根表	
 翼ᴬ	al	同綴異義台帳(sep)	
 翼展	envergur	語根表	
-翼甲	pteraspid	語根表	
-翼甲形ᴹ	pteraspidmorf	語根表	
 老	veteran	語根表	
 老ˢ	senil	語根表	
 老ᴼ	old	語根表	
@@ -10592,6 +10592,7 @@ kuri疗	kuriterapi	語根表
 麻ᴺᶻ	narkoz	語根表	
 麻ᴿ	ricin	語根表	
 麻风	lepr	語根表	
+麻黄	efedr	語根表	
 麻黄碱	efedrin	語根表	
 黄	flav	語根表	
 黄ᶠᴺ	flavin	語根表	

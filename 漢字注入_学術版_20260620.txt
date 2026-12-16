@@ -13302,8 +13302,8 @@ granit/o⟦花岗岩/o⟧:{Ｏ}【鉱】花崗岩（かこうがん）;《般》
 granol/o⟦粒ᴳᴼ/o⟧:【薬】=granulo（顆粒剤）
 granul/ec/a⟦粒ᴳᴺ/性/a⟧:顆粒状の
 granul/o⟦粒ᴳᴺ/o⟧:小粒,細粒,顆粒（かりゅう）;【薬】顆粒剤,細粒丸薬;【天】粒状斑
-grapfrukt/arb/o⟦果ᴳᴿ/树/o⟧:【植】グレープフルーツ（の木）,=paradiza citruso
-grapfrukt/o⟦果ᴳᴿ/o⟧:【果】グレープフルーツ,>>pampelmuso
+grapfrukt/arb/o⟦柑ᴳ/树/o⟧:【植】グレープフルーツ（の木）,=paradiza citruso
+grapfrukt/o⟦柑ᴳ/o⟧:【果】グレープフルーツ,>>pampelmuso
 grapl/i⟦钩ᴳ/i⟧:［他］【海】四爪（よつづめ）アンカーで引っかける
 grapl/o⟦钩ᴳ/o⟧:【海】四爪（よつづめ）アンカー,ひっかけ錨（いかり）
 grapol/bomb/o⟦串/弹/o⟧:【軍】クラスター爆弾
@@ -14925,9 +14925,9 @@ IJS:【Ｅ】［略］=Internacia Junulara Semajno
 -ik-⟦学ᴵ⟧:［学術接尾辞］（〜論・〜学を示す）,>>metodiko
 Ikari/o:【地名】イカリア島（ギリシア）
 Ikar/o:【神】イカロス
-ikon/ador/o⟦圣像/拜/o⟧:【キ】聖像崇拝;《転》偶像崇拝
-ikon/o⟦圣像/o⟧:【キ】（ギリシア正教の）聖画像,イコン,=sanktfiguro
-ikon/romp/ist/o⟦圣像/破/家/o⟧:【キ】聖像破壊者;《転》偶像破壊者,因習打破主義者
+ikon/ador/o⟦像ᴵ/拜/o⟧:【キ】聖像崇拝;《転》偶像崇拝
+ikon/o⟦像ᴵ/o⟧:【キ】（ギリシア正教の）聖画像,イコン,=sanktfiguro
+ikon/romp/ist/o⟦像ᴵ/破/家/o⟧:【キ】聖像破壊者;《転》偶像破壊者,因習打破主義者
 iks/krur/a⟦iks/腿/a⟧:Ｘ脚の,エックス脚の
 iks/o:{Ｏ}エックス（ラテン文字Ｘ，ｘの名称）
 iksod/o⟦虫ᴵᴰ/o⟧:【動】マダニ（真ダニ）（科の総称）,>>akaro
@@ -18496,13 +18496,13 @@ kombin/it/a kapacit/anc/o⟦合/受/a 容ᴷ/anc/o⟧:【理】合成容量
 kombin/it/a korp/o⟦合/受/a 体/o⟧:【化】化合物
 kombin/it/a rezist/anc/o⟦合/受/a 抗ᴿ/anc/o⟧:【理】合成抵抗
 kombin/o⟦合/o⟧:組み合せ,結合,配合,=kombinado,=kombinaj^o;【化】化合
-komedi/a⟦剧ᴷ/a⟧:喜劇の,喜劇的な;《転》見せかけの,茶番の
-komedi/a aktor/o⟦剧ᴷ/a 演/o⟧:喜劇俳優,喜劇役者
-komedi/a verk/ist/o⟦剧ᴷ/a 作/家/o⟧:喜劇作家
-komedi/i⟦剧ᴷ/i⟧:［自］喜劇を演じる;［他］見せかける,芝居する
-komedi/ist/o⟦剧ᴷ/家/o⟧:コメディアン,喜劇役者
-komedi/o⟦剧ᴷ/o⟧:{Ｂ}喜劇,コメディー,><tragedio;《転》茶番,見せかけの芝居,>>farso
-komedi/verk/ist/o⟦剧ᴷ/作/家/o⟧:喜劇作家
+komedi/a⟦喜剧/a⟧:喜劇の,喜劇的な;《転》見せかけの,茶番の
+komedi/a aktor/o⟦喜剧/a 演/o⟧:喜劇俳優,喜劇役者
+komedi/a verk/ist/o⟦喜剧/a 作/家/o⟧:喜劇作家
+komedi/i⟦喜剧/i⟧:［自］喜劇を演じる;［他］見せかける,芝居する
+komedi/ist/o⟦喜剧/家/o⟧:コメディアン,喜劇役者
+komedi/o⟦喜剧/o⟧:{Ｂ}喜劇,コメディー,><tragedio;《転》茶番,見せかけの芝居,>>farso
+komedi/verk/ist/o⟦喜剧/作/家/o⟧:喜劇作家
 komenc/a⟦始ᴷ/a⟧:はじめの,最初の,手始めの
 komenc/a kondic^/o⟦始ᴷ/a 件/o⟧:【理】初期条件
 komenc/ant/e de⟦始ᴷ/在/e 从⟧:〜から始めて
@@ -22606,7 +22606,7 @@ lud/i⟦玩/i⟧:{Ｂ}［自］遊ぶ,たわむれる,自由に動く;［他］�
 lud/i gitar/on⟦玩/i 琴ᴳ/on⟧:ギターを演奏する
 lud/i karo/on⟦玩/i 方块/on⟧:【遊】（トランプで）ダイヤの札を出す
 lud/i kart/ojn⟦玩/i 卡/ojn⟧:【遊】トランプをする
-lud/i komedi/on⟦玩/i 剧ᴷ/on⟧:喜劇を上演する
+lud/i komedi/on⟦玩/i 喜剧/on⟧:喜劇を上演する
 lud/i kurier/on⟦玩/i 信使/on⟧:【遊】（チェスで）ビショップを動かす
 lud/il/o⟦玩/具/o⟧:遊具,おもちゃ
 lud/i pi/ul/on⟦玩/i 敬ᴾ/者/on⟧:信心家のふりをする
@@ -29117,8 +29117,8 @@ palumb/o⟦鸽ᴾ/o⟧:【鳥】モリバト（種）,=ringokolombo
 pamflet/o⟦批文/o⟧:{Ｏ}【政】批判攻撃文書,風刺攻撃文書,>>bros^uro
 Pamir/o:【地名】パミール高原（中央アジア）
 Pampas/o:【地名】パンパ（アルゼンチンの大草原）
-pampelmus/arb/o⟦果ᴾ/树/o⟧:【植】ザボン,ブンタン（の木）
-pampelmus/o⟦果ᴾ/o⟧:【果】ザボン（朱欒）,ブンタン（文旦）
+pampelmus/arb/o⟦柑ᴾ/树/o⟧:【植】ザボン,ブンタン（の木）
+pampelmus/o⟦柑ᴾ/o⟧:【果】ザボン（朱欒）,ブンタン（文旦）
 Pamplun/o:【地名】パンプロナ（スペイン）
 panace/o:万能薬,=universala kuracilo
 pan/akir/a⟦面包/获/a⟧:食うための,生活するための
@@ -40965,10 +40965,10 @@ traf/o⟦击/o⟧:命中,当たり
 traf/pov/o⟦击/能/o⟧:射程,到達範囲
 traf/prov/e⟦击/试/e⟧:あてずっぽうに
 tragant/a gum/o⟦草ᵀ/a 胶ᴳᴹ/o⟧:トラガントゴム
-tragedi/a⟦悲ᵀ/a⟧:悲劇の;悲劇的な,悲惨な
-tragedi/ist/o⟦悲ᵀ/家/o⟧:悲劇俳優
-tragedi/o⟦悲ᵀ/o⟧:{Ｂ}【劇】悲劇,><komedio;《転》悲劇的事件
-tragedi/verk/ist/o⟦悲ᵀ/作/家/o⟧:悲劇作家
+tragedi/a⟦悲剧/a⟧:悲劇の;悲劇的な,悲惨な
+tragedi/ist/o⟦悲剧/家/o⟧:悲劇俳優
+tragedi/o⟦悲剧/o⟧:{Ｂ}【劇】悲劇,><komedio;《転》悲劇的事件
+tragedi/verk/ist/o⟦悲剧/作/家/o⟧:悲劇作家
 tragik/a⟦悲ᵀᴷ/a⟧:{Ｂ}悲惨な,悲劇的な,=tragedia
 tragik/a ironi/o⟦悲ᵀᴷ/a 反ᴵ/o⟧:【劇】悲劇的アイロニー
 tragikomedi/o:{Ｏ}【劇】悲喜劇
@@ -46991,7 +46991,7 @@ edz/o/lig/ig^/i⟦夫/o/结/成/i⟧:【PIV】Ligig^i per edzeco: edzoligig^i ku
 princ/o-edz/o⟦侯/o-夫/o⟧:【PIV】Vd (vidu) princo.
 ef/o:【聖】【PIV】Mezurunuo por sekaj^oj (36,4 l). Vd h^omero.
 efeb/o:【史】【PIV】En Helenujo, juna viro inter 18 k 20 jaroj. Vd adoleskanto.
-efedr/o⟦木ᴱᶠ/o⟧:【植】【PIV】G. (Genro) (Ephedra el efedracoj) de evoluintaj, monoikaj gimnospermoj - lianoj, arbustoj k arbustetoj - kun verdaj, fotosintezantaj tigoj, kun frue defalantaj folioj k kun 1−2-semaj s^ajnaj fruktoj au^ membranecaj k alaj au^ karnaj k de flavaj g^is rug^aj; c^. (c^irkau^) 40 sp-oj (specioj) el Eu^ropo, Afriko, Azio k Ameriko, pluraj medicine uzataj pro ric^eco en efedrino k vitamino C, i.a. (interalie, inter aliaj) la C^inia efedro (E. sinica) el N C^inio.
+efedr/o⟦麻黄/o⟧:【植】【PIV】G. (Genro) (Ephedra el efedracoj) de evoluintaj, monoikaj gimnospermoj - lianoj, arbustoj k arbustetoj - kun verdaj, fotosintezantaj tigoj, kun frue defalantaj folioj k kun 1−2-semaj s^ajnaj fruktoj au^ membranecaj k alaj au^ karnaj k de flavaj g^is rug^aj; c^. (c^irkau^) 40 sp-oj (specioj) el Eu^ropo, Afriko, Azio k Ameriko, pluraj medicine uzataj pro ric^eco en efedrino k vitamino C, i.a. (interalie, inter aliaj) la C^inia efedro (E. sinica) el N C^inio.
 efedrin/o⟦麻黄碱/o⟧:【化】【PIV】Alkaloido el efedro, ekstraktata i.a. (interalie, inter aliaj) el C^inia efedro, C 10 H 15 NO, efikanta kiel adrenalino, uzata i.a. (interalie, inter aliaj) por kuraci rinitojn.
 efekt/iv/o⟦效ᴱᵀ/能ᴵ/o⟧:【PIV】1 Efektivaj^o. 2 = kiomo.
 efekt/iv/ig/ad/o⟦效ᴱᵀ/能ᴵ/使/行/o⟧:【PIV】Tuto de la agoj, celantaj al efektivigo: unu tuj komencis la efektivigadon de la projekto .
@@ -48519,7 +48519,7 @@ granul/aj^/o⟦粒ᴳᴺ/物/o⟧:【PIV】Medikamento konsistanta el granuloj: 
 granulom/o⟦粒瘤/o⟧:【医】【PIV】Nomo de inflamaj tumoroj, kau^zataj de diversaj infektoj, i.a. (interalie, inter aliaj) tuberkulozo, sifiliso.
 granulom/oz/o⟦粒瘤/症ᴼ/o⟧:【PIV】Nomo de kelkaj malsanoj, karakterizataj de la c^eesto de granulomoj.
 granulocit/o⟦粒ᴳᴺ胞ᶜᴵ/o⟧:【解】【PIV】Vario de leu^kocito, kun profunde entranc^a nukleo k granuloplena c^elplasmo: la c^elplasmo de granulocitoj diverse kolorig^as, kio ebligas distingi granulocitojn acidafinajn (au^ eozinafinajn), bazafinajn k neu^trafinajn; 66% el la leu^kocitoj de normala homosango estas granulocitoj.
-grapfrukt/uj/o⟦果ᴳᴿ/器/o⟧:【PIV】Arbeto de la g. (genro) citruso (paradiza citruso), estig^inta en Antiloj sekve de kompleksa hibridado inter pampelmusujo k dolc^a orang^ujo, nun vaste kultivata en Ameriko, la Mediteranea regiono k S Afriko. Sin. (sinonimo) paradiza citruso. Vd pampelmuso.
+grapfrukt/uj/o⟦柑ᴳ/器/o⟧:【PIV】Arbeto de la g. (genro) citruso (paradiza citruso), estig^inta en Antiloj sekve de kompleksa hibridado inter pampelmusujo k dolc^a orang^ujo, nun vaste kultivata en Ameriko, la Mediteranea regiono k S Afriko. Sin. (sinonimo) paradiza citruso. Vd pampelmuso.
 grapol/ec/a⟦串/性/a⟧:【PIV】Simila al grapolo, grapoltipa: grapoleca infloresko; grapoleca disbranc^ig^o de la tigo de koniferoj.
 graptolit/oj:【PIV】Filumo (Graptozoa), parenca al la hemih^orduloj, de paleozoikaj animaloj kiuj vivis planktone en kolonioj kun centra akso k flankaj tekoj el kitineca substanco.
 gras/ac^/a⟦脂/劣/a⟧:【PIV】(pp (se paroli pri) iu) Deforme grasa.
@@ -49293,12 +49293,12 @@ ih^tiolog/o⟦鱼ᴵᴴ̂学家/o⟧:【PIV】= iktiologo.
 ih^tiopterig/oj⟦鱼ᴵᴴ̂翅ᴾᴳ/oj⟧:【PIV】= iktiopterigoj.
 Ijob/o:【聖】【PIV】Heroo de la samnoma libro de la Biblio: mizera kiel Ijobo.
 ikneu^mon/o⟦虫ᴵᴷ/o⟧:【動】【PIV】1 G. (Genro) (Ichneumon) de insektoj el la ordo de himenopteroj, kies larvoj parazitas en aliaj insektlarvoj; parazitvespo. 2 (evi (evitinda)) Sp. (Specio) de herpesto. Vd mungoto.
-ikonologi/o⟦圣像学ᴸᴳ/o⟧:【PIV】Studo de la ikonoj.
-ikonografi/o⟦圣像志ᴳ/o⟧:【PIV】Repertuaro de bildoj, ilustraj^oj, portretoj ktp (kaj tiel plu) pri difinita homo, epoko, civilizacio ktp (kaj tiel plu).
-ikonografi/a⟦圣像志ᴳ/a⟧:【PIV】Rilata al ikonografio: ikonografia albumo de Z amenhof, de la baroka arto.
-ikonoklast/o⟦圣像屑/o⟧:【PIV】1 Rompisto de bildoj, statuoj de sanktuloj ktp (kaj tiel plu), rigardataj kiel idolaj^oj. Sin. (sinonimo) ikonrompisto. 2 (f (figurasence)) Ruiniganto de tradiciaj principoj.
-ikonoskop/o⟦圣像镜ˢᴷ/o⟧:【電】【PIV】Frua formo de tubo en televida kamerao por skani fotoaktivan mozaikon. Vd ortikono.
-ikonostaz/o⟦圣像滞ˢᶻ/o⟧:【キ】【PIV】En la ortodoksaj preg^ejoj, vando, apartiganta la sanktejon disde la cetero de la preg^ejo, k ornamita per ikonoj, lau^rite ordigitaj. Sin. (sinonimo) ikonsepto.
+ikonologi/o⟦像ᴵ学ᴸᴳ/o⟧:【PIV】Studo de la ikonoj.
+ikonografi/o⟦像ᴵ志ᴳ/o⟧:【PIV】Repertuaro de bildoj, ilustraj^oj, portretoj ktp (kaj tiel plu) pri difinita homo, epoko, civilizacio ktp (kaj tiel plu).
+ikonografi/a⟦像ᴵ志ᴳ/a⟧:【PIV】Rilata al ikonografio: ikonografia albumo de Z amenhof, de la baroka arto.
+ikonoklast/o⟦像ᴵ屑/o⟧:【PIV】1 Rompisto de bildoj, statuoj de sanktuloj ktp (kaj tiel plu), rigardataj kiel idolaj^oj. Sin. (sinonimo) ikonrompisto. 2 (f (figurasence)) Ruiniganto de tradiciaj principoj.
+ikonoskop/o⟦像ᴵ镜ˢᴷ/o⟧:【電】【PIV】Frua formo de tubo en televida kamerao por skani fotoaktivan mozaikon. Vd ortikono.
+ikonostaz/o⟦像ᴵ滞ˢᶻ/o⟧:【キ】【PIV】En la ortodoksaj preg^ejoj, vando, apartiganta la sanktejon disde la cetero de la preg^ejo, k ornamita per ikonoj, lau^rite ordigitaj. Sin. (sinonimo) ikonsepto.
 ikor/o:【医】【PIV】Pusa seraj^o, sangoplena k fetora: ikora vundo.
 ikosaedr/o:【PIV】1 = regula dudekedro. 2 = dudekedro.
 ikoz/:【化】【PIV】Pref. (Prefikso), montranta 20-karbonan c^enon en la nomoj de hidrokarbonoj: ikozano (C 20 H 42) , ikozeno (C 20 H 40) , ikozino (C 20 H 38) , ikozilo. Vd (vidu) alk/.
@@ -52978,7 +52978,7 @@ pamflet/ist/o⟦批文/家/o⟧:【PIV】Au^toro de pamfletoj.
 pamp/o⟦原ᴾᴾ/o⟧:【植】【生態】【地理】【PIV】S-Amerika stepo. Vd prerio.
 Pamp/oj:【PIV】Fekunda regiono de Argentino, sude de Granc^ako (64°U, 32°S).
 Pamp/ar/o:【PIV】Fekunda regiono de Argentino, sude de Granc^ako (64°U, 32°S).
-pampelmus/uj/o⟦果ᴾ/器/o⟧:【PIV】Fruktarbo (maksimuma citruso) vers^ajne origina el U Malajzio, multe kultivata en S Azio k Israelo por produktado de pampelmusoj. Sin. (sinonimo) maksimuma citruso. Vd grapfrukto.
+pampelmus/uj/o⟦柑ᴾ/器/o⟧:【PIV】Fruktarbo (maksimuma citruso) vers^ajne origina el U Malajzio, multe kultivata en S Azio k Israelo por produktado de pampelmusoj. Sin. (sinonimo) maksimuma citruso. Vd grapfrukto.
 Pamplon/o:【PIV】C^efurbo de Navaro (1°39′U, 42°48′N).
 pan/ej/o⟦面包/所/o⟧:【PIV】Bakejo k vendejo de panoj.
 panak/o⟦参ᴾ/o⟧:【植】【PIV】G. (Genro) (Panax el araliacoj) de plurjaraj herboj kun dika au^ tubera radiko, kun senbranc^a tigo, kun 3−5-ope verticilaj, mane kunmetaj, 3−11-folieraj folioj k kun floroj en apeksaj umbeloj; 6 sp-oj (specioj) el E Azio k N Ameriko, 3 kultivataj por radiko medicine uzata: P. ginseng k P. pseudoginseng el E Azio, P. quinquefolium el N Ameriko. see ginsengo.
@@ -54016,9 +54016,9 @@ psoriaz/o:【医】【PIV】Jukanta dermatozo, karakterizata de rondaj elementoj
 ps^ent/o:【史】【PIV】Kapvesto de la faraonoj, formita el la du kronoj de la Alta k de la Malalta Egiptujo.
 ptarmik/o⟦菊ᴾᵀ/o⟧:【植】【PIV】Sp. (Specio) de akileo (Achillea ptarmica) el Eu^ropo k Azio, plurjara, terniga herbo kun preskau^ liniformaj, segildentaj folioj k kun paniklo el radiaj kapituloj, havantaj blankajn langetflorojn. Sin. (sinonimo) ternigherbo.
 pteranodont/o⟦龙ᴾᵀ/o⟧:【動】【PIV】G. (Genro) (Pteranodon) de grandaj flugsau^roj, kiuj vivis dum malfrua kretaceo, eltrovitaj en N Ameriko k Rusio. Vd pterodaktilo, ramforinko.
-pteraspid/o⟦翼甲/o⟧:【動】【PIV】G. (Genro) (Pteraspis) de fosiliaj senmakzeluloj el la ordo de pteraspidformaj.
-pteraspid/o/form/aj⟦翼甲/o/形/aj⟧:【動】【PIV】Ordo (Pteraspidiformes), fosiliaj antau^uloj de la miksinoj.
-pteraspidmorf/oj⟦翼甲形ᴹ/oj⟧:【動】【PIV】Klaso (Pteraspidomorphi) de senmakzeluloj, al kiu apartenas la miksinoj.
+pteraspid/o⟦翅甲/o⟧:【動】【PIV】G. (Genro) (Pteraspis) de fosiliaj senmakzeluloj el la ordo de pteraspidformaj.
+pteraspid/o/form/aj⟦翅甲/o/形/aj⟧:【動】【PIV】Ordo (Pteraspidiformes), fosiliaj antau^uloj de la miksinoj.
+pteraspidmorf/oj⟦翅甲形ᴹ/oj⟧:【動】【PIV】Klaso (Pteraspidomorphi) de senmakzeluloj, al kiu apartenas la miksinoj.
 pteridofit/oj⟦羊齿ᴾ植ᶠ/oj⟧:【植】【PIV】Filumo (Pteridophyta) de plantoj sen floroj k sen semoj sed kun tipaj vaskuloj (vaskulaj kriptogamoj); du generacioj: malgranda gametofito talforma (Vd protalo) k granda, vaskulohava sporofito, kies folioj (tigoj c^e psiloto), portas la sporujojn; 9 800 sp-oj (specioj) el 232 g-oj (genroj). Vd ekvizeto, filiko, likopodio, selaginelo.
 pterig/o⟦翅ᴾᴳ/o⟧:【動】【PIV】Permuskole movata flugilo de animalo.
 pterig/ul/oj⟦翅ᴾᴳ/者/oj⟧:【動】【PIV】Subklaso (Pterygota) de insektoj, havantaj funkciantajn au^ sekundare reduktig^intajn pterigojn.
@@ -60918,7 +60918,7 @@ propr/o/sens/o⟦己ᴾ/o/感ˢˢ/o⟧:【生】【PIV】Senso pri la pozicio k 
 pozici/sens/o⟦位ᴾ/感ˢˢ/o⟧:【生】【PIV】Senso pri la pozicio k movo de sia propra korpo: pozici sensaj organoj (en la muskoloj, tendenoj, artikaj^oj, interna orelo k.a. (kaj aliaj), kie trovig^as pozici sensiloj).
 kun/ig^/sepal/a⟦共/成/杯ˢ/a⟧:【PIV】(pp (se paroli pri) floro) Havanta parte au^ tute kunig^intajn sepalojn.
 liber/sepal/a⟦自由/杯ˢ/a⟧:【PIV】(pp (se paroli pri) floro) Havanta tute liberajn sepalojn. Vd petalo.
-ikon/o/sept/o⟦圣像/o/隔ˢ/o⟧:【PIV】Ikonostazo.
+ikon/o/sept/o⟦像ᴵ/o/隔ˢ/o⟧:【PIV】Ikonostazo.
 lakt/o/ser/o⟦乳/o/血清/o⟧:【PIV】Selakto.
 ek/serc^/i⟦始/寻/i⟧:【PIV】Komenci serc^i.
 el/serc^/ad/o⟦出/寻/行/o⟧:【PIV】Sistema serc^ado pri io el inter multaj ebloj: elserc^ado de la patreco per DNA-kontrolo; lerneja elserc^ado de tuberkulozo.

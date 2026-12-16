@@ -8,6 +8,8 @@ $pairs=@(
   @('世界语全部单词_大约44100个(原pejvo.txt)_学習者版_utf8_20260416.txt','漢字注入_学習者版_20260620.txt'),
   @('世界语全部单词_大约44100个(原pejvo.txt)_学術版_utf8_20260416.txt','漢字注入_学術版_20260620.txt') )
 function ToHsys([string]$s){ $s -replace 'ĉ','c^' -replace 'Ĉ','C^' -replace 'ĝ','g^' -replace 'Ĝ','G^' -replace 'ĥ','h^' -replace 'Ĥ','H^' -replace 'ĵ','j^' -replace 'Ĵ','J^' -replace 'ŝ','s^' -replace 'Ŝ','S^' -replace 'ŭ','u^' -replace 'Ŭ','U^' }
+$ephedrineIn = (Import-Csv "$dir\_context_identifier_sidecar.tsv" -Encoding UTF8 -Delimiter "`t" | Where-Object { $_.sense_key -ceq 'efedrin.alkaloid' }).disp
+if($ephedrineIn -cne '碱ᴵ'){ throw 'Unexpected ephedrine context identifier' }
 # --- sidecar disp(主義) ---
 # $disp=完全一致(case-sensitive)辞書 / $dispCI=大小無視フォールバック。既定@{}は大小無視のため leandr(虾ᴸᴺ)が Leandr(虾ᴸᴱ)に上書きされ、小文字leandrの引きが誤ってᴸᴱになる大小衝突を是正(2026-07-13)。引きは「完全一致優先→無ければ従来どおり大小無視」で、大小衝突する語根(現状 leandr/Leandr の1件のみ)だけが自分の識別子に直り、他は完全不変。
 $disp=New-Object 'System.Collections.Generic.Dictionary[string,string]'; $dispCI=@{}
@@ -265,6 +267,8 @@ foreach($pair in $pairs){
         elseif(($s -eq 'it') -and $idx -gt 0 -and ($medSeen -or $medItWord.ContainsKey($w))){ $tok=$medIt; $thisMapped=$true }   # 医学-it-(-itis 炎症)→炎ᵀ: 前方に体部位/医学語幹($medStem)がある時、または語単位override($medItWord=mitr/it/o等)。受動分詞-it(動詞語幹・far/it=做/受、mitr/it/a=ミトラ授与/受 等)は非該当で 受 維持。化学塩-it(盐)は上で先取
         elseif(($s -eq 'ol') -and $nseg -gt 1){ $tok='ol' }   # 化学アルコール -ol(多分節)=ラテン保持(opaque)。比較ol=比(disp)は単独語のみ。他分節は通常どおり漢字化(偽分解尊重・2026-06-22)
         elseif(($s -eq 'tio') -and $nseg -gt 1){ $tok='tio' }   # チオ(thio=硫黄)結合形(多分節)→ラテン保持。相関詞tio=那o(disp)は単独語(nseg=1)のみ。-ol同型の根治ルール。過細分解(izotio→izo/tio・tio/fosf/at→tio/fosfat等)でsegLat個別キーが外れる脆弱性を解消=上の$segLat tio群を包摂(2026-06-25)
+        # 2026-12-16: ephedrine_restore applies only to the in immediately following efedr.
+        elseif($s -ceq 'in' -and $idx -gt 0 -and $segs[$idx-1] -ceq 'efedr'){ $tok=$ephedrineIn; $thisMapped=$true }
         elseif(($s -eq 'in') -and $chemInWord.ContainsKey($w)){ $tok='in' }   # 化学-ine(kaze/in・te/foli/in)=ラテン保持。女性接尾-in→女 の誤友回避。他分節(凝/茶/叶)は活かす(偽分解尊重・2026-06-22)
         elseif(($s -eq 'in') -and $idx -gt 0 -and ($rest -match '【化】|【薬】|alkaloid|toksin|glukozid|protein|pigment|substanc|hormon|enzim|nukleobaz|antibiot|penicil')){ $tok='in' }   # 2026-07-17: 【薬】(医薬品)/antibiot/penicil を追加=penicil/in(ペニシリン=菌ᴾᴺ/女 誤描画)の -in→ラテン保持。抗生物質・医薬品の-ine は化学接尾で女性接尾でない   # 化学-ine(語釈駆動・systematic): 化学タグ【化】/アルカロイド/毒素/配糖体 を語釈に持つ -in→ラテン。女性接尾-in→女 の誤友回避。上流の化学-ine一括脱分解(strikn木ˢᴺ/in・akonit/in・efedr木ᴱᶠ/in・koni毒参/in・botul菌ᴮᵀ/in 等)に systematic 対応(語単位$chemInWordの増殖を解消)。-om→瘤と同型。母体(木/辣/菌/毒参等)は活かし -in分節のみlatin。女性-in(patr/in母・reg^/in后)は化学マーカー無で 女 維持(2026-06-27)
         elseif(($s -eq 'et') -and $idx -eq 0 -and $nseg -ge 2 -and ($segs[1] -eq 'oksi' -or ($segs[1] -eq 'in' -and $isSysChem))){ $tok='乙'; $thisMapped=$true }   # 化学エトキシ et/oksi(ethoxy=エチル基+酸素)→乙: 甲乙丙アルキル系列(metil甲/etil乙/propil丙)に合流。指小辞-et=小(dom/et小屋等)はidx0かつsegs[1]=oksiでないため不発火。「et+oksi(酸素)」は化学のみ=【化】タグ不要(metoksil等タグ無し参照行も捕捉)。両者漢字(latin化せず)で[F]監査非該当(2026-06-29)。2026-07-23 WF round3追加: et/in/o(アセチレンHC≡CH【化】)=et→乙(小「小さい」の誤読是正・in次分節は【化】でlatin=乙/in)。$isSysChemゲートで指小辞et/in(非化学)は不発火
