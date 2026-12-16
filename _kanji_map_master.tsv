@@ -5654,7 +5654,7 @@ content	tul	网纱
 content	apoteoz	神化
 content	metodik	法
 content	gilotin	断头
-content	paleozoik	古生
+content	paleozoik	古ᴾ生
 content	pavilon	馆
 content	tandem	串联
 content	prospekt	册
@@ -6522,7 +6522,7 @@ piv	filostom	蝠
 piv	vespertilion	蝠
 piv	dazipod	兽
 pejvo	mirmekofag	兽
-piv	falanger	兽
+piv	falanger	袋
 pejvo	lutr	兽
 piv	viver	兽
 pejvo	otari	海狮
@@ -7104,7 +7104,7 @@ piv	kebrac^	木
 piv	keir	草
 piv	kenomel	木
 piv	kiang	驴
-piv	kironekt	兽
+piv	kironekt	袋
 piv	kiti	鸟
 piv	klatr	茸
 piv	klavari	茸
@@ -8088,7 +8088,7 @@ piv	eh^idn	兽
 piv	eh^inokok	虫
 piv	h^aradri	鸟
 pejvo	h^eloni	龟
-piv	h^ironekt	兽
+piv	h^ironekt	袋
 piv	h^ondrostom	鱼
 piv	halih^er	兽
 piv	hidroh^er	鼠
@@ -8251,7 +8251,7 @@ piv	spekulari	草
 piv	tropidonot	蛇
 piv	zoster	草
 piv	stakis	水苏
-pejvo	kaŭpoks	痘
+pejvo	kaŭpoks	牛痘
 piv	leming	鼠
 basic	lunatik	狂
 piv	gink	木
@@ -10226,7 +10226,7 @@ content	kladoni	菌
 content	klangul	鸭
 content	klemat	草
 content	klematid	草
-content	koal	兽
+content	koal	袋
 content	kobaj	鼠
 content	kojot	狼
 content	kojp	鼠
@@ -10278,7 +10278,7 @@ content	manat	海牛
 content	mandragor	茄
 content	marabu	鸟
 content	marmot	鼠
-content	marsupial	兽
+content	marsupial	袋
 content	melampir	草
 content	meli	木
 content	melilot	豆

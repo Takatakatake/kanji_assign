@@ -1,0 +1,568 @@
+{
+  "approval": "有袋類の「袋」と、牛痘・古生の表記",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-16",
+  "changes": [
+    {
+      "root": "marsupial",
+      "old_k": "兽",
+      "new_k": "袋",
+      "old_disp": "兽ᴹˢ",
+      "new_disp": "袋ᴹᴸ",
+      "old_row": {
+        "root": "marsupial",
+        "kanji": "兽",
+        "id": "ms",
+        "id_super": "ᴹˢ",
+        "disp": "兽ᴹˢ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "marsupial",
+        "kanji": "袋",
+        "id": "ml",
+        "id_super": "ᴹᴸ",
+        "disp": "袋ᴹᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "袋"
+      },
+      "new_id": "ml",
+      "k_changed": true
+    },
+    {
+      "root": "koal",
+      "old_k": "兽",
+      "new_k": "袋",
+      "old_disp": "兽ᴷᴸ",
+      "new_disp": "袋ᴷᴸ",
+      "old_row": {
+        "root": "koal",
+        "kanji": "兽",
+        "id": "kl",
+        "id_super": "ᴷᴸ",
+        "disp": "兽ᴷᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "koal",
+        "kanji": "袋",
+        "id": "kl",
+        "id_super": "ᴷᴸ",
+        "disp": "袋ᴷᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "袋"
+      },
+      "new_id": "kl",
+      "k_changed": true
+    },
+    {
+      "root": "falanger",
+      "old_k": "兽",
+      "new_k": "袋",
+      "old_disp": "兽ᶠᴸ",
+      "new_disp": "袋ᶠ",
+      "old_row": {
+        "root": "falanger",
+        "kanji": "兽",
+        "id": "fl",
+        "id_super": "ᶠᴸ",
+        "disp": "兽ᶠᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "falanger",
+        "kanji": "袋",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "袋ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "袋"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "kironekt",
+      "old_k": "兽",
+      "new_k": "袋",
+      "old_disp": "兽ᴷᵀ",
+      "new_disp": "袋ᴷ",
+      "old_row": {
+        "root": "kironekt",
+        "kanji": "兽",
+        "id": "kt",
+        "id_super": "ᴷᵀ",
+        "disp": "兽ᴷᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "kironekt",
+        "kanji": "袋",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "袋ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "袋"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "h^ironekt",
+      "old_k": "兽",
+      "new_k": "袋",
+      "old_disp": "兽ᴴ̂",
+      "new_disp": "袋ᴴ̂",
+      "old_row": {
+        "root": "h^ironekt",
+        "kanji": "兽",
+        "id": "ĥ",
+        "id_super": "ᴴ̂",
+        "disp": "兽ᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "h^ironekt",
+        "kanji": "袋",
+        "id": "ĥ",
+        "id_super": "ᴴ̂",
+        "disp": "袋ᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "袋"
+      },
+      "new_id": "ĥ",
+      "k_changed": true
+    },
+    {
+      "root": "kaŭpoks",
+      "old_k": "痘",
+      "new_k": "牛痘",
+      "old_disp": "痘ᴷ",
+      "new_disp": "牛痘",
+      "old_row": {
+        "root": "kaŭpoks",
+        "kanji": "痘",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "痘ᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "痘"
+      },
+      "new_row": {
+        "root": "kaŭpoks",
+        "kanji": "牛痘",
+        "id": "",
+        "id_super": "",
+        "disp": "牛痘",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "牛痘"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "paleozoik",
+      "old_k": "古生",
+      "new_k": "古ᴾ生",
+      "old_disp": "古生",
+      "new_disp": "古ᴾ生",
+      "old_row": {
+        "root": "paleozoik",
+        "kanji": "古生",
+        "id": "",
+        "id_super": "",
+        "disp": "古生",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "古生"
+      },
+      "new_row": {
+        "root": "paleozoik",
+        "kanji": "古ᴾ生",
+        "id": "",
+        "id_super": "",
+        "disp": "古ᴾ生",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "古ᴾ生"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "marsupial",
+    "koal",
+    "falanger",
+    "kironekt",
+    "h^ironekt",
+    "kaŭpoks",
+    "paleozoik"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {
+    "baktri": "双驼"
+  },
+  "expected_priority_rows": {
+    "marsupial": {
+      "root": "marsupial",
+      "k": "袋",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "koal": {
+      "root": "koal",
+      "k": "袋",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "4",
+      "E": "0.3636",
+      "D": "11",
+      "P": "5"
+    },
+    "falanger": {
+      "root": "falanger",
+      "k": "袋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "0.189"
+    },
+    "kironekt": {
+      "root": "kironekt",
+      "k": "袋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "0.189"
+    },
+    "h^ironekt": {
+      "root": "h^ironekt",
+      "k": "袋",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "5"
+    },
+    "kaŭpoks": {
+      "root": "kaŭpoks",
+      "k": "牛痘",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "5"
+    },
+    "paleozoik": {
+      "root": "paleozoik",
+      "k": "古ᴾ生",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "10",
+      "lat": "9",
+      "E": "0.9",
+      "D": "10",
+      "P": "-0.369"
+    }
+  },
+  "expected_master_classification": {
+    "marsupial": "content",
+    "koal": "content",
+    "falanger": "piv",
+    "kironekt": "piv",
+    "h^ironekt": "piv",
+    "kaŭpoks": "pejvo",
+    "paleozoik": "content"
+  },
+  "verification_controls": {
+    "sak": "袋",
+    "poŝ": "袋ᴾ",
+    "vombat": "袋ⱽ",
+    "marsupi": "袋ᴹ",
+    "didelf": "鼠ᴰ",
+    "oposum": "鼠ᴼᴾ",
+    "marmoz": "兽ᴹᴿ",
+    "monodelf": "兽ᴹᴺ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "valabi": "袋鼠ⱽ",
+    "alp": "峰",
+    "dromedar": "单峰驼",
+    "baktri": "双驼",
+    "koalici": "盟ᴷᴸ",
+    "paleo": "古ᴾ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "antistrof": "反ᴬ节ˢᵀ"
+  },
+  "explicit_keep": {
+    "didelf": "鼠ᴰ",
+    "oposum": "鼠ᴼᴾ",
+    "marmoz": "兽ᴹᴿ",
+    "monodelf": "兽ᴹᴺ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "valabi": "袋鼠ⱽ",
+    "alp": "峰",
+    "dromedar": "单峰驼"
+  },
+  "retained_reasons": {
+    "didelf": "フクロネズミの和名と中国語の「负鼠」に共通する「鼠」を保つ。科名 didelfedoj も鼠ᴰ科ᴱojと読める。",
+    "oposum": "動物の意味に加えてオポッサムの毛皮も指す。didelf と同じ「鼠」を使い、語義の違いは注釈に残す。",
+    "marmoz": "有袋類でも、PIV は Marmosa 属に本来の育児嚢がないと記す。袋から外見を誤って覚えないよう「兽」を保つ。",
+    "monodelf": "PIV は Monodelphis 属にも本来の育児嚢がないと記す。marmoz と同じ基準で「兽」を保つ。",
+    "makrop": "カンガルー属。二字の「袋鼠」でカンガルーの仲間を表し、無印の読みを保つ。",
+    "kanguru": "カンガルー一般を表す。属名 makrop との区別にᴷを残す。",
+    "valabi": "小型のカンガルー類であるワラビー。11月29日に決めた「袋鼠」の共用を引き継ぐ。",
+    "alp": "山の峰を表す「峰」をそのまま使う。",
+    "dromedar": "「单」は一つ、「峰」はこぶ、「驼」はラクダを示す。こぶの数が分かる三字を保つ。"
+  },
+  "fixed_identifier_group": "袋",
+  "retained_group_identifiers": [
+    {
+      "root": "poŝ",
+      "new_k": "袋",
+      "new_id": "p"
+    },
+    {
+      "root": "vombat",
+      "new_k": "袋",
+      "new_id": "v"
+    },
+    {
+      "root": "marsupi",
+      "new_k": "袋",
+      "new_id": "m"
+    }
+  ],
+  "base_owners": {},
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 18187,
+      "learner_rendered_head": "koal/o⟦兽ᴷᴸ/o⟧",
+      "academic_rendered_head": "koal/o⟦兽ᴷᴸ/o⟧"
+    },
+    {
+      "line": 24483,
+      "learner_rendered_head": "marsupial/oj⟦兽ᴹˢ/oj⟧",
+      "academic_rendered_head": "marsupial/oj⟦兽ᴹˢ/oj⟧"
+    },
+    {
+      "line": 29076,
+      "learner_rendered_head": "paleozoik/a⟦古生/a⟧",
+      "academic_rendered_head": "paleozoik/a⟦古生/a⟧"
+    },
+    {
+      "line": 29077,
+      "learner_rendered_head": "paleozoik/o⟦古生/o⟧",
+      "academic_rendered_head": "paleozoik/o⟦古生/o⟧"
+    },
+    {
+      "line": 47572,
+      "learner_rendered_head": "falanger/o⟦兽ᶠᴸ/o⟧",
+      "academic_rendered_head": "falanger/o⟦兽ᶠᴸ/o⟧"
+    },
+    {
+      "line": 47573,
+      "learner_rendered_head": "falanger/ed/oj⟦兽ᶠᴸ/科ᴱ/oj⟧",
+      "academic_rendered_head": "falanger/ed/oj⟦兽ᶠᴸ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 49240,
+      "learner_rendered_head": "h^ironekt/o⟦兽ᴴ̂/o⟧",
+      "academic_rendered_head": "h^ironekt/o⟦兽ᴴ̂/o⟧"
+    },
+    {
+      "line": 50216,
+      "learner_rendered_head": "kau^poks/o⟦痘ᴷ/o⟧",
+      "academic_rendered_head": "kau^poks/o⟦痘ᴷ/o⟧"
+    },
+    {
+      "line": 50319,
+      "learner_rendered_head": "kironekt/o⟦兽ᴷᵀ/o⟧",
+      "academic_rendered_head": "kironekt/o⟦兽ᴷᵀ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "有袋類と育児嚢を「袋」で結ぶ。無印の袋は sak、袋ᴹは marsupi、袋ⱽは vombat が引き続き使う。カンガルーの仲間は袋鼠の二字によるまとまりを維持する。",
+    "独立語根には表全体で読み取れる識別子を付ける。古ᴾ生のᴾは paleo との関係を示す印で、語根全体には印を加えない。",
+    "baktri の表記は検討中。今回の変更に含めない。"
+  ],
+  "retired_identifiers": {
+    "marsupial": {
+      "k": "兽",
+      "id": "ms",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "koal": {
+      "k": "兽",
+      "id": "kl",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "falanger": {
+      "k": "兽",
+      "id": "fl",
+      "band": "piv",
+      "F": 1,
+      "P": 0.189
+    },
+    "kironekt": {
+      "k": "兽",
+      "id": "kt",
+      "band": "piv",
+      "F": 1,
+      "P": 0.189
+    },
+    "h^ironekt": {
+      "k": "兽",
+      "id": "ĥ",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "kaŭpoks": {
+      "k": "痘",
+      "id": "k",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "古生": "paleozoik"
+  },
+  "reverse_compatibility": {
+    "兽ᴹˢ": "marsupial",
+    "兽ᴷᴸ": "koal",
+    "兽ᶠᴸ": "falanger",
+    "兽ᴷᵀ": "kironekt",
+    "兽ᴴ̂": "h^ironekt",
+    "痘ᴷ": "kaŭpoks",
+    "古生": "paleozoik"
+  },
+  "edition_proofs": [
+    {
+      "line": 18187,
+      "learner_rendered_head": "koal/o⟦袋ᴷᴸ/o⟧",
+      "academic_rendered_head": "koal/o⟦袋ᴷᴸ/o⟧"
+    },
+    {
+      "line": 24483,
+      "learner_rendered_head": "marsupial/oj⟦袋ᴹᴸ/oj⟧",
+      "academic_rendered_head": "marsupial/oj⟦袋ᴹᴸ/oj⟧"
+    },
+    {
+      "line": 29076,
+      "learner_rendered_head": "paleozoik/a⟦古ᴾ生/a⟧",
+      "academic_rendered_head": "paleozoik/a⟦古ᴾ生/a⟧"
+    },
+    {
+      "line": 29077,
+      "learner_rendered_head": "paleozoik/o⟦古ᴾ生/o⟧",
+      "academic_rendered_head": "paleozoik/o⟦古ᴾ生/o⟧"
+    },
+    {
+      "line": 47572,
+      "learner_rendered_head": "falanger/o⟦袋ᶠ/o⟧",
+      "academic_rendered_head": "falanger/o⟦袋ᶠ/o⟧"
+    },
+    {
+      "line": 47573,
+      "learner_rendered_head": "falanger/ed/oj⟦袋ᶠ/科ᴱ/oj⟧",
+      "academic_rendered_head": "falanger/ed/oj⟦袋ᶠ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 49240,
+      "learner_rendered_head": "h^ironekt/o⟦袋ᴴ̂/o⟧",
+      "academic_rendered_head": "h^ironekt/o⟦袋ᴴ̂/o⟧"
+    },
+    {
+      "line": 50216,
+      "learner_rendered_head": "kau^poks/o⟦牛痘/o⟧",
+      "academic_rendered_head": "kau^poks/o⟦牛痘/o⟧"
+    },
+    {
+      "line": 50319,
+      "learner_rendered_head": "kironekt/o⟦袋ᴷ/o⟧",
+      "academic_rendered_head": "kironekt/o⟦袋ᴷ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "marsupial": "有袋類の目印に、育児嚢を表す marsupi＝袋ᴹ の「袋」を使う。まとまりである有袋類と器官の育児嚢を区別するため、語末の l を加えて袋ᴹᴸとする。",
+    "koal": "コアラは有袋類。育児嚢を連想できる「袋」を使い、旧表記の識別子ᴷᴸを引き継ぐ。連立を表す koalici＝盟ᴷᴸ は別の語根。",
+    "falanger": "クスクスの仲間を含む Phalanger 属は有袋類。樹上で暮らす習性よりも育児嚢を共通の目印とし、袋の仲間で重ならない頭文字ᶠを使う。",
+    "kironekt": "ミズオポッサム属 Chironectes は有袋類。育児嚢を示す「袋」を共用する。別綴りの ĥironekt に対して、こちらは頭文字 k で読む。",
+    "h^ironekt": "PIV が kironekto を参照先とする別綴り。同じ有袋類なので「袋」を共用し、ĥ の山形符を上付きにも残して kironekt と区別する。",
+    "kaŭpoks": "牛痘を表す語。英語 cowpox と PIV の bova pokso に対応し、「牛」で種類を、「痘」で病名の共通部分を示す。「牛痘」全体で読みが決まる。",
+    "paleozoik": "古生代と古生界を表す。古いものを指す paleo の古ᴾに、生命を表す「生」を合わせる。地質時代と地層の両方に使える二字を保ち、語根は分けない。"
+  },
+  "references": {
+    "PIV2020": [
+      "marmoz/o (73935)",
+      "monodelf/o (78167)",
+      "falanger/o",
+      "ĥironekt/o",
+      "kironekt/o",
+      "kaŭpoks/o"
+    ],
+    "kaŭpoks": "https://www.eventoj.hu/steb/vortaroj/medicina-vortaro-de-hradil.pdf#page=87",
+    "paleozoik": "https://www.etymonline.com/word/Paleozoic",
+    "koal": "https://australian.museum/learn/animals/mammals/koala/",
+    "falanger": "https://animaldiversity.org/accounts/Phalanger_gymnotis/",
+    "kironekt": "https://animaldiversity.org/accounts/Chironectes_minimus/",
+    "didelf": "https://animaldiversity.org/accounts/Didelphidae/"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_antheli_antistrof_followup_20261216.json": "73727f8911d456db2a75415c8a559fa551cf9fa5eb11b4336bdfda25cd06589e"
+  }
+}
