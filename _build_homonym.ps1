@@ -12,7 +12,7 @@ $existing=@(
  @('graf','伯','graf/o,graf/in/o,graf/land/o,graf/a,graf/ej/o,graf/ec/o,graf/uj/o,land/graf/o,vic/graf/o,burg/o/graf/o,kastel/graf/o','','伯爵(count/earl)→伯。-graf-(graphy記録)=记と別。爵位複合も伯: graf/ej/o領地・graf/ec/o伯爵位・graf/uj/o伯爵領・land/graf/o方伯(landgrave)・vic/graf/o子爵(viscount)・burg/o/graf/o,kastel/graf/o城伯(burgrave)(2026-06-23 sep派生形網羅)'),
  @('epi','后','epi/log/o,epi/taf/o,epi/gon/o,epi/paleo/lit/ik/o','','epi-=後(after)。epi=表(upon上)と別。epi/paleo/lit/ik/o=epipaleolithic(旧石器の後・中石器の前の文化)もepi=后(2026-06-23ユーザー裁定。lit=石は維持)'),
  # 元素救済(2026-06-20): 金属クロム/チタンは「金属→金」(§4.6元素拡張)。素字の prep krom=外・giant titan=巨 と分離。bor(ホウ素=半金属)は境界=保留($forceUnt)。
- @('ant','反','ant/onim/o','','anti-(反対against)→反。反意語antonym(ant/onim=反/名)の anti のみ。現在分詞-ant-(在。abon/ant等30語以上)は在維持(word-scoped)。反はmal/opon/kontra等と同グリフ(新字ゼロ)。2026-07-18 偽友スイープR2'),
+ @('ant','反','ant/onim/o,ant/heli/o','','ant/heli/o は対日像、ant/onim/o は反意語。二つの見出しで反対の意味に反ᴬを使い、分詞の ant は在に残す。'),
  @('krom','金','krom/o,krom/at/o,krom/at/a','','クロム(金属元素)→金。前置詞krom=外と別。krom/at=クロム酸塩→金/盐'),
  # chromo-(色=color。ギリシャ chroma)→色。クロム金属krom=金・前置詞krom=外 とは別綴り同根の第3義(2026-06-23)。
  @('krom','色','krom/o/fotografi/o,krom/o/litografi/o,krom/o/sfer/o,krom/o/fot/o/grafi/o,krom/o/lit/o/grafi/o,kvantum/krom/o/dinamik/o','','chromo-(色=color)→色。量子色力学QCD kvantum/krom/o/dinamik(量子/色/o/力=color charge色荷)。chromosphere彩層(太陽)・chromolithography彩色石版・chromophotography彩色写真。金属クロムkrom/o=金・前置詞krom=外と別綴り同根。2026-07-18偽友スイープR2: 正本再分節(fotografi→fot/o/grafi・litografi→lit/o/grafi)で外に化けた天然色写真krom/o/fot/o/grafi・着色石版krom/o/lit/o/grafiを現行綴りで追加'),
@@ -117,10 +117,7 @@ $existing=@(
  @('riz','根','riz/o/morf/o,riz/o/pod/oj','','rhizo-(根)→根。米riz/o(米)·稲riz/kamp/riz/o/spik等は維持。rizom=根茎'),
  @('akant','刺','akant/o/cefal/oj,akant/o/pterig/oj','','akanto-(希ἄκανθα=棘·刺)→刺。棘頭虫Acanthocephala(akant/o/cefal=刺/头)・棘鰭類Acanthopterygii(akant/o/pterig=刺/翅)の thorn 義のみ。植物アカンサスakant/o(草=Acanthus属は棘葉だが植物として草維持)・トゲザメakantias(鱼)は不変。刺はdorn/pik/spron等と同じ棘グリフ(新字ゼロ)。2026-07-18 偽友スイープ'),
  @('heli','日','peri/heli/o,pir/heli/o/metr/o,ant/heli/o','','helios(希ἥλιος=太陽)→日。近日点perihelio(peri/heli=围/日)・日射計pirheliometr。ヘリウム気体heli/o=气ᴴᴹは別。標準helio=日ᴴと整合。2026-07-18 偽友スイープR3。2026-07-26 正本ドリフトで antheli/o→ant/heli/o が露出し heli が气ᴴ(ヘリウム)で描画→disc追加'),
- # 2026-07-26 正本ドリフト是正: antheli/o(対日像=太陽と反対側に見える光学現象)が ant/heli/o へ分解され、
- #   ant が分詞接尾 -ant-(在) で描画される誤友が露出。ここでの ant- は希 anti-(反対)なので 抗(=anti)へ。
- #   分詞接尾は disc外ゆえ不発火(在 を維持)。上の heli→日 と対で 抗ᴬ/日ᴴ = 反対側の太陽 と読める。
- @('ant','抗','ant/heli/o','','ant-(希 anti-=反対)→抗: antheli/o 対日像。分詞接尾 -ant-=在 は disc外で維持'),
+ # 2026-12-16 ant/heli/o の ant は、上記の反意語と同じ反ᴬを使う。
  # 2026-07-26 第10レンズ: 正本が ribosom/o → rib/o/som/o(##偽分解(PIV正式分解)) へ分割したため、
  #   結合形masterの 核糖体 がオーファン化し、成分 rib が【植】スグリ属 Ribes の 醋栗 で描画され
  #   `rib/o/som/o⟦醋栗/o/体ˢᴹ/o⟧`(=スグリの実の体)という偽の友になっていた。
