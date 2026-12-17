@@ -44,7 +44,8 @@ foreach($age in @('neo/lit/ik/o','paleo/lit/ik/o','epi/paleo/lit/ik/o','mez/o/li
   $hsep[$age]['ik'] = (DispGet 'epok')
 }
 # Preserve each dictionary's segmentation. Only the reviewed opposite and antiparticle readings share 反ᴬ.
-foreach($oppositeHead in @('anti/korpuskl/o','anti/materi/o','anti/nomi/o','anti/nomi/a','anti/neu^trin/o','anti/partikl/o',
+foreach($oppositeHead in @('anti/ciklon/o','anti/pati/a','anti/pati/i','anti/pati/o',
+    'anti/korpuskl/o','anti/materi/o','anti/nomi/o','anti/nomi/a','anti/neu^trin/o','anti/partikl/o',
     'anti/pod/a','anti/pod/o','anti/pod/ul/oj','anti/prot/on/o','anti/strof/o','anti/tez/o','anti/neu^tr/on/o','anti/neu^tron/o')){
   if(-not $hsep.ContainsKey($oppositeHead)){ $hsep[$oppositeHead]=@{} }
   $hsep[$oppositeHead]['anti']=$antiOpposite
