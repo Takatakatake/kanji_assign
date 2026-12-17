@@ -144,6 +144,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ,0
 kardiogram,心ᴷᴰ图ᴳᴹ,0
 kardiologi,心ᴷᴰ学ᴸᴳ,0
 kardimiopati,心ᴷᴰ肌病ᴾ,0
+psikologi,心ᴾˢ学ᴸᴳ,0
 psikopat,心ᴾˢ病ᴾᴬ,0
 sensometri,感ˢˢ测ᴹᵀ,0
 sensometri,感ˢˢ计ᴹᵀ,0
@@ -175,6 +176,7 @@ higrometri,湿ᴴᴳ计ᴹᵀ,0
 higroskop,湿ᴴᴳ镜ˢᴷ,0
 pirgeometr,火ᴾ地ᴳ计ᴹ,0
 fiziografi,物理ᶠᴵ志ᴳ,0
+biologi,生ᴮᴼ学ᴸᴳ,0
 biometri,生ᴮᴼ测ᴹᵀ,0
 biometri,生ᴮᴼ计ᴹᵀ,0
 patologi,病ᴾᴬ学ᴸᴳ,0
@@ -288,6 +290,7 @@ pankromat,全ᴾ色ᴷᴿ,0
 oktaedr,八ᴼᵀ面ᴱ,0
 heksaedr,六ᴴᴬ面ᴱ,0
 sinartr,共ˢ节ᴬᴿ,0
+zoologi,兽ᶻ学ᴸᴳ,0
 endoterm,内ᴱᴰ热ᵀ,0
 endogen,内ᴱᴰ生ᴳ,0
 endoderm,内ᴱᴰ皮ᴰ,0
@@ -325,6 +328,7 @@ protozo,原ᴾᵀ兽ᶻ,0
 protokanajl,原ᴾᵀ恶棍,0
 antineŭtron,反ᴬ中子ᴺ,0
 antineŭtrin,反ᴬ中微子,0
+antifon,反ᴬ声ᶠᴼ,0
 antheli,反ᴬ日ᴴᴱ,0
 antistrof,反ᴬ节ˢᵀ,0
 antipod,反ᴬ足ᴾᴼ,0
@@ -371,6 +375,7 @@ topolog,地ᵀᴾ学家,0
 topografi,地ᵀᴾ志ᴳ,0
 topograf,地ᵀᴾ记ᴳ,0
 paroĥ,堂区ᴾᴴ̂,0
+ekologi,境ᴱ学ᴸᴳ,0
 fonometr,声ᶠᴼ计ᴹ,0
 fonograf,声ᶠᴼ记ᴳ,0
 ektoderm,外ᴱᴷ皮ᴰ,0
@@ -975,6 +980,7 @@ geodinamik,地ᴳ力ᴰ,0
 geokemi,地ᴳ化学,0
 geosinklinal,地ᴳ向斜,0
 geolog,地ᴳ学家,0
+geografi,地ᴳ志ᴳ,0
 geoterm,地ᴳ热ᵀ,0
 geofizik,地ᴳ物理,0
 geosfer,地ᴳ球ˢ,0
@@ -3054,6 +3060,7 @@ kokcinel,甲ᴷᴷ,0
 koleopter,甲ᴷᴸ,0
 kalosom,甲ᴷᴹ,0
 kopris,甲ᴷᴾ,0
+leptinotars,甲ᴸᴾ,0
 melolont,甲ᴹᴸ,0
 cerambik,甲ᶜᴿ,0
 cicindel,甲ᶜᶜ,0
@@ -3982,6 +3989,7 @@ kakeksi,衰ᴷᴷ,0
 ĥironekt,袋ᴴ̂,0
 koal,袋ᴷᴸ,0
 marsupial,袋ᴹᴸ,0
+dendrolag,袋鼠ᴰ,0
 kanguru,袋鼠ᴷ,0
 valabi,袋鼠ⱽ,0
 tajlor,裁ᵀᴿ,0
