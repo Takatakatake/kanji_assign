@@ -1317,6 +1317,7 @@ limet,甜柠ᴸᵀ,0
 biont,生ᴮᴵ将,0
 bioterapi,生ᴮᴼ疗,0
 fiziolog,生理学家,0
+braĥin,甲ᴮᴴ̂,0
 tire,甲状ᵀᴱ,0
 tiroidit,甲状炎ᵀ,0
 galvanometr,电ᴳ计ᴹ,0
@@ -3051,6 +3052,7 @@ bio,生ᴮᴼ,0
 gener,生ᴳᴿ,0
 genotip,生ᴳ型,0
 plazi,生ᴾᴸ,0
+brakin,甲ᴮᴷ,0
 blapt,甲ᴮᴾ,0
 buprest,甲ᴮᴿ,0
 dermest,甲ᴰᴿ,0
@@ -3062,6 +3064,7 @@ kalosom,甲ᴷᴹ,0
 kopris,甲ᴷᴾ,0
 leptinotars,甲ᴸᴾ,0
 melolont,甲ᴹᴸ,0
+melo,甲ᴹᴼ,0
 cerambik,甲ᶜᴿ,0
 cicindel,甲ᶜᶜ,0
 elektronik,电ᴱᴺ,0
@@ -3278,6 +3281,7 @@ osmund,羊齿ᴼ,0
 pterid,羊齿ᴾ,0
 ceterak,羊齿ᶜ,0
 rea,美洲鸵,0
+alcelaf,羚ᴬᴸ,0
 gnu,羚ᴳᴺ,0
 pterig,翅ᴾᴳ,0
 pterodaktil,翅指ᴰ,0
@@ -3354,6 +3358,7 @@ strof,节ˢᵀ,0
 artr,节ᴬᴿ,0
 dietik,节ᴰᴷ,0
 ganglion,节ᴳᴺ,0
+dietik,节学ᴵ,0
 kolokasi,芋ᴷˢ,0
 asfodel,花ᴬˢ,0
 agapant,花ᴬᴳ,0
@@ -7581,7 +7586,9 @@ filik,羊齿,0
 estetik,美学,0
 manikur,美甲,0
 antilop,羚ᴬ,0
+boselaf,羚ᴮ,0
 gazel,羚ᴳ,0
+tragelaf,羚ᵀ,0
 svarm,群ˢ,0
 greg,群ᴳ,0
 hord,群ᴴ,0
