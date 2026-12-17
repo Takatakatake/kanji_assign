@@ -1,0 +1,246 @@
+{
+  "approval": "指示器・指示薬と航海術",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-17",
+  "changes": [
+    {
+      "root": "indikator",
+      "old_k": "指",
+      "new_k": "指ᴵ具ᴬ",
+      "old_disp": "指ᴵᵀ",
+      "new_disp": "指ᴵ具ᴬ",
+      "old_row": {
+        "root": "indikator",
+        "kanji": "指",
+        "id": "it",
+        "id_super": "ᴵᵀ",
+        "disp": "指ᴵᵀ",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "指"
+      },
+      "new_row": {
+        "root": "indikator",
+        "kanji": "指ᴵ具ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "指ᴵ具ᴬ",
+        "band": "pejvo",
+        "F": "6",
+        "groupkey": "指ᴵ具ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "nau^tik",
+      "old_k": "航",
+      "new_k": "航ᴺᴬ学ᴵ",
+      "old_disp": "航ᴺᵁ̆",
+      "new_disp": "航ᴺᴬ学ᴵ",
+      "old_row": {
+        "root": "nau^tik",
+        "kanji": "航",
+        "id": "nŭ",
+        "id_super": "ᴺᵁ̆",
+        "disp": "航ᴺᵁ̆",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "航"
+      },
+      "new_row": {
+        "root": "nau^tik",
+        "kanji": "航ᴺᴬ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "航ᴺᴬ学ᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "航ᴺᴬ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "indikator",
+    "nau^tik"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "indikator": {
+      "root": "indikator",
+      "k": "指ᴵ具ᴬ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "6",
+      "st": "17",
+      "lat": "9",
+      "E": "0.5294",
+      "D": "17",
+      "P": "-0.405"
+    },
+    "nau^tik": {
+      "root": "nau^tik",
+      "k": "航ᴺᴬ学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "18",
+      "lat": "6",
+      "E": "0.3333",
+      "D": "18",
+      "P": "0.601"
+    }
+  },
+  "expected_master_classification": {
+    "indikator": "pejvo",
+    "nau^tik": "content"
+  },
+  "verification_controls": {
+    "nau^t": "航ᴺᴬ",
+    "ator": "具ᴬ",
+    "ik": "学ᴵ",
+    "indik": "指ᴵ",
+    "aviad": "航",
+    "aeronau^tik": "气航ᴺᴬ学ᴵ",
+    "astronau^tik": "星ᴬ航ᴺᴬ学ᴵ",
+    "kosmonau^tik": "宇航ᴺᴬ学ᴵ"
+  },
+  "explicit_keep": {
+    "nau^t": "航ᴺᴬ"
+  },
+  "retained_reasons": {
+    "nau^t": "航ᴺᴬ は aeronaŭt などで使う航海の要素。旧表記 航ᴺᵁ̆ を naŭt に渡すと、従来の naŭtik の読みを失うため。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {},
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 15210,
+      "learner_rendered_head": "indik/ator/o⟦指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "indikator/o⟦指ᴵᵀ/o⟧"
+    },
+    {
+      "line": 52342,
+      "learner_rendered_head": "nau^t/ik/o⟦航ᴺᴬ/学ᴵ/o⟧",
+      "academic_rendered_head": "nau^tik/o⟦航ᴺᵁ̆/o⟧"
+    },
+    {
+      "line": 52343,
+      "learner_rendered_head": "nau^t/ik/a⟦航ᴺᴬ/学ᴵ/a⟧",
+      "academic_rendered_head": "nau^tik/a⟦航ᴺᵁ̆/a⟧"
+    },
+    {
+      "line": 59012,
+      "learner_rendered_head": "incid/indik/ator/o⟦射ᴵ/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "incid/indikator/o⟦射ᴵ/指ᴵᵀ/o⟧"
+    },
+    {
+      "line": 59013,
+      "learner_rendered_head": "izol/indik/ator/o⟦隔/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "izol/indikator/o⟦隔/指ᴵᵀ/o⟧"
+    },
+    {
+      "line": 59014,
+      "learner_rendered_head": "horizontal/indik/ator/o⟦横/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "horizontal/indikator/o⟦横/指ᴵᵀ/o⟧"
+    },
+    {
+      "line": 59016,
+      "learner_rendered_head": "rapid/indik/ator/o⟦速/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "rapid/indikator/o⟦速/指ᴵᵀ/o⟧"
+    },
+    {
+      "line": 59017,
+      "learner_rendered_head": "voj/indik/ator/o⟦路/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "voj/indikator/o⟦路/指ᴵᵀ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "前回の保留を経てこの二語を採用。indikator は6月25日に一語として扱い、7月4日に学習者版で indik と ator に分けた。新しい表記では指ᴵ具ᴬo（indikatoro）と指ᴵ具o（indikilo）を区別できる。PIV には化学の指示薬の用法もある。この場合も語形を手掛かりに「具ᴬ」を使う。辞書の既存の語釈はそのまま残す。",
+    "naŭtik は7月13日に一語のまま残し、7月26日に学習者版だけで naŭt と ik に分けた。学ᴵ は学問や技術を表す語形の手掛かり。aeronaŭtik、astronaŭtik、kosmonaŭtik の既存表記とも一致する。",
+    "学習者版の全見出しと学術版の分解は維持し、学術版の漢字表示を indikator 系6行、naŭtik 系2行で改める。通常の naŭto（九to）と航海の要素を指定した @naŭt@o（航ᴺᴬo）の区別を保つ。"
+  ],
+  "retired_identifiers": {
+    "indikator": {
+      "k": "指",
+      "id": "it",
+      "band": "pejvo",
+      "F": 6,
+      "P": -1.346
+    },
+    "nau^tik": {
+      "k": "航",
+      "id": "nŭ",
+      "band": "piv",
+      "F": 2,
+      "P": -0.279
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "指ᴵᵀ": "indikator",
+    "航ᴺᵁ̆": "nau^tik"
+  },
+  "edition_proofs": [
+    {
+      "line": 15210,
+      "learner_rendered_head": "indik/ator/o⟦指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "indikator/o⟦指ᴵ具ᴬ/o⟧"
+    },
+    {
+      "line": 52342,
+      "learner_rendered_head": "nau^t/ik/o⟦航ᴺᴬ/学ᴵ/o⟧",
+      "academic_rendered_head": "nau^tik/o⟦航ᴺᴬ学ᴵ/o⟧"
+    },
+    {
+      "line": 52343,
+      "learner_rendered_head": "nau^t/ik/a⟦航ᴺᴬ/学ᴵ/a⟧",
+      "academic_rendered_head": "nau^tik/a⟦航ᴺᴬ学ᴵ/a⟧"
+    },
+    {
+      "line": 59012,
+      "learner_rendered_head": "incid/indik/ator/o⟦射ᴵ/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "incid/indikator/o⟦射ᴵ/指ᴵ具ᴬ/o⟧"
+    },
+    {
+      "line": 59013,
+      "learner_rendered_head": "izol/indik/ator/o⟦隔/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "izol/indikator/o⟦隔/指ᴵ具ᴬ/o⟧"
+    },
+    {
+      "line": 59014,
+      "learner_rendered_head": "horizontal/indik/ator/o⟦横/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "horizontal/indikator/o⟦横/指ᴵ具ᴬ/o⟧"
+    },
+    {
+      "line": 59016,
+      "learner_rendered_head": "rapid/indik/ator/o⟦速/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "rapid/indikator/o⟦速/指ᴵ具ᴬ/o⟧"
+    },
+    {
+      "line": 59017,
+      "learner_rendered_head": "voj/indik/ator/o⟦路/指ᴵ/具ᴬ/o⟧",
+      "academic_rendered_head": "voj/indikator/o⟦路/指ᴵ具ᴬ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "indikator": "PIV では indik の派生語。指ᴵ は「示す」、具ᴬ は特定の働きをする装置を表す。指示薬の意味もあるが、指ᴵ具o（indikilo）との綴りの違いを保ち、累具ᴬ（akumulator）と同じ方法で語形を示す。",
+    "nau^tik": "航海術。航ᴺᴬ で航海の要素を示し、技術の名称にも使う ik を学ᴵ で表す。PIV の見出しは一体のまま扱い、学習者版の分け方と航空・宇宙航行の三語に表記をそろえる。"
+  },
+  "references": {
+    "indikator": "https://alatius.com/ls/index.php?l=indicator",
+    "nau^tik": "https://www.dictionnaire-academie.fr/article/A9N0146"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_antelope_beetle_dietik_followup_20261217.json": "d6754be1d952651a3d05b3247ef903729afb00845710970605376b8f907be66a"
+  }
+}

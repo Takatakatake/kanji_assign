@@ -692,6 +692,7 @@ laparotomi,腹ᴸ切ᵀᴹ,0
 laparoskopi,腹ᴸ镜ˢᴷ,0
 aŭtomorfi,自ᴬ形ᴹᴵ,0
 glosektomi,舌ᴳ除ᴱᴷ,0
+naŭtik,航ᴺᴬ学ᴵ,0
 erotogen,色ᴱᴿ生ᴳ,0
 kromodinamik,色ᴷᴹ力ᴰ,0
 kromosfer,色ᴷᴹ球ˢ,0
@@ -1108,6 +1109,7 @@ fototipi,拍型ᶠᴵ,0
 fotokromi,拍色ᴷᴵ,0
 fototelegraf,拍远记ᴳ,0
 daktilograf,指ᴰ记ᴳ,0
+indikator,指ᴵ具ᴬ,0
 oscilator,振ᴼ具ᴬ,0
 oscilograf,振ᴼ记ᴳ,0
 vibrafon,振声ᶠᴼ,0
@@ -11143,6 +11145,10 @@ pa,父ᴾᴬ,0
 pol,插ᴾ,0
 leŭk,白ᴸᴱ,0
 telekopi,远复ᴷ,0
+asistoli,无ᴬ缩ˢ,0
+asistoli,无ᴬ缩ˢi,0
+eŭfoni,良ᴱ声ᶠᴼ,0
+eŭfoni,良ᴱ声ᶠᴼi,0
 agorafobi,场ᴬ症,0
 hidrofobi,水ᴴ症,0
 ksenofobi,外ᴷˢ症,0
