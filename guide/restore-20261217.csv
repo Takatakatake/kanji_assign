@@ -861,6 +861,7 @@ megommetr,兆ᴹ计ᴹ,0
 precedent,先例ᴾᵀ,0
 fotokemi,光ᶠ化学,0
 fotosintez,光ᶠ合ˢ,0
+foton,光ᶠ子ᴼ,0
 fotosfer,光ᶠ球ˢ,0
 fotometr,光ᶠ计ᴹ,0
 imunologi,免学ᴸᴳ,0
@@ -1682,6 +1683,7 @@ glutamat,谷氨盐ᴬ,0
 pizolit,豌石ᴸᵀ,0
 kalandra,象甲ᴷᴸ,0
 konkologi,贝学ᴸᴳ,0
+proton,质子子ᴼ,0
 stadium,赛场ˢᴹ,0
 metamorf,超ᴹ形ᴹ,0
 metafizik,超ᴹ物理,0
@@ -1710,6 +1712,8 @@ vinologi,酒学ᴸᴳ,0
 tartrat,酒石盐ᴬ,0
 jahurt,酸乳ᴶᴴ,0
 grosulari,醋栗ᴳᴸ,0
+perdrik,野鸡ᴾᴿ,0
+frankolin,野鸡ᶠᴿ,0
 dozometr,量ᴰ计ᴹ,0
 eŭropi,金ᴱᵁ̆,0
 kromiflav,金ᴷᴿ黄,0
@@ -3063,6 +3067,7 @@ karab,甲ᴷᴮ,0
 kokcinel,甲ᴷᴷ,0
 koleopter,甲ᴷᴸ,0
 kalosom,甲ᴷᴹ,0
+kantarid,甲ᴷᴺ,0
 kopris,甲ᴷᴾ,0
 leptinotars,甲ᴸᴾ,0
 melolont,甲ᴹᴸ,0
@@ -3072,6 +3077,7 @@ cicindel,甲ᶜᶜ,0
 elektronik,电ᴱᴺ,0
 galvanoterapi,电ᴳ疗,0
 elektrovalent,电价ⱽ,0
+elektron,电子ᴼ,0
 elektroliz,电解ᴸ,0
 elektrometr,电计ᴹ,0
 bariton,男中音,0
@@ -4132,6 +4138,7 @@ pase,过ᴾᴱ,0
 preter,过ᴾᴿ,0
 progresi,进ᴾᴵ,0
 telekomand,远令ᴷ,0
+telekopi,远复ᴷ,0
 telefilm,远影ᶠ,0
 telegrafi,远志ᴳ,0
 telemetr,远计ᴹ,0
@@ -4386,6 +4393,7 @@ kongr,鱼ᴷᴺ,0
 korifen,鱼ᴷᴿ,0
 lojt,鱼ᴸᴶ,0
 labrak,鱼ᴸᴷ,0
+lolig,鱼ᴸᴸ,0
 lamn,鱼ᴸᴹ,0
 lampetr,鱼ᴸᴾ,0
 latimeri,鱼ᴸᵀ,0
@@ -6470,6 +6478,7 @@ mug,松ᴹ,0
 cembr,松ᶜ,0
 macutak,松茸,0
 kolofon,松香,0
+tetraon,松鸡,0
 garol,松鸦,0
 sciur,松鼠,0
 slab,板ˢ,0
@@ -7141,6 +7150,7 @@ ditisk,甲ᴰ,0
 elafr,甲ᴱ,0
 geotrup,甲ᴳ,0
 harpal,甲ᴴ,0
+ip,甲ᴵ,0
 lagri,甲ᴸ,0
 metil,甲ᴹ,0
 nekrofor,甲ᴺ,0
@@ -8059,6 +8069,7 @@ sirfed,蝇ˢ,0
 drozofil,蝇ᴰ,0
 glosin,蝇ᴳ,0
 ojstr,蝇ᴼ,0
+taban,蝇ᵀ,0
 cece,蝇ᶜ,0
 kanacikad,蝉ᴷ,0
 mincikad,蝉ᴹ,0
@@ -11144,7 +11155,6 @@ fra,兄ᶠᴿ,0
 pa,父ᴾᴬ,0
 pol,插ᴾ,0
 leŭk,白ᴸᴱ,0
-telekopi,远复ᴷ,0
 asistoli,无ᴬ缩ˢ,0
 asistoli,无ᴬ缩ˢi,0
 eŭfoni,良ᴱ声ᶠᴼ,0
