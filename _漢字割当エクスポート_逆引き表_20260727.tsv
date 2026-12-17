@@ -821,7 +821,6 @@ kuri疗	kuriterapi	語根表
 兽ᴮᴵ	besti	語根表	
 兽ᴮᴸ	boselaf	語根表	
 兽ᴰᴬ	dazip	語根表	
-兽ᴰᴰ	dendrolag	語根表	
 兽ᴰᶻ	dazipod	語根表	
 兽ᴱᴰ	ekidn	語根表	
 兽ᴱᴴ̂	eh^idn	語根表	
@@ -853,8 +852,8 @@ kuri疗	kuriterapi	語根表
 兽ᶠ	focen	語根表	
 兽ᶻ	zo	語根表	
 兽ᶻᴮ	zibet	語根表	
-兽ᶻᴸ	zoologi	語根表	
 兽ᶻ地ᴳ志ᴳ	zoogeografi	語根表	
+兽ᶻ学ᴸᴳ	zoologi	語根表	
 兽ᶻ学家	zoolog	語根表	
 兽ᶻ形ᴹ	zoomorf	語根表	
 兽ᶻ植ᶠ	zoofit	語根表	
@@ -1501,6 +1500,7 @@ kuri疗	kuriterapi	語根表
 反ᴬ中微子	antineu^trin	語根表	
 反ᴬ句	antifraz	語根表	
 反ᴬ名ᴼ	antonim	語根表	
+反ᴬ声ᶠᴼ	antifon	語根表	
 反ᴬ律ᴺ	antinomi	語根表	
 反ᴬ情	antipati	語根表	
 反ᴬ日ᴴᴱ	antheli	語根表	
@@ -2017,7 +2017,6 @@ kuri疗	kuriterapi	語根表
 在ᶜ̂	c^e	語根表	
 地	ter	語根表	
 地ᴳ	geo	語根表	
-地ᴳᴳ	geografi	語根表	
 地ᴳ力ᴰ	geodinamik	語根表	
 地ᴳ化学	geokemi	語根表	
 地ᴳ向ᵀ主义	geotropism	語根表	
@@ -2026,6 +2025,7 @@ kuri疗	kuriterapi	語根表
 地ᴳ学ᴸᴳ	geologi	語根表	
 地ᴳ学家	geolog	語根表	
 地ᴳ形ᴹ学ᴸᴳ	geomorfologi	語根表	
+地ᴳ志ᴳ	geografi	語根表	
 地ᴳ技	geoteknik	語根表	
 地ᴳ政	geopolitik	語根表	
 地ᴳ时ᴷ学ᴸᴳ	geokronologi	語根表	
@@ -2151,6 +2151,7 @@ kuri疗	kuriterapi	語根表
 填ᶠ	farc^	語根表	
 境	medi	語根表	
 境ᴱ	eko	語根表	
+境ᴱ学ᴸᴳ	ekologi	語根表	
 境ᴱ学家	ekolog	語根表	
 境ᵀ	top	同綴異義台帳(sep)	
 境学ᴸᴳ	mediologi	語根表	
@@ -3130,8 +3131,8 @@ kuri疗	kuriterapi	語根表
 心ᴷᴰ肌病ᴾ	kardimiopati	語根表	
 心ᴷᴰ记ᴳ	kardiograf	語根表	
 心ᴹ	mens	語根表	
-心ᴾ	psikologi	語根表	
 心ᴾˢ	psik	語根表	
+心ᴾˢ学ᴸᴳ	psikologi	語根表	
 心ᴾˢ学家	psikolog	語根表	
 心ᴾˢ病ᴾ	psikopati	語根表	
 心ᴾˢ病ᴾᴬ	psikopat	語根表	
@@ -3166,7 +3167,6 @@ kuri疗	kuriterapi	語根表
 怀ᴺ	nostalgi	語根表	
 态	stat	語根表	
 态ᴬ	aci	語根表	
-态ᴱ	ekologi	語根表	
 怒	koler	語根表	
 怒ᴷᴷ	kolerik	語根表	
 怕	tim	語根表	
@@ -3395,7 +3395,6 @@ kuri疗	kuriterapi	語根表
 抗ᴬ	anti	語根表	
 抗ᴬ体	antikorp	語根表	
 抗ᴬ原ᴳ	antigen	語根表	
-抗ᴬ声ᶠᴼ	antifon	語根表	
 抗ᴬ毒ᵀᴺ	antitoksin	語根表	
 抗ᴬ生ᴮᴼ布ᵀᴷ	antibiotik	語根表	
 抗ᴬ腐ˢ	antiseps	語根表	
@@ -5808,7 +5807,6 @@ kuri疗	kuriterapi	語根表
 甜椒	paprik	語根表	
 甜菜	bet	語根表	
 生	nask	語根表	
-生ᴮ	biologi	語根表	
 生ᴮᴵ	bi	語根表	
 生ᴮᴵ在ᴼ	biont	語根表	
 生ᴮᴵ在ᴼ学ᴸᴳ	biontologi	語根表	
@@ -5817,6 +5815,7 @@ kuri疗	kuriterapi	語根表
 生ᴮᴼ团ᴹ	biomas	語根表	
 生ᴮᴼ地ᴳ志ᴳ	biogeografi	語根表	
 生ᴮᴼ境ᵀ	biotop	語根表	
+生ᴮᴼ学ᴸᴳ	biologi	語根表	
 生ᴮᴼ学家	biolog	語根表	
 生ᴮᴼ志ᴳ	biografi	語根表	
 生ᴮᴼ源ᴳ	biogenez	語根表	
@@ -5861,6 +5860,7 @@ kuri疗	kuriterapi	語根表
 甲ᴷᴹ	kalosom	語根表	
 甲ᴷᴾ	kopris	語根表	
 甲ᴸ	lagri	語根表	
+甲ᴸᴾ	leptinotars	語根表	
 甲ᴹ	metil	語根表	
 甲ᴹᴱ	met	同綴異義台帳(sep)	
 甲ᴹᴸ	melolont	語根表	
@@ -8396,7 +8396,6 @@ kuri疗	kuriterapi	語根表
 虫ᴸᴳ̂	lig^e	語根表	
 虫ᴸᴸ	libel	語根表	
 虫ᴸᴹ	lepism	語根表	
-虫ᴸᴺ	leptinotars	語根表	
 虫ᴸᴾ	lept	語根表	
 虫ᴹ	melo	語根表	
 虫ᴹᴺ	mant	語根表	
@@ -8673,6 +8672,7 @@ kuri疗	kuriterapi	語根表
 袋ᶠ	falanger	語根表	
 袋ⱽ	vombat	語根表	
 袋鼠	makrop	語根表	
+袋鼠ᴰ	dendrolag	語根表	
 袋鼠ᴷ	kanguru	語根表	
 袋鼠ⱽ	valabi	語根表	
 袍	rob	語根表	

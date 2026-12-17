@@ -1475,7 +1475,7 @@ amas/mov/ad/o	堆/动/行/o	amasmovado	堆动行o
 amas/o	堆/o	amaso	堆o
 amas/produkt/a	堆/产/a	amasprodukta	堆产a
 amas/produkt/ad/o	堆/产/行/o	amasproduktado	堆产行o
-amas/psikologi/o	堆/心ᴾ/o	amaspsikologio	堆心ᴾo
+amas/psikologi/o	堆/心ᴾˢ学ᴸᴳ/o	amaspsikologio	堆心ᴾˢ学ᴸᴳo
 amas/tomb/ej/o	堆/墓/所/o	amastombejo	堆墓所o
 amas/turism/o	堆/游ᵀ/o	amasturismo	堆游ᵀo
 am/at/a	爱/被/a	amata	爱被a
@@ -2003,7 +2003,7 @@ anticiklon/o	反ᴬ气旋/o	anticiklono	反ᴬ气旋o
 anticip/e	预/e	anticipe	预e
 anticip/i	预/i	anticipi	预i
 antidot/o	antidot/o	antidoto	antidoto
-antifon/o	抗ᴬ声ᶠᴼ/o	antifono	抗ᴬ声ᶠᴼo
+antifon/o	反ᴬ声ᶠᴼ/o	antifono	反ᴬ声ᶠᴼo
 antifraz/o	反ᴬ句/o	antifrazo	反ᴬ句o
 antigen/o	抗ᴬ原ᴳ/o	antigeno	抗ᴬ原ᴳo
 Antigon/o	Antigon/o	Antigono	Antigono
@@ -3749,9 +3749,9 @@ bio/karbur/aj^/o	生ᴮᴼ/碳ᴷᴿ/物/o	biokarburaj^o	生ᴮᴼ碳ᴷᴿ物o
 biokemi/a oksigen/postul/o	生ᴮᴼ化学/a 氧生ᴳ/求ᴾˢ/o	biokemia oksigenpostulo	生ᴮᴼ化学a 氧生ᴳ求ᴾˢo
 biokemi/o	生ᴮᴼ化学/o	biokemio	生ᴮᴼ化学o
 bio/koncentr/ig^/o	生ᴮᴼ/集ᴷᴺ/成/o	biokoncentrig^o	生ᴮᴼ集ᴷᴺ成o
-biologi/a	生ᴮ/a	biologia	生ᴮa
-biologi/a divers/ec/o	生ᴮ/a 杂/性/o	biologia diverseco	生ᴮa 杂性o
-biologi/o	生ᴮ/o	biologio	生ᴮo
+biologi/a	生ᴮᴼ学ᴸᴳ/a	biologia	生ᴮᴼ学ᴸᴳa
+biologi/a divers/ec/o	生ᴮᴼ学ᴸᴳ/a 杂/性/o	biologia diverseco	生ᴮᴼ学ᴸᴳa 杂性o
+biologi/o	生ᴮᴼ学ᴸᴳ/o	biologio	生ᴮᴼ学ᴸᴳo
 biolog/o	生ᴮᴼ学家/o	biologo	生ᴮᴼ学家o
 bio/mal/kompon/ad/o	生ᴮᴼ/反/组ᴷ/行/o	biomalkomponado	生ᴮᴼ反组ᴷ行o
 bio/mal/kompon/ebl/a	生ᴮᴼ/反/组ᴷ/可/a	biomalkomponebla	生ᴮᴼ反组ᴷ可a
@@ -8272,10 +8272,10 @@ ek/nest/i	始/巢/i	eknesti	始巢i
 eko-	境ᴱ	eko-	境ᴱ
 eko/impost/o	境ᴱ/税/o	ekoimposto	境ᴱ税o
 ek/okup/i	始/占/i	ekokupi	始占i
-ekologi/a	态ᴱ/a	ekologia	态ᴱa
-ekologi/ism/o	态ᴱ/主义/o	ekologiismo	态ᴱ主义o
-ekologi/ist/o	态ᴱ/家/o	ekologiisto	态ᴱ家o
-ekologi/o	态ᴱ/o	ekologio	态ᴱo
+ekologi/a	境ᴱ学ᴸᴳ/a	ekologia	境ᴱ学ᴸᴳa
+ekologi/ism/o	境ᴱ学ᴸᴳ/主义/o	ekologiismo	境ᴱ学ᴸᴳ主义o
+ekologi/ist/o	境ᴱ学ᴸᴳ/家/o	ekologiisto	境ᴱ学ᴸᴳ家o
+ekologi/o	境ᴱ学ᴸᴳ/o	ekologio	境ᴱ学ᴸᴳo
 ekolog/o	境ᴱ学家/o	ekologo	境ᴱ学家o
 eko/mark/o	境ᴱ/标ᴹ/o	ekomarko	境ᴱ标ᴹo
 ekonomi/a	经济/a	ekonomia	经济a
@@ -12816,10 +12816,10 @@ geodezi/a latitud/o	测地/a 纬/o	geodezia latitudo	测地a 纬o
 geodezi/o	测地/o	geodezio	测地o
 geod/o	geod/o	geodo	geodo
 geofizik/o	地ᴳ物理/o	geofiziko	地ᴳ物理o
-geografi/a	地ᴳᴳ/a	geografia	地ᴳᴳa
-geografi/a kart/o	地ᴳᴳ/a 卡/o	geografia karto	地ᴳᴳa 卡o
-geografi/a latitud/o	地ᴳᴳ/a 纬/o	geografia latitudo	地ᴳᴳa 纬o
-geografi/o	地ᴳᴳ/o	geografio	地ᴳᴳo
+geografi/a	地ᴳ志ᴳ/a	geografia	地ᴳ志ᴳa
+geografi/a kart/o	地ᴳ志ᴳ/a 卡/o	geografia karto	地ᴳ志ᴳa 卡o
+geografi/a latitud/o	地ᴳ志ᴳ/a 纬/o	geografia latitudo	地ᴳ志ᴳa 纬o
+geografi/o	地ᴳ志ᴳ/o	geografio	地ᴳ志ᴳo
 geograf/o	地ᴳ记ᴳ/o	geografo	地ᴳ记ᴳo
 geologi/a	地ᴳ学ᴸᴳ/a	geologia	地ᴳ学ᴸᴳa
 geologi/a epok/o	地ᴳ学ᴸᴳ/a 纪/o	geologia epoko	地ᴳ学ᴸᴳa 纪o
@@ -15311,7 +15311,7 @@ infan/medicin/o	童/医ᴹ/o	infanmedicino	童医ᴹo
 infan/mort/ig/o	童/死/使/o	infanmortigo	童死使o
 infan/o	童/o	infano	童o
 infan/paraliz/o	童/瘫ᴾᴿ/o	infanparalizo	童瘫ᴾᴿo
-infan/psikologi/o	童/心ᴾ/o	infanpsikologio	童心ᴾo
+infan/psikologi/o	童/心ᴾˢ学ᴸᴳ/o	infanpsikologio	童心ᴾˢ学ᴸᴳo
 infan/seg^/o	童/椅/o	infanseg^o	童椅o
 infan/seks/em/o	童/性ˢ/倾/o	infanseksemo	童性ˢ倾o
 infan/s^tel/i	童/偷/i	infans^teli	童偷i
@@ -18058,7 +18058,7 @@ klinik/a ekzamen/o	诊/a 检ᴱ/o	klinika ekzameno	诊a 检ᴱo
 klinik/a esplor/ad/o	诊/a 探/行/o	klinika esplorado	诊a 探行o
 klinik/a medicin/o	诊/a 医ᴹ/o	klinika medicino	诊a 医ᴹo
 klinik/a prov/o	诊/a 试/o	klinika provo	诊a 试o
-klinik/a psikologi/o	诊/a 心ᴾ/o	klinika psikologio	诊a 心ᴾo
+klinik/a psikologi/o	诊/a 心ᴾˢ学ᴸᴳ/o	klinika psikologio	诊a 心ᴾˢ学ᴸᴳo
 klinik/a psikolog/o	诊/a 心ᴾˢ学家/o	klinika psikologo	诊a 心ᴾˢ学家o
 klinik/a sign/o	诊/a 符/o	klinika signo	诊a 符o
 klinik/a termometr/o	诊/a 热ᵀ计ᴹ/o	klinika termometro	诊a 热ᵀ计ᴹo
@@ -25892,7 +25892,7 @@ Moldav/uj/o	Moldav/uj/o	Moldavujo	Moldavujo
 mol/e	软/e	mole	软e
 mol/ec/o	软/性/o	moleco	软性o
 molekul/a	分子/a	molekula	分子a
-molekul/a biologi/o	分子/a 生ᴮ/o	molekula biologio	分子a 生ᴮo
+molekul/a biologi/o	分子/a 生ᴮᴼ学ᴸᴳ/o	molekula biologio	分子a 生ᴮᴼ学ᴸᴳo
 molekul/a mov/ad/o	分子/a 动/行/o	molekula movado	分子a 动行o
 molekul/o	分子/o	molekulo	分子o
 molekul/pez/o	分子/重/o	molekulpezo	分子重o
@@ -30507,7 +30507,7 @@ plantag/o	车前/o	plantago	车前o
 plant/aj^/o	植/物/o	plantaj^o	植物o
 plant/ar/o	植/群/o	plantaro	植群o
 plant/ej/o	植/所/o	plantejo	植所o
-plant/geografi/o	植/地ᴳᴳ/o	plantgeografio	植地ᴳᴳo
+plant/geografi/o	植/地ᴳ志ᴳ/o	plantgeografio	植地ᴳ志ᴳo
 plant/i	植/i	planti	植i
 plant/id/o	植/子/o	plantido	植子o
 plant/o	植/o	planto	植o
@@ -31083,7 +31083,7 @@ politik/a disident/o	政/a 异ᴰˢ/o	politika disidento	政a 异ᴰˢo
 politik/a ekonomi/o	政/a 经济/o	politika ekonomio	政a 经济o
 politik/a ekspansi/o	政/a 膨ᴱ/o	politika ekspansio	政a 膨ᴱo
 politik/a febr/o	政/a 烧/o	politika febro	政a 烧o
-politik/a geografi/o	政/a 地ᴳᴳ/o	politika geografio	政a 地ᴳᴳo
+politik/a geografi/o	政/a 地ᴳ志ᴳ/o	politika geografio	政a 地ᴳ志ᴳo
 politik/a g^ust/ec/o	政/a 正/性/o	politika g^usteco	政a 正性o
 politik/aj kondic^/oj	政/aj 件/oj	politikaj kondic^oj	政aj 件oj
 politik/a kampanj/o	政/a 役ᴷ/o	politika kampanjo	政a 役ᴷo
@@ -32581,11 +32581,11 @@ psikiatr/i/o	心医/i/o	psikiatrio	心医io
 psikiatr/o	心医/o	psikiatro	心医o
 psik/o	心ᴾˢ/o	psiko	心ᴾˢo
 psik/o/analiz/o	心ᴾˢ/o/析/o	psikoanalizo	心ᴾˢo析o
-psikologi/a	心ᴾ/a	psikologia	心ᴾa
-psikologi/a milit/o	心ᴾ/a 战/o	psikologia milito	心ᴾa 战o
-psikologi/a pri/skrib/o	心ᴾ/a 于/书ˢ/o	psikologia priskribo	心ᴾa 于书ˢo
-psikologi/a roman/o	心ᴾ/a 小说/o	psikologia romano	心ᴾa 小说o
-psikologi/o	心ᴾ/o	psikologio	心ᴾo
+psikologi/a	心ᴾˢ学ᴸᴳ/a	psikologia	心ᴾˢ学ᴸᴳa
+psikologi/a milit/o	心ᴾˢ学ᴸᴳ/a 战/o	psikologia milito	心ᴾˢ学ᴸᴳa 战o
+psikologi/a pri/skrib/o	心ᴾˢ学ᴸᴳ/a 于/书ˢ/o	psikologia priskribo	心ᴾˢ学ᴸᴳa 于书ˢo
+psikologi/a roman/o	心ᴾˢ学ᴸᴳ/a 小说/o	psikologia romano	心ᴾˢ学ᴸᴳa 小说o
+psikologi/o	心ᴾˢ学ᴸᴳ/o	psikologio	心ᴾˢ学ᴸᴳo
 psikolog/o	心ᴾˢ学家/o	psikologo	心ᴾˢ学家o
 psik/o/neu^roz/o	心ᴾˢ/o/神经ᴺᵁ̆症ᴼ/o	psikoneu^rozo	心ᴾˢo神经ᴺᵁ̆症ᴼo
 psik/o/terapi/ist/o	心ᴾˢ/o/疗/家/o	psikoterapiisto	心ᴾˢo疗家o
@@ -44071,10 +44071,10 @@ zon/o	带/o	zono	带o
 zo/o	兽ᶻ/o	zoo	兽ᶻo
 zoofit/oj	兽ᶻ植ᶠ/oj	zoofitoj	兽ᶻ植ᶠoj
 zoogeografi/o	兽ᶻ地ᴳ志ᴳ/o	zoogeografio	兽ᶻ地ᴳ志ᴳo
-zoologi/a	兽ᶻᴸ/a	zoologia	兽ᶻᴸa
-zoologi/a g^arden/o	兽ᶻᴸ/a 园/o	zoologia g^ardeno	兽ᶻᴸa 园o
-zoologi/ist/o	兽ᶻᴸ/家/o	zoologiisto	兽ᶻᴸ家o
-zoologi/o	兽ᶻᴸ/o	zoologio	兽ᶻᴸo
+zoologi/a	兽ᶻ学ᴸᴳ/a	zoologia	兽ᶻ学ᴸᴳa
+zoologi/a g^arden/o	兽ᶻ学ᴸᴳ/a 园/o	zoologia g^ardeno	兽ᶻ学ᴸᴳa 园o
+zoologi/ist/o	兽ᶻ学ᴸᴳ/家/o	zoologiisto	兽ᶻ学ᴸᴳ家o
+zoologi/o	兽ᶻ学ᴸᴳ/o	zoologio	兽ᶻ学ᴸᴳo
 zoolog/o	兽ᶻ学家/o	zoologo	兽ᶻ学家o
 zorg/a	护/a	zorga	护a
 zorg/ad/o	护/行/o	zorgado	护行o
@@ -46609,7 +46609,7 @@ demotik/a	demotik/a	demotika	demotika
 dendrit/o	dendrit/o	dendrito	dendrito
 dendrokronolog/o	树ᴰ时ᴷ学家/o	dendrokronologo	树ᴰ时ᴷ学家o
 dendrokronologi/o	树ᴰ时ᴷ学ᴸᴳ/o	dendrokronologio	树ᴰ时ᴷ学ᴸᴳo
-dendrolag/o	兽ᴰᴰ/o	dendrolago	兽ᴰᴰo
+dendrolag/o	袋鼠ᴰ/o	dendrolago	袋鼠ᴰo
 dendrologi/o	树ᴰ学ᴸᴳ/o	dendrologio	树ᴰ学ᴸᴳo
 deng/o	deng/o	dengo	dengo
 Deniz/o	Deniz/o	Denizo	Denizo
@@ -51381,7 +51381,7 @@ lepidosau^r/oj	lepidosau^r/oj	lepidosau^roj	lepidosau^roj
 lepiot/o	茸ᴸᴾ/o	lepioto	茸ᴸᴾo
 lepist/o	茸ᴸˢ/o	lepisto	茸ᴸˢo
 lept/o	虫ᴸᴾ/o	lepto	虫ᴸᴾo
-leptinotars/o	虫ᴸᴺ/o	leptinotarso	虫ᴸᴺo
+leptinotars/o	甲ᴸᴾ/o	leptinotarso	甲ᴸᴾo
 leptocefal/o	鱼ᴸᶜ/o	leptocefalo	鱼ᴸᶜo
 leptospir/o	菌ᴸᵀ/o	leptospiro	菌ᴸᵀo
 leptospir/oz/o	菌ᴸᵀ/症ᴼ/o	leptospirozo	菌ᴸᵀ症ᴼo
@@ -57750,8 +57750,8 @@ gips/o/bild/o	石膏/o/画/o	gipsobildo	石膏o画o
 ole/o/bild/o	油/o/画/o	oleobildo	油o画o
 tol/bild/o	布/画/o	tolbildo	布画o
 du/on/bind/aj^/o	二/分/装ᴮ/物/o	duonbindaj^o	二分装ᴮ物o
-kosm/o/biologi/o	宇/o/生ᴮ/o	kosmobiologio	宇o生ᴮo
-radi/o/biologi/o	射ᴿ/o/生ᴮ/o	radiobiologio	射ᴿo生ᴮo
+kosm/o/biologi/o	宇/o/生ᴮᴼ学ᴸᴳ/o	kosmobiologio	宇o生ᴮᴼ学ᴸᴳo
+radi/o/biologi/o	射ᴿ/o/生ᴮᴼ学ᴸᴳ/o	radiobiologio	射ᴿo生ᴮᴼ学ᴸᴳo
 radi/o/bir/il/o	射ᴿ/o/测ᴮ/具/o	radiobirilo	射ᴿo测ᴮ具o
 radi/o/bir/ad/o	射ᴿ/o/测ᴮ/行/o	radiobirado	射ᴿo测ᴮ行o
 dent/bird/oj	齿/鸟/oj	dentbirdoj	齿鸟oj
@@ -58123,8 +58123,8 @@ pra/eklezi/o	原/教会/o	praeklezio	原教会o
 proto/eklezi/o	原ᴾᵀ/教会/o	protoeklezio	原ᴾᵀ教会o
 sam/eklezi/an/o	同/教会/员/o	samekleziano	同教会员o
 pale/o/ekolog/o	古ᴾᴬ/o/境ᴱ学家/o	paleoekologo	古ᴾᴬo境ᴱ学家o
-pale/o/ekologi/o	古ᴾᴬ/o/态ᴱ/o	paleoekologio	古ᴾᴬo态ᴱo
-radi/o/ekologi/o	射ᴿ/o/态ᴱ/o	radioekologio	射ᴿo态ᴱo
+pale/o/ekologi/o	古ᴾᴬ/o/境ᴱ学ᴸᴳ/o	paleoekologio	古ᴾᴬo境ᴱ学ᴸᴳo
+radi/o/ekologi/o	射ᴿ/o/境ᴱ学ᴸᴳ/o	radioekologio	射ᴿo境ᴱ学ᴸᴳo
 ekster/ekran/a	外ᴱ/屏/a	eksterekrana	外ᴱ屏a
 for/eks/ig/i	离/旧/使/i	foreksigi	离旧使i
 valor/eksces/o	值ⱽ/滥/o	valoreksceso	值ⱽ滥o
