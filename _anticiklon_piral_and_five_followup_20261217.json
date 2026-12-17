@@ -1,0 +1,534 @@
+{
+  "approval": "反対の「反」と頭甲類の識別子、蛾・棕・菊芋",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-17",
+  "changes": [
+    {
+      "root": "anticiklon",
+      "old_k": "抗ᴬ气旋",
+      "new_k": "反ᴬ气旋",
+      "old_disp": "抗ᴬ气旋",
+      "new_disp": "反ᴬ气旋",
+      "old_row": {
+        "root": "anticiklon",
+        "kanji": "抗ᴬ气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ气旋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ气旋"
+      },
+      "new_row": {
+        "root": "anticiklon",
+        "kanji": "反ᴬ气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ气旋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ气旋"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antipati",
+      "old_k": "抗ᴬ情",
+      "new_k": "反ᴬ情",
+      "old_disp": "抗ᴬ情",
+      "new_disp": "反ᴬ情",
+      "old_row": {
+        "root": "antipati",
+        "kanji": "抗ᴬ情",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ情",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ情"
+      },
+      "new_row": {
+        "root": "antipati",
+        "kanji": "反ᴬ情",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ情",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ情"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cefalaspid",
+      "old_k": "头甲",
+      "new_k": "头ᶜ甲",
+      "old_disp": "头甲",
+      "new_disp": "头ᶜ甲",
+      "old_row": {
+        "root": "cefalaspid",
+        "kanji": "头甲",
+        "id": "",
+        "id_super": "",
+        "disp": "头甲",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "头甲"
+      },
+      "new_row": {
+        "root": "cefalaspid",
+        "kanji": "头ᶜ甲",
+        "id": "",
+        "id_super": "",
+        "disp": "头ᶜ甲",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "头ᶜ甲"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cefalaspidomorf",
+      "old_k": "头甲形ᴹ",
+      "new_k": "头ᶜ甲形ᴹ",
+      "old_disp": "头甲形ᴹ",
+      "new_disp": "头ᶜ甲形ᴹ",
+      "old_row": {
+        "root": "cefalaspidomorf",
+        "kanji": "头甲形ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "头甲形ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "头甲形ᴹ"
+      },
+      "new_row": {
+        "root": "cefalaspidomorf",
+        "kanji": "头ᶜ甲形ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "头ᶜ甲形ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "头ᶜ甲形ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "piral",
+      "old_k": "虫",
+      "new_k": "蛾",
+      "old_disp": "虫ᴾᴿ",
+      "new_disp": "蛾ᴾ",
+      "old_row": {
+        "root": "piral",
+        "kanji": "虫",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "虫ᴾᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "piral",
+        "kanji": "蛾",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "蛾ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾"
+      },
+      "new_id": "p",
+      "k_changed": true
+    },
+    {
+      "root": "rafi",
+      "old_k": "木",
+      "new_k": "棕",
+      "old_disp": "木ᴿᶠ",
+      "new_disp": "棕ᴿᶠ",
+      "old_row": {
+        "root": "rafi",
+        "kanji": "木",
+        "id": "rf",
+        "id_super": "ᴿᶠ",
+        "disp": "木ᴿᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "rafi",
+        "kanji": "棕",
+        "id": "rf",
+        "id_super": "ᴿᶠ",
+        "disp": "棕ᴿᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "棕"
+      },
+      "new_id": "rf",
+      "k_changed": true
+    },
+    {
+      "root": "topinambur",
+      "old_k": "菊",
+      "new_k": "菊芋",
+      "old_disp": "菊ᵀᴺ",
+      "new_disp": "菊芋",
+      "old_row": {
+        "root": "topinambur",
+        "kanji": "菊",
+        "id": "tn",
+        "id_super": "ᵀᴺ",
+        "disp": "菊ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菊"
+      },
+      "new_row": {
+        "root": "topinambur",
+        "kanji": "菊芋",
+        "id": "",
+        "id_super": "",
+        "disp": "菊芋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菊芋"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "anticiklon",
+    "antipati",
+    "cefalaspid",
+    "piral",
+    "rafi",
+    "topinambur"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [
+    "cefalaspidomorf"
+  ],
+  "pending_decisions": {
+    "azuki": "豆ᴬᶻ",
+    "soj": "大豆"
+  },
+  "expected_priority_rows": {
+    "anticiklon": {
+      "root": "anticiklon",
+      "k": "反ᴬ气旋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "10",
+      "E": "0.5263",
+      "D": "19",
+      "P": "5"
+    },
+    "antipati": {
+      "root": "antipati",
+      "k": "反ᴬ情",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "8",
+      "E": "0.5333",
+      "D": "15",
+      "P": "5"
+    },
+    "cefalaspid": {
+      "root": "cefalaspid",
+      "k": "头ᶜ甲",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "10",
+      "lat": "10",
+      "E": "1",
+      "D": "10",
+      "P": "-0.686"
+    },
+    "cefalaspidomorf": {
+      "root": "cefalaspidomorf",
+      "k": "头ᶜ甲形ᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "15",
+      "E": "0.8824",
+      "D": "17",
+      "P": "5"
+    },
+    "piral": {
+      "root": "piral",
+      "k": "蛾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "5"
+    },
+    "rafi": {
+      "root": "rafi",
+      "k": "棕",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "4",
+      "E": "0.3333",
+      "D": "12",
+      "P": "5"
+    },
+    "topinambur": {
+      "root": "topinambur",
+      "k": "菊芋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "10",
+      "E": "0.5882",
+      "D": "17",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "anticiklon": "piv",
+    "antipati": "piv",
+    "cefalaspid": "content",
+    "cefalaspidomorf": "piv",
+    "piral": "piv",
+    "rafi": "piv",
+    "topinambur": "piv"
+  },
+  "verification_controls": {
+    "azuki": "豆ᴬᶻ",
+    "soj": "大豆",
+    "anti": "抗ᴬ",
+    "antikorp": "抗ᴬ体",
+    "antipod": "反ᴬ足ᴾᴼ",
+    "antistrof": "反ᴬ节ˢᵀ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "ciklon": "气旋",
+    "pati": "情",
+    "apati": "无ᴬ情",
+    "telepati": "远情",
+    "cefal": "头ᶜ",
+    "aspid": "眼镜蛇ᴬ",
+    "pteraspid": "翅甲",
+    "pteraspidmorf": "翅甲形ᴹ",
+    "kap": "头",
+    "kiras": "甲",
+    "morf": "形ᴹ",
+    "form": "形",
+    "mote": "蛾",
+    "palm": "棕",
+    "rotang": "棕ᴿ",
+    "tragopogon": "菊ᵀᴬ",
+    "kolokazi": "芋",
+    "krizantem": "菊"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "retained_group_identifiers": [],
+  "base_owners": {},
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 1999,
+      "learner_rendered_head": "anti/ciklon/o⟦抗ᴬ/气旋/o⟧",
+      "academic_rendered_head": "anticiklon/o⟦抗ᴬ气旋/o⟧"
+    },
+    {
+      "line": 2028,
+      "learner_rendered_head": "anti/pati/a⟦抗ᴬ/情/a⟧",
+      "academic_rendered_head": "antipati/a⟦抗ᴬ情/a⟧"
+    },
+    {
+      "line": 2029,
+      "learner_rendered_head": "anti/pati/i⟦抗ᴬ/情/i⟧",
+      "academic_rendered_head": "antipati/i⟦抗ᴬ情/i⟧"
+    },
+    {
+      "line": 2030,
+      "learner_rendered_head": "anti/pati/o⟦抗ᴬ/情/o⟧",
+      "academic_rendered_head": "antipati/o⟦抗ᴬ情/o⟧"
+    },
+    {
+      "line": 25357,
+      "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 抗ᴬ/气旋/o⟧",
+      "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 抗ᴬ气旋/o⟧"
+    },
+    {
+      "line": 46199,
+      "learner_rendered_head": "cefalaspid/o⟦头甲/o⟧",
+      "academic_rendered_head": "cefalaspid/o⟦头甲/o⟧"
+    },
+    {
+      "line": 46200,
+      "learner_rendered_head": "cefalaspid/o/form/aj⟦头甲/o/形/aj⟧",
+      "academic_rendered_head": "cefalaspid/o/form/aj⟦头甲/o/形/aj⟧"
+    },
+    {
+      "line": 46201,
+      "learner_rendered_head": "cefalaspid/o/morf/oj⟦头甲/o/形ᴹ/oj⟧",
+      "academic_rendered_head": "cefalaspidomorf/oj⟦头甲形ᴹ/oj⟧"
+    },
+    {
+      "line": 53433,
+      "learner_rendered_head": "piral/o⟦虫ᴾᴿ/o⟧",
+      "academic_rendered_head": "piral/o⟦虫ᴾᴿ/o⟧"
+    },
+    {
+      "line": 54150,
+      "learner_rendered_head": "rafi/o⟦木ᴿᶠ/o⟧",
+      "academic_rendered_head": "rafi/o⟦木ᴿᶠ/o⟧"
+    },
+    {
+      "line": 56296,
+      "learner_rendered_head": "topinambur/o⟦菊ᵀᴺ/o⟧",
+      "academic_rendered_head": "topinambur/o⟦菊ᵀᴺ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "前回までにそろえた ciklon の「气旋」と antipati の「情」は残す。antipod や antistrof と同様に、反対を表すこの二語の anti だけを「反ᴬ」にした。移動性高気圧にも適用する。anti 単独の「抗ᴬ」と antikorp の「抗ᴬ体」は維持する。",
+    "cefalaspid の「甲」は盾の意味。独立語根 aspid はヘビを指すため、既存の語根分解は変えない。無印の「头」は kap、「甲」は kiras が使う。"
+  ],
+  "retired_identifiers": {
+    "piral": {
+      "k": "虫",
+      "id": "pr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.343
+    },
+    "rafi": {
+      "k": "木",
+      "id": "rf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.593
+    },
+    "topinambur": {
+      "k": "菊",
+      "id": "tn",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "抗ᴬ气旋": "anticiklon",
+    "抗ᴬ情": "antipati",
+    "头甲": "cefalaspid",
+    "头甲形ᴹ": "cefalaspidomorf"
+  },
+  "reverse_compatibility": {
+    "抗ᴬ气旋": "anticiklon",
+    "抗ᴬ情": "antipati",
+    "头甲": "cefalaspid",
+    "头甲形ᴹ": "cefalaspidomorf",
+    "虫ᴾᴿ": "piral",
+    "木ᴿᶠ": "rafi",
+    "菊ᵀᴺ": "topinambur"
+  },
+  "edition_proofs": [
+    {
+      "line": 1999,
+      "learner_rendered_head": "anti/ciklon/o⟦反ᴬ/气旋/o⟧",
+      "academic_rendered_head": "anticiklon/o⟦反ᴬ气旋/o⟧"
+    },
+    {
+      "line": 2028,
+      "learner_rendered_head": "anti/pati/a⟦反ᴬ/情/a⟧",
+      "academic_rendered_head": "antipati/a⟦反ᴬ情/a⟧"
+    },
+    {
+      "line": 2029,
+      "learner_rendered_head": "anti/pati/i⟦反ᴬ/情/i⟧",
+      "academic_rendered_head": "antipati/i⟦反ᴬ情/i⟧"
+    },
+    {
+      "line": 2030,
+      "learner_rendered_head": "anti/pati/o⟦反ᴬ/情/o⟧",
+      "academic_rendered_head": "antipati/o⟦反ᴬ情/o⟧"
+    },
+    {
+      "line": 25357,
+      "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 反ᴬ/气旋/o⟧",
+      "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 反ᴬ气旋/o⟧"
+    },
+    {
+      "line": 46199,
+      "learner_rendered_head": "cefalaspid/o⟦头ᶜ甲/o⟧",
+      "academic_rendered_head": "cefalaspid/o⟦头ᶜ甲/o⟧"
+    },
+    {
+      "line": 46200,
+      "learner_rendered_head": "cefalaspid/o/form/aj⟦头ᶜ甲/o/形/aj⟧",
+      "academic_rendered_head": "cefalaspid/o/form/aj⟦头ᶜ甲/o/形/aj⟧"
+    },
+    {
+      "line": 46201,
+      "learner_rendered_head": "cefalaspid/o/morf/oj⟦头ᶜ甲/o/形ᴹ/oj⟧",
+      "academic_rendered_head": "cefalaspidomorf/oj⟦头ᶜ甲形ᴹ/oj⟧"
+    },
+    {
+      "line": 53433,
+      "learner_rendered_head": "piral/o⟦蛾ᴾ/o⟧",
+      "academic_rendered_head": "piral/o⟦蛾ᴾ/o⟧"
+    },
+    {
+      "line": 54150,
+      "learner_rendered_head": "rafi/o⟦棕ᴿᶠ/o⟧",
+      "academic_rendered_head": "rafi/o⟦棕ᴿᶠ/o⟧"
+    },
+    {
+      "line": 56296,
+      "learner_rendered_head": "topinambur/o⟦菊芋/o⟧",
+      "academic_rendered_head": "topinambur/o⟦菊芋/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "anticiklon": "高気圧。低気圧と同じ半球で風が逆に回る関係を「反ᴬ」で示す。ciklon の「气旋」を残すと中国語の反气旋にも通じる。",
+    "antipati": "嫌悪や反感。anti- が表す反対の向きに「反ᴬ」、-pati- が表す感情に「情」を使う。「反感」からも思い出せる。",
+    "cefalaspid": "頭に盾のような甲をもつ古生代の魚。cefal の「头ᶜ」に「甲」を続け、pteraspid の「翅甲」と盾の意味を共有する。",
+    "cefalaspidomorf": "頭甲類を表す関連語。cefalaspid の「头ᶜ甲」と morf の「形ᴹ」を保つ。学習者版の連結母音 o もそのまま残す。",
+    "piral": "小型のガの仲間。「蛾」なら、大まかな「虫」から一歩踏み込んで仲間が分かる。無印の mote は維持し、識別子は ᴾ 一字で足りる。",
+    "rafi": "ラフィアヤシ属の植物とその葉から取る繊維。ヤシ科の palm、metroksil と「棕」を共用する。棕ᴿ は rotang が使うため ᴿᶠ を引き継ぐ。",
+    "topinambur": "キク科のキクイモ。花を思わせる「菊」に食用になる地下の塊茎を表す「芋」を加える。日本語と中国語の既成名「菊芋」だけで読みが決まる。"
+  },
+  "references": {
+    "anticiklon": "https://www.hko.gov.hk/sc/wxinfo/currwx/flw_description/flw.htm",
+    "antipati": "https://www.etymonline.com/word/antipathy",
+    "cefalaspid": "https://wehd.com/15/Cephalaspis.html",
+    "piral": "https://www.dictionnaire-academie.fr/article/A9P5154",
+    "rafi": "https://powo.science.kew.org/taxon/31464-1",
+    "topinambur": "https://www.iplant.cn/z/frps/45023",
+    "kikuimo": "https://kyotovegestyle.city.kyoto.lg.jp/yasai/449.html"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_marsupial_kaupoks_paleozoik_followup_20261216.json": "b41e4bb1551af850ddd311fecf46d8b734cb94aa811c2065a9e76c06805c8108"
+  }
+}

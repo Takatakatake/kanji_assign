@@ -368,7 +368,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 243件
+【木】 242件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -577,7 +577,6 @@
   pau^lini       木ᴾᵁ̆       F=1     piv     
   pau^lovni      木ᴾⱽ        F=1     piv     
   ramonc^        木ᴿᶜ̂       F=1     piv     
-  rafi           木ᴿᶠ        F=1     piv     
   robini         木ᴿᴵ        F=1     piv     
   ramn           木ᴿᴹ        F=1     piv     
   rusk           木ᴿˢ        F=1     piv     
@@ -850,7 +849,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【菊】 70件
+【菊】 69件
   krizantem      菊          F=5     basic   
   kompozit       菊ᴷᴹ        F=2     pejvo   
   aster          菊ᴬ         F=1     pejvo   
@@ -916,13 +915,12 @@
   tragopogon     菊ᵀᴬ        F=1     piv     
   taget          菊ᵀᴳ        F=1     piv     
   tag^et         菊ᵀᴳ̂       F=1     piv     
-  topinambur     菊ᵀᴺ        F=1     piv     
   tragopog       菊ᵀᴾ        F=1     piv     
   taraksak       菊ᵀᴿ        F=1     piv     
   verbesin       菊ⱽ         F=1     piv     
   verbezen       菊ⱽᶻ        F=1     piv     
 
-【虫】 69件
+【虫】 68件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -986,7 +984,6 @@
   nereid         虫ᴺᴿ        F=1     piv     
   notonekt       虫ᴺᵀ        F=1     piv     
   oksiur         虫ᴼᴷ        F=1     piv     
-  piral          虫ᴾᴿ        F=1     piv     
   simuli         虫ˢ         F=1     piv     
   sarkopt        虫ˢᴿ        F=1     piv     
   sarkopsil      虫ˢˢ        F=1     piv     
@@ -1632,7 +1629,7 @@
   asparag        菜ᴬˢ        F=1     piv     
   brokol         菜ᴮᴷ        F=1     piv     
 
-【蛾】 13件
+【蛾】 14件
   mote           蛾          F=3     piv     【動】イガ
   hermini        蛾ᴴ         F=1     pejvo   
   tine           蛾ᵀ         F=1     pejvo   
@@ -1642,6 +1639,7 @@
   atropos        蛾ᴬᵀ        F=1     piv     
   bombiks        蛾ᴮ         F=1     piv     
   falen          蛾ᶠ         F=1     piv     
+  piral          蛾ᴾ         F=1     piv
   katokal        蛾ᴷ         F=1     piv     
   saturni        蛾ˢᵀ        F=1     piv     
   tortrik        蛾ᵀᴿ        F=1     piv     
@@ -2795,13 +2793,14 @@
   volum          册ⱽ         F=3     basic   
   prospekt       册ᴾ         F=2     pejvo   
 
-【棕】 6件
+【棕】 7件
   palm           棕          F=22    basic   
   rotang         棕ᴿ         F=1     pejvo   
   arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
   fenik          棕ᶠ         F=1     piv     
   kamerops       棕ᴷ         F=1     piv     
   metroksil      棕ᴹ         F=1     piv     
+  rafi           棕ᴿᶠ        F=1     piv
 
 【蝠】 6件
   vespert        蝠          F=1     pejvo   

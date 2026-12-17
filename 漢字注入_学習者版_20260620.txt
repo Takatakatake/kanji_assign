@@ -1996,7 +1996,7 @@ antem/o:《廃》=>antemido
 anten/o⟦触角/o⟧:{Ｏ}【虫】触角;【通】アンテナ
 anter/o⟦药ᴬᴺ/o⟧:【植】葯（やく）,>>polensako
 anti/bio/tik/o⟦抗ᴬ/生ᴮᴼ/布ᵀᴷ/o⟧:{Ｏ}【医】抗生物質##偽分解
-anti/ciklon/o⟦抗ᴬ/气旋/o⟧:【気】高気圧,=kontrau^ciklono##偽分解
+anti/ciklon/o⟦反ᴬ/气旋/o⟧:【気】高気圧,=kontrau^ciklono##偽分解
 anticip/e⟦预/e⟧:前もって
 anticip/i⟦预/i⟧:{Ｏ}［他］先んじる,前もって手配する;見越す,予期する
 antidot/o:【薬】解毒剤,=kontrau^veneno
@@ -2025,9 +2025,9 @@ antimon/o⟦矿ᴬᴺ/o⟧:{Ｏ}【化】アンチモン（金属、５１番元
 anti/neu^trin/o⟦反ᴬ/中微子/o⟧:【理】反ニュートリノ##偽分解
 anti/nomi/o⟦反ᴬ/律ᴺ/o⟧:【哲】二律背反##偽分解
 anti/partikl/o⟦反ᴬ/粒ᴾ/o⟧:【理】=kontrau^partiklo（反粒子）##偽分解
-anti/pati/a⟦抗ᴬ/情/a⟧:反感を覚えさせる,虫の好かない##偽分解
-anti/pati/i⟦抗ᴬ/情/i⟧:［他］反感をもつ,毛嫌いする##偽分解
-anti/pati/o⟦抗ᴬ/情/o⟧:{Ｏ}反感,毛嫌い##偽分解
+anti/pati/a⟦反ᴬ/情/a⟧:反感を覚えさせる,虫の好かない##偽分解
+anti/pati/i⟦反ᴬ/情/i⟧:［他］反感をもつ,毛嫌いする##偽分解
+anti/pati/o⟦反ᴬ/情/o⟧:{Ｏ}反感,毛嫌い##偽分解
 antipirin/o:【薬】アンチピリン
 anti/pod/a⟦反ᴬ/足ᴾᴼ/a⟧:【地理】対蹠的な;《転》正反対の##偽分解
 anti/pod/o⟦反ᴬ/足ᴾᴼ/o⟧:{Ｏ}【地理】対蹠地（たいせきち）##偽分解
@@ -25354,7 +25354,7 @@ migdal/ole/o⟦扁桃/油/o⟧:【化】扁桃油（へんとうゆ）
 migdal/uj/o⟦扁桃/器/o⟧:=migdalarbo（アーモンドの木）
 migr/a⟦迁/a⟧:移動の,遍歴の;移動性の
 migr/a aktor/o⟦迁/a 演/o⟧:旅役者
-migr/a anti/ciklon/o⟦迁/a 抗ᴬ/气旋/o⟧:【気】移動性高気圧##偽分解
+migr/a anti/ciklon/o⟦迁/a 反ᴬ/气旋/o⟧:【気】移動性高気圧##偽分解
 migr/a bird/o⟦迁/a 鸟/o⟧:渡り鳥
 migr/ad/o⟦迁/行/o⟧:移動,遍歴,巡業;移住;【鳥】渡り
 migr/a ekspozici/o⟦迁/a 展ᴱᴷ/o⟧:巡回展
@@ -46196,9 +46196,9 @@ cedil/o:【PIV】Subhoko sub la litero c, kiu en kelkaj lingvoj (franca, katalun
 cedrel/o⟦木ᶜᴰ/o⟧:【植】【PIV】G. (Genro) (Cedrela el meliacoj) de arboj similaj al ailanto, kun longaj plume kunmetaj folioj, kiuj same kiel la ligno enhavas aromajn substancojn; 8 sp-oj (specioj) el tropika Ameriko.
 cefal/o⟦头ᶜ/o⟧:【解】【PIV】Kapo 1 (en kunmetaj^oj): cefalalgio (kapdoloro); cefalospina likvo (cerbospina likvo); brako cefala trunko; cefalotorako. Rim. (Rimarko) La vortoparto cefal trovig^as en iuj neanalizeblaj anatomiaj au^ zoologiaj nomoj: cefaleo, cefalopodoj k.a. (kaj aliaj).
 cefal/a⟦头ᶜ/a⟧:【PIV】Rilata al la kapo: cefala indico (rilatumo, esprimata per elcentoj inter la larg^o k longo de la kranio). Vd larg^kraniulo, longkraniulo.
-cefalaspid/o⟦头甲/o⟧:【動】【PIV】G. (Genro) (Cephalaspis) de fosiliaj senmakzeluloj, kiuj vivis dum silurio k devonio.
-cefalaspid/o/form/aj⟦头甲/o/形/aj⟧:【動】【PIV】Ordo (Cephalaspidiformes) de fosiliaj senmakzeluloj.
-cefalaspid/o/morf/oj⟦头甲/o/形ᴹ/oj⟧:【動】【PIV】Klaso (Cephalaspidomorphi) de senmakzeluloj, kiu ampleksas precipe formortintajn g-ojn sed ankau^ la nuntempan ordon petromizoformaj. Vd ostrakodermoj.##偽分解(PIV正式分解)
+cefalaspid/o⟦头ᶜ甲/o⟧:【動】【PIV】G. (Genro) (Cephalaspis) de fosiliaj senmakzeluloj, kiuj vivis dum silurio k devonio.
+cefalaspid/o/form/aj⟦头ᶜ甲/o/形/aj⟧:【動】【PIV】Ordo (Cephalaspidiformes) de fosiliaj senmakzeluloj.
+cefalaspid/o/morf/oj⟦头ᶜ甲/o/形ᴹ/oj⟧:【動】【PIV】Klaso (Cephalaspidomorphi) de senmakzeluloj, kiu ampleksas precipe formortintajn g-ojn sed ankau^ la nuntempan ordon petromizoformaj. Vd ostrakodermoj.##偽分解(PIV正式分解)
 cefale/o:【医】【PIV】Persistema k potenca kapdoloro. Vd migreno.
 Cefiz/o:【PIV】Rivero en Grekio, proksima al Ateno (23°40′E, 37°56′N).
 ceib/o⟦木ᶜ/o⟧:【植】【PIV】G. (Genro) (Ceiba el bombakacoj) de tropikaj falfoliaj arboj, parenca al baobabo k bombako; 11 sp-oj (specioj) el Afriko k precipe Ameriko, el kiuj C. pentandra donas kapokon.
@@ -53430,7 +53430,7 @@ pipistrel/o⟦蝠ᴾ/o⟧:【動】【PIV】1 Sp. (Specio) (Pipistrellus pipistr
 pipr/a⟦椒/a⟧:【PIV】Entenanta pipron: pipra raguo, pipra rakonto.
 pipr/o/arbust/o⟦椒/o/灌木/o⟧:【植】【PIV】1 (ss (striktasence)) Liano au^ grimpa arbusto de la g. (genro) pipero (precipe nigra pipero), liveranta pipron. 2 (vs (vastasence)) Pipero. Rim. (Rimarko) C^ar la g. (genro) pipero enhavas ne nur arbustojn sed ankau^ herbojn k precipe lianojn, piprujo au^ pli bone pipero estas en tiu senco 2 preferindaj.
 pirakant/o⟦木ᴾᴬ/o⟧:【植】【PIV】G. (Genro) (Pyracantha el rozacoj), parenca al kratago, de falfoliaj, g^enerale dornaj tufarbustoj; 9 sp-oj (specioj) el SE Eu^ropo k Azio, kultivataj por ornamo k heg^oj.
-piral/o⟦虫ᴾᴿ/o⟧:【動】【PIV】Eksa g. (genro) (Pyrale) de malgrandaj papilioj, kies larvoj vivas en kunteksitaj folioj. Sin. (sinonimo) lummoteo.
+piral/o⟦蛾ᴾ/o⟧:【動】【PIV】Eksa g. (genro) (Pyrale) de malgrandaj papilioj, kies larvoj vivas en kunteksitaj folioj. Sin. (sinonimo) lummoteo.
 Piram/o:【PIV】Amanto de Tisbo, kiu sin mortigis erare.
 piramidal/o:【PIV】= triketro.
 piramidon/o:【化】【PIV】Derivaj^o de antipirino, antifebra k analgeza substanco.
@@ -54147,7 +54147,7 @@ radiolarit/o:【地質】【PIV】Sedimenta silica petro, precipe konsistanta el
 Rafael/ec/a:【PIV】Memoriganta Rafaelon pro la delikateco k harmonio de la linioj k koloroj.
 rafanistr/o⟦草ᴿˢ/o⟧:【植】【PIV】Sp. (Specio) de rafano (Raphanus raphanistrum), N-hemisfera, unu-, du-au^ plur-jara herbo kun hele flavaj (kelkfoje blanketaj au^ violetaj) floroj k kun longa, artika silikvo aspektanta kiel perlovico.
 rafe/o:【解】【PIV】1 Sutursimila linio videbla sur diversaj organoj: palata rafeo (raphe palati). 2【植】 a) Parto de la funiklo, kunig^inta kun la ovolo. b) La responda parto de la semo.
-rafi/o⟦木ᴿᶠ/o⟧:【植】【PIV】1 G. (Genro) (Raphia el arekacoj) de monoikaj arboj (palmoj) kun tre grandaj folioj (g^is 3 m longaj k 0,2 m larg^aj), kies fibroj estas uzataj por brosoj k por fari ligilojn; tropika g. (genro) de 28 sp-oj (specioj) el Afriko, Madagaskaro k Ameriko, i.a. (interalie, inter aliaj) R. farinifera (sin. (sinonimo (de latinscienca nomo)) R. ruffia), el Madagaskaro, kultivata por rafio 2, k R. hookeri, el U Afriko, kultivata por vino ricevita per fermentigo de la suko de junaj infloreskoj. 2 Fibro de rafio, precipe de R. farinifera, uzata por fari ligilojn.
+rafi/o⟦棕ᴿᶠ/o⟧:【植】【PIV】1 G. (Genro) (Raphia el arekacoj) de monoikaj arboj (palmoj) kun tre grandaj folioj (g^is 3 m longaj k 0,2 m larg^aj), kies fibroj estas uzataj por brosoj k por fari ligilojn; tropika g. (genro) de 28 sp-oj (specioj) el Afriko, Madagaskaro k Ameriko, i.a. (interalie, inter aliaj) R. farinifera (sin. (sinonimo (de latinscienca nomo)) R. ruffia), el Madagaskaro, kultivata por rafio 2, k R. hookeri, el U Afriko, kultivata por vino ricevita per fermentigo de la suko de junaj infloreskoj. 2 Fibro de rafio, precipe de R. farinifera, uzata por fari ligilojn.
 rafin/oz/o⟦精ᴿ/糖ᴼ/o⟧:【化】【PIV】Trisakarido, C 18 H 32 O 16, trovig^anta kun sakarozo en la suko de multaj plantoj, i.a. (interalie, inter aliaj) de sukerbeto; kromprodukto de la rafinado de betsukero.##偽分解(PIV正式分解)
 raflezi/o⟦草ᴿᶠ/o⟧:【植】【PIV】G. (Genro) (Rafflesia el rafleziacoj) de parazitaj, monoikaj plantoj sen-tigaj k senfoliaj, kun giganta floro, eliganta kadavran odoron; c^. (c^irkau^) 15 sp-oj (specioj) el U Malajzio, i.a. (interalie, inter aliaj) R. arnoldii, kies floro g^is 0,8 m diametra estas la plej granda en la mondo.
 ragtim/o:【楽】【PIV】1 Speco de muziko skribita, precipe por piano, naskig^inta en la kleraj nigraj komunumoj de S Usono, karakterizata de sinkopa traktado de Eu^ropdevena muziko, k ig^inta unu el la c^efaj fontoj de j^azo. 2 Peco de tia muziko: ragtimo konsistas g^enerale el kvar temoj 16-mezuraj.
@@ -56293,7 +56293,7 @@ tonsil/ektomi/o⟦扁桃ᵀ/除ᴱᴷ/o⟧:【医】【PIV】Fortranc^o de la pa
 tonus/o⟦张ᵀˢ/o⟧:【PIV】= tonio.
 topik/o⟦题ᵀᴾ/o⟧:【PIV】1 Parto de la retoriko, teorio de la g^eneralaj kategorioj, el kiuj oni povas tiri argumentojn. 2 En aserta frazo, la sintagmo reprezentanta tion, pri kio oni intencas aserti ion. Vd komento. 3【薬】 Medikamento aplikenda sur la tegumentojn.
 topik/ig/i⟦题ᵀᴾ/使/i⟧:【PIV】Transformi en topikon 2.
-topinambur/o⟦菊ᵀᴺ/o⟧:【植】【PIV】1 Tubera helianto. 2 La tubero de topinamburo 1, kiun oni kuiras kiel terpomon.
+topinambur/o⟦菊芋/o⟧:【植】【PIV】1 Tubera helianto. 2 La tubero de topinamburo 1, kiun oni kuiras kiel terpomon.
 topo/graf/i⟦地ᵀᴾ/记ᴳ/i⟧:【PIV】(tr (transitiva)) Skizi au^ desegni la surfacon de tereno au^ regionparto, k noti la mezurojn distancajn k angulajn necesajn, por povi poste fari grafikan desegnaj^on (planon).##偽分解
 topo/grafi/a⟦地ᵀᴾ/志ᴳ/a⟧:【PIV】Rilata al la topografio: topografia mezurado. Vd geodezio, takeometrio.##偽分解
 topo/log/o⟦地ᵀᴾ/学家/o⟧:【PIV】Specialisto pri topologio.##偽分解
