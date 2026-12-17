@@ -1,0 +1,821 @@
+{
+  "approval": "交唱と生物二属、五つの学問名",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-17",
+  "changes": [
+    {
+      "root": "antifon",
+      "old_k": "抗ᴬ声ᶠᴼ",
+      "new_k": "反ᴬ声ᶠᴼ",
+      "old_disp": "抗ᴬ声ᶠᴼ",
+      "new_disp": "反ᴬ声ᶠᴼ",
+      "old_row": {
+        "root": "antifon",
+        "kanji": "抗ᴬ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ声ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ声ᶠᴼ"
+      },
+      "new_row": {
+        "root": "antifon",
+        "kanji": "反ᴬ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ声ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ声ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "leptinotars",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴸᴺ",
+      "new_disp": "甲ᴸᴾ",
+      "old_row": {
+        "root": "leptinotars",
+        "kanji": "虫",
+        "id": "ln",
+        "id_super": "ᴸᴺ",
+        "disp": "虫ᴸᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "leptinotars",
+        "kanji": "甲",
+        "id": "lp",
+        "id_super": "ᴸᴾ",
+        "disp": "甲ᴸᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "lp",
+      "k_changed": true
+    },
+    {
+      "root": "dendrolag",
+      "old_k": "兽",
+      "new_k": "袋鼠",
+      "old_disp": "兽ᴰᴰ",
+      "new_disp": "袋鼠ᴰ",
+      "old_row": {
+        "root": "dendrolag",
+        "kanji": "兽",
+        "id": "dd",
+        "id_super": "ᴰᴰ",
+        "disp": "兽ᴰᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "dendrolag",
+        "kanji": "袋鼠",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "袋鼠ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "袋鼠"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "biologi",
+      "old_k": "生",
+      "new_k": "生ᴮᴼ学ᴸᴳ",
+      "old_disp": "生ᴮ",
+      "new_disp": "生ᴮᴼ学ᴸᴳ",
+      "old_row": {
+        "root": "biologi",
+        "kanji": "生",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "生ᴮ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "生"
+      },
+      "new_row": {
+        "root": "biologi",
+        "kanji": "生ᴮᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴼ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "生ᴮᴼ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "geografi",
+      "old_k": "地",
+      "new_k": "地ᴳ志ᴳ",
+      "old_disp": "地ᴳᴳ",
+      "new_disp": "地ᴳ志ᴳ",
+      "old_row": {
+        "root": "geografi",
+        "kanji": "地",
+        "id": "gg",
+        "id_super": "ᴳᴳ",
+        "disp": "地ᴳᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "地"
+      },
+      "new_row": {
+        "root": "geografi",
+        "kanji": "地ᴳ志ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "地ᴳ志ᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "地ᴳ志ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikologi",
+      "old_k": "心",
+      "new_k": "心ᴾˢ学ᴸᴳ",
+      "old_disp": "心ᴾ",
+      "new_disp": "心ᴾˢ学ᴸᴳ",
+      "old_row": {
+        "root": "psikologi",
+        "kanji": "心",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "心ᴾ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "心"
+      },
+      "new_row": {
+        "root": "psikologi",
+        "kanji": "心ᴾˢ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "心ᴾˢ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "zoologi",
+      "old_k": "兽",
+      "new_k": "兽ᶻ学ᴸᴳ",
+      "old_disp": "兽ᶻᴸ",
+      "new_disp": "兽ᶻ学ᴸᴳ",
+      "old_row": {
+        "root": "zoologi",
+        "kanji": "兽",
+        "id": "zl",
+        "id_super": "ᶻᴸ",
+        "disp": "兽ᶻᴸ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "zoologi",
+        "kanji": "兽ᶻ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "兽ᶻ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "兽ᶻ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ekologi",
+      "old_k": "态",
+      "new_k": "境ᴱ学ᴸᴳ",
+      "old_disp": "态ᴱ",
+      "new_disp": "境ᴱ学ᴸᴳ",
+      "old_row": {
+        "root": "ekologi",
+        "kanji": "态",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "态ᴱ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "态"
+      },
+      "new_row": {
+        "root": "ekologi",
+        "kanji": "境ᴱ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "境ᴱ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "境ᴱ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "antifon",
+    "leptinotars",
+    "dendrolag",
+    "biologi",
+    "geografi",
+    "psikologi",
+    "zoologi",
+    "ekologi"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "antifon": {
+      "root": "antifon",
+      "k": "反ᴬ声ᶠᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "leptinotars": {
+      "root": "leptinotars",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "11",
+      "E": "2.2",
+      "D": "5",
+      "P": "5"
+    },
+    "dendrolag": {
+      "root": "dendrolag",
+      "k": "袋鼠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "9",
+      "E": "0.375",
+      "D": "24",
+      "P": "5"
+    },
+    "biologi": {
+      "root": "biologi",
+      "k": "生ᴮᴼ学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "13",
+      "lat": "7",
+      "E": "0.5385",
+      "D": "13",
+      "P": "1.138"
+    },
+    "geografi": {
+      "root": "geografi",
+      "k": "地ᴳ志ᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "1.115"
+    },
+    "psikologi": {
+      "root": "psikologi",
+      "k": "心ᴾˢ学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "0.975"
+    },
+    "zoologi": {
+      "root": "zoologi",
+      "k": "兽ᶻ学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "1.789"
+    },
+    "ekologi": {
+      "root": "ekologi",
+      "k": "境ᴱ学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "22",
+      "lat": "7",
+      "E": "0.3182",
+      "D": "22",
+      "P": "2.105"
+    }
+  },
+  "expected_master_classification": {
+    "antifon": "piv",
+    "leptinotars": "piv",
+    "dendrolag": "piv",
+    "biologi": "content",
+    "geografi": "content",
+    "psikologi": "content",
+    "zoologi": "content",
+    "ekologi": "content"
+  },
+  "verification_controls": {
+    "psik": "心ᴾˢ",
+    "logi": "学ᴸᴳ",
+    "bi": "生ᴮᴵ",
+    "bio": "生ᴮᴼ",
+    "dialog": "话ᴰ",
+    "geo": "地ᴳ",
+    "zo": "兽ᶻ",
+    "valabi": "袋鼠ⱽ",
+    "fon": "底ᶠᴼ",
+    "anti": "抗ᴬ",
+    "grafi": "志ᴳ",
+    "eko": "境ᴱ",
+    "kiras": "甲",
+    "lagri": "甲ᴸ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "antifraz": "反ᴬ句",
+    "antikorp": "抗ᴬ体",
+    "antinomi": "反ᴬ律ᴺ",
+    "antistrof": "反ᴬ节ˢᵀ",
+    "lern": "学"
+  },
+  "explicit_keep": {
+    "dialog": "话ᴰ"
+  },
+  "retained_reasons": {
+    "dialog": "対話や対話篇を短く表せる。「通ᴰ话ᴸ」は電話を連想しやすく10画増える。通常の dialogo では dia と log が既に見えるので、独立指定では「话ᴰ」を残す。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {},
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 1475,
+      "learner_rendered_head": "amas/psik/o/logi/o⟦堆/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "amas/psikologi/o⟦堆/心ᴾ/o⟧"
+    },
+    {
+      "line": 2003,
+      "learner_rendered_head": "anti/fon/o⟦抗ᴬ/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "antifon/o⟦抗ᴬ声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 3749,
+      "learner_rendered_head": "bio/logi/a⟦生ᴮᴼ/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "biologi/a⟦生ᴮ/a⟧"
+    },
+    {
+      "line": 3750,
+      "learner_rendered_head": "bio/logi/a divers/ec/o⟦生ᴮᴼ/学ᴸᴳ/a 杂/性/o⟧",
+      "academic_rendered_head": "biologi/a divers/ec/o⟦生ᴮ/a 杂/性/o⟧"
+    },
+    {
+      "line": 3751,
+      "learner_rendered_head": "bio/logi/o⟦生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "biologi/o⟦生ᴮ/o⟧"
+    },
+    {
+      "line": 8272,
+      "learner_rendered_head": "eko/logi/a⟦境ᴱ/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "ekologi/a⟦态ᴱ/a⟧"
+    },
+    {
+      "line": 8273,
+      "learner_rendered_head": "eko/logi/ism/o⟦境ᴱ/学ᴸᴳ/主义/o⟧",
+      "academic_rendered_head": "ekologi/ism/o⟦态ᴱ/主义/o⟧"
+    },
+    {
+      "line": 8274,
+      "learner_rendered_head": "eko/logi/ist/o⟦境ᴱ/学ᴸᴳ/家/o⟧",
+      "academic_rendered_head": "ekologi/ist/o⟦态ᴱ/家/o⟧"
+    },
+    {
+      "line": 8275,
+      "learner_rendered_head": "eko/logi/o⟦境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "ekologi/o⟦态ᴱ/o⟧"
+    },
+    {
+      "line": 12816,
+      "learner_rendered_head": "geo/grafi/a⟦地ᴳ/志ᴳ/a⟧",
+      "academic_rendered_head": "geografi/a⟦地ᴳᴳ/a⟧"
+    },
+    {
+      "line": 12817,
+      "learner_rendered_head": "geo/grafi/a kart/o⟦地ᴳ/志ᴳ/a 卡/o⟧",
+      "academic_rendered_head": "geografi/a kart/o⟦地ᴳᴳ/a 卡/o⟧"
+    },
+    {
+      "line": 12818,
+      "learner_rendered_head": "geo/grafi/a latitud/o⟦地ᴳ/志ᴳ/a 纬/o⟧",
+      "academic_rendered_head": "geografi/a latitud/o⟦地ᴳᴳ/a 纬/o⟧"
+    },
+    {
+      "line": 12819,
+      "learner_rendered_head": "geo/grafi/o⟦地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "geografi/o⟦地ᴳᴳ/o⟧"
+    },
+    {
+      "line": 15311,
+      "learner_rendered_head": "infan/psik/o/logi/o⟦童/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "infan/psikologi/o⟦童/心ᴾ/o⟧"
+    },
+    {
+      "line": 18058,
+      "learner_rendered_head": "klinik/a psik/o/logi/o⟦诊/a 心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "klinik/a psikologi/o⟦诊/a 心ᴾ/o⟧"
+    },
+    {
+      "line": 25892,
+      "learner_rendered_head": "molekul/a bio/logi/o⟦分子/a 生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "molekul/a biologi/o⟦分子/a 生ᴮ/o⟧"
+    },
+    {
+      "line": 30507,
+      "learner_rendered_head": "plant/geo/grafi/o⟦植/地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "plant/geografi/o⟦植/地ᴳᴳ/o⟧"
+    },
+    {
+      "line": 31083,
+      "learner_rendered_head": "politik/a geo/grafi/o⟦政/a 地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "politik/a geografi/o⟦政/a 地ᴳᴳ/o⟧"
+    },
+    {
+      "line": 32581,
+      "learner_rendered_head": "psik/o/logi/a⟦心ᴾˢ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "psikologi/a⟦心ᴾ/a⟧"
+    },
+    {
+      "line": 32582,
+      "learner_rendered_head": "psik/o/logi/a milit/o⟦心ᴾˢ/o/学ᴸᴳ/a 战/o⟧",
+      "academic_rendered_head": "psikologi/a milit/o⟦心ᴾ/a 战/o⟧"
+    },
+    {
+      "line": 32583,
+      "learner_rendered_head": "psik/o/logi/a pri/skrib/o⟦心ᴾˢ/o/学ᴸᴳ/a 于/书ˢ/o⟧",
+      "academic_rendered_head": "psikologi/a pri/skrib/o⟦心ᴾ/a 于/书ˢ/o⟧"
+    },
+    {
+      "line": 32584,
+      "learner_rendered_head": "psik/o/logi/a roman/o⟦心ᴾˢ/o/学ᴸᴳ/a 小说/o⟧",
+      "academic_rendered_head": "psikologi/a roman/o⟦心ᴾ/a 小说/o⟧"
+    },
+    {
+      "line": 32585,
+      "learner_rendered_head": "psik/o/logi/o⟦心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psikologi/o⟦心ᴾ/o⟧"
+    },
+    {
+      "line": 44071,
+      "learner_rendered_head": "zo/o/logi/a⟦兽ᶻ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "zoologi/a⟦兽ᶻᴸ/a⟧"
+    },
+    {
+      "line": 44072,
+      "learner_rendered_head": "zo/o/logi/a g^arden/o⟦兽ᶻ/o/学ᴸᴳ/a 园/o⟧",
+      "academic_rendered_head": "zoologi/a g^arden/o⟦兽ᶻᴸ/a 园/o⟧"
+    },
+    {
+      "line": 44073,
+      "learner_rendered_head": "zo/o/logi/ist/o⟦兽ᶻ/o/学ᴸᴳ/家/o⟧",
+      "academic_rendered_head": "zoologi/ist/o⟦兽ᶻᴸ/家/o⟧"
+    },
+    {
+      "line": 44074,
+      "learner_rendered_head": "zo/o/logi/o⟦兽ᶻ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "zoologi/o⟦兽ᶻᴸ/o⟧"
+    },
+    {
+      "line": 46611,
+      "learner_rendered_head": "dendrolag/o⟦兽ᴰᴰ/o⟧",
+      "academic_rendered_head": "dendrolag/o⟦兽ᴰᴰ/o⟧"
+    },
+    {
+      "line": 51385,
+      "learner_rendered_head": "leptinotars/o⟦虫ᴸᴺ/o⟧",
+      "academic_rendered_head": "leptinotars/o⟦虫ᴸᴺ/o⟧"
+    },
+    {
+      "line": 57788,
+      "learner_rendered_head": "kosm/o/bio/logi/o⟦宇/o/生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "kosm/o/biologi/o⟦宇/o/生ᴮ/o⟧"
+    },
+    {
+      "line": 57789,
+      "learner_rendered_head": "radi/o/bio/logi/o⟦射ᴿ/o/生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "radi/o/biologi/o⟦射ᴿ/o/生ᴮ/o⟧"
+    },
+    {
+      "line": 58161,
+      "learner_rendered_head": "pale/o/eko/logi/o⟦古ᴾᴬ/o/境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "pale/o/ekologi/o⟦古ᴾᴬ/o/态ᴱ/o⟧"
+    },
+    {
+      "line": 58162,
+      "learner_rendered_head": "radi/o/eko/logi/o⟦射ᴿ/o/境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "radi/o/ekologi/o⟦射ᴿ/o/态ᴱ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "学問名の五つは12月13日の比較を踏まえ、独立語根でも構成が読める形を選んだ。既存の学習者版の分解と連結母音はそのまま。旧表記の「生ᴮ」「心ᴾ」を別の語根へ移さず、bi と psik の識別子を維持する。",
+    "leptinotars は当初の試算では lagri と読みが重なった。叶甲 の案も比較し、先に使われていた甲ᴸを守れる甲ᴸᴾを選んだ。dendrolag はカンガルー類を袋鼠でそろえる判断を受けて見直した。",
+    "antifon は応答の意味に限って「反ᴬ」を使う。単独の anti と antikorp の「抗ᴬ」は残す。",
+    "6月の検討では、zoologi に「动」一字では物足りないという声があり、「兽学」も一度了解された。その後、無印の「学」を lern に優先し、logi には「学ᴸᴳ」を使うことが確認された（過去プロンプト全記録_20260629.md の95・195・908・967～968行）。今回の表記「兽ᶻ学ᴸᴳ」はこの両方を生かす。",
+    "旧記録では五つの学問名は2,890語の基本語に入り、6月16日の本体は「生・地・心・兽・态」だった（_lens17_grounding_ledger.tsv と _lens19_stability_ledger.tsv）。一字で意味が立つときは短く、二字なら両方に意味を持たせるという方針 R1 に照らし、今回は分野と研究・記述の両方を読める形を選んだ。当時の個々の選択理由までは断定しない。",
+    "五語とも初期の正本（209d0b3）ですでに一字だった。7月14日の改訂（0adeec7）は学術版で漢字が付いていない語根1,507件を対象に、学習者版の分解に合わせて mikrobiologi＝微生学、biogeografi＝生地志 などを新設した。既存の割り当てを保つ方針で五語は対象外だったため、当時、各語の二字案を退けたとまではいえない。"
+  ],
+  "retired_identifiers": {
+    "leptinotars": {
+      "k": "虫",
+      "id": "ln",
+      "band": "piv",
+      "F": 1,
+      "P": -0.643
+    },
+    "dendrolag": {
+      "k": "兽",
+      "id": "dd",
+      "band": "piv",
+      "F": 1,
+      "P": 0.161
+    },
+    "biologi": {
+      "k": "生",
+      "id": "b",
+      "band": "basic",
+      "F": 0,
+      "P": 0.08
+    },
+    "geografi": {
+      "k": "地",
+      "id": "gg",
+      "band": "basic",
+      "F": 0,
+      "P": 0.2
+    },
+    "psikologi": {
+      "k": "心",
+      "id": "p",
+      "band": "basic",
+      "F": 0,
+      "P": -0.275
+    },
+    "zoologi": {
+      "k": "兽",
+      "id": "zl",
+      "band": "basic",
+      "F": 0,
+      "P": 0.909
+    },
+    "ekologi": {
+      "k": "态",
+      "id": "e",
+      "band": "basic",
+      "F": 0,
+      "P": 0.538
+    }
+  },
+  "retired_whole_displays": {
+    "抗ᴬ声ᶠᴼ": "antifon"
+  },
+  "reverse_compatibility": {
+    "抗ᴬ声ᶠᴼ": "antifon",
+    "虫ᴸᴺ": "leptinotars",
+    "兽ᴰᴰ": "dendrolag",
+    "生ᴮ": "biologi",
+    "地ᴳᴳ": "geografi",
+    "心ᴾ": "psikologi",
+    "兽ᶻᴸ": "zoologi",
+    "态ᴱ": "ekologi"
+  },
+  "edition_proofs": [
+    {
+      "line": 1475,
+      "learner_rendered_head": "amas/psik/o/logi/o⟦堆/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "amas/psikologi/o⟦堆/心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 2003,
+      "learner_rendered_head": "anti/fon/o⟦反ᴬ/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "antifon/o⟦反ᴬ声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 3749,
+      "learner_rendered_head": "bio/logi/a⟦生ᴮᴼ/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "biologi/a⟦生ᴮᴼ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 3750,
+      "learner_rendered_head": "bio/logi/a divers/ec/o⟦生ᴮᴼ/学ᴸᴳ/a 杂/性/o⟧",
+      "academic_rendered_head": "biologi/a divers/ec/o⟦生ᴮᴼ学ᴸᴳ/a 杂/性/o⟧"
+    },
+    {
+      "line": 3751,
+      "learner_rendered_head": "bio/logi/o⟦生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "biologi/o⟦生ᴮᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 8272,
+      "learner_rendered_head": "eko/logi/a⟦境ᴱ/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "ekologi/a⟦境ᴱ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 8273,
+      "learner_rendered_head": "eko/logi/ism/o⟦境ᴱ/学ᴸᴳ/主义/o⟧",
+      "academic_rendered_head": "ekologi/ism/o⟦境ᴱ学ᴸᴳ/主义/o⟧"
+    },
+    {
+      "line": 8274,
+      "learner_rendered_head": "eko/logi/ist/o⟦境ᴱ/学ᴸᴳ/家/o⟧",
+      "academic_rendered_head": "ekologi/ist/o⟦境ᴱ学ᴸᴳ/家/o⟧"
+    },
+    {
+      "line": 8275,
+      "learner_rendered_head": "eko/logi/o⟦境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "ekologi/o⟦境ᴱ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 12816,
+      "learner_rendered_head": "geo/grafi/a⟦地ᴳ/志ᴳ/a⟧",
+      "academic_rendered_head": "geografi/a⟦地ᴳ志ᴳ/a⟧"
+    },
+    {
+      "line": 12817,
+      "learner_rendered_head": "geo/grafi/a kart/o⟦地ᴳ/志ᴳ/a 卡/o⟧",
+      "academic_rendered_head": "geografi/a kart/o⟦地ᴳ志ᴳ/a 卡/o⟧"
+    },
+    {
+      "line": 12818,
+      "learner_rendered_head": "geo/grafi/a latitud/o⟦地ᴳ/志ᴳ/a 纬/o⟧",
+      "academic_rendered_head": "geografi/a latitud/o⟦地ᴳ志ᴳ/a 纬/o⟧"
+    },
+    {
+      "line": 12819,
+      "learner_rendered_head": "geo/grafi/o⟦地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "geografi/o⟦地ᴳ志ᴳ/o⟧"
+    },
+    {
+      "line": 15311,
+      "learner_rendered_head": "infan/psik/o/logi/o⟦童/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "infan/psikologi/o⟦童/心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 18058,
+      "learner_rendered_head": "klinik/a psik/o/logi/o⟦诊/a 心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "klinik/a psikologi/o⟦诊/a 心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 25892,
+      "learner_rendered_head": "molekul/a bio/logi/o⟦分子/a 生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "molekul/a biologi/o⟦分子/a 生ᴮᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 30507,
+      "learner_rendered_head": "plant/geo/grafi/o⟦植/地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "plant/geografi/o⟦植/地ᴳ志ᴳ/o⟧"
+    },
+    {
+      "line": 31083,
+      "learner_rendered_head": "politik/a geo/grafi/o⟦政/a 地ᴳ/志ᴳ/o⟧",
+      "academic_rendered_head": "politik/a geografi/o⟦政/a 地ᴳ志ᴳ/o⟧"
+    },
+    {
+      "line": 32581,
+      "learner_rendered_head": "psik/o/logi/a⟦心ᴾˢ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "psikologi/a⟦心ᴾˢ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 32582,
+      "learner_rendered_head": "psik/o/logi/a milit/o⟦心ᴾˢ/o/学ᴸᴳ/a 战/o⟧",
+      "academic_rendered_head": "psikologi/a milit/o⟦心ᴾˢ学ᴸᴳ/a 战/o⟧"
+    },
+    {
+      "line": 32583,
+      "learner_rendered_head": "psik/o/logi/a pri/skrib/o⟦心ᴾˢ/o/学ᴸᴳ/a 于/书ˢ/o⟧",
+      "academic_rendered_head": "psikologi/a pri/skrib/o⟦心ᴾˢ学ᴸᴳ/a 于/书ˢ/o⟧"
+    },
+    {
+      "line": 32584,
+      "learner_rendered_head": "psik/o/logi/a roman/o⟦心ᴾˢ/o/学ᴸᴳ/a 小说/o⟧",
+      "academic_rendered_head": "psikologi/a roman/o⟦心ᴾˢ学ᴸᴳ/a 小说/o⟧"
+    },
+    {
+      "line": 32585,
+      "learner_rendered_head": "psik/o/logi/o⟦心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psikologi/o⟦心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 44071,
+      "learner_rendered_head": "zo/o/logi/a⟦兽ᶻ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "zoologi/a⟦兽ᶻ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 44072,
+      "learner_rendered_head": "zo/o/logi/a g^arden/o⟦兽ᶻ/o/学ᴸᴳ/a 园/o⟧",
+      "academic_rendered_head": "zoologi/a g^arden/o⟦兽ᶻ学ᴸᴳ/a 园/o⟧"
+    },
+    {
+      "line": 44073,
+      "learner_rendered_head": "zo/o/logi/ist/o⟦兽ᶻ/o/学ᴸᴳ/家/o⟧",
+      "academic_rendered_head": "zoologi/ist/o⟦兽ᶻ学ᴸᴳ/家/o⟧"
+    },
+    {
+      "line": 44074,
+      "learner_rendered_head": "zo/o/logi/o⟦兽ᶻ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "zoologi/o⟦兽ᶻ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 46611,
+      "learner_rendered_head": "dendrolag/o⟦袋鼠ᴰ/o⟧",
+      "academic_rendered_head": "dendrolag/o⟦袋鼠ᴰ/o⟧"
+    },
+    {
+      "line": 51385,
+      "learner_rendered_head": "leptinotars/o⟦甲ᴸᴾ/o⟧",
+      "academic_rendered_head": "leptinotars/o⟦甲ᴸᴾ/o⟧"
+    },
+    {
+      "line": 57788,
+      "learner_rendered_head": "kosm/o/bio/logi/o⟦宇/o/生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "kosm/o/biologi/o⟦宇/o/生ᴮᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 57789,
+      "learner_rendered_head": "radi/o/bio/logi/o⟦射ᴿ/o/生ᴮᴼ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "radi/o/biologi/o⟦射ᴿ/o/生ᴮᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 58161,
+      "learner_rendered_head": "pale/o/eko/logi/o⟦古ᴾᴬ/o/境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "pale/o/ekologi/o⟦古ᴾᴬ/o/境ᴱ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 58162,
+      "learner_rendered_head": "radi/o/eko/logi/o⟦射ᴿ/o/境ᴱ/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "radi/o/ekologi/o⟦射ᴿ/o/境ᴱ学ᴸᴳ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "antifon": "交唱、交唱句。ギリシャ語の「声を返す」に沿って「反ᴬ」を応答、「声ᶠᴼ」を音声の手掛かりにする。antistrof と「反ᴬ」を共用し、3画減る。",
+    "leptinotars": "コロラドハムシを含む甲虫の属。かたい前ばねを思わせる「甲」で仲間を示す。「叶甲」まで書かず、甲ᴸ は lagri に残し、leptinotars の l と p で区別する。",
+    "dendrolag": "キノボリカンガルー属。makrop、kanguru、valabi と同じ「袋鼠」でカンガルーの仲間だと示す。「袋」は育児嚢を表し、「鼠」は既成の呼び名の一部。木に登る習性は語釈で伝える。",
+    "biologi": "生物学。生命を表す bio の「生ᴮᴼ」と学問を表す logi の「学ᴸᴳ」を組み合わせる。biolog の「生ᴮᴼ学家」とも対応する。旧表記「生ᴮ」の読みを守るため bi は「生ᴮᴵ」のまま。",
+    "geografi": "地理、地理学。geo の「地ᴳ」は大地、grafi の「志ᴳ」は書き記すこと。両方に付いた ᴳ はそれぞれの語を示す。biogeografi の「生ᴮᴼ地ᴳ志ᴳ」ともそろう。",
+    "psikologi": "心理学、心理。心を表す psik の「心ᴾˢ」と、学問の logi「学ᴸᴳ」を並べる。psikolog の「心ᴾˢ学家」と対応する。通常の psikologio にはつなぎの o が残る。",
+    "zoologi": "動物学。zo の「兽ᶻ」はここでは動物一般を示す。logi の「学ᴸᴳ」を続けると、zoolog の「兽ᶻ学家」と同じ組み立てが見える。通常の zoologio ではつなぎの o を残す。",
+    "ekologi": "生態学。eko の「境ᴱ」は生き物を取り巻く環境、logi の「学ᴸᴳ」は研究分野を示す。短い「态ᴱ」には生態を連想できる利点もあるが、ekolog の「境ᴱ学家」との対応を優先した。"
+  },
+  "references": {
+    "antifon": "https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Antiphon",
+    "leptinotars": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/60300.html",
+    "dendrolag": "https://ielc.libguides.com/c.php?g=692961&p=4908620",
+    "geografi": "https://education.nationalgeographic.org/resource/history-of-geography/"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_anticiklon_piral_and_five_followup_20261217.json": "6cdc6582717f27d6f29c1d842e0dad5401b999a6fa4170f571c4aad408ce2b8e"
+  }
+}

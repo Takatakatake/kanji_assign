@@ -920,7 +920,7 @@
   verbesin       菊ⱽ         F=1     piv     
   verbezen       菊ⱽᶻ        F=1     piv     
 
-【虫】 68件
+【虫】 67件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -975,7 +975,6 @@
   krizop         虫ᴷᶻ        F=1     piv     
   lig^e          虫ᴸᴳ̂       F=1     piv     
   libel          虫ᴸᴸ        F=1     piv     
-  leptinotars    虫ᴸᴺ        F=1     piv     
   lept           虫ᴸᴾ        F=1     piv     
   melo           虫ᴹ         F=1     piv     
   mant           虫ᴹᴺ        F=1     piv     
@@ -1109,11 +1108,10 @@
   tremel         茸ᵀᴹ        F=1     piv     
   volvariel      茸ⱽᴸ        F=1     piv     
 
-【兽】 42件
+【兽】 40件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
-  zoologi        兽ᶻᴸ        F=0     basic   
   civet          兽ᶜᴵ        F=1     pejvo   
   galeopitek     兽ᴳᴸ        F=1     pejvo   
   genot          兽ᴳᴺ        F=1     pejvo   
@@ -1130,7 +1128,6 @@
   boselaf        兽ᴮᴸ        F=1     piv     
   civetikt       兽ᶜ         F=1     piv     
   dazip          兽ᴰᴬ        F=1     piv     
-  dendrolag      兽ᴰᴰ        F=1     piv     
   dazipod        兽ᴰᶻ        F=1     piv     
   ekidn          兽ᴱᴰ        F=1     piv     
   eh^idn         兽ᴱᴴ̂       F=1     piv     
@@ -1342,7 +1339,7 @@
   titi           猴ᵀ         F=1     piv     
   tarsi          猴ᵀᴿ        F=1     piv     
 
-【甲】 25件
+【甲】 26件
   kiras          甲          F=15    pejvo   
   skarab         甲ˢ         F=13    pejvo   
   metil          甲ᴹ         F=7     pejvo   
@@ -1352,6 +1349,7 @@
   harpal         甲ᴴ         F=1     pejvo   
   koleopter      甲ᴷᴸ        F=1     pejvo   
   lagri          甲ᴸ         F=1     pejvo   
+  leptinotars    甲ᴸᴾ        F=1     piv
   melolont       甲ᴹᴸ        F=1     pejvo   
   blapt          甲ᴮᴾ        F=1     piv     
   buprest        甲ᴮᴿ        F=1     piv     
@@ -1864,10 +1862,9 @@
   pinastr        松ᴾˢ        F=1     piv     
   strob          松ˢ         F=1     piv     
 
-【生】 9件
+【生】 8件
   nask           生          F=68    basic   
   okaz           生ᴼ         F=28    basic   
-  biologi        生ᴮ         F=0     basic   
   gen            生ᴳ         F=65    sci     
   bio            生ᴮᴼ        F=44    sci     
   bi             生ᴮᴵ        F=20    pejvo   
@@ -3152,10 +3149,9 @@
   kromat         色ᴷᴿ        F=15    pejvo   
   erot           色ᴱᴿ        F=5     piv     性愛・エロス
 
-【心】 5件
+【心】 4件
   kor            心          F=62    basic   
   mens           心ᴹ         F=16    basic   
-  psikologi      心ᴾ         F=0     basic   
   psik           心ᴾˢ        F=37    sci     
   kardi          心ᴷᴰ        F=18    sci     
 
@@ -3271,11 +3267,10 @@
   aline          段ᴬ         F=4     pejvo   
   metamer        段ᴹ         F=2     piv     
 
-【地】 5件
+【地】 4件
   ter            地          F=142   basic   
   geo            地ᴳ         F=49    pref    
   teren          地ᵀᴺ        F=14    basic   
-  geografi       地ᴳᴳ        F=0     basic   
   topo           地ᵀᴾ        F=8     pejvo   
 
 【中】 5件
@@ -5568,10 +5563,11 @@
   histerez       滞ᴴ         F=3     pejvo   
   staz           滞ˢᶻ        F=8     piv     【医】停滞・止血
 
-【袋鼠】 3件
+【袋鼠】 4件
   makrop         袋鼠         F=2     pejvo   
   kanguru        袋鼠ᴷ        F=2     pejvo   
   valabi         袋鼠ⱽ        F=1     piv     
+  dendrolag      袋鼠ᴰ       F=1     piv
 
 【大豆】 3件
   soj            大豆         F=10    pejvo   
@@ -6218,10 +6214,9 @@
   trud           强ᵀ         F=34    basic   
   emfaz          强ᴱ         F=3     basic   
 
-【态】 3件
+【态】 2件
   stat           态          F=41    basic   
   aci            态ᴬ         F=1     suf     
-  ekologi        态ᴱ         F=0     basic   
 
 【总】 3件
   sum            总          F=19    basic   
