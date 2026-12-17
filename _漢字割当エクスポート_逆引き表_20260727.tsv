@@ -701,12 +701,12 @@ kuri疗	kuriterapi	語根表
 光ᶠ化学	fotokemi	語根表	
 光ᶠ合ˢ	fotosintez	語根表	
 光ᶠ向ᵀ主义	fototropism	語根表	
+光ᶠ子ᴼ	foton	語根表	
 光ᶠ球ˢ	fotosfer	語根表	
 光ᶠ疗	fototerapi	語根表	
 光ᶠ胞	fotoc^el	語根表	
 光ᶠ计ᴹ	fotometr	語根表	
 光ᶠ计ᴹᵀ	fotometri	語根表	
-光子	foton	語根表	
 光学	optik	語根表	
 光环	au^reol	語根表	
 光疗	lumterapi	語根表	
@@ -4343,6 +4343,7 @@ kuri疗	kuriterapi	語根表
 松植ᶠ	pinofit	語根表	
 松茸	macutak	語根表	
 松香	kolofon	語根表	
+松鸡	tetraon	語根表	
 松鸦	garol	語根表	
 松鼠	sciur	語根表	
 松鼠ᶻ	zizel	語根表	
@@ -5852,11 +5853,13 @@ kuri疗	kuriterapi	語根表
 甲ᴱ	elafr	語根表	
 甲ᴳ	geotrup	語根表	
 甲ᴴ	harpal	語根表	
+甲ᴵ	ip	語根表	
 甲ᴷˢ	ksestobi	語根表	
 甲ᴷᴮ	karab	語根表	
 甲ᴷᴷ	kokcinel	語根表	
 甲ᴷᴸ	koleopter	語根表	
 甲ᴷᴹ	kalosom	語根表	
+甲ᴷᴺ	kantarid	語根表	
 甲ᴷᴾ	kopris	語根表	
 甲ᴸ	lagri	語根表	
 甲ᴸᴾ	leptinotars	語根表	
@@ -5892,7 +5895,7 @@ kuri疗	kuriterapi	語根表
 电型	elektrotip	語根表	
 电型ᴱᴵ	elektrotipi	語根表	
 电声ᶠᴼ	elektrofon	語根表	
-电子	elektron	語根表	
+电子ᴼ	elektron	語根表	
 电感	induktanc	語根表	
 电极	elektrod	語根表	
 电流	kurent	語根表	
@@ -8386,11 +8389,9 @@ kuri疗	kuriterapi	語根表
 虫ᴳᴿ	gordi	語根表	
 虫ᴵᴰ	iksod	語根表	
 虫ᴵᴷ	ikneu^mon	語根表	
-虫ᴵᴾ	ip	語根表	
 虫ᴷ	koral	語根表	
 虫ᴷᴷ	koriks	語根表	
 虫ᴷᴹ	komatul	語根表	
-虫ᴷᴺ	kantarid	語根表	
 虫ᴷᶻ	krizop	語根表	
 虫ᴸ	lau^s	語根表	
 虫ᴸᴮ	lumbrik	語根表	
@@ -8407,7 +8408,6 @@ kuri疗	kuriterapi	語根表
 虫ᴼᴷ	oksiur	語根表	
 虫ᴼᴷ杀	oksiuricid	語根表	
 虫ᴾ	pedik	語根表	
-虫ᵀᴮ	taban	語根表	
 虫ᵀᴳ	trogi	語根表	
 虫ᵀᴹ	trombidi	語根表	
 虫ᵀᴾ	tipul	語根表	
@@ -8558,6 +8558,7 @@ kuri疗	kuriterapi	語根表
 蝇ᴰ	drozofil	語根表	
 蝇ᴳ	glosin	語根表	
 蝇ᴼ	ojstr	語根表	
+蝇ᵀ	taban	語根表	
 蝇ᶜ	cece	語根表	
 蝇子草	silen	語根表	
 蝉	cikad	語根表	
@@ -9012,7 +9013,6 @@ kuri疗	kuriterapi	語根表
 贝ᴳ	gujdak	語根表	
 贝ᴷᴿ	korbikul	語根表	
 贝ᴸ	limne	語根表	
-贝ᴸᴸ	lolig	語根表	
 贝ᴸᵀ	litorin	語根表	
 贝ᴹ	mureks	語根表	
 贝ᴹᴸ	meleagren	語根表	
@@ -9051,7 +9051,7 @@ kuri疗	kuriterapi	語根表
 质ᴹ	materi	語根表	
 质体	plastid	語根表	
 质子	prot	語根表	
-质子子	proton	語根表	
+质子子ᴼ	proton	語根表	
 质数	prim	語根表	
 质询	interpelaci	語根表	
 贩	brokant	語根表	
@@ -9291,7 +9291,7 @@ kuri疗	kuriterapi	語根表
 远动ᴷᶻ	telekinez	語根表	
 远声	telefoni	語根表	
 远声ᶠᴼ	telefon	語根表	
-远复	telekopi	語根表	
+远复ᴷ	telekopi	語根表	
 远影ᶠ	telefilm	語根表	
 远征	ekspedici	語根表	
 远志ᴳ	telegrafi	語根表	
@@ -9498,9 +9498,11 @@ kuri疗	kuriterapi	語根表
 野餐	piknik	語根表	
 野鸡	bonazi	語根表	
 野鸡ᴾ	poliplektr	語根表	
+野鸡ᴾᴿ	perdrik	語根表	
 野鸡ᵀ	tetra	語根表	
 野鸡ᵁ	urogal	語根表	
 野鸡ᶠ	fazan	語根表	
+野鸡ᶠᴿ	frankolin	語根表	
 量	kvant	語根表	
 量ᴰ	doz	語根表	
 量ᴰ学ᴸᴳ	dozologi	語根表	
@@ -10297,6 +10299,7 @@ kuri疗	kuriterapi	語根表
 鱼ᴸ	labr	語根表	
 鱼ᴸᴶ	lojt	語根表	
 鱼ᴸᴷ	labrak	語根表	
+鱼ᴸᴸ	lolig	語根表	
 鱼ᴸᴾ	lampetr	語根表	
 鱼ᴸᵀ	latimeri	語根表	
 鱼ᴸᵁ̆	leu^cisk	語根表	
@@ -10464,7 +10467,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴾ	paru	語根表	
 鸟ᴾˢ	perisore	語根表	
 鸟ᴾᴬ	platale	語根表	
-鸟ᴾᴰ	perdrik	語根表	
 鸟ᴾᴱ	pterokl	語根表	
 鸟ᴾᴵ	pirokorak	語根表	
 鸟ᴾᴷ	pinikol	語根表	
@@ -10486,7 +10488,6 @@ kuri疗	kuriterapi	語根表
 鸟ᵀᴷ	tinunkol	語根表	
 鸟ᵀᴺ	tinam	語根表	
 鸟ᵀᴿ	tring	語根表	
-鸟ᵀᵀ	tetraon	語根表	
 鸟ᵁ	upup	語根表	
 鸟ᵁᴿ	uri	語根表	
 鸟ᶜ	cikoni	語根表	
@@ -10498,7 +10499,6 @@ kuri疗	kuriterapi	語根表
 鸟ᶜᵁ	cirku	語根表	
 鸟ᶠ	fitis	語根表	
 鸟ᶠᴬ	falarop	語根表	
-鸟ᶠᴷ	frankolin	語根表	
 鸟ᶠᴸ	fulmar	語根表	
 鸟ᶠᴺ	fenikur	語根表	
 鸟ᶠᴿ	falaropod	語根表	

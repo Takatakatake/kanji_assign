@@ -1,0 +1,960 @@
+{
+  "approval": "粒子名、ファクシミリと七つの生物名",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-17",
+  "changes": [
+    {
+      "root": "lolig",
+      "old_k": "贝",
+      "new_k": "鱼",
+      "old_disp": "贝ᴸᴸ",
+      "new_disp": "鱼ᴸᴸ",
+      "old_row": {
+        "root": "lolig",
+        "kanji": "贝",
+        "id": "ll",
+        "id_super": "ᴸᴸ",
+        "disp": "贝ᴸᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "贝"
+      },
+      "new_row": {
+        "root": "lolig",
+        "kanji": "鱼",
+        "id": "ll",
+        "id_super": "ᴸᴸ",
+        "disp": "鱼ᴸᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "ll",
+      "k_changed": true
+    },
+    {
+      "root": "telekopi",
+      "old_k": "远复",
+      "new_k": "远复ᴷ",
+      "old_disp": "远复",
+      "new_disp": "远复ᴷ",
+      "old_row": {
+        "root": "telekopi",
+        "kanji": "远复",
+        "id": "",
+        "id_super": "",
+        "disp": "远复",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远复"
+      },
+      "new_row": {
+        "root": "telekopi",
+        "kanji": "远复ᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "远复ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远复ᴷ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ip",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴵᴾ",
+      "new_disp": "甲ᴵ",
+      "old_row": {
+        "root": "ip",
+        "kanji": "虫",
+        "id": "ip",
+        "id_super": "ᴵᴾ",
+        "disp": "虫ᴵᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "ip",
+        "kanji": "甲",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "甲ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "i",
+      "k_changed": true
+    },
+    {
+      "root": "kantarid",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴷᴺ",
+      "new_disp": "甲ᴷᴺ",
+      "old_row": {
+        "root": "kantarid",
+        "kanji": "虫",
+        "id": "kn",
+        "id_super": "ᴷᴺ",
+        "disp": "虫ᴷᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "kantarid",
+        "kanji": "甲",
+        "id": "kn",
+        "id_super": "ᴷᴺ",
+        "disp": "甲ᴷᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "kn",
+      "k_changed": true
+    },
+    {
+      "root": "proton",
+      "old_k": "质子子",
+      "new_k": "质子子ᴼ",
+      "old_disp": "质子子",
+      "new_disp": "质子子ᴼ",
+      "old_row": {
+        "root": "proton",
+        "kanji": "质子子",
+        "id": "",
+        "id_super": "",
+        "disp": "质子子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "质子子"
+      },
+      "new_row": {
+        "root": "proton",
+        "kanji": "质子子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "质子子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "质子子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "elektron",
+      "old_k": "电子",
+      "new_k": "电子ᴼ",
+      "old_disp": "电子",
+      "new_disp": "电子ᴼ",
+      "old_row": {
+        "root": "elektron",
+        "kanji": "电子",
+        "id": "",
+        "id_super": "",
+        "disp": "电子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电子"
+      },
+      "new_row": {
+        "root": "elektron",
+        "kanji": "电子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "电子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "foton",
+      "old_k": "光子",
+      "new_k": "光ᶠ子ᴼ",
+      "old_disp": "光子",
+      "new_disp": "光ᶠ子ᴼ",
+      "old_row": {
+        "root": "foton",
+        "kanji": "光子",
+        "id": "",
+        "id_super": "",
+        "disp": "光子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "光子"
+      },
+      "new_row": {
+        "root": "foton",
+        "kanji": "光ᶠ子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "光ᶠ子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "光ᶠ子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "taban",
+      "old_k": "虫",
+      "new_k": "蝇",
+      "old_disp": "虫ᵀᴮ",
+      "new_disp": "蝇ᵀ",
+      "old_row": {
+        "root": "taban",
+        "kanji": "虫",
+        "id": "tb",
+        "id_super": "ᵀᴮ",
+        "disp": "虫ᵀᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "taban",
+        "kanji": "蝇",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "蝇ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蝇"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "perdrik",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᴾᴰ",
+      "new_disp": "野鸡ᴾᴿ",
+      "old_row": {
+        "root": "perdrik",
+        "kanji": "鸟",
+        "id": "pd",
+        "id_super": "ᴾᴰ",
+        "disp": "鸟ᴾᴰ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "perdrik",
+        "kanji": "野鸡",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "野鸡ᴾᴿ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "野鸡"
+      },
+      "new_id": "pr",
+      "k_changed": true
+    },
+    {
+      "root": "frankolin",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᶠᴷ",
+      "new_disp": "野鸡ᶠᴿ",
+      "old_row": {
+        "root": "frankolin",
+        "kanji": "鸟",
+        "id": "fk",
+        "id_super": "ᶠᴷ",
+        "disp": "鸟ᶠᴷ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "frankolin",
+        "kanji": "野鸡",
+        "id": "fr",
+        "id_super": "ᶠᴿ",
+        "disp": "野鸡ᶠᴿ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "野鸡"
+      },
+      "new_id": "fr",
+      "k_changed": true
+    },
+    {
+      "root": "tetraon",
+      "old_k": "鸟",
+      "new_k": "松鸡",
+      "old_disp": "鸟ᵀᵀ",
+      "new_disp": "松鸡",
+      "old_row": {
+        "root": "tetraon",
+        "kanji": "鸟",
+        "id": "tt",
+        "id_super": "ᵀᵀ",
+        "disp": "鸟ᵀᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "tetraon",
+        "kanji": "松鸡",
+        "id": "",
+        "id_super": "",
+        "disp": "松鸡",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "松鸡"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "lolig",
+    "telekopi",
+    "ip",
+    "kantarid",
+    "proton",
+    "elektron",
+    "foton",
+    "taban",
+    "perdrik",
+    "frankolin",
+    "tetraon"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "lolig": {
+      "root": "lolig",
+      "k": "鱼",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "5"
+    },
+    "telekopi": {
+      "root": "telekopi",
+      "k": "远复ᴷ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "5"
+    },
+    "ip": {
+      "root": "ip",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "2",
+      "E": "0.4",
+      "D": "5",
+      "P": "-0.313"
+    },
+    "kantarid": {
+      "root": "kantarid",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "5"
+    },
+    "proton": {
+      "root": "proton",
+      "k": "质子子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "6",
+      "E": "0.4286",
+      "D": "14",
+      "P": "5"
+    },
+    "elektron": {
+      "root": "elektron",
+      "k": "电子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "8",
+      "E": "1",
+      "D": "8",
+      "P": "5"
+    },
+    "foton": {
+      "root": "foton",
+      "k": "光ᶠ子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "5"
+    },
+    "taban": {
+      "root": "taban",
+      "k": "蝇",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "5",
+      "E": "0.3571",
+      "D": "14",
+      "P": "0.600"
+    },
+    "perdrik": {
+      "root": "perdrik",
+      "k": "野鸡",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "18",
+      "lat": "7",
+      "E": "0.3889",
+      "D": "18",
+      "P": "0.585"
+    },
+    "frankolin": {
+      "root": "frankolin",
+      "k": "野鸡",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "18",
+      "lat": "9",
+      "E": "0.5",
+      "D": "18",
+      "P": "5"
+    },
+    "tetraon": {
+      "root": "tetraon",
+      "k": "松鸡",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "15",
+      "lat": "7",
+      "E": "0.4667",
+      "D": "15",
+      "P": "0.667"
+    }
+  },
+  "expected_master_classification": {
+    "lolig": "content",
+    "telekopi": "piv",
+    "ip": "piv",
+    "kantarid": "piv",
+    "proton": "piv",
+    "elektron": "piv",
+    "foton": "piv",
+    "taban": "pejvo",
+    "perdrik": "content",
+    "frankolin": "pejvo",
+    "tetraon": "pejvo"
+  },
+  "verification_controls": {
+    "tetra": "野鸡ᵀ",
+    "poliplektr": "野鸡ᴾ",
+    "kalmar": "鱼ᴷᴹ",
+    "fot": "拍",
+    "on": "分",
+    "ripet": "复",
+    "kopi": "复ᴷ",
+    "labr": "鱼ᴸ",
+    "prot": "质子",
+    "antiproton": "反ᴬ质子子ᴼ",
+    "termoelektron": "热ᵀ电子ᴼ",
+    "kiras": "甲",
+    "bonazi": "野鸡",
+    "kok": "鸡",
+    "urogal": "野鸡ᵁ",
+    "tele": "远",
+    "fazan": "野鸡ᶠ",
+    "pin": "松",
+    "muŝ": "蝇"
+  },
+  "explicit_keep": {
+    "poliplektr": "野鸡ᴾ",
+    "tetra": "野鸡ᵀ",
+    "urogal": "野鸡ᵁ"
+  },
+  "retained_reasons": {
+    "poliplektr": "キジ科の既存の識別子 ᴾ を perdrik に渡さない。",
+    "tetra": "エゾライチョウの別名。bonazi の無印と数詞接頭辞の 四ᵀᴬ も保つ。",
+    "urogal": "既存の種の読みを保ち、属を表す tetraon と区別する。"
+  },
+  "fixed_identifier_group": "野鸡",
+  "retained_group_identifiers": [
+    {
+      "root": "poliplektr",
+      "new_k": "野鸡",
+      "new_id": "p"
+    },
+    {
+      "root": "tetra",
+      "new_k": "野鸡",
+      "new_id": "t"
+    },
+    {
+      "root": "fazan",
+      "new_k": "野鸡",
+      "new_id": "f"
+    },
+    {
+      "root": "urogal",
+      "new_k": "野鸡",
+      "new_id": "u"
+    }
+  ],
+  "base_owners": {
+    "野鸡": "bonazi"
+  },
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 8937,
+      "learner_rendered_head": "elektr/on/a⟦电/子ᴼ/a⟧",
+      "academic_rendered_head": "elektron/a⟦电子/a⟧"
+    },
+    {
+      "line": 8938,
+      "learner_rendered_head": "elektr/on/a fask/o⟦电/子ᴼ/a 束/o⟧",
+      "academic_rendered_head": "elektron/a fask/o⟦电子/a 束/o⟧"
+    },
+    {
+      "line": 8939,
+      "learner_rendered_head": "elektr/on/a fornel/o⟦电/子ᴼ/a 炉ᶠᴸ/o⟧",
+      "academic_rendered_head": "elektron/a fornel/o⟦电子/a 炉ᶠᴸ/o⟧"
+    },
+    {
+      "line": 8940,
+      "learner_rendered_head": "elektr/on/a mikro/skop/o⟦电/子ᴼ/a 微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "elektron/a mikroskop/o⟦电子/a 微镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 8941,
+      "learner_rendered_head": "elektr/on/a s^el/o⟦电/子ᴼ/a 壳/o⟧",
+      "academic_rendered_head": "elektron/a s^el/o⟦电子/a 壳/o⟧"
+    },
+    {
+      "line": 8942,
+      "learner_rendered_head": "elektr/on/a tub/o⟦电/子ᴼ/a 管/o⟧",
+      "academic_rendered_head": "elektron/a tub/o⟦电子/a 管/o⟧"
+    },
+    {
+      "line": 8949,
+      "learner_rendered_head": "elektr/on/kanon/o⟦电/子ᴼ/炮/o⟧",
+      "academic_rendered_head": "elektron/kanon/o⟦电子/炮/o⟧"
+    },
+    {
+      "line": 8950,
+      "learner_rendered_head": "elektr/on/o⟦电/子ᴼ/o⟧",
+      "academic_rendered_head": "elektron/o⟦电子/o⟧"
+    },
+    {
+      "line": 8951,
+      "learner_rendered_head": "elektr/on/tub/o⟦电/子ᴼ/管/o⟧",
+      "academic_rendered_head": "elektron/tub/o⟦电子/管/o⟧"
+    },
+    {
+      "line": 8952,
+      "learner_rendered_head": "elektr/on/volt/o⟦电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "elektron/volt/o⟦电子/volt/o⟧"
+    },
+    {
+      "line": 11925,
+      "learner_rendered_head": "fot/on/o⟦光ᶠ/子ᴼ/o⟧",
+      "academic_rendered_head": "foton/o⟦光子/o⟧"
+    },
+    {
+      "line": 12008,
+      "learner_rendered_head": "frankolin/o⟦鸟ᶠᴷ/o⟧",
+      "academic_rendered_head": "frankolin/o⟦鸟ᶠᴷ/o⟧"
+    },
+    {
+      "line": 12887,
+      "learner_rendered_head": "giga/elektr/on/volt/o⟦giga/电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "giga/elektron/volt/o⟦giga/电子/volt/o⟧"
+    },
+    {
+      "line": 16999,
+      "learner_rendered_head": "kantarid/o⟦虫ᴷᴺ/o⟧",
+      "academic_rendered_head": "kantarid/o⟦虫ᴷᴺ/o⟧"
+    },
+    {
+      "line": 18932,
+      "learner_rendered_head": "kondukt/a elektr/on/o⟦导ᴷᵀ/a 电/子ᴼ/o⟧",
+      "academic_rendered_head": "kondukt/a elektron/o⟦导ᴷᵀ/a 电子/o⟧"
+    },
+    {
+      "line": 21975,
+      "learner_rendered_head": "liber/a elektr/on/o⟦自由/a 电/子ᴼ/o⟧",
+      "academic_rendered_head": "liber/a elektron/o⟦自由/a 电子/o⟧"
+    },
+    {
+      "line": 22504,
+      "learner_rendered_head": "lolig/o⟦贝ᴸᴸ/o⟧",
+      "academic_rendered_head": "lolig/o⟦贝ᴸᴸ/o⟧"
+    },
+    {
+      "line": 24796,
+      "learner_rendered_head": "mega/elektr/on/volt/o⟦百万ᴹᴳ/电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "mega/elektron/volt/o⟦百万ᴹᴳ/电子/volt/o⟧"
+    },
+    {
+      "line": 29921,
+      "learner_rendered_head": "perdrik/o⟦鸟ᴾᴰ/o⟧",
+      "academic_rendered_head": "perdrik/o⟦鸟ᴾᴰ/o⟧"
+    },
+    {
+      "line": 32431,
+      "learner_rendered_head": "prot/on/o⟦质子/子ᴼ/o⟧",
+      "academic_rendered_head": "proton/o⟦质子子/o⟧"
+    },
+    {
+      "line": 39714,
+      "learner_rendered_head": "taban/o⟦虫ᵀᴮ/o⟧",
+      "academic_rendered_head": "taban/o⟦虫ᵀᴮ/o⟧"
+    },
+    {
+      "line": 40502,
+      "learner_rendered_head": "tetraon/o⟦鸟ᵀᵀ/o⟧",
+      "academic_rendered_head": "tetraon/o⟦鸟ᵀᵀ/o⟧"
+    },
+    {
+      "line": 49537,
+      "learner_rendered_head": "ip/o⟦虫ᴵᴾ/o⟧",
+      "academic_rendered_head": "ip/o⟦虫ᴵᴾ/o⟧"
+    },
+    {
+      "line": 49967,
+      "learner_rendered_head": "kantarid/in/o⟦虫ᴷᴺ/in/o⟧",
+      "academic_rendered_head": "kantaridin/o"
+    },
+    {
+      "line": 55846,
+      "learner_rendered_head": "taban/ed/oj⟦虫ᵀᴮ/科ᴱ/oj⟧",
+      "academic_rendered_head": "taban/ed/oj⟦虫ᵀᴮ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 56141,
+      "learner_rendered_head": "tetraon/ed/oj⟦鸟ᵀᵀ/科ᴱ/oj⟧",
+      "academic_rendered_head": "tetraon/ed/oj⟦鸟ᵀᵀ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 58182,
+      "learner_rendered_head": "valent/elektr/on/o⟦价ⱽ/电/子ᴼ/o⟧",
+      "academic_rendered_head": "valent/elektron/o⟦价ⱽ/电子/o⟧"
+    },
+    {
+      "line": 59885,
+      "learner_rendered_head": "elektr/on/mikro/skop/o⟦电/子ᴼ/微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "elektron/mikro/skop/o⟦电子/微/镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 59886,
+      "learner_rendered_head": "fot/on/mikro/skop/o⟦光ᶠ/子ᴼ/微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "foton/mikro/skop/o⟦光子/微/镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 60313,
+      "learner_rendered_head": "rok/perdrik/o⟦岩/鸟ᴾᴰ/o⟧",
+      "academic_rendered_head": "rok/perdrik/o⟦岩/鸟ᴾᴰ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "松鸡o": {
+      "fixed": "pinkoko",
+      "current": "tetraono"
+    }
+  },
+  "decision_history": [
+    "イカの仲間の「鱼」は呼び名からの連想。甲虫の「甲」と同じように、すべてが分類を表すわけではない。",
+    "粒子名の「子ᴼ」はこの語群での -on の手掛かり。通常変換での構成要素を独立した語根でも読めるようにした。",
+    "frankolin は7月11日に識別子の数字を使わずに済むようになり、鳥の群に戻した経緯がある。今回はキジ科を示す既存の二字を使う。",
+    "tetraon は12月14日の照合対象。今回の採用は 松鸡。従来の 松鸡o を読むときは固定旧版で pinkoko、新版では tetraono に戻る。"
+  ],
+  "retired_identifiers": {
+    "lolig": {
+      "k": "贝",
+      "id": "ll",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "ip": {
+      "k": "虫",
+      "id": "ip",
+      "band": "piv",
+      "F": 1,
+      "P": -0.193
+    },
+    "kantarid": {
+      "k": "虫",
+      "id": "kn",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "taban": {
+      "k": "虫",
+      "id": "tb",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.343
+    },
+    "perdrik": {
+      "k": "鸟",
+      "id": "pd",
+      "band": "pejvo",
+      "F": 2,
+      "P": -1.019
+    },
+    "frankolin": {
+      "k": "鸟",
+      "id": "fk",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "tetraon": {
+      "k": "鸟",
+      "id": "tt",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.613
+    }
+  },
+  "retired_whole_displays": {
+    "远复": "telekopi",
+    "质子子": "proton",
+    "电子": "elektron",
+    "光子": "foton"
+  },
+  "reverse_compatibility": {
+    "贝ᴸᴸ": "lolig",
+    "远复": "telekopi",
+    "虫ᴵᴾ": "ip",
+    "虫ᴷᴺ": "kantarid",
+    "质子子": "proton",
+    "电子": "elektron",
+    "光子": "foton",
+    "虫ᵀᴮ": "taban",
+    "鸟ᴾᴰ": "perdrik",
+    "鸟ᶠᴷ": "frankolin",
+    "鸟ᵀᵀ": "tetraon"
+  },
+  "edition_proofs": [
+    {
+      "line": 8937,
+      "learner_rendered_head": "elektr/on/a⟦电/子ᴼ/a⟧",
+      "academic_rendered_head": "elektron/a⟦电子ᴼ/a⟧"
+    },
+    {
+      "line": 8938,
+      "learner_rendered_head": "elektr/on/a fask/o⟦电/子ᴼ/a 束/o⟧",
+      "academic_rendered_head": "elektron/a fask/o⟦电子ᴼ/a 束/o⟧"
+    },
+    {
+      "line": 8939,
+      "learner_rendered_head": "elektr/on/a fornel/o⟦电/子ᴼ/a 炉ᶠᴸ/o⟧",
+      "academic_rendered_head": "elektron/a fornel/o⟦电子ᴼ/a 炉ᶠᴸ/o⟧"
+    },
+    {
+      "line": 8940,
+      "learner_rendered_head": "elektr/on/a mikro/skop/o⟦电/子ᴼ/a 微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "elektron/a mikroskop/o⟦电子ᴼ/a 微镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 8941,
+      "learner_rendered_head": "elektr/on/a s^el/o⟦电/子ᴼ/a 壳/o⟧",
+      "academic_rendered_head": "elektron/a s^el/o⟦电子ᴼ/a 壳/o⟧"
+    },
+    {
+      "line": 8942,
+      "learner_rendered_head": "elektr/on/a tub/o⟦电/子ᴼ/a 管/o⟧",
+      "academic_rendered_head": "elektron/a tub/o⟦电子ᴼ/a 管/o⟧"
+    },
+    {
+      "line": 8949,
+      "learner_rendered_head": "elektr/on/kanon/o⟦电/子ᴼ/炮/o⟧",
+      "academic_rendered_head": "elektron/kanon/o⟦电子ᴼ/炮/o⟧"
+    },
+    {
+      "line": 8950,
+      "learner_rendered_head": "elektr/on/o⟦电/子ᴼ/o⟧",
+      "academic_rendered_head": "elektron/o⟦电子ᴼ/o⟧"
+    },
+    {
+      "line": 8951,
+      "learner_rendered_head": "elektr/on/tub/o⟦电/子ᴼ/管/o⟧",
+      "academic_rendered_head": "elektron/tub/o⟦电子ᴼ/管/o⟧"
+    },
+    {
+      "line": 8952,
+      "learner_rendered_head": "elektr/on/volt/o⟦电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "elektron/volt/o⟦电子ᴼ/volt/o⟧"
+    },
+    {
+      "line": 11925,
+      "learner_rendered_head": "fot/on/o⟦光ᶠ/子ᴼ/o⟧",
+      "academic_rendered_head": "foton/o⟦光ᶠ子ᴼ/o⟧"
+    },
+    {
+      "line": 12008,
+      "learner_rendered_head": "frankolin/o⟦野鸡ᶠᴿ/o⟧",
+      "academic_rendered_head": "frankolin/o⟦野鸡ᶠᴿ/o⟧"
+    },
+    {
+      "line": 12887,
+      "learner_rendered_head": "giga/elektr/on/volt/o⟦giga/电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "giga/elektron/volt/o⟦giga/电子ᴼ/volt/o⟧"
+    },
+    {
+      "line": 16999,
+      "learner_rendered_head": "kantarid/o⟦甲ᴷᴺ/o⟧",
+      "academic_rendered_head": "kantarid/o⟦甲ᴷᴺ/o⟧"
+    },
+    {
+      "line": 18932,
+      "learner_rendered_head": "kondukt/a elektr/on/o⟦导ᴷᵀ/a 电/子ᴼ/o⟧",
+      "academic_rendered_head": "kondukt/a elektron/o⟦导ᴷᵀ/a 电子ᴼ/o⟧"
+    },
+    {
+      "line": 21975,
+      "learner_rendered_head": "liber/a elektr/on/o⟦自由/a 电/子ᴼ/o⟧",
+      "academic_rendered_head": "liber/a elektron/o⟦自由/a 电子ᴼ/o⟧"
+    },
+    {
+      "line": 22504,
+      "learner_rendered_head": "lolig/o⟦鱼ᴸᴸ/o⟧",
+      "academic_rendered_head": "lolig/o⟦鱼ᴸᴸ/o⟧"
+    },
+    {
+      "line": 24796,
+      "learner_rendered_head": "mega/elektr/on/volt/o⟦百万ᴹᴳ/电/子ᴼ/volt/o⟧",
+      "academic_rendered_head": "mega/elektron/volt/o⟦百万ᴹᴳ/电子ᴼ/volt/o⟧"
+    },
+    {
+      "line": 29921,
+      "learner_rendered_head": "perdrik/o⟦野鸡ᴾᴿ/o⟧",
+      "academic_rendered_head": "perdrik/o⟦野鸡ᴾᴿ/o⟧"
+    },
+    {
+      "line": 32431,
+      "learner_rendered_head": "prot/on/o⟦质子/子ᴼ/o⟧",
+      "academic_rendered_head": "proton/o⟦质子子ᴼ/o⟧"
+    },
+    {
+      "line": 39714,
+      "learner_rendered_head": "taban/o⟦蝇ᵀ/o⟧",
+      "academic_rendered_head": "taban/o⟦蝇ᵀ/o⟧"
+    },
+    {
+      "line": 40502,
+      "learner_rendered_head": "tetraon/o⟦松鸡/o⟧",
+      "academic_rendered_head": "tetraon/o⟦松鸡/o⟧"
+    },
+    {
+      "line": 49537,
+      "learner_rendered_head": "ip/o⟦甲ᴵ/o⟧",
+      "academic_rendered_head": "ip/o⟦甲ᴵ/o⟧"
+    },
+    {
+      "line": 49967,
+      "learner_rendered_head": "kantarid/in/o⟦甲ᴷᴺ/in/o⟧",
+      "academic_rendered_head": "kantaridin/o"
+    },
+    {
+      "line": 55846,
+      "learner_rendered_head": "taban/ed/oj⟦蝇ᵀ/科ᴱ/oj⟧",
+      "academic_rendered_head": "taban/ed/oj⟦蝇ᵀ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 56141,
+      "learner_rendered_head": "tetraon/ed/oj⟦松鸡/科ᴱ/oj⟧",
+      "academic_rendered_head": "tetraon/ed/oj⟦松鸡/科ᴱ/oj⟧"
+    },
+    {
+      "line": 58182,
+      "learner_rendered_head": "valent/elektr/on/o⟦价ⱽ/电/子ᴼ/o⟧",
+      "academic_rendered_head": "valent/elektron/o⟦价ⱽ/电子ᴼ/o⟧"
+    },
+    {
+      "line": 59885,
+      "learner_rendered_head": "elektr/on/mikro/skop/o⟦电/子ᴼ/微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "elektron/mikro/skop/o⟦电子ᴼ/微/镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 59886,
+      "learner_rendered_head": "fot/on/mikro/skop/o⟦光ᶠ/子ᴼ/微/镜ˢᴷ/o⟧",
+      "academic_rendered_head": "foton/mikro/skop/o⟦光ᶠ子ᴼ/微/镜ˢᴷ/o⟧"
+    },
+    {
+      "line": 60313,
+      "learner_rendered_head": "rok/perdrik/o⟦岩/野鸡ᴾᴿ/o⟧",
+      "academic_rendered_head": "rok/perdrik/o⟦岩/野鸡ᴾᴿ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "lolig": "ヤリイカの仲間。軟体動物だが、魚の字を使う「墨魚」のように姿や呼び名から覚えられる。既存の kalmar と魚の字を共用し、labr の 鱼ᴸ を保つ。",
+    "telekopi": "遠くに写しを送るファクシミリ。tele の 远 と kopi の 复ᴷ を通常の語根分解と同じ形で使う。",
+    "ip": "キクイムシの Ips 属。甲虫であることを甲で示し、虫の群で必要だった二文字の識別子も一文字にできる。",
+    "kantarid": "ミドリゲンセイはツチハンミョウ科の甲虫。ᴷᴺ を残して甲虫の仲間を示す。",
+    "proton": "陽子。prot の 质子 と、粒子名の -on に対応する 子ᴼ を重ねる。二つの子には別々の役割があり、antiproton ともそろう。",
+    "elektron": "電子。電気を示す 电 と、粒子名の -on を示す 子ᴼ を結ぶ。termoelektron の後半ともそろう。",
+    "foton": "光子。光を表す fot の 光ᶠ と、粒子名の -on の 子ᴼ をともに使う。写真を撮る fot と分数の on の表記は保つ。",
+    "taban": "アブ属 Tabanus はハエ目アブ科。ハナアブ科の sirfed などと同様に、ハエの仲間を 蝇 で示す。",
+    "perdrik": "ヤマウズラ属。より広くイワシャコ属なども指すため、キジ科の野鳥を示す 野鸡 を共用し、先にある 野鸡ᴾ と区別する。",
+    "frankolin": "シャコ属。キジ科の野鳥を 野鸡 で示し、fazan の 野鸡ᶠ と読み分ける。",
+    "tetraon": "ライチョウ類の Tetrao 属。松林の連想と「西方松鸡」「黑嘴松鸡」の呼び名を生かし、よく似た綴りの tetra と区別する。"
+  },
+  "references": {
+    "ip": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=114936",
+    "kantarid": "https://iberfauna.mncn.csic.es/showficha.aspx?idtax=19911&rank=T",
+    "taban": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=131527",
+    "perdrik": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=C013A20E7F91419D",
+    "frankolin": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=8DC52868B277C89B&lang=EN",
+    "tetraon": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=117B69091564DBC1"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_indikator_nautik_followup_20261217.json": "f0ad48537b658839ea6a5cc3e3f6607aeef85fb84937d2eb866d09b7603c8f06"
+  }
+}
