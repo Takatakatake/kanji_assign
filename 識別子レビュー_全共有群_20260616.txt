@@ -920,7 +920,7 @@
   verbesin       菊ⱽ         F=1     piv     
   verbezen       菊ⱽᶻ        F=1     piv     
 
-【虫】 67件
+【虫】 64件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -954,8 +954,6 @@
   antedon        虫ᴬᵀ        F=1     piv     
   aleu^rod       虫ᴬᵁ̆       F=1     piv     
   alveolin       虫ᴬⱽ        F=1     piv     
-  brah^in        虫ᴮᴴ̂       F=1     piv     
-  brakin         虫ᴮᴿ        F=1     piv     
   bostrik        虫ᴮˢ        F=1     piv     
   c^ik           虫ᶜ̂        F=1     piv     
   cecidomi       虫ᶜᴰ        F=1     piv     
@@ -976,7 +974,6 @@
   lig^e          虫ᴸᴳ̂       F=1     piv     
   libel          虫ᴸᴸ        F=1     piv     
   lept           虫ᴸᴾ        F=1     piv     
-  melo           虫ᴹ         F=1     piv     
   mant           虫ᴹᴺ        F=1     piv     
   nepa           虫ᴺ         F=1     piv     
   nere           虫ᴺᴱ        F=1     piv     
@@ -1108,7 +1105,7 @@
   tremel         茸ᵀᴹ        F=1     piv     
   volvariel      茸ⱽᴸ        F=1     piv     
 
-【兽】 40件
+【兽】 37件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1123,9 +1120,7 @@
   besti          兽ᴮᴵ        F=2     piv     野獣
   procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
   agvara         兽ᴬᴳ        F=1     piv     
-  alcelaf        兽ᴬᴸ        F=1     piv     
   armadel        兽ᴬᴿ        F=1     piv     
-  boselaf        兽ᴮᴸ        F=1     piv     
   civetikt       兽ᶜ         F=1     piv     
   dazip          兽ᴰᴬ        F=1     piv     
   dazipod        兽ᴰᶻ        F=1     piv     
@@ -1145,7 +1140,6 @@
   martes         兽ᴹᵀ        F=1     piv     
   nazu           兽ᴺ         F=1     piv     
   okapi          兽ᴼᴷ        F=1     piv     
-  tragelaf       兽ᵀᴳ        F=1     piv     
   tamandu        兽ᵀᴹ        F=1     piv     
   viver          兽ⱽ         F=1     piv     
   zibet          兽ᶻᴮ        F=1     piv     
@@ -1339,7 +1333,7 @@
   titi           猴ᵀ         F=1     piv     
   tarsi          猴ᵀᴿ        F=1     piv     
 
-【甲】 26件
+【甲】 29件
   kiras          甲          F=15    pejvo   
   skarab         甲ˢ         F=13    pejvo   
   metil          甲ᴹ         F=7     pejvo   
@@ -1366,6 +1360,9 @@
   ksestobi       甲ᴷˢ        F=1     piv     
   nekrofor       甲ᴺ         F=1     piv     
   tenebri        甲ᵀ         F=1     piv     
+  brakin         甲ᴮᴷ        F=1     piv
+  brah^in        甲ᴮᴴ̂       F=1     piv
+  melo           甲ᴹᴼ        F=1     piv
 
 【藻】 23件
   alg            藻          F=14    basic   
@@ -1927,14 +1924,13 @@
   terafoz        蛛ᵀ         F=1     piv     
   tegenari       蛛ᵀᴳ        F=1     piv     
 
-【节】 9件
+【节】 8件
   diet           节          F=10    basic   
   silab          节ˢ         F=23    basic   
   artik          节ᴬ         F=19    basic   
   strof          节ˢᵀ        F=3     basic   
   artr           节ᴬᴿ        F=9     pejvo   
   gangli         节ᴳ         F=3     pejvo   
-  dietik         节ᴰᴷ        F=2     piv     食餌療法学
   ganglion       节ᴳᴺ        F=1     piv     
   knot           节ᴷ         F=1     piv     
 
@@ -4454,11 +4450,14 @@
   galinol        秧鸡ᴳ        F=1     pejvo   
   galinul        秧鸡ᴳᵁ       F=1     pejvo   
 
-【羚】 4件
+【羚】 7件
   c^am           羚          F=3     pejvo   
   antilop        羚ᴬ         F=2     pejvo   
   gazel          羚ᴳ         F=2     pejvo   
   gnu            羚ᴳᴺ        F=1     pejvo   
+  alcelaf        羚ᴬᴸ        F=1     piv
+  boselaf        羚ᴮ         F=1     piv
+  tragelaf       羚ᵀ         F=1     piv
 
 【艾】 4件
   moks           艾          F=4     pejvo   

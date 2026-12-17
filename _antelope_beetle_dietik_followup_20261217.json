@@ -1,0 +1,505 @@
+{
+  "approval": "アンテロープ類と甲虫、食事法の研究",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-17",
+  "changes": [
+    {
+      "root": "alcelaf",
+      "old_k": "兽",
+      "new_k": "羚",
+      "old_disp": "兽ᴬᴸ",
+      "new_disp": "羚ᴬᴸ",
+      "old_row": {
+        "root": "alcelaf",
+        "kanji": "兽",
+        "id": "al",
+        "id_super": "ᴬᴸ",
+        "disp": "兽ᴬᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "alcelaf",
+        "kanji": "羚",
+        "id": "al",
+        "id_super": "ᴬᴸ",
+        "disp": "羚ᴬᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "羚"
+      },
+      "new_id": "al",
+      "k_changed": true
+    },
+    {
+      "root": "boselaf",
+      "old_k": "兽",
+      "new_k": "羚",
+      "old_disp": "兽ᴮᴸ",
+      "new_disp": "羚ᴮ",
+      "old_row": {
+        "root": "boselaf",
+        "kanji": "兽",
+        "id": "bl",
+        "id_super": "ᴮᴸ",
+        "disp": "兽ᴮᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "boselaf",
+        "kanji": "羚",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "羚ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "羚"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "tragelaf",
+      "old_k": "兽",
+      "new_k": "羚",
+      "old_disp": "兽ᵀᴳ",
+      "new_disp": "羚ᵀ",
+      "old_row": {
+        "root": "tragelaf",
+        "kanji": "兽",
+        "id": "tg",
+        "id_super": "ᵀᴳ",
+        "disp": "兽ᵀᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "tragelaf",
+        "kanji": "羚",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "羚ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "羚"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "brakin",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴮᴿ",
+      "new_disp": "甲ᴮᴷ",
+      "old_row": {
+        "root": "brakin",
+        "kanji": "虫",
+        "id": "br",
+        "id_super": "ᴮᴿ",
+        "disp": "虫ᴮᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "brakin",
+        "kanji": "甲",
+        "id": "bk",
+        "id_super": "ᴮᴷ",
+        "disp": "甲ᴮᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "bk",
+      "k_changed": true
+    },
+    {
+      "root": "brah^in",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴮᴴ̂",
+      "new_disp": "甲ᴮᴴ̂",
+      "old_row": {
+        "root": "brah^in",
+        "kanji": "虫",
+        "id": "bĥ",
+        "id_super": "ᴮᴴ̂",
+        "disp": "虫ᴮᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "brah^in",
+        "kanji": "甲",
+        "id": "bĥ",
+        "id_super": "ᴮᴴ̂",
+        "disp": "甲ᴮᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "bĥ",
+      "k_changed": true
+    },
+    {
+      "root": "melo",
+      "old_k": "虫",
+      "new_k": "甲",
+      "old_disp": "虫ᴹ",
+      "new_disp": "甲ᴹᴼ",
+      "old_row": {
+        "root": "melo",
+        "kanji": "虫",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "虫ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "melo",
+        "kanji": "甲",
+        "id": "mo",
+        "id_super": "ᴹᴼ",
+        "disp": "甲ᴹᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "甲"
+      },
+      "new_id": "mo",
+      "k_changed": true
+    },
+    {
+      "root": "dietik",
+      "old_k": "节",
+      "new_k": "节学ᴵ",
+      "old_disp": "节ᴰᴷ",
+      "new_disp": "节学ᴵ",
+      "old_row": {
+        "root": "dietik",
+        "kanji": "节",
+        "id": "dk",
+        "id_super": "ᴰᴷ",
+        "disp": "节ᴰᴷ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "节"
+      },
+      "new_row": {
+        "root": "dietik",
+        "kanji": "节学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "节学ᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "节学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "alcelaf",
+    "boselaf",
+    "tragelaf",
+    "brakin",
+    "brah^in",
+    "melo",
+    "dietik"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {
+    "indikator": "指ᴵᵀ",
+    "nau^tik": "航ᴺᵁ̆"
+  },
+  "expected_priority_rows": {
+    "alcelaf": {
+      "root": "alcelaf",
+      "k": "羚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "boselaf": {
+      "root": "boselaf",
+      "k": "羚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "tragelaf": {
+      "root": "tragelaf",
+      "k": "羚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "5"
+    },
+    "brakin": {
+      "root": "brakin",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "6",
+      "E": "1.2",
+      "D": "5",
+      "P": "5"
+    },
+    "brah^in": {
+      "root": "brah^in",
+      "k": "甲",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "6",
+      "E": "1.2",
+      "D": "5",
+      "P": "5"
+    },
+    "melo": {
+      "root": "melo",
+      "k": "甲",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "4",
+      "E": "0.8",
+      "D": "5",
+      "P": "5"
+    },
+    "dietik": {
+      "root": "dietik",
+      "k": "节学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "13",
+      "lat": "6",
+      "E": "0.4615",
+      "D": "13",
+      "P": "0.063"
+    }
+  },
+  "expected_master_classification": {
+    "alcelaf": "piv",
+    "boselaf": "piv",
+    "tragelaf": "piv",
+    "brakin": "piv",
+    "brah^in": "piv",
+    "melo": "piv",
+    "dietik": "content"
+  },
+  "verification_controls": {
+    "c^am": "羚",
+    "antilop": "羚ᴬ",
+    "gazel": "羚ᴳ",
+    "gnu": "羚ᴳᴺ",
+    "kiras": "甲",
+    "buprest": "甲ᴮᴿ",
+    "lagri": "甲ᴸ",
+    "leptinotars": "甲ᴸᴾ",
+    "melolont": "甲ᴹᴸ",
+    "metil": "甲ᴹ",
+    "mel": "鼠ᴹᴸ",
+    "met": "置",
+    "diet": "节",
+    "ik": "学ᴵ",
+    "indikator": "指ᴵᵀ",
+    "nau^tik": "航ᴺᵁ̆",
+    "hipokastan": "木ᴴˢ",
+    "hipokas^tan": "马栗"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "retained_group_identifiers": [],
+  "base_owners": {},
+  "reserved_component_identifiers": {
+    "甲": [
+      "me"
+    ]
+  },
+  "component_readings": {
+    "甲ᴹᴱ": "met"
+  },
+  "prior_edition_proofs": [
+    {
+      "line": 44710,
+      "learner_rendered_head": "alcelaf/o⟦兽ᴬᴸ/o⟧",
+      "academic_rendered_head": "alcelaf/o⟦兽ᴬᴸ/o⟧"
+    },
+    {
+      "line": 45989,
+      "learner_rendered_head": "boselaf/o⟦兽ᴮᴸ/o⟧",
+      "academic_rendered_head": "boselaf/o⟦兽ᴮᴸ/o⟧"
+    },
+    {
+      "line": 46013,
+      "learner_rendered_head": "brah^in/o⟦虫ᴮᴴ̂/o⟧",
+      "academic_rendered_head": "brah^in/o⟦虫ᴮᴴ̂/o⟧"
+    },
+    {
+      "line": 46018,
+      "learner_rendered_head": "brakin/o⟦虫ᴮᴿ/o⟧",
+      "academic_rendered_head": "brakin/o⟦虫ᴮᴿ/o⟧"
+    },
+    {
+      "line": 51879,
+      "learner_rendered_head": "melo/o⟦虫ᴹ/o⟧",
+      "academic_rendered_head": "melo/o⟦虫ᴹ/o⟧"
+    },
+    {
+      "line": 56343,
+      "learner_rendered_head": "tragelaf/o⟦兽ᵀᴳ/o⟧",
+      "academic_rendered_head": "tragelaf/o⟦兽ᵀᴳ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "羚はウシ科のアンテロープ類の手掛かり。シカ科を示す鹿とは区別する。無印は ĉam のまま。",
+    "甲は甲虫の手掛かり。無印の kiras と既存の識別子を保つ。旧表記の復元用に「甲ᴹᴱ」を予約する。",
+    "dietiko と dietikisto は既に diet と ik に分解されている。この分解を保って、独立語根にも同じ表記を使う。indikator と naŭtik は引き続き検討中。"
+  ],
+  "retired_identifiers": {
+    "alcelaf": {
+      "k": "兽",
+      "id": "al",
+      "band": "piv",
+      "F": 1,
+      "P": 0.216
+    },
+    "boselaf": {
+      "k": "兽",
+      "id": "bl",
+      "band": "piv",
+      "F": 1,
+      "P": 0.216
+    },
+    "tragelaf": {
+      "k": "兽",
+      "id": "tg",
+      "band": "piv",
+      "F": 1,
+      "P": 0.189
+    },
+    "brakin": {
+      "k": "虫",
+      "id": "br",
+      "band": "piv",
+      "F": 1,
+      "P": -0.393
+    },
+    "brah^in": {
+      "k": "虫",
+      "id": "bĥ",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "melo": {
+      "k": "虫",
+      "id": "m",
+      "band": "piv",
+      "F": 1,
+      "P": -0.293
+    },
+    "dietik": {
+      "k": "节",
+      "id": "dk",
+      "band": "piv",
+      "F": 2,
+      "P": -0.959
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "兽ᴬᴸ": "alcelaf",
+    "兽ᴮᴸ": "boselaf",
+    "兽ᵀᴳ": "tragelaf",
+    "虫ᴮᴿ": "brakin",
+    "虫ᴮᴴ̂": "brah^in",
+    "虫ᴹ": "melo",
+    "节ᴰᴷ": "dietik"
+  },
+  "edition_proofs": [
+    {
+      "line": 44710,
+      "learner_rendered_head": "alcelaf/o⟦羚ᴬᴸ/o⟧",
+      "academic_rendered_head": "alcelaf/o⟦羚ᴬᴸ/o⟧"
+    },
+    {
+      "line": 45989,
+      "learner_rendered_head": "boselaf/o⟦羚ᴮ/o⟧",
+      "academic_rendered_head": "boselaf/o⟦羚ᴮ/o⟧"
+    },
+    {
+      "line": 46013,
+      "learner_rendered_head": "brah^in/o⟦甲ᴮᴴ̂/o⟧",
+      "academic_rendered_head": "brah^in/o⟦甲ᴮᴴ̂/o⟧"
+    },
+    {
+      "line": 46018,
+      "learner_rendered_head": "brakin/o⟦甲ᴮᴷ/o⟧",
+      "academic_rendered_head": "brakin/o⟦甲ᴮᴷ/o⟧"
+    },
+    {
+      "line": 51879,
+      "learner_rendered_head": "melo/o⟦甲ᴹᴼ/o⟧",
+      "academic_rendered_head": "melo/o⟦甲ᴹᴼ/o⟧"
+    },
+    {
+      "line": 56343,
+      "learner_rendered_head": "tragelaf/o⟦羚ᵀ/o⟧",
+      "academic_rendered_head": "tragelaf/o⟦羚ᵀ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "alcelaf": "ハーテビースト属。PIV でアンテロープの仲間とされる。羚は antilop などと共用でき、画数も上付きも変わらない。",
+    "boselaf": "ニルガイ。中国語名「大蓝羚」の羚で、ウシ科のアンテロープの一種と分かる。上付きは頭文字の ᴮ に短縮した。",
+    "tragelaf": "ブッシュバックなどを含む林羚属。ほかのアンテロープ類と同じ羚を使い、頭文字の ᵀ だけで区別する。",
+    "brakin": "ホソクビゴミムシ属。PIV の学名表記 Brachynus は Brachinus を指す。硬い前ばねを思い起こせる甲で一画減る。甲ᴮᴿ は buprest に残し、ᴮᴷ とする。",
+    "brah^in": "PIV では brakin の異綴り。同じ甲虫なので甲でそろえ、ĥ の字上符を残して甲ᴮᴴ̂ と書く。",
+    "melo": "ツチハンミョウ属 Meloe。甲虫の甲と、語根の頭と末尾の ᴹᴼ を使う。甲ᴹ は metil、甲ᴹᴸ は melolont、旧表記 甲ᴹᴱ は met のために残す。昆虫の meloo とアナグマの melo を区別する。",
+    "dietik": "食事法とその治療効果を研究する学問。食事を節する diet の「节」と、学問を示す ik の「学ᴵ」を合わせ、独立指定でも dietiko と同じ構成が分かる。"
+  },
+  "references": {
+    "alcelaf": "https://animaldiversity.org/accounts/Alcelaphus_buselaphus/",
+    "boselaf": "https://animaldiversity.org/accounts/Boselaphus_tragocamelus/",
+    "tragelaf": "https://animaldiversity.org/accounts/Tragelaphus_scriptus/",
+    "brakin": "https://hyoka.nenv.k.u-tokyo.ac.jp/ground_beetle_zukan/11_kubihoso/62/",
+    "brah^in": "https://www.zin.ru/Animalia/Coleoptera/pdf/lindroth_1974_handbooks_identification_british_insects_carabidae.pdf#page=139",
+    "melo": "https://www.ffpri.go.jp/tmk/midokoro/tanhou/11november/tutihan.html"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_antifon_logi_and_animals_followup_20261217.json": "2b5177fc7d4cb095f597466a1fb3d79994b1caa64ebe9c7bd8864b95b3e4382b"
+  }
+}
