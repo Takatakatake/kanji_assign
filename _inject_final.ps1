@@ -32,6 +32,17 @@ if(-not $antiOpposite -or ($antiOpposite + (DispGet 'fraz')) -cne (DispGet 'anti
   throw 'Learner anti/fraz and scholarly antifraz displays disagree'
 }
 $hsep['anti/fraz/o'] = @{anti=$antiOpposite}
+# Keep boundaries in the learner edition. The wing sense of plan and the Greek
+# letter sense of delt are confined to the following three headwords.
+if ((DispGet 'plan') -cne '划' -or (DispGet 'delt') -cne '三角洲' -or
+    ((DispGet 'mono') + (DispGet 'plane')) -cne (DispGet 'monoplan') -or
+    ($hsep['bi/plan/o']['bi'] + (DispGet 'plane')) -cne (DispGet 'biplan') -or
+    ('三角' + (DispGet 'oid')) -cne (DispGet 'deltoid')) {
+  throw 'Unexpected wing, bi or delta reading'
+}
+$hsep['mono/plan/o'] = @{plan=(DispGet 'plane')}
+$hsep['bi/plan/o']['plan'] = (DispGet 'plane')
+$hsep['delt/oid/o'] = @{delt='三角'}
 # Keep tri/lob/it/oj segmented in the learner dictionary. Only this fossil name uses 虫 here.
 if(((DispGet 'tri') + (DispGet 'lob') + (DispGet 'insekt')) -cne (DispGet 'trilobit') -or (DispGet 'it') -cne '受'){
   throw 'Learner trilobite display or the ordinary participle changed'

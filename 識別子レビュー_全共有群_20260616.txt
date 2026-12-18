@@ -368,7 +368,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 242件
+【木】 241件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -587,7 +587,6 @@
   sorbus         木ˢᴮ        F=1     piv     
   sapind         木ˢᴰ        F=1     piv     
   semekarp       木ˢᴱ        F=1     piv     
-  sekvoj         木ˢᴱᴷ       F=1     piv     
   sofor          木ˢᶠ        F=1     piv     
   skin           木ˢᴷ        F=1     piv     
   sterkuli       木ˢᴸ        F=1     piv     
@@ -612,7 +611,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 128件
+【鸟】 124件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -650,7 +649,6 @@
   alced          鸟ᴬᴰ        F=1     piv     
   agami          鸟ᴬᴳ        F=1     piv     
   antus          鸟ᴬᴺ        F=1     piv     
-  alektor        鸟ᴬᴿ        F=1     piv     
   au^k           鸟ᴬᵁ̆       F=1     piv     
   avocet         鸟ᴬⱽ        F=1     piv     
   bobolink       鸟ᴮᴮ        F=1     piv     
@@ -711,7 +709,6 @@
   mergul         鸟ᴹᴳ        F=1     piv     
   nandu          鸟ᴺ         F=1     piv     
   nucifrag       鸟ᴺᶜ        F=1     piv     
-  neofron        鸟ᴺᶠ        F=1     piv     
   nikte          鸟ᴺᴷ        F=1     piv     
   numeni         鸟ᴺᴹ        F=1     piv     
   platale        鸟ᴾᴬ        F=1     piv     
@@ -719,11 +716,9 @@
   pterokl        鸟ᴾᴱ        F=1     piv     
   pufin          鸟ᴾᶠ        F=1     piv     
   pirokorak      鸟ᴾᴵ        F=1     piv     
-  pinikol        鸟ᴾᴷ        F=1     piv     
   pronel         鸟ᴾᴺ        F=1     piv     
   porfiri        鸟ᴾᴼ        F=1     piv     
   pipi           鸟ᴾᴾ        F=1     piv     
-  pirul          鸟ᴾᴿ        F=1     piv     
   perisore       鸟ᴾˢ        F=1     piv     
   petrel         鸟ᴾᵀ        F=1     piv     
   ptilonorink    鸟ᴾᵀᴵ       F=1     piv     
@@ -1753,7 +1748,7 @@
   kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
   s^malc         脂ˢ̂        F=2     piv     ラード
 
-【雀】 10件
+【雀】 11件
   alaŭd          雀          F=6     basic   
   paser          雀ᴾ         F=5     basic   
   kanari         雀ᴷ         F=4     basic   
@@ -1764,6 +1759,7 @@
   kanaben        雀ᴷᴮ        F=1     pejvo   
   kardel         雀ᴷᴿ        F=1     pejvo   
   loksi          雀ᴸ         F=1     pejvo   
+  pirul          雀ᴾᵁ        F=1     piv
 
 【异】 10件
   fremd          异          F=19    basic   
@@ -2485,7 +2481,7 @@
   lori           鹦ᴸ         F=1     piv     
   melopsitak     鹦ᴹ         F=1     piv     
 
-【鹰】 7件
+【鹰】 8件
   falk           鹰          F=14    pejvo   
   akcipitr       鹰ᴬ         F=4     pejvo   
   bute           鹰ᴮ         F=4     pejvo   
@@ -2493,6 +2489,7 @@
   gipaet         鹰ᴳ         F=1     pejvo   
   pandion        鹰ᴾ         F=1     pejvo   
   milv           鹰ᴹ         F=1     piv     
+  neofron        鹰ᴺᶠ        F=1     piv
 
 【械】 6件
   mekanik        械          F=18    basic   
@@ -3440,7 +3437,7 @@
   demokrat       民ᴰᴱ        F=12    pejvo   
   pleb           民ᴾᴸ        F=2     pejvo   
 
-【野鸡】 7件
+【野鸡】 8件
   bonazi         野鸡         F=1     piv     
   tetra          野鸡ᵀ        F=7     pejvo   
   fazan          野鸡ᶠ        F=3     pejvo   
@@ -3448,6 +3445,7 @@
   poliplektr     野鸡ᴾ        F=1     piv     
   perdrik        野鸡ᴾᴿ       F=2     pejvo
   frankolin      野鸡ᶠᴿ       F=1     pejvo
+  alektor        野鸡ᴬ        F=1     piv
 
 【理】 5件
   prav           理          F=12    basic   
@@ -4027,11 +4025,12 @@
   dafodil        水仙ᴰ        F=1     piv     
   tazet          水仙ᵀ        F=1     piv     
 
-【杉】 4件
+【杉】 5件
   abi            杉          F=5     basic   
   araŭkari       杉ᴬᴿ        F=1     pejvo   
   kriptomeri     杉ᴷ         F=1     piv     
   taksodi        杉ᵀ         F=1     piv     
+  sekvoj         杉ˢ         F=1     piv
 
 【星】 4件
   stel           星          F=46    basic   

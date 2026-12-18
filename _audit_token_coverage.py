@@ -19,12 +19,14 @@ CJK = re.compile('[一-鿿]')
 BR = re.compile(r'^([^⟦]*)⟦([^⟧]*)⟧$')
 
 known = set()
+root_display = {}
 with io.open('_identifier_sidecar.tsv', encoding='utf-8') as f:
     f.readline()
     for line in f:
         p = [x.strip().strip('"') for x in line.rstrip('\n').split('\t')]
         if len(p) >= 5 and p[4]:
             known.add(p[4])
+            root_display[p[0]] = p[4]
 for line in io.open('_homonym_disp.tsv', encoding='utf-8'):
     p = line.rstrip('\n').split('\t')
     if len(p) >= 5 and p[1] != 'type':
@@ -61,6 +63,13 @@ for path in ('漢字注入_学習者版_20260620.txt', '漢字注入_学術版_2
             if len(sa) != len(sb):
                 continue
             for s, tk in zip(sa, sb):
+                # The letter Δ is one component of deltoid. Neither 三角 alone
+                # nor deltas in other words inherit this whole-word reading.
+                if (path == '漢字注入_学習者版_20260620.txt' and (head, real) == ('delt/oid/o', '三角/似ᴼ/o')
+                        and (s, tk) == ('delt', '三角') and root_display.get('oid') == '似ᴼ'
+                        and root_display.get('deltoid') == tk + root_display['oid']
+                        and root_display.get('delt') == '三角洲'):
+                    continue
                 if CJK.search(tk) and tk not in known:
                     if len(unknown[tk]) < 3:
                         unknown[tk].append((s, head))
