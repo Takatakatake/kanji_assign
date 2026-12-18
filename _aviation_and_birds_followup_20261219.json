@@ -1,0 +1,459 @@
+{
+  "approval": "飛行機・水上飛行機の翼面と三つの鳥の属",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "karduel",
+      "old_k": "鸟",
+      "new_k": "雀",
+      "old_disp": "鸟ᴷᴰ",
+      "new_disp": "雀ᴷᴰ",
+      "old_row": {
+        "root": "karduel",
+        "kanji": "鸟",
+        "id": "kd",
+        "id_super": "ᴷᴰ",
+        "disp": "鸟ᴷᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "karduel",
+        "kanji": "雀",
+        "id": "kd",
+        "id_super": "ᴷᴰ",
+        "disp": "雀ᴷᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "雀"
+      },
+      "new_id": "kd",
+      "k_changed": true
+    },
+    {
+      "root": "serin",
+      "old_k": "鸟",
+      "new_k": "雀",
+      "old_disp": "鸟ˢᴿ",
+      "new_disp": "雀ˢ",
+      "old_row": {
+        "root": "serin",
+        "kanji": "鸟",
+        "id": "sr",
+        "id_super": "ˢᴿ",
+        "disp": "鸟ˢᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "serin",
+        "kanji": "雀",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "雀ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "雀"
+      },
+      "new_id": "s",
+      "k_changed": true
+    },
+    {
+      "root": "elani",
+      "old_k": "鸟",
+      "new_k": "鹰",
+      "old_disp": "鸟ᴱ",
+      "new_disp": "鹰ᴱ",
+      "old_row": {
+        "root": "elani",
+        "kanji": "鸟",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "鸟ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "elani",
+        "kanji": "鹰",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "鹰ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹰"
+      },
+      "new_id": "e",
+      "k_changed": true
+    },
+    {
+      "root": "aeroplan",
+      "old_k": "气划",
+      "new_k": "气翼",
+      "old_disp": "气划",
+      "new_disp": "气翼",
+      "old_row": {
+        "root": "aeroplan",
+        "kanji": "气划",
+        "id": "",
+        "id_super": "",
+        "disp": "气划",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气划"
+      },
+      "new_row": {
+        "root": "aeroplan",
+        "kanji": "气翼",
+        "id": "",
+        "id_super": "",
+        "disp": "气翼",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气翼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hidroplan",
+      "old_k": "水ᴴ划",
+      "new_k": "水ᴴ翼",
+      "old_disp": "水ᴴ划",
+      "new_disp": "水ᴴ翼",
+      "old_row": {
+        "root": "hidroplan",
+        "kanji": "水ᴴ划",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ划",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ划"
+      },
+      "new_row": {
+        "root": "hidroplan",
+        "kanji": "水ᴴ翼",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ翼",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ翼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hidroaeroplan",
+      "old_k": "水ᴴ气划",
+      "new_k": "水ᴴ气翼",
+      "old_disp": "水ᴴ气划",
+      "new_disp": "水ᴴ气翼",
+      "old_row": {
+        "root": "hidroaeroplan",
+        "kanji": "水ᴴ气划",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ气划",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ气划"
+      },
+      "new_row": {
+        "root": "hidroaeroplan",
+        "kanji": "水ᴴ气翼",
+        "id": "",
+        "id_super": "",
+        "disp": "水ᴴ气翼",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "水ᴴ气翼"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "karduel",
+    "serin",
+    "elani",
+    "aeroplan",
+    "hidroplan",
+    "hidroaeroplan"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "karduel": {
+      "root": "karduel",
+      "k": "雀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "0.216"
+    },
+    "serin": {
+      "root": "serin",
+      "k": "雀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "elani": {
+      "root": "elani",
+      "k": "鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "5",
+      "E": "0.2778",
+      "D": "18",
+      "P": "1.024"
+    },
+    "aeroplan": {
+      "root": "aeroplan",
+      "k": "气翼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "8",
+      "E": "0.381",
+      "D": "21",
+      "P": "5"
+    },
+    "hidroplan": {
+      "root": "hidroplan",
+      "k": "水ᴴ翼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "9",
+      "E": "0.4286",
+      "D": "21",
+      "P": "5"
+    },
+    "hidroaeroplan": {
+      "root": "hidroaeroplan",
+      "k": "水ᴴ气翼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "25",
+      "lat": "13",
+      "E": "0.52",
+      "D": "25",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "karduel": "piv",
+    "serin": "piv",
+    "elani": "piv",
+    "aeroplan": "piv",
+    "hidroplan": "piv",
+    "hidroaeroplan": "piv"
+  },
+  "verification_controls": {
+    "kardel": "雀ᴷᴿ",
+    "kanari": "雀ᴷ",
+    "pirul": "雀ᴾᵁ",
+    "pirol": "雀ᴾᴿ",
+    "milv": "鹰ᴹ",
+    "falk": "鹰",
+    "neofron": "鹰ᴺᶠ",
+    "plan": "划",
+    "plane": "翼",
+    "aer": "气",
+    "hidr": "水ᴴ",
+    "akv": "水",
+    "monoplan": "单翼",
+    "biplan": "二ᴮ翼",
+    "elan": "冲ᴱ"
+  },
+  "explicit_keep": {
+    "plan": "划",
+    "plane": "翼",
+    "akv": "水",
+    "milv": "鹰ᴹ"
+  },
+  "retained_reasons": {
+    "plan": "航空用語で翼面を表す場合に限り翼を使い、計画や図面の意味には划を残す。",
+    "plane": "翼板・翼面の意味を保つ。水中翼を表す akvoplaneo も水o翼oのまま。",
+    "akv": "水の無印を守り、hidr の水ᴴと区別する。",
+    "milv": "トビの識別子ᴹを保持する。"
+  },
+  "retained_group_identifiers": [],
+  "base_owners": {},
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 424,
+      "learner_rendered_head": "aer/o/plan/o⟦气/o/划/o⟧",
+      "academic_rendered_head": "aeroplan/o⟦气划/o⟧"
+    },
+    {
+      "line": 14316,
+      "learner_rendered_head": "hidr/o/aer/o/plan/o⟦水ᴴ/o/气/o/划/o⟧",
+      "academic_rendered_head": "hidroaeroplan/o⟦水ᴴ气划/o⟧"
+    },
+    {
+      "line": 14336,
+      "learner_rendered_head": "hidr/o/plan/o⟦水ᴴ/o/划/o⟧",
+      "academic_rendered_head": "hidroplan/o⟦水ᴴ划/o⟧"
+    },
+    {
+      "line": 47121,
+      "learner_rendered_head": "elani/o⟦鸟ᴱ/o⟧",
+      "academic_rendered_head": "elani/o⟦鸟ᴱ/o⟧"
+    },
+    {
+      "line": 50073,
+      "learner_rendered_head": "karduel/o⟦鸟ᴷᴰ/o⟧",
+      "academic_rendered_head": "karduel/o⟦鸟ᴷᴰ/o⟧"
+    },
+    {
+      "line": 54879,
+      "learner_rendered_head": "serin/o⟦鸟ˢᴿ/o⟧",
+      "academic_rendered_head": "serin/o⟦鸟ˢᴿ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "气o翼o": {
+      "fixed": "aeroplaneo",
+      "current": "aeroplano"
+    },
+    "气翼o": {
+      "fixed": "aerplaneo",
+      "current": "aeroplano"
+    },
+    "水ᴴo翼o": {
+      "fixed": "hidroplaneo",
+      "current": "hidroplano"
+    },
+    "水ᴴ翼o": {
+      "fixed": "hidrplaneo",
+      "current": "hidroplano"
+    },
+    "水ᴴo气o翼o": {
+      "fixed": "hidroaeroplaneo",
+      "current": "hidroaeroplano"
+    },
+    "水ᴴ气翼o": {
+      "fixed": "hidraerplaneo",
+      "current": "hidroaeroplano"
+    }
+  },
+  "decision_history": [
+    "鳥の3属はPIV2020の記載をITISの分類と照合した。雀はスズメ科に限定せず、アトリ科の小鳥にも用いる。",
+    "以前は既存の plan との対応を優先した。単葉機・複葉機への翼の採用後、航空用語集と実例を再確認した。機体を表す aeroplano と hidroplano の読みを優先する。",
+    "学習者版では航空語の接続母音を、学術版では独立した各語根を保持する。水を表す hidr と翼面を表す plan を、ヒドラや計画の意味から区別する。"
+  ],
+  "retired_identifiers": {
+    "karduel": {
+      "k": "鸟",
+      "id": "kd",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    },
+    "serin": {
+      "k": "鸟",
+      "id": "sr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "elani": {
+      "k": "鸟",
+      "id": "e",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    }
+  },
+  "retired_whole_displays": {
+    "气划": "aeroplan",
+    "水ᴴ划": "hidroplan",
+    "水ᴴ气划": "hidroaeroplan"
+  },
+  "reverse_compatibility": {
+    "鸟ᴷᴰ": "karduel",
+    "鸟ˢᴿ": "serin",
+    "鸟ᴱ": "elani",
+    "气划": "aeroplan",
+    "水ᴴ划": "hidroplan",
+    "水ᴴ气划": "hidroaeroplan"
+  },
+  "edition_proofs": [
+    {
+      "line": 424,
+      "learner_rendered_head": "aer/o/plan/o⟦气/o/翼/o⟧",
+      "academic_rendered_head": "aeroplan/o⟦气翼/o⟧"
+    },
+    {
+      "line": 14316,
+      "learner_rendered_head": "hidr/o/aer/o/plan/o⟦水ᴴ/o/气/o/翼/o⟧",
+      "academic_rendered_head": "hidroaeroplan/o⟦水ᴴ气翼/o⟧"
+    },
+    {
+      "line": 14336,
+      "learner_rendered_head": "hidr/o/plan/o⟦水ᴴ/o/翼/o⟧",
+      "academic_rendered_head": "hidroplan/o⟦水ᴴ翼/o⟧"
+    },
+    {
+      "line": 47121,
+      "learner_rendered_head": "elani/o⟦鹰ᴱ/o⟧",
+      "academic_rendered_head": "elani/o⟦鹰ᴱ/o⟧"
+    },
+    {
+      "line": 50073,
+      "learner_rendered_head": "karduel/o⟦雀ᴷᴰ/o⟧",
+      "academic_rendered_head": "karduel/o⟦雀ᴷᴰ/o⟧"
+    },
+    {
+      "line": 54879,
+      "learner_rendered_head": "serin/o⟦雀ˢ/o⟧",
+      "academic_rendered_head": "serin/o⟦雀ˢ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "karduel": "ゴシキヒワ属 Carduelis はアトリ科。種を表す kardel＝雀ᴷᴿ と雀を共用し、属の識別子ᴷᴰを保つ。",
+    "serin": "アトリ科の Serinus 属。カナリア kanari＝雀ᴷ もこの属に入る。小鳥の雀を共用し、識別子はˢの一字に短縮する。",
+    "elani": "カタグロトビ属 Elanus はタカ科。PIVでもトビ milv と近い猛禽とされ、鹰ᴹと同じ字を使う。勢いを表す elan とは別の語根。",
+    "aeroplan": "気流の中で揚力を生む固定翼機。空気の气と翼面の翼を組み合わせ、単葉機・複葉機と字をそろえる。既存の接続母音を残す。",
+    "hidroplan": "水上飛行機。水上を表す水ᴴと翼面の翼を使う。水o翼o は水中翼 akvoplaneo、水ᴴo翼o は hidroplano と読み分ける。",
+    "hidroaeroplan": "水上飛行機。水の水ᴴと、飛行機 aeroplan の气翼を組み合わせる。接続母音を二つ残すことで、短い同義語 hidroplano と区別できる。"
+  },
+  "references": {
+    "karduel": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=179226",
+    "serin": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=179557",
+    "elani": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=175281",
+    "aeroplan": "https://www.reta-vortaro.de/revo/art/aeropl.html",
+    "hidroplan": "https://www.eventoj.hu/steb/vortaroj/aeronautika-terminaro-jarlibro-1941-iel.pdf#page=8",
+    "hidroaeroplan": "https://www.espero.com.cn/old/epch/00a/03-00-32.htm"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_wings_birds_followup_20261218.json": "ed18d0d09db99b30fcb702e8783eed56bd3df01f2b22bdff2e71119f90fe97a5"
+  }
+}
