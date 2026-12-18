@@ -43,6 +43,18 @@ if ((DispGet 'plan') -cne '划' -or (DispGet 'delt') -cne '三角洲' -or
 $hsep['mono/plan/o'] = @{plan=(DispGet 'plane')}
 $hsep['bi/plan/o']['plan'] = (DispGet 'plane')
 $hsep['delt/oid/o'] = @{delt='三角'}
+# Extend the existing aviation sense only to these split headwords.
+$flightWing = DispGet 'plane'
+if (((DispGet 'aer') + $flightWing) -cne (DispGet 'aeroplan') -or
+    ((DispGet 'hidr') + $flightWing) -cne (DispGet 'hidroplan') -or
+    ((DispGet 'hidr') + (DispGet 'aeroplan')) -cne (DispGet 'hidroaeroplan')) {
+  throw 'Unexpected aeroplane or seaplane reading'
+}
+foreach ($headFlight in @('aer/o/plan/o','hidr/o/plan/o','hidr/o/aer/o/plan/o')) {
+  if (-not $hsep.ContainsKey($headFlight)) { $hsep[$headFlight] = @{} }
+  if ($hsep[$headFlight].ContainsKey('plan')) { throw "Conflicting plan reading in $headFlight" }
+  $hsep[$headFlight]['plan'] = $flightWing
+}
 # Keep tri/lob/it/oj segmented in the learner dictionary. Only this fossil name uses 虫 here.
 if(((DispGet 'tri') + (DispGet 'lob') + (DispGet 'insekt')) -cne (DispGet 'trilobit') -or (DispGet 'it') -cne '受'){
   throw 'Learner trilobite display or the ordinary participle changed'

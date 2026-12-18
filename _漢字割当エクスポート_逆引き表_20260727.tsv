@@ -4873,7 +4873,6 @@ kuri疗	kuriterapi	語根表
 气候学ᴸᴳ	klimatologi	語根表	
 气候学家	klimatolog	語根表	
 气候疗	klimatoterapi	語根表	
-气划	aeroplan	語根表	
 气图ᴳᴹ	aerogram	語根表	
 气学ᴸᴳ	aerologi	語根表	
 气学家	aerolog	語根表	
@@ -4888,6 +4887,7 @@ kuri疗	kuriterapi	語根表
 气管切ᵀᴹ	trakeotomi	語根表	
 气管植ᶠ	trakeofit	語根表	
 气管炎ᵀ	trakeit	語根表	
+气翼	aeroplan	語根表	
 气肿	emfizem	語根表	
 气胶ˢ	aerosol	語根表	
 气航ᴺᴬ	aeronau^t	語根表	
@@ -4924,7 +4924,6 @@ kuri疗	kuriterapi	語根表
 氯血ᴱ	kloremi	語根表	
 水	akv	語根表	
 水ᴴ	hidr	語根表	
-水ᴴ划	hidroplan	語根表	
 水ᴴ力ᴰ	hidrodinamik	語根表	
 水ᴴ地ᴳ学ᴸᴳ	hidrogeologi	語根表	
 水ᴴ地ᴳ学家	hidrogeolog	語根表	
@@ -4935,7 +4934,7 @@ kuri疗	kuriterapi	語根表
 水ᴴ志ᴳ	hidrografi	語根表	
 水ᴴ怕ᶠ	hidrofobi	語根表	
 水ᴴ怕ᶠᴼ	hidrofob	語根表	
-水ᴴ气划	hidroaeroplan	語根表	
+水ᴴ气翼	hidroaeroplan	語根表	
 水ᴴ氧	hidroksi	語根表	
 水ᴴ氧化	hidroksid	語根表	
 水ᴴ炭子	hidrokarbid	語根表	
@@ -4947,6 +4946,7 @@ kuri疗	kuriterapi	語根表
 水ᴴ疗	hidroterapi	語根表	
 水ᴴ硫盐ᴵ	hidrosulfit	語根表	
 水ᴴ碳	hidrokarbon	語根表	
+水ᴴ翼	hidroplan	語根表	
 水ᴴ解ᴸ	hidroliz	語根表	
 水ᴴ计ᴹ	hidrometr	語根表	
 水ᴴ计ᴹᵀ	hidrometri	語根表	
@@ -9859,10 +9859,12 @@ kuri疗	kuriterapi	語根表
 障ᴼᴿ	obstrukc	語根表	
 隧	tunel	語根表	
 雀	alau^d	語根表	
+雀ˢ	serin	語根表	
 雀ᴱ	emberiz	語根表	
 雀ᴴ	hortulan	語根表	
 雀ᴷ	kanari	語根表	
 雀ᴷᴮ	kanaben	語根表	
+雀ᴷᴰ	karduel	語根表	
 雀ᴷᴿ	kardel	語根表	
 雀ᴸ	loksi	語根表	
 雀ᴾ	paser	語根表	
@@ -10384,7 +10386,6 @@ kuri疗	kuriterapi	語根表
 鸟ˢᴸ	sul	語根表	
 鸟ˢᴺ	serpentari	語根表	
 鸟ˢᴾ	sirapt	語根表	
-鸟ˢᴿ	serin	語根表	
 鸟ˢᵀ	sturn	語根表	
 鸟ᴬ	arde	語根表	
 鸟ᴬᴬ	alka	語根表	
@@ -10407,7 +10408,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴰᴶ	dromaj	語根表	
 鸟ᴰᴹ	diomede	語根表	
 鸟ᴰᴿ	dromice	語根表	
-鸟ᴱ	elani	語根表	
 鸟ᴱᴹ	emu	語根表	
 鸟ᴳ	galbul	語根表	
 鸟ᴳˢ	gastornit	語根表	
@@ -10427,7 +10427,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷ	kivi	語根表	
 鸟ᴷˢ	kreks	語根表	
 鸟ᴷᴬ	katart	語根表	
-鸟ᴷᴰ	karduel	語根表	
 鸟ᴷᴱ	ke	同綴異義台帳(sep)	
 鸟ᴷᴵ	karadri	語根表	
 鸟ᴷᴷ	kokotrau^st	語根表	
@@ -10561,6 +10560,7 @@ kuri疗	kuriterapi	語根表
 鹰	falk	語根表	
 鹰ᴬ	akcipitr	語根表	
 鹰ᴮ	bute	語根表	
+鹰ᴱ	elani	語根表	
 鹰ᴳ	gipaet	語根表	
 鹰ᴹ	milv	語根表	
 鹰ᴺ	niz	語根表	

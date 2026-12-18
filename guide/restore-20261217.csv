@@ -169,6 +169,7 @@ gasometr,气ᴳ计ᴹᴳᴼ,0
 meteorologi,气ᴹᴿ学ᴸᴳ,0
 aeronaŭtik,气航ᴺᴬ学ᴵ,0
 kloridemi,氯化ᴵᴰ血ᴱ,0
+hidroaeroplan,水ᴴo气o翼,0
 hidrogeolog,水ᴴ地ᴳ学家,0
 speleologi,洞ˢᴾ学ᴸᴳ,0
 higrometri,湿ᴴᴳ测ᴹᵀ,0
@@ -1246,12 +1247,14 @@ sulfamat,氨硫盐ᴬ,0
 azotemi,氮ᴬ血ᴱ,0
 nitrid,氮化ᴵᴰ,0
 klorid,氯化ᴵᴰ,0
+hidroplan,水ᴴo翼,0
 hidrodinamik,水ᴴ力ᴰ,0
 hidrocefal,水ᴴ头ᶜ,0
 hidrolog,水ᴴ学家,0
 hidrografi,水ᴴ志ᴳ,0
 hidrofobi,水ᴴ怕ᶠ,0
 hidroaeroplan,水ᴴ气划,0
+hidroaeroplan,水ᴴ气翼,0
 hidroksid,水ᴴ氧化,0
 hidrokarbid,水ᴴ炭子,0
 hidroterm,水ᴴ热ᵀ,0
@@ -2858,6 +2861,7 @@ trikofit,毛癣菌,0
 milimetr,毫ᴹᴹ,0
 demokrat,民ᴰᴱ,0
 pleb,民ᴾᴸ,0
+aeroplan,气o翼,0
 argon,气ᴬᴳ,0
 atmosfer,气ᴬᵀ,0
 helium,气ᴴᴹ,0
@@ -2884,6 +2888,7 @@ hidroksi,水ᴴ氧,0
 hidroelektr,水ᴴ电,0
 hidroterapi,水ᴴ疗,0
 hidrokarbon,水ᴴ碳,0
+hidroplan,水ᴴ翼,0
 hidracid,水ᴴ酸,0
 dafodil,水仙ᴰ,0
 jonkvil,水仙ᴶ,0
@@ -4274,6 +4279,7 @@ separat,隔ˢᵀ,0
 izolmetr,隔计ᴹ,0
 obstrukc,障ᴼᴿ,0
 kanaben,雀ᴷᴮ,0
+karduel,雀ᴷᴰ,0
 kardel,雀ᴷᴿ,0
 pirol,雀ᴾᴿ,0
 pirul,雀ᴾᵁ,0
@@ -6745,6 +6751,7 @@ aeroplan,气划,0
 aerostat,气态,0
 ciklon,气旋,0
 trake,气管,0
+aeroplan,气翼,0
 emfizem,气肿,0
 temperament,气质,0
 hidrid,氢化,0
@@ -8625,6 +8632,7 @@ diafragm,隔膜,0
 interstic,隙ᴵ,0
 handikap,障ᴴ,0
 obstakl,障ᴼ,0
+serin,雀ˢ,0
 emberiz,雀ᴱ,0
 hortulan,雀ᴴ,0
 kanari,雀ᴷ,0
@@ -8886,6 +8894,7 @@ naŭtil,鹦螺,0
 psitak,鹦鹉,0
 akcipitr,鹰ᴬ,0
 bute,鹰ᴮ,0
+elani,鹰ᴱ,0
 gipaet,鹰ᴳ,0
 milv,鹰ᴹ,0
 niz,鹰ᴺ,0

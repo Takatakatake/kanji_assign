@@ -611,7 +611,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 124件
+【鸟】 121件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -667,7 +667,6 @@
   dromaj         鸟ᴰᴶ        F=1     piv     
   diomede        鸟ᴰᴹ        F=1     piv     
   dromice        鸟ᴰᴿ        F=1     piv     
-  elani          鸟ᴱ         F=1     piv     
   emu            鸟ᴱᴹ        F=1     piv     
   fitis          鸟ᶠ         F=1     piv     
   fulmar         鸟ᶠᴸ        F=1     piv     
@@ -687,7 +686,6 @@
   jabiru         鸟ᴶᴮ        F=1     piv     
   katart         鸟ᴷᴬ        F=1     piv     
   koraci         鸟ᴷᶜ        F=1     piv     
-  karduel        鸟ᴷᴰ        F=1     piv     
   kokotrau^st    鸟ᴷᴷ        F=1     piv     
   kalidr         鸟ᴷᴸ        F=1     piv     
   kormoran       鸟ᴷᴹ        F=1     piv     
@@ -728,7 +726,6 @@
   sul            鸟ˢᴸ        F=1     piv     
   serpentari     鸟ˢᴺ        F=1     piv     
   sirapt         鸟ˢᴾ        F=1     piv     
-  serin          鸟ˢᴿ        F=1     piv     
   saksikol       鸟ˢˢ        F=1     piv     
   tanagr         鸟ᵀᴬ        F=1     piv     
   tangar         鸟ᵀᴳ        F=1     piv     
@@ -1748,7 +1745,7 @@
   kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
   s^malc         脂ˢ̂        F=2     piv     ラード
 
-【雀】 11件
+【雀】 13件
   alaŭd          雀          F=6     basic   
   paser          雀ᴾ         F=5     basic   
   kanari         雀ᴷ         F=4     basic   
@@ -1760,6 +1757,8 @@
   kardel         雀ᴷᴿ        F=1     pejvo   
   loksi          雀ᴸ         F=1     pejvo   
   pirul          雀ᴾᵁ        F=1     piv
+  karduel        雀ᴷᴰ        F=1     piv
+  serin          雀ˢ         F=1     piv
 
 【异】 10件
   fremd          异          F=19    basic   
@@ -2481,7 +2480,7 @@
   lori           鹦ᴸ         F=1     piv     
   melopsitak     鹦ᴹ         F=1     piv     
 
-【鹰】 8件
+【鹰】 9件
   falk           鹰          F=14    pejvo   
   akcipitr       鹰ᴬ         F=4     pejvo   
   bute           鹰ᴮ         F=4     pejvo   
@@ -2490,6 +2489,7 @@
   pandion        鹰ᴾ         F=1     pejvo   
   milv           鹰ᴹ         F=1     piv     
   neofron        鹰ᴺᶠ        F=1     piv
+  elani          鹰ᴱ         F=1     piv
 
 【械】 6件
   mekanik        械          F=18    basic   

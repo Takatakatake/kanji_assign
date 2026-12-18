@@ -102,9 +102,12 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                 owners = disp2root.get(k)
                 if not owners or s in owners:
                     continue
-                # 2026-12-18　単葉機と複葉機でのみ plan を航空用の翼面として読む。
+                # 2026-12-18　航空機の指定見出しに限り plan に翼面の意味を用いる。
                 if (ed == '学習者版' and (s, k) == ('plan', '翼') and owners == {'plane'}
-                        and (head, kanji) in {('mono/plan/o', '单/翼/o'), ('bi/plan/o', '二ᴮ/翼/o')}):
+                        and (head, kanji) in {('mono/plan/o', '单/翼/o'), ('bi/plan/o', '二ᴮ/翼/o'),
+                                               ('aer/o/plan/o', '气/o/翼/o'),
+                                               ('hidr/o/plan/o', '水ᴴ/o/翼/o'),
+                                               ('hidr/o/aer/o/plan/o', '水ᴴ/o/气/o/翼/o')}):
                     continue
                 # 2026-12-14　時代名の4語だけは ik の位置に epok の字を置く。
                 if ed == '学習者版' and (s, k) == ('ik', '纪') and owners == {'epok'} and head in {
