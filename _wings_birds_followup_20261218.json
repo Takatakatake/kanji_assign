@@ -1,0 +1,636 @@
+{
+  "approval": "単葉機、複葉機、三角筋と五つの生物名",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-18",
+  "changes": [
+    {
+      "root": "alektor",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᴬᴿ",
+      "new_disp": "野鸡ᴬ",
+      "old_row": {
+        "root": "alektor",
+        "kanji": "鸟",
+        "id": "ar",
+        "id_super": "ᴬᴿ",
+        "disp": "鸟ᴬᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "alektor",
+        "kanji": "野鸡",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "野鸡ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "野鸡"
+      },
+      "new_id": "a",
+      "k_changed": true
+    },
+    {
+      "root": "sekvoj",
+      "old_k": "木",
+      "new_k": "杉",
+      "old_disp": "木ˢᴱᴷ",
+      "new_disp": "杉ˢ",
+      "old_row": {
+        "root": "sekvoj",
+        "kanji": "木",
+        "id": "sek",
+        "id_super": "ˢᴱᴷ",
+        "disp": "木ˢᴱᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sekvoj",
+        "kanji": "杉",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "杉ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "杉"
+      },
+      "new_id": "s",
+      "k_changed": true
+    },
+    {
+      "root": "pirul",
+      "old_k": "鸟",
+      "new_k": "雀",
+      "old_disp": "鸟ᴾᴿ",
+      "new_disp": "雀ᴾᵁ",
+      "old_row": {
+        "root": "pirul",
+        "kanji": "鸟",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "鸟ᴾᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "pirul",
+        "kanji": "雀",
+        "id": "pu",
+        "id_super": "ᴾᵁ",
+        "disp": "雀ᴾᵁ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "雀"
+      },
+      "new_id": "pu",
+      "k_changed": true
+    },
+    {
+      "root": "neofron",
+      "old_k": "鸟",
+      "new_k": "鹰",
+      "old_disp": "鸟ᴺᶠ",
+      "new_disp": "鹰ᴺᶠ",
+      "old_row": {
+        "root": "neofron",
+        "kanji": "鸟",
+        "id": "nf",
+        "id_super": "ᴺᶠ",
+        "disp": "鸟ᴺᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "neofron",
+        "kanji": "鹰",
+        "id": "nf",
+        "id_super": "ᴺᶠ",
+        "disp": "鹰ᴺᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹰"
+      },
+      "new_id": "nf",
+      "k_changed": true
+    },
+    {
+      "root": "pinikol",
+      "old_k": "鸟",
+      "new_k": "松雀",
+      "old_disp": "鸟ᴾᴷ",
+      "new_disp": "松雀",
+      "old_row": {
+        "root": "pinikol",
+        "kanji": "鸟",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "鸟ᴾᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "pinikol",
+        "kanji": "松雀",
+        "id": "",
+        "id_super": "",
+        "disp": "松雀",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "松雀"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "monoplan",
+      "old_k": "单划",
+      "new_k": "单翼",
+      "old_disp": "单划",
+      "new_disp": "单翼",
+      "old_row": {
+        "root": "monoplan",
+        "kanji": "单划",
+        "id": "",
+        "id_super": "",
+        "disp": "单划",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "单划"
+      },
+      "new_row": {
+        "root": "monoplan",
+        "kanji": "单翼",
+        "id": "",
+        "id_super": "",
+        "disp": "单翼",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "单翼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "biplan",
+      "old_k": "二ᴮ划",
+      "new_k": "二ᴮ翼",
+      "old_disp": "二ᴮ划",
+      "new_disp": "二ᴮ翼",
+      "old_row": {
+        "root": "biplan",
+        "kanji": "二ᴮ划",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴮ划",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二ᴮ划"
+      },
+      "new_row": {
+        "root": "biplan",
+        "kanji": "二ᴮ翼",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴮ翼",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二ᴮ翼"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "deltoid",
+      "old_k": "三角洲似ᴼ",
+      "new_k": "三角似ᴼ",
+      "old_disp": "三角洲似ᴼ",
+      "new_disp": "三角似ᴼ",
+      "old_row": {
+        "root": "deltoid",
+        "kanji": "三角洲似ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "三角洲似ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "三角洲似ᴼ"
+      },
+      "new_row": {
+        "root": "deltoid",
+        "kanji": "三角似ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "三角似ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "三角似ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "alektor",
+    "sekvoj",
+    "pirul",
+    "neofron",
+    "pinikol",
+    "monoplan",
+    "biplan",
+    "deltoid"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "alektor": {
+      "root": "alektor",
+      "k": "野鸡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "7",
+      "E": "0.3889",
+      "D": "18",
+      "P": "0.990"
+    },
+    "sekvoj": {
+      "root": "sekvoj",
+      "k": "杉",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "5"
+    },
+    "pirul": {
+      "root": "pirul",
+      "k": "雀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "neofron": {
+      "root": "neofron",
+      "k": "鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "7",
+      "E": "0.3889",
+      "D": "18",
+      "P": "0.990"
+    },
+    "pinikol": {
+      "root": "pinikol",
+      "k": "松雀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "1.096"
+    },
+    "monoplan": {
+      "root": "monoplan",
+      "k": "单翼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "25",
+      "lat": "8",
+      "E": "0.32",
+      "D": "25",
+      "P": "5"
+    },
+    "biplan": {
+      "root": "biplan",
+      "k": "二ᴮ翼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "6",
+      "E": "0.3158",
+      "D": "19",
+      "P": "5"
+    },
+    "deltoid": {
+      "root": "deltoid",
+      "k": "三角似ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "alektor": "piv",
+    "sekvoj": "piv",
+    "pirul": "piv",
+    "neofron": "piv",
+    "pinikol": "piv",
+    "monoplan": "piv",
+    "biplan": "piv",
+    "deltoid": "piv"
+  },
+  "verification_controls": {
+    "bonazi": "野鸡",
+    "perdrik": "野鸡ᴾᴿ",
+    "frankolin": "野鸡ᶠᴿ",
+    "sekvojadendr": "巨杉",
+    "pirol": "雀ᴾᴿ",
+    "gipaet": "鹰ᴳ",
+    "falk": "鹰",
+    "pin": "松",
+    "loksi": "雀ᴸ",
+    "mono": "单",
+    "bi": "生ᴮᴵ",
+    "plan": "划",
+    "plane": "翼",
+    "envergur": "翼展",
+    "delt": "三角洲",
+    "oid": "似ᴼ",
+    "trigon": "三角ᵀᴿ"
+  },
+  "explicit_keep": {
+    "plan": "划",
+    "plane": "翼",
+    "bi": "生ᴮᴵ",
+    "delt": "三角洲",
+    "oid": "似ᴼ",
+    "pirol": "雀ᴾᴿ",
+    "bonazi": "野鸡"
+  },
+  "retained_reasons": {
+    "plan": "図面や計画の意味を残す。航空用語の二つの見出しにだけ翼を使う。",
+    "plane": "揚力を生み出す翼面の意味を保つ。",
+    "bi": "数詞の二ᴮと生命の生ᴮᴵを文脈で読み分ける。",
+    "delt": "河口の地形を指す三角洲も引き続き使う。",
+    "oid": "類似を示す既存の識別子を三角筋でも引き継ぐ。",
+    "pirol": "ウソの同義語。識別子ᴾᴿを保持する。",
+    "bonazi": "推奨形のため野鸡の無印を守る。"
+  },
+  "fixed_identifier_group": "雀",
+  "retained_group_identifiers": [
+    {
+      "root": "paser",
+      "new_k": "雀",
+      "new_id": "p"
+    },
+    {
+      "root": "kanari",
+      "new_k": "雀",
+      "new_id": "k"
+    },
+    {
+      "root": "pirol",
+      "new_k": "雀",
+      "new_id": "pr"
+    },
+    {
+      "root": "emberiz",
+      "new_k": "雀",
+      "new_id": "e"
+    },
+    {
+      "root": "loksi",
+      "new_k": "雀",
+      "new_id": "l"
+    },
+    {
+      "root": "kardel",
+      "new_k": "雀",
+      "new_id": "kr"
+    },
+    {
+      "root": "fringel",
+      "new_k": "雀",
+      "new_id": "f"
+    },
+    {
+      "root": "kanaben",
+      "new_k": "雀",
+      "new_id": "kb"
+    },
+    {
+      "root": "hortulan",
+      "new_k": "雀",
+      "new_id": "h"
+    }
+  ],
+  "base_owners": {
+    "野鸡": "bonazi"
+  },
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 3761,
+      "learner_rendered_head": "bi/plan/o⟦二ᴮ/划/o⟧",
+      "academic_rendered_head": "biplan/o⟦二ᴮ划/o⟧"
+    },
+    {
+      "line": 6269,
+      "learner_rendered_head": "delt/oid/o⟦三角洲/似ᴼ/o⟧",
+      "academic_rendered_head": "deltoid/o⟦三角洲似ᴼ/o⟧"
+    },
+    {
+      "line": 26041,
+      "learner_rendered_head": "mono/plan/o⟦单/划/o⟧",
+      "academic_rendered_head": "monoplan/o⟦单划/o⟧"
+    },
+    {
+      "line": 35603,
+      "learner_rendered_head": "sekvoj/o⟦木ˢᴱᴷ/o⟧",
+      "academic_rendered_head": "sekvoj/o⟦木ˢᴱᴷ/o⟧"
+    },
+    {
+      "line": 44725,
+      "learner_rendered_head": "alektor/o⟦鸟ᴬᴿ/o⟧",
+      "academic_rendered_head": "alektor/o⟦鸟ᴬᴿ/o⟧"
+    },
+    {
+      "line": 52408,
+      "learner_rendered_head": "neofron/o⟦鸟ᴺᶠ/o⟧",
+      "academic_rendered_head": "neofron/o⟦鸟ᴺᶠ/o⟧"
+    },
+    {
+      "line": 53411,
+      "learner_rendered_head": "pinikol/o⟦鸟ᴾᴷ/o⟧",
+      "academic_rendered_head": "pinikol/o⟦鸟ᴾᴷ/o⟧"
+    },
+    {
+      "line": 53468,
+      "learner_rendered_head": "pirul/o⟦鸟ᴾᴿ/o⟧",
+      "academic_rendered_head": "pirul/o⟦鸟ᴾᴿ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "单翼o": {
+      "fixed": "monoplaneo",
+      "current": "monoplano"
+    },
+    "二ᴮ翼o": {
+      "fixed": "biplaneo",
+      "current": "biplano"
+    },
+    "三角似ᴼo": {
+      "fixed": "trigonometrioido",
+      "current": "deltoido"
+    },
+    "松雀o": {
+      "fixed": "pinalaŭdo",
+      "current": "pinikolo"
+    }
+  },
+  "decision_history": [
+    "PIV2020の種・属と現在の分類、和名や中国名を照合した。鳥の雀はアトリ科にも用い、杉は和名や中国名に基づいて共用する。",
+    "学習者版の mono・plan、bi・plan、delt・oid の境界と既存注釈を維持した。学術版では各語の独立した語根を維持した。",
+    "新版は松雀o、单翼o、二ᴮ翼o、三角似ᴼoを pinikolo、monoplano、biplano、deltoido と読む。固定旧版では順に pinalaŭdo、monoplaneo、biplaneo、trigonometrioido と読む。直前の新版で三角似ᴼo は trianguloido と読めた。"
+  ],
+  "retired_identifiers": {
+    "alektor": {
+      "k": "鸟",
+      "id": "ar",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    },
+    "sekvoj": {
+      "k": "木",
+      "id": "sek",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "pirul": {
+      "k": "鸟",
+      "id": "pr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "neofron": {
+      "k": "鸟",
+      "id": "nf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    },
+    "pinikol": {
+      "k": "鸟",
+      "id": "pk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    }
+  },
+  "retired_whole_displays": {
+    "单划": "monoplan",
+    "二ᴮ划": "biplan",
+    "三角洲似ᴼ": "deltoid"
+  },
+  "reverse_compatibility": {
+    "鸟ᴬᴿ": "alektor",
+    "木ˢᴱᴷ": "sekvoj",
+    "鸟ᴾᴿ": "pirul",
+    "鸟ᴺᶠ": "neofron",
+    "鸟ᴾᴷ": "pinikol",
+    "单划": "monoplan",
+    "二ᴮ划": "biplan",
+    "三角洲似ᴼ": "deltoid"
+  },
+  "edition_proofs": [
+    {
+      "line": 3761,
+      "learner_rendered_head": "bi/plan/o⟦二ᴮ/翼/o⟧",
+      "academic_rendered_head": "biplan/o⟦二ᴮ翼/o⟧"
+    },
+    {
+      "line": 6269,
+      "learner_rendered_head": "delt/oid/o⟦三角/似ᴼ/o⟧",
+      "academic_rendered_head": "deltoid/o⟦三角似ᴼ/o⟧"
+    },
+    {
+      "line": 26041,
+      "learner_rendered_head": "mono/plan/o⟦单/翼/o⟧",
+      "academic_rendered_head": "monoplan/o⟦单翼/o⟧"
+    },
+    {
+      "line": 35603,
+      "learner_rendered_head": "sekvoj/o⟦杉ˢ/o⟧",
+      "academic_rendered_head": "sekvoj/o⟦杉ˢ/o⟧"
+    },
+    {
+      "line": 44725,
+      "learner_rendered_head": "alektor/o⟦野鸡ᴬ/o⟧",
+      "academic_rendered_head": "alektor/o⟦野鸡ᴬ/o⟧"
+    },
+    {
+      "line": 52408,
+      "learner_rendered_head": "neofron/o⟦鹰ᴺᶠ/o⟧",
+      "academic_rendered_head": "neofron/o⟦鹰ᴺᶠ/o⟧"
+    },
+    {
+      "line": 53411,
+      "learner_rendered_head": "pinikol/o⟦松雀/o⟧",
+      "academic_rendered_head": "pinikol/o⟦松雀/o⟧"
+    },
+    {
+      "line": 53468,
+      "learner_rendered_head": "pirul/o⟦雀ᴾᵁ/o⟧",
+      "academic_rendered_head": "pirul/o⟦雀ᴾᵁ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "alektor": "イワシャコ属 Alectoris はキジ科。perdrik・frankolin などと野鸡を共用し、無印の野鸡は bonazi に残す。",
+    "sekvoj": "セコイア属の Sequoia sempervirens は日本のスギと同科別属。和名セコイアメスギと中国名の北美红杉に共通する杉を使い、sekvojadendr の巨杉と区別する。",
+    "pirul": "鳥の pirol と同じウソを指し、ウソ属も表す。アトリ科の仲間と雀を共用し、pirol の雀ᴾᴿを守るため pirul は雀ᴾᵁとする。",
+    "neofron": "エジプトハゲワシはタカ科。ヒゲワシ gipaet の鹰ᴳと同じ字を用い、旧識別子ᴺᶠを引き継ぐ。",
+    "pinikol": "中国名は松雀属。Pinicola はラテン語で松と住む者を組み合わせた名で、英名にも Pine がある。松が生息環境を、雀がアトリ科の鳥を思い出す手掛かりになる。",
+    "monoplan": "単葉機は主翼が一段。単一を表す单と、航空用語の plan が指す揚力を生む翼面の翼を合わせる。一般の plan は划のまま。",
+    "biplan": "複葉機は主翼が上下二段。数を示す bi の二ᴮと航空用語の翼を合わせる。@biplano@ でも生物の生ᴮᴵと取り違えない。",
+    "deltoid": "三角筋の語源は大文字のΔに似た形。三角洲の洲は河口の地形を指すため、この語だけ三角を使う。似ᴼを残すと oid の役割が見え、三角肌と同じ16画になる。"
+  },
+  "references": {
+    "alektor": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=175907",
+    "sekvoj": "https://www.iplant.cn/foc/pdf/Sequoia.pdf",
+    "sekvoj_ja": "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/senperusekoia.html",
+    "pirul": "https://www.ffpri.go.jp/tmk/kengakuannai/midokoro/chorui/uso.html",
+    "neofron": "https://www.city.chiba.jp/zoo/zone/data-egyptian_vulture.html",
+    "pinikol": "https://www.ecsponline.com/goods.php?id=23926",
+    "pinikol_etymology": "https://chipes.org/wp-content/uploads/2023/08/Helm-Dictionary-of-Scientific-Bird-Names-James-A.-Jobling.pdf#page=308",
+    "monoplan": "https://www.cnrtl.fr/etymologie/monoplan",
+    "biplan": "https://www.cnrtl.fr/etymologie/biplan",
+    "deltoid": "https://www.dictionnaire-academie.fr/article/A9D1083"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_particles_birds_followup_20261217.json": "f4f41434c3e49cf3ca56b2852eab562c70b59ee14a65f055e13af67c6cc74c91"
+  }
+}
