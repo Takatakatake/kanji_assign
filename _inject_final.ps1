@@ -41,6 +41,15 @@ $hsep['idiot/ism/o'] = @{idiot='习';ism='语'}
 if(($hsep['idiot/ism/o']['idiot']+$hsep['idiot/ism/o']['ism']) -cne (DispGet 'idiotism')){
   throw 'Inconsistent idiom display'
 }
+# Keep the existing learner split and scope the sense to these full headwords.
+$hsep['meteor/ism/o'] = @{meteor='鼓';ism='肠'}
+if(($hsep['meteor/ism/o']['meteor']+$hsep['meteor/ism/o']['ism']) -cne (DispGet 'meteorism')){
+  throw 'Inconsistent meteorism display'
+}
+foreach($w in @('man/o/metr/o','sfigm/o/man/o/metr/o')){
+  if(-not $hsep.ContainsKey($w)){$hsep[$w]=@{}}
+  $hsep[$w]['man']='压ᴹᴺ'
+}
 # Keep boundaries in the learner edition. The wing sense of plan and the Greek
 # letter sense of delt are confined to the following three headwords.
 if ((DispGet 'plan') -cne '划' -or (DispGet 'delt') -cne '三角洲' -or
@@ -157,7 +166,7 @@ function AmbTok([string]$seg,[string]$g){ if(-not $ambRule.ContainsKey($seg)){ r
 #   pak/tol/o包/布(パクトロス川)・parti/o党(パルティア)・part/o部(パルティア人)・roman/o小说(ローマ人)・roman/a小说・
 #   sud/an/o南/员(スーダン)・rut/in/o草ᴿ/女(routine)・mar/i/o海(マリ人)・port/o/vin/o运/酒(ポートワイン)・
 #   far/ad/o做/行(ファラド)・grenad/il/o手雷/具(パッションフルーツ)・lag/oftalm/o湖/目ᴼᶠ(兎眼)・silvi/kultur/o莺/耕(林業)・
-#   ald/ol/o中音(アルドール)・form/aldehid/o形・fer/ik/a学ᴵ・man/o/metr/o手(圧力計)・spion/it/o受・ar/en/o群・
+#   ald/ol/o中音(アルドール)・form/aldehid/o形・fer/ik/a学ᴵ・spion/it/o受・ar/en/o群・
 #   nefr/it/o肾ᴺ/炎ᵀ(ネフライト)・klor/it/o氯/盐ᴵ(緑泥石)・kord/it/o弦/炎ᵀ(コルダイト)。
 #   ★是正線の更新: 「無関係な別conceptならラテン化」ではなく **「適切な既存字への置換ができる時だけ是正し、
 #     できない時は現状(成分の素直な鏡像)を維持する」**。置換で残したのは下記7件のみ(いずれも被覆を落とさない):

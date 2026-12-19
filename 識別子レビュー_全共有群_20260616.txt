@@ -342,7 +342,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 241件
+【木】 239件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -411,7 +411,6 @@
   azarol         木ᴬᶻ        F=1     piv     
   baobab         木ᴮᴮ        F=1     piv     
   budle          木ᴮᴰ        F=1     piv     
-  brunfelsi      木ᴮᶠ        F=1     piv     
   bignoni        木ᴮᴳ        F=1     piv     
   biks           木ᴮᴷ        F=1     piv     
   bold           木ᴮᴸ        F=1     piv     
@@ -431,7 +430,6 @@
   celtid         木ᶜᴸ        F=1     piv     
   cinamom        木ᶜᴺ        F=1     piv     
   cercid         木ᶜᴿ        F=1     piv     
-  cestr          木ᶜˢ        F=1     piv     
   celastr        木ᶜᵀ        F=1     piv     
   cezalpini      木ᶜᶻ        F=1     piv     
   der            木ᴰ         F=1     piv     
@@ -585,7 +583,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 119件
+【鸟】 117件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -648,7 +646,6 @@
   falaropod      鸟ᶠᴿ        F=1     piv     
   guf            鸟ᴳᶠ        F=1     piv     
   galinag        鸟ᴳᴺ        F=1     piv     
-  gip            鸟ᴳᴾ        F=1     piv     
   hipola         鸟ᴴ         F=1     piv     
   h^aradri       鸟ᴴ̂        F=1     piv     
   himantopod     鸟ᴴᴰ        F=1     piv     
@@ -660,7 +657,6 @@
   jabiru         鸟ᴶᴮ        F=1     piv     
   katart         鸟ᴷᴬ        F=1     piv     
   koraci         鸟ᴷᶜ        F=1     piv     
-  kokotrau^st    鸟ᴷᴷ        F=1     piv     
   kalidr         鸟ᴷᴸ        F=1     piv     
   kormoran       鸟ᴷᴹ        F=1     piv     
   kondor         鸟ᴷᴼ        F=1     piv     
@@ -706,7 +702,7 @@
   tring          鸟ᵀᴿ        F=1     piv     
   uri            鸟ᵁᴿ        F=1     piv     
 
-【鱼】 103件
+【鱼】 104件
   fiŝ            鱼          F=83    basic   
   haring         鱼ᴴ         F=5     basic   
   angil          鱼ᴬ         F=4     basic   
@@ -762,6 +758,7 @@
   umbr           鱼ᵁ         F=2     piv     
   aland          鱼ᴬᴰ        F=1     piv     
   anarik         鱼ᴬᴿ        F=1     piv     
+  arkiteu^t      鱼ᴬᴿᴷ       F=1     piv     
   barbi          鱼ᴮᴮ        F=1     piv     
   blakbas        鱼ᴮᴸ        F=1     piv     
   brosm          鱼ᴮᴹ        F=1     piv     
@@ -1448,27 +1445,6 @@
   ciklamen       花ᶜ         F=1     piv     
   krokus         花ᴷ         F=1     piv     
 
-【贝】 19件
-  konk           贝          F=16    basic   
-  folad          贝ᶠ         F=1     pejvo   
-  litorin        贝ᴸᵀ        F=1     pejvo   
-  polp           贝ᴾᴸ        F=1     pejvo   
-  pekten         贝ᴾᵀ        F=1     pejvo   
-  arkiteu^t      贝ᴬᴿ        F=1     piv     
-  dorid          贝ᴰ         F=1     piv     
-  eledon         贝ᴱ         F=1     piv     
-  gujdak         贝ᴳ         F=1     piv     
-  korbikul       贝ᴷᴿ        F=1     piv     
-  limne          贝ᴸ         F=1     piv     
-  mureks         贝ᴹ         F=1     piv     
-  meleagren      贝ᴹᴸ        F=1     piv     
-  pina           贝ᴾ         F=1     piv     
-  pinktad        贝ᴾᴷ        F=1     piv     
-  panope         贝ᴾᴾ        F=1     piv     
-  tered          贝ᵀ         F=1     piv     
-  tridakn        贝ᵀᴷ        F=1     piv     
-  testacel       贝ᵀˢ        F=1     piv     
-
 【羊齿】 18件
   filik          羊齿         F=9     pejvo   
   osmund         羊齿ᴼ        F=1     pejvo   
@@ -1509,6 +1485,26 @@
   palemon        虾ᴾᴸ        F=1     piv     
   talitr         虾ᵀ         F=1     piv     
 
+【贝】 18件
+  konk           贝          F=16    basic   
+  folad          贝ᶠ         F=1     pejvo   
+  litorin        贝ᴸᵀ        F=1     pejvo   
+  polp           贝ᴾᴸ        F=1     pejvo   
+  pekten         贝ᴾᵀ        F=1     pejvo   
+  dorid          贝ᴰ         F=1     piv     
+  eledon         贝ᴱ         F=1     piv     
+  gujdak         贝ᴳ         F=1     piv     
+  korbikul       贝ᴷᴿ        F=1     piv     
+  limne          贝ᴸ         F=1     piv     
+  mureks         贝ᴹ         F=1     piv     
+  meleagren      贝ᴹᴸ        F=1     piv     
+  pina           贝ᴾ         F=1     piv     
+  pinktad        贝ᴾᴷ        F=1     piv     
+  panope         贝ᴾᴾ        F=1     piv     
+  tered          贝ᵀ         F=1     piv     
+  tridakn        贝ᵀᴷ        F=1     piv     
+  testacel       贝ᵀˢ        F=1     piv     
+
 【瓜】 17件
   melon          瓜          F=5     basic   
   kukurb         瓜ᴷᴿ        F=9     basic   
@@ -1527,6 +1523,24 @@
   pepon          瓜ᴾ         F=1     piv     
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
+
+【茄】 16件
+  tomat          茄          F=3     basic   
+  beladon        茄ᴮ         F=1     pejvo   
+  datur          茄ᴰ         F=1     pejvo   
+  mandragor      茄ᴹ         F=1     pejvo   
+  solan          茄ˢ         F=1     pejvo   
+  atrop          茄ᴬᵀ        F=3     piv     【植】ベラドンナ属
+  alkekeng       茄ᴬ         F=1     piv     
+  brunfelsi      茄ᴮᴿ        F=1     piv     
+  cestr          茄ᶜ         F=1     piv     
+  fizalid        茄ᶠ         F=1     piv     
+  hiskiam        茄ᴴ         F=1     piv     
+  hiosciam       茄ᴴᶜ        F=1     piv     
+  likopersik     茄ᴸ         F=1     piv     
+  melongen       茄ᴹᴸ        F=1     piv     
+  petuni         茄ᴾ         F=1     piv     
+  stramoni       茄ˢᵀ        F=1     piv     
 
 【蛇】 16件
   serpent        蛇          F=20    basic   
@@ -1581,22 +1595,6 @@
   spirantes      兰ˢ         F=1     piv     
   vanda          兰ⱽ         F=1     piv     
 
-【茄】 14件
-  tomat          茄          F=3     basic   
-  beladon        茄ᴮ         F=1     pejvo   
-  datur          茄ᴰ         F=1     pejvo   
-  mandragor      茄ᴹ         F=1     pejvo   
-  solan          茄ˢ         F=1     pejvo   
-  atrop          茄ᴬᵀ        F=3     piv     【植】ベラドンナ属
-  alkekeng       茄ᴬ         F=1     piv     
-  fizalid        茄ᶠ         F=1     piv     
-  hiskiam        茄ᴴ         F=1     piv     
-  hiosciam       茄ᴴᶜ        F=1     piv     
-  likopersik     茄ᴸ         F=1     piv     
-  melongen       茄ᴹᴸ        F=1     piv     
-  petuni         茄ᴾ         F=1     piv     
-  stramoni       茄ˢᵀ        F=1     piv     
-
 【蛾】 14件
   mote           蛾          F=3     piv     【動】イガ
   hermini        蛾ᴴ         F=1     pejvo   
@@ -1629,7 +1627,7 @@
   asparag        菜ᴬˢ        F=1     piv     
   brokol         菜ᴮᴷ        F=1     piv     
 
-【雀】 13件
+【雀】 14件
   alaŭd          雀          F=6     basic   
   paser          雀ᴾ         F=5     basic   
   kanari         雀ᴷ         F=4     basic   
@@ -1641,6 +1639,7 @@
   kardel         雀ᴷᴿ        F=1     pejvo   
   loksi          雀ᴸ         F=1     pejvo   
   karduel        雀ᴷᴰ        F=1     piv     
+  kokotrau^st    雀ᴷᴷ        F=1     piv     
   pirul          雀ᴾᵁ        F=1     piv     
   serin          雀ˢ         F=1     piv     
 
@@ -1784,6 +1783,18 @@
   klimaks        顶ᴷᴷ        F=2     piv     【文】クライマックス
   akme           顶ᴬ         F=1     piv     
   kulminaci      顶ᴷᶜ        F=1     piv     
+
+【鹰】 10件
+  falk           鹰          F=14    pejvo   
+  akcipitr       鹰ᴬ         F=4     pejvo   
+  bute           鹰ᴮ         F=4     pejvo   
+  niz            鹰ᴺ         F=2     pejvo   
+  gipaet         鹰ᴳ         F=1     pejvo   
+  pandion        鹰ᴾ         F=1     pejvo   
+  elani          鹰ᴱ         F=1     piv     
+  gip            鹰ᴳᴾ        F=1     piv     
+  milv           鹰ᴹ         F=1     piv     
+  neofron        鹰ᴺᶠ        F=1     piv     
 
 【狂】 9件
   mani           狂          F=28    basic   
@@ -1949,17 +1960,6 @@
   merg^          鸭ᴹ         F=1     piv     
   somateri       鸭ˢ         F=1     piv     
   tadorn         鸭ᵀ         F=1     piv     
-
-【鹰】 9件
-  falk           鹰          F=14    pejvo   
-  akcipitr       鹰ᴬ         F=4     pejvo   
-  bute           鹰ᴮ         F=4     pejvo   
-  niz            鹰ᴺ         F=2     pejvo   
-  gipaet         鹰ᴳ         F=1     pejvo   
-  pandion        鹰ᴾ         F=1     pejvo   
-  elani          鹰ᴱ         F=1     piv     
-  milv           鹰ᴹ         F=1     piv     
-  neofron        鹰ᴺᶠ        F=1     piv     
 
 【隔】 8件
   izol           隔          F=38    basic   

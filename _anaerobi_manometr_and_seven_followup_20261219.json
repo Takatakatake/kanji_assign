@@ -1,0 +1,661 @@
+{
+  "approval": "嫌気性・圧力計・鼓腸・鋭匙と生物名5件",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "arkiteu^t",
+      "old_k": "贝",
+      "new_k": "鱼",
+      "old_disp": "贝ᴬᴿ",
+      "new_disp": "鱼ᴬᴿᴷ",
+      "old_row": {
+        "root": "arkiteu^t",
+        "kanji": "贝",
+        "id": "ar",
+        "id_super": "ᴬᴿ",
+        "disp": "贝ᴬᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "贝"
+      },
+      "new_row": {
+        "root": "arkiteu^t",
+        "kanji": "鱼",
+        "id": "ark",
+        "id_super": "ᴬᴿᴷ",
+        "disp": "鱼ᴬᴿᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "ark",
+      "k_changed": true
+    },
+    {
+      "root": "kokotrau^st",
+      "old_k": "鸟",
+      "new_k": "雀",
+      "old_disp": "鸟ᴷᴷ",
+      "new_disp": "雀ᴷᴷ",
+      "old_row": {
+        "root": "kokotrau^st",
+        "kanji": "鸟",
+        "id": "kk",
+        "id_super": "ᴷᴷ",
+        "disp": "鸟ᴷᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kokotrau^st",
+        "kanji": "雀",
+        "id": "kk",
+        "id_super": "ᴷᴷ",
+        "disp": "雀ᴷᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "雀"
+      },
+      "new_id": "kk",
+      "k_changed": true
+    },
+    {
+      "root": "cestr",
+      "old_k": "木",
+      "new_k": "茄",
+      "old_disp": "木ᶜˢ",
+      "new_disp": "茄ᶜ",
+      "old_row": {
+        "root": "cestr",
+        "kanji": "木",
+        "id": "cs",
+        "id_super": "ᶜˢ",
+        "disp": "木ᶜˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "cestr",
+        "kanji": "茄",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "茄ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茄"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "brunfelsi",
+      "old_k": "木",
+      "new_k": "茄",
+      "old_disp": "木ᴮᶠ",
+      "new_disp": "茄ᴮᴿ",
+      "old_row": {
+        "root": "brunfelsi",
+        "kanji": "木",
+        "id": "bf",
+        "id_super": "ᴮᶠ",
+        "disp": "木ᴮᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "brunfelsi",
+        "kanji": "茄",
+        "id": "br",
+        "id_super": "ᴮᴿ",
+        "disp": "茄ᴮᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茄"
+      },
+      "new_id": "br",
+      "k_changed": true
+    },
+    {
+      "root": "gip",
+      "old_k": "鸟",
+      "new_k": "鹰",
+      "old_disp": "鸟ᴳᴾ",
+      "new_disp": "鹰ᴳᴾ",
+      "old_row": {
+        "root": "gip",
+        "kanji": "鸟",
+        "id": "gp",
+        "id_super": "ᴳᴾ",
+        "disp": "鸟ᴳᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "gip",
+        "kanji": "鹰",
+        "id": "gp",
+        "id_super": "ᴳᴾ",
+        "disp": "鹰ᴳᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹰"
+      },
+      "new_id": "gp",
+      "k_changed": true
+    },
+    {
+      "root": "kuret",
+      "old_k": "刮匙",
+      "new_k": "刮勺",
+      "old_disp": "刮匙",
+      "new_disp": "刮勺",
+      "old_row": {
+        "root": "kuret",
+        "kanji": "刮匙",
+        "id": "",
+        "id_super": "",
+        "disp": "刮匙",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "刮匙"
+      },
+      "new_row": {
+        "root": "kuret",
+        "kanji": "刮勺",
+        "id": "",
+        "id_super": "",
+        "disp": "刮勺",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "刮勺"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "manometr",
+      "old_k": "压计",
+      "new_k": "压ᴹᴺ计ᴹ",
+      "old_disp": "压计",
+      "new_disp": "压ᴹᴺ计ᴹ",
+      "old_row": {
+        "root": "manometr",
+        "kanji": "压计",
+        "id": "",
+        "id_super": "",
+        "disp": "压计",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "压计"
+      },
+      "new_row": {
+        "root": "manometr",
+        "kanji": "压ᴹᴺ计ᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "压ᴹᴺ计ᴹ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "压ᴹᴺ计ᴹ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anaerobi",
+      "old_k": "无气生",
+      "new_k": "无ᴬ气生ᴮᴵ",
+      "old_disp": "无气生",
+      "new_disp": "无ᴬ气生ᴮᴵ",
+      "old_row": {
+        "root": "anaerobi",
+        "kanji": "无气生",
+        "id": "",
+        "id_super": "",
+        "disp": "无气生",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无气生"
+      },
+      "new_row": {
+        "root": "anaerobi",
+        "kanji": "无ᴬ气生ᴮᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ气生ᴮᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无ᴬ气生ᴮᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "meteorism",
+      "old_k": "陨主义",
+      "new_k": "鼓肠",
+      "old_disp": "陨主义",
+      "new_disp": "鼓肠",
+      "old_row": {
+        "root": "meteorism",
+        "kanji": "陨主义",
+        "id": "",
+        "id_super": "",
+        "disp": "陨主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "陨主义"
+      },
+      "new_row": {
+        "root": "meteorism",
+        "kanji": "鼓肠",
+        "id": "",
+        "id_super": "",
+        "disp": "鼓肠",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鼓肠"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "arkiteu^t",
+    "kokotrau^st",
+    "cestr",
+    "brunfelsi",
+    "gip",
+    "kuret",
+    "manometr",
+    "anaerobi",
+    "meteorism"
+  ],
+  "identifier_only_roots": [
+    "anaerobi",
+    "manometr"
+  ],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "arkiteu^t": {
+      "root": "arkiteu^t",
+      "k": "鱼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "8",
+      "E": "1",
+      "D": "8",
+      "P": "-0.193"
+    },
+    "kokotrau^st": {
+      "root": "kokotrau^st",
+      "k": "雀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "10",
+      "E": "0.9091",
+      "D": "11",
+      "P": "0.134"
+    },
+    "cestr": {
+      "root": "cestr",
+      "k": "茄",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.081"
+    },
+    "brunfelsi": {
+      "root": "brunfelsi",
+      "k": "茄",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "9",
+      "E": "1.125",
+      "D": "8",
+      "P": "-0.231"
+    },
+    "gip": {
+      "root": "gip",
+      "k": "鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "3",
+      "E": "0.1667",
+      "D": "18",
+      "P": "1.057"
+    },
+    "kuret": {
+      "root": "kuret",
+      "k": "刮勺",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "-0.423"
+    },
+    "manometr": {
+      "root": "manometr",
+      "k": "压ᴹᴺ计ᴹ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "10",
+      "lat": "8",
+      "E": "0.8",
+      "D": "10",
+      "P": "-0.339"
+    },
+    "anaerobi": {
+      "root": "anaerobi",
+      "k": "无ᴬ气生ᴮᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "5"
+    },
+    "meteorism": {
+      "root": "meteorism",
+      "k": "鼓肠",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "9",
+      "E": "0.45",
+      "D": "20",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "arkiteu^t": "piv",
+    "kokotrau^st": "piv",
+    "cestr": "piv",
+    "brunfelsi": "piv",
+    "gip": "piv",
+    "kuret": "content",
+    "manometr": "content",
+    "anaerobi": "piv",
+    "meteorism": "piv"
+  },
+  "verification_controls": {
+    "akantias": "鲨ᴬ",
+    "anarik": "鱼ᴬᴿ",
+    "kalmar": "鱼ᴷᴹ",
+    "lolig": "鱼ᴸᴸ",
+    "gipaet": "鹰ᴳ",
+    "kanari": "雀ᴷ",
+    "beladon": "茄ᴮ",
+    "atrop": "茄ᴬᵀ",
+    "anoksi": "无ᴬ氧",
+    "aerobi": "气生ᴮᴵ",
+    "man": "手",
+    "markot": "压ᴹ",
+    "prem": "压",
+    "tensimetr": "压ᵀ计ᴹ",
+    "termometr": "热ᵀ计ᴹ",
+    "ism": "主义",
+    "meteor": "陨",
+    "kuler": "勺",
+    "skrap": "刮",
+    "tambur": "鼓",
+    "kolbas": "肠",
+    "idiotism": "习语",
+    "krek": "鸭ᴷᴷ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "fixed_identifier_group": "鱼",
+  "additional_identifier_groups": [
+    "鹰",
+    "雀"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 24292,
+      "learner_rendered_head": "man/o/metr/o⟦手/o/计ᴹ/o⟧",
+      "academic_rendered_head": "manometr/o⟦压计/o⟧"
+    },
+    {
+      "line": 25197,
+      "learner_rendered_head": "meteor/ism/o⟦陨/主义/o⟧",
+      "academic_rendered_head": "meteorism/o⟦陨主义/o⟧"
+    },
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ/n/气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无气生/a⟧"
+    },
+    {
+      "line": 45295,
+      "learner_rendered_head": "arkiteu^t/o⟦贝ᴬᴿ/o⟧",
+      "academic_rendered_head": "arkiteu^t/o⟦贝ᴬᴿ/o⟧"
+    },
+    {
+      "line": 46095,
+      "learner_rendered_head": "brunfelsi/o⟦木ᴮᶠ/o⟧",
+      "academic_rendered_head": "brunfelsi/o⟦木ᴮᶠ/o⟧"
+    },
+    {
+      "line": 46274,
+      "learner_rendered_head": "cestr/o⟦木ᶜˢ/o⟧",
+      "academic_rendered_head": "cestr/o⟦木ᶜˢ/o⟧"
+    },
+    {
+      "line": 48346,
+      "learner_rendered_head": "gip/o⟦鸟ᴳᴾ/o⟧",
+      "academic_rendered_head": "gip/o⟦鸟ᴳᴾ/o⟧"
+    },
+    {
+      "line": 50508,
+      "learner_rendered_head": "kokotrau^st/o⟦鸟ᴷᴷ/o⟧",
+      "academic_rendered_head": "kokotrau^st/o⟦鸟ᴷᴷ/o⟧"
+    },
+    {
+      "line": 51115,
+      "learner_rendered_head": "kuret/o⟦刮匙/o⟧",
+      "academic_rendered_head": "kuret/o⟦刮匙/o⟧"
+    },
+    {
+      "line": 51116,
+      "learner_rendered_head": "kuret/i⟦刮匙/i⟧",
+      "academic_rendered_head": "kuret/i⟦刮匙/i⟧"
+    },
+    {
+      "line": 51117,
+      "learner_rendered_head": "kuret/ad/o⟦刮匙/行/o⟧",
+      "academic_rendered_head": "kuret/ad/o⟦刮匙/行/o⟧"
+    },
+    {
+      "line": 59777,
+      "learner_rendered_head": "sfigm/o/man/o/metr/o⟦脉ˢ/o/手/o/计ᴹ/o⟧",
+      "academic_rendered_head": "sfigm/o/manometr/o⟦脉ˢ/o/压计/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "鼓肠o": {
+      "current": "meteorismo",
+      "fixed": "tamburkolbaso"
+    },
+    "刮勺o": {
+      "current": "kureto",
+      "fixed": "skrapkulero"
+    }
+  },
+  "decision_history": [
+    "従来の読みを保ちながら、通常入力と独立語根の表示を使い分ける。anaerobia は 无ᴬn气o生ᴮᴵa、@anaerobi@a は 无ᴬ气生ᴮᴵa。どちらも新版で anaerobia と読めるようにする。",
+    "manometro は 压ᴹᴺo计ᴹo、@manometr@o は 压ᴹᴺ计ᴹo。sfigmomanometro も同様。premmetro、premometro、独立語根 man の読みを保つ。",
+    "鼓肠o と 刮勺o は新版で meteorismo、kureto を優先する。固定旧版では tamburkolbaso、skrapkulero と復元する。旧版の読みに対応する二つの複合語の用例は、Tekstaro の全128テキストと Tatoeba のエスペラント語826,730文で確認できなかった。"
+  ],
+  "retired_identifiers": {
+    "arkiteu^t": {
+      "k": "贝",
+      "id": "ar",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "kokotrau^st": {
+      "k": "鸟",
+      "id": "kk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.793
+    },
+    "cestr": {
+      "k": "木",
+      "id": "cs",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "brunfelsi": {
+      "k": "木",
+      "id": "bf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.968
+    },
+    "gip": {
+      "k": "鸟",
+      "id": "gp",
+      "band": "piv",
+      "F": 1,
+      "P": -0.373
+    }
+  },
+  "retired_whole_displays": {
+    "刮匙": "kuret",
+    "压计": "manometr",
+    "无气生": "anaerobi",
+    "陨主义": "meteorism"
+  },
+  "reverse_compatibility": {
+    "贝ᴬᴿ": "arkiteu^t",
+    "鸟ᴷᴷ": "kokotrau^st",
+    "木ᶜˢ": "cestr",
+    "木ᴮᶠ": "brunfelsi",
+    "鸟ᴳᴾ": "gip",
+    "刮匙": "kuret",
+    "压计": "manometr",
+    "无气生": "anaerobi",
+    "陨主义": "meteorism"
+  },
+  "edition_proofs": [
+    {
+      "line": 24292,
+      "learner_rendered_head": "man/o/metr/o⟦压ᴹᴺ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "manometr/o⟦压ᴹᴺ计ᴹ/o⟧"
+    },
+    {
+      "line": 25197,
+      "learner_rendered_head": "meteor/ism/o⟦鼓/肠/o⟧",
+      "academic_rendered_head": "meteorism/o⟦鼓肠/o⟧"
+    },
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ/n/气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无ᴬ气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 45295,
+      "learner_rendered_head": "arkiteu^t/o⟦鱼ᴬᴿᴷ/o⟧",
+      "academic_rendered_head": "arkiteu^t/o⟦鱼ᴬᴿᴷ/o⟧"
+    },
+    {
+      "line": 46095,
+      "learner_rendered_head": "brunfelsi/o⟦茄ᴮᴿ/o⟧",
+      "academic_rendered_head": "brunfelsi/o⟦茄ᴮᴿ/o⟧"
+    },
+    {
+      "line": 46274,
+      "learner_rendered_head": "cestr/o⟦茄ᶜ/o⟧",
+      "academic_rendered_head": "cestr/o⟦茄ᶜ/o⟧"
+    },
+    {
+      "line": 48346,
+      "learner_rendered_head": "gip/o⟦鹰ᴳᴾ/o⟧",
+      "academic_rendered_head": "gip/o⟦鹰ᴳᴾ/o⟧"
+    },
+    {
+      "line": 50508,
+      "learner_rendered_head": "kokotrau^st/o⟦雀ᴷᴷ/o⟧",
+      "academic_rendered_head": "kokotrau^st/o⟦雀ᴷᴷ/o⟧"
+    },
+    {
+      "line": 51115,
+      "learner_rendered_head": "kuret/o⟦刮勺/o⟧",
+      "academic_rendered_head": "kuret/o⟦刮勺/o⟧"
+    },
+    {
+      "line": 51116,
+      "learner_rendered_head": "kuret/i⟦刮勺/i⟧",
+      "academic_rendered_head": "kuret/i⟦刮勺/i⟧"
+    },
+    {
+      "line": 51117,
+      "learner_rendered_head": "kuret/ad/o⟦刮勺/行/o⟧",
+      "academic_rendered_head": "kuret/ad/o⟦刮勺/行/o⟧"
+    },
+    {
+      "line": 59777,
+      "learner_rendered_head": "sfigm/o/man/o/metr/o⟦脉ˢ/o/压ᴹᴺ/o/计ᴹ/o⟧",
+      "academic_rendered_head": "sfigm/o/manometr/o⟦脉ˢ/o/压ᴹᴺ计ᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "anaerobi": "嫌気性の。否定を表す无ᴬと、aerobi の气生ᴮᴵを合わせる。通常の無気生の語形では n と o が残るため、逆変換でも n を重ねずに復元する。",
+    "arkiteu^t": "ダイオウイカ属。中国名「大王魷魚」の魚から連想でき、kalmar と lolig と共用できる。鱼ᴬᴿ は anarik、鱼ᴬᴷ は akantias の旧表記なので三文字の ᴬᴿᴷ で区別する。",
+    "kokotrau^st": "シメ属。アトリ科の仲間を雀で示し、代表種の中国名「锡嘴雀」と結びつける。kanari の雀ᴷを保ち、二つの k を使う。",
+    "gip": "タカ科のハゲワシの一属 Gyps。鳥一般よりも分類を思い出しやすい鹰を使い、ヒゲワシ gipaet＝鹰ᴳ と区別する。",
+    "brunfelsi": "バンマツリ属。ナス科であることを示す茄を既存の植物名と共有する。茄ᴮ は beladon。語頭の br で区別する。",
+    "cestr": "ヤコウボクなどを含む Cestrum 属。木本であることよりもナス科の共通性を重視し、空いている茄ᶜを使う。",
+    "meteorism": "鼓腸。ギリシャ語にある「膨れ」の意と腸という部位を表す。流星や思想の連想を避け、学習用の区切りを保ったままこの語に限って鼓肠と書く。",
+    "kuret": "鋭匙。刮はかき取る働き、勺はさじの形。中国の医療機器目録に併記される刮勺を使えば kuler の勺を共用でき、専用字の匙が減る。",
+    "manometr": "圧力計。mano- は圧力に関わる結合形で、手の意味とは由来が異なる。対象を压ᴹᴺ、計器を计ᴹとし、通常形の連結母音 o を残す。压ᴹ は markot。"
+  },
+  "references": {
+    "arkiteu^t": "https://collections.culture.tw/Object?RNO=MDA3NjAxLTAwMDAx&SYSUID=139",
+    "kokotrau^st": "https://www.zhangye.gov.cn/sdj/ztzl/sdwyfgkp/202112/t20211224_768225.html",
+    "cestr": "https://w3pharm.u-shizuoka-ken.ac.jp/yakusou/BOTANY/B_GARDEN/DATA_LINK/yakoukaD.htm",
+    "brunfelsi": "https://powo.science.kew.org/taxon/328954-2",
+    "gip": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=824740",
+    "kuret": "https://amr.jinan.gov.cn/attach/-1/1804031750502541134.pdf#page=204",
+    "manometr": "https://www.cnrtl.fr/etymologie/manom%C3%A8tre",
+    "anaerobi": "https://www.cnrtl.fr/etymologie/ana%C3%A9robie",
+    "meteorism": "https://dicciomed.usal.es/palabra/meteorismo"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_particles_poaceae_followup_20261219.json": "72e44e7732dfb06dca6c4221e6bb7c971319ff31134faf31e1f3dc5bdd2cb687"
+  },
+  "reserved_component_identifiers": {}
+}

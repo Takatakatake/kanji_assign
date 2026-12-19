@@ -1093,7 +1093,7 @@ kuri疗	kuriterapi	語根表
 刮	skrap	語根表	
 刮ᴿ	rugin	語根表	
 刮具ᴬ	skrapator	語根表	
-刮匙	kuret	語根表	
+刮勺	kuret	語根表	
 到	ating	語根表	
 制	reg^im	語根表	
 制服	uniform	語根表	
@@ -1420,6 +1420,8 @@ kuri疗	kuriterapi	語根表
 压ᴮ镜ˢᴷ	baroskop	語根表	
 压ᴷ	katiz	語根表	
 压ᴹ	markot	語根表	
+压ᴹᴺ	man	文脈トークン表	
+压ᴹᴺ计ᴹ	manometr	語根表	
 压ᴾˢ	presuriz	語根表	
 压ᴾᴳ	preg	語根表	
 压ᵀ	tensi	語根表	
@@ -1430,7 +1432,6 @@ kuri疗	kuriterapi	語根表
 压力	stres	語根表	
 压舱	balast	語根表	
 压花	gofr	語根表	
-压计	manometr	語根表	
 厌	enu	語根表	
 厌ᴬ	abomen	語根表	
 厌ᴴ	hat	語根表	
@@ -3820,6 +3821,7 @@ kuri疗	kuriterapi	語根表
 无ᴬ志ᴳ	agrafi	語根表	
 无ᴬ情	apati	語根表	
 无ᴬ感ᴱ	anestez	語根表	
+无ᴬ气生ᴮᴵ	anaerobi	語根表	
 无ᴬ氧	anoksi	語根表	
 无ᴬ氧ᴼᴷ血ᴱ	anoksemi	語根表	
 无ᴬ水ᴴ	anhidr	語根表	
@@ -3853,7 +3855,6 @@ kuri疗	kuriterapi	語根表
 无散光	anastigmat	語根表	
 无时	neniam	語根表	
 无样	neniel	語根表	
-无气生	anaerobi	語根表	
 无液	aneroid	語根表	
 无生	azo	語根表	
 无礼	impertinent	語根表	
@@ -4060,7 +4061,6 @@ kuri疗	kuriterapi	語根表
 木ᴮᵀ	balat	語根表	
 木ᴮᵁ	burser	語根表	
 木ᴮᵁ̆	bau^hini	語根表	
-木ᴮᶠ	brunfelsi	語根表	
 木ᴮⱽ	bugenvil	語根表	
 木ᴰ	der	語根表	
 木ᴰᴮ	dalbergi	語根表	
@@ -4228,7 +4228,6 @@ kuri疗	kuriterapi	語根表
 木ᵀᵀ	tetraklin	語根表	
 木ᵁ	ulm	語根表	
 木ᶜ	ceib	語根表	
-木ᶜˢ	cestr	語根表	
 木ᶜ̂	c^at	語根表	
 木ᶜᴰ	cedrel	語根表	
 木ᶜᴱ	ceratoni	語根表	
@@ -7131,7 +7130,8 @@ kuri疗	kuriterapi	語根表
 肝	hepat	語根表	
 肝炎ᵀ	hepatit	語根表	
 肝草	hepatik	語根表	
-肠	kolbas	語根表	
+肠	ism	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+肠	kolbas	語根表	曖昧(候補複数)
 肠ᴱ	enter	語根表	
 肠ᴱ炎ᵀ	enterit	語根表	
 肠ᴱ痛ᴬ	enteralgi	語根表	
@@ -7639,6 +7639,7 @@ kuri疗	kuriterapi	語根表
 茄ᴬ	alkekeng	語根表	
 茄ᴬᵀ	atrop	語根表	
 茄ᴮ	beladon	語根表	
+茄ᴮᴿ	brunfelsi	語根表	
 茄ᴰ	datur	語根表	
 茄ᴴ	hiskiam	語根表	
 茄ᴴᶜ	hiosciam	語根表	
@@ -7646,6 +7647,7 @@ kuri疗	kuriterapi	語根表
 茄ᴹ	mandragor	語根表	
 茄ᴹᴸ	melongen	語根表	
 茄ᴾ	petuni	語根表	
+茄ᶜ	cestr	語根表	
 茄ᶠ	fizalid	語根表	
 茅	espart	語根表	
 茅ᴬ	alf	語根表	
@@ -9012,7 +9014,6 @@ kuri疗	kuriterapi	語根表
 豹ᴸ	leopard	語根表	
 豹ᵁ	unci	語根表	
 贝	konk	語根表	
-贝ᴬᴿ	arkiteu^t	語根表	
 贝ᴰ	dorid	語根表	
 贝ᴱ	eledon	語根表	
 贝ᴳ	gujdak	語根表	
@@ -9826,7 +9827,6 @@ kuri疗	kuriterapi	語根表
 除ᴱᴸ	elimin	語根表	
 陨	meteor	語根表	
 陨ᴮ	bolid	語根表	
-陨主义	meteorism	語根表	
 险	risk	語根表	
 陪审	j^uri	語根表	
 陶	ceramik	語根表	
@@ -9867,6 +9867,7 @@ kuri疗	kuriterapi	語根表
 雀ᴷ	kanari	語根表	
 雀ᴷᴮ	kanaben	語根表	
 雀ᴷᴰ	karduel	語根表	
+雀ᴷᴷ	kokotrau^st	語根表	
 雀ᴷᴿ	kardel	語根表	
 雀ᴸ	loksi	語根表	
 雀ᴾ	paser	語根表	
@@ -10268,6 +10269,7 @@ kuri疗	kuriterapi	語根表
 鱼ᴬᴸ	aloz	語根表	
 鱼ᴬᴾ	acipenser	語根表	
 鱼ᴬᴿ	anarik	語根表	
+鱼ᴬᴿᴷ	arkiteu^t	語根表	
 鱼ᴬᶜ	anchov	語根表	
 鱼ᴬᶜ̂	anc^ov	語根表	
 鱼ᴮ	bram	語根表	
@@ -10414,7 +10416,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴳ	galbul	語根表	
 鸟ᴳˢ	gastornit	語根表	
 鸟ᴳᴺ	galinag	語根表	
-鸟ᴳᴾ	gip	語根表	
 鸟ᴳᴿ	glareol	語根表	
 鸟ᴳᶠ	guf	語根表	
 鸟ᴴ	hipola	語根表	
@@ -10431,7 +10432,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷᴬ	katart	語根表	
 鸟ᴷᴱ	ke	同綴異義台帳(sep)	
 鸟ᴷᴵ	karadri	語根表	
-鸟ᴷᴷ	kokotrau^st	語根表	
 鸟ᴷᴸ	kalidr	語根表	
 鸟ᴷᴹ	kormoran	語根表	
 鸟ᴷᴼ	kondor	語根表	
@@ -10564,6 +10564,7 @@ kuri疗	kuriterapi	語根表
 鹰ᴮ	bute	語根表	
 鹰ᴱ	elani	語根表	
 鹰ᴳ	gipaet	語根表	
+鹰ᴳᴾ	gip	語根表	
 鹰ᴹ	milv	語根表	
 鹰ᴺ	niz	語根表	
 鹰ᴺᶠ	neofron	語根表	
@@ -10621,10 +10622,12 @@ kuri疗	kuriterapi	語根表
 黑话	j^argon	語根表	
 黑麦	sekal	語根表	
 默	silent	語根表	
-鼓	tambur	語根表	
+鼓	meteor	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+鼓	tambur	語根表	曖昧(候補複数)
 鼓ᵀᴸ	timbal	語根表	
 鼓室	timpan	語根表	
 鼓室炎ᵀ	timpanit	語根表	
+鼓肠	meteorism	語根表	
 鼓膜	miring	語根表	
 鼓膜切ᵀᴹ	miringotomi	語根表	
 鼓膜炎ᵀ	miringit	語根表	
