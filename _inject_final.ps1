@@ -36,6 +36,11 @@ if($antiPrefix -cne '反ᴬᴺ' -or $hsep['ant/onim/o']['ant'] -cne '反ᴬ' -or
 }
 # No changes to independent tik or other suffixes.
 $hsep['anti/bio/tik/o'] = @{tik='素'}
+# This learner headword denotes an idiom. Preserve its boundaries and independent roots.
+$hsep['idiot/ism/o'] = @{idiot='习';ism='语'}
+if(($hsep['idiot/ism/o']['idiot']+$hsep['idiot/ism/o']['ism']) -cne (DispGet 'idiotism')){
+  throw 'Inconsistent idiom display'
+}
 # Keep boundaries in the learner edition. The wing sense of plan and the Greek
 # letter sense of delt are confined to the following three headwords.
 if ((DispGet 'plan') -cne '划' -or (DispGet 'delt') -cne '三角洲' -or
