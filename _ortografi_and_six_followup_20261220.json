@@ -1,0 +1,538 @@
+{
+  "approval": "植物・鳥・ネズミイルカの表記と正書法・寄せ木の読み分け",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "ceratoni",
+      "old_k": "木",
+      "new_k": "角豆",
+      "old_disp": "木ᶜᴱ",
+      "new_disp": "角豆ᶜ",
+      "old_row": {
+        "root": "ceratoni",
+        "kanji": "木",
+        "id": "ce",
+        "id_super": "ᶜᴱ",
+        "disp": "木ᶜᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "ceratoni",
+        "kanji": "角豆",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "角豆ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "角豆"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "mangifer",
+      "old_k": "木",
+      "new_k": "芒果",
+      "old_disp": "木ᴹᶠ",
+      "new_disp": "芒果ᴹᶠ",
+      "old_row": {
+        "root": "mangifer",
+        "kanji": "木",
+        "id": "mf",
+        "id_super": "ᴹᶠ",
+        "disp": "木ᴹᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "mangifer",
+        "kanji": "芒果",
+        "id": "mf",
+        "id_super": "ᴹᶠ",
+        "disp": "芒果ᴹᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "芒果"
+      },
+      "new_id": "mf",
+      "k_changed": true
+    },
+    {
+      "root": "kreks",
+      "old_k": "鸟",
+      "new_k": "秧鸡",
+      "old_disp": "鸟ᴷˢ",
+      "new_disp": "秧鸡ᴷ",
+      "old_row": {
+        "root": "kreks",
+        "kanji": "鸟",
+        "id": "ks",
+        "id_super": "ᴷˢ",
+        "disp": "鸟ᴷˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kreks",
+        "kanji": "秧鸡",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "秧鸡ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "秧鸡"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "porfiri",
+      "old_k": "鸟",
+      "new_k": "秧鸡",
+      "old_disp": "鸟ᴾᴼ",
+      "new_disp": "秧鸡ᴾ",
+      "old_row": {
+        "root": "porfiri",
+        "kanji": "鸟",
+        "id": "po",
+        "id_super": "ᴾᴼ",
+        "disp": "鸟ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "porfiri",
+        "kanji": "秧鸡",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "秧鸡ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "秧鸡"
+      },
+      "new_id": "p",
+      "k_changed": true
+    },
+    {
+      "root": "focen",
+      "old_k": "兽",
+      "new_k": "海豚",
+      "old_disp": "兽ᶠ",
+      "new_disp": "海豚ᶠ",
+      "old_row": {
+        "root": "focen",
+        "kanji": "兽",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "兽ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "focen",
+        "kanji": "海豚",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "海豚ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "海豚"
+      },
+      "new_id": "f",
+      "k_changed": true
+    },
+    {
+      "root": "ortografi",
+      "old_k": "拼",
+      "new_k": "直ᴼ志ᴳ",
+      "old_disp": "拼",
+      "new_disp": "直ᴼ志ᴳ",
+      "old_row": {
+        "root": "ortografi",
+        "kanji": "拼",
+        "id": "",
+        "id_super": "",
+        "disp": "拼",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "拼"
+      },
+      "new_row": {
+        "root": "ortografi",
+        "kanji": "直ᴼ志ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "直ᴼ志ᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "直ᴼ志ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "parget",
+      "old_k": "拼",
+      "new_k": "拼",
+      "old_disp": "拼ᴾ",
+      "new_disp": "拼",
+      "old_row": {
+        "root": "parget",
+        "kanji": "拼",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "拼ᴾ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "拼"
+      },
+      "new_row": {
+        "root": "parget",
+        "kanji": "拼",
+        "id": "",
+        "id_super": "",
+        "disp": "拼",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "拼"
+      },
+      "new_id": "",
+      "k_changed": false
+    }
+  ],
+  "assignment_roots": [
+    "ceratoni",
+    "mangifer",
+    "kreks",
+    "porfiri",
+    "focen",
+    "ortografi"
+  ],
+  "identifier_only_roots": [
+    "parget"
+  ],
+  "linked_roots": [
+    "parget"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "ceratoni": {
+      "root": "ceratoni",
+      "k": "角豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "0.535"
+    },
+    "mangifer": {
+      "root": "mangifer",
+      "k": "芒果",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "0.535"
+    },
+    "kreks": {
+      "root": "kreks",
+      "k": "秧鸡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "5",
+      "E": "0.2941",
+      "D": "17",
+      "P": "0.919"
+    },
+    "porfiri": {
+      "root": "porfiri",
+      "k": "秧鸡",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "0.883"
+    },
+    "focen": {
+      "root": "focen",
+      "k": "海豚",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "5",
+      "E": "0.2381",
+      "D": "21",
+      "P": "1.335"
+    },
+    "ortografi": {
+      "root": "ortografi",
+      "k": "直ᴼ志ᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "15",
+      "lat": "9",
+      "E": "0.6",
+      "D": "15",
+      "P": "1.320"
+    },
+    "parget": {
+      "root": "parget",
+      "k": "拼",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "9",
+      "lat": "6",
+      "E": "0.667",
+      "D": "9",
+      "P": "-0.686"
+    }
+  },
+  "expected_master_classification": {
+    "ceratoni": "piv",
+    "mangifer": "piv",
+    "kreks": "piv",
+    "porfiri": "piv",
+    "focen": "piv",
+    "ortografi": "content",
+    "parget": "content"
+  },
+  "verification_controls": {
+    "krek": "鸭ᴷᴷ",
+    "angul": "角",
+    "orto": "直ᴼ",
+    "grafi": "志ᴳ",
+    "balen": "鲸",
+    "cetac": "鲸ᶜ",
+    "simetri": "称ˢ",
+    "citiz": "豆ᶜ",
+    "karob": "角豆",
+    "mang": "芒果",
+    "porfir": "斑岩",
+    "delfen": "海豚",
+    "ral": "秧鸡",
+    "fulik": "秧鸡ᶠ",
+    "galinol": "秧鸡ᴳ",
+    "galinul": "秧鸡ᴳᵁ",
+    "kakografi": "劣ᴷ志ᴳ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 28818,
+      "learner_rendered_head": "orto/grafi/o⟦直ᴼ/志ᴳ/o⟧",
+      "academic_rendered_head": "ortografi/o⟦拼/o⟧"
+    },
+    {
+      "line": 29370,
+      "learner_rendered_head": "parget/er/o⟦拼ᴾ/粒/o⟧",
+      "academic_rendered_head": "parget/er/o⟦拼ᴾ/粒/o⟧"
+    },
+    {
+      "line": 29371,
+      "learner_rendered_head": "parget/i⟦拼ᴾ/i⟧",
+      "academic_rendered_head": "parget/i⟦拼ᴾ/i⟧"
+    },
+    {
+      "line": 29372,
+      "learner_rendered_head": "parget/o⟦拼ᴾ/o⟧",
+      "academic_rendered_head": "parget/o⟦拼ᴾ/o⟧"
+    },
+    {
+      "line": 46257,
+      "learner_rendered_head": "ceratoni/o⟦木ᶜᴱ/o⟧",
+      "academic_rendered_head": "ceratoni/o⟦木ᶜᴱ/o⟧"
+    },
+    {
+      "line": 47899,
+      "learner_rendered_head": "focen/o⟦兽ᶠ/o⟧",
+      "academic_rendered_head": "focen/o⟦兽ᶠ/o⟧"
+    },
+    {
+      "line": 50915,
+      "learner_rendered_head": "kreks/o⟦鸟ᴷˢ/o⟧",
+      "academic_rendered_head": "kreks/o⟦鸟ᴷˢ/o⟧"
+    },
+    {
+      "line": 51728,
+      "learner_rendered_head": "mangifer/o⟦木ᴹᶠ/o⟧",
+      "academic_rendered_head": "mangifer/o⟦木ᴹᶠ/o⟧"
+    },
+    {
+      "line": 52849,
+      "learner_rendered_head": "orto/grafi/a⟦直ᴼ/志ᴳ/a⟧",
+      "academic_rendered_head": "ortografi/a⟦拼/a⟧"
+    },
+    {
+      "line": 53714,
+      "learner_rendered_head": "porfiri/o⟦鸟ᴾᴼ/o⟧",
+      "academic_rendered_head": "porfiri/o⟦鸟ᴾᴼ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "拼o": {
+      "fixed": "ortografio",
+      "current": "pargeto"
+    }
+  },
+  "decision_history": [
+    "新版の拼o は pargeto、固定旧版では ortografio と読む。両版で拼ᴾo は pargeto に戻す。新版の直ᴼ志ᴳo は既存の通常変換と独立語根指定のどちらからも ortografio に戻す。",
+    "独立語根と学習用の分解で同じ綴りに戻る場合は識別子を足さない。角豆ᶜ は語根全体で ceratoni と読ませる。角と豆ᶜの単独の読みは保つ。",
+    "語釈と分解は学習者版・学術版とも保持し、旧識別子で書かれた木ᶜᴱ・木ᴹᶠ・鸟ᴷˢ・鸟ᴾᴼ・兽ᶠ・拼ᴾの読みも保護する。"
+  ],
+  "retired_identifiers": {
+    "ceratoni": {
+      "k": "木",
+      "id": "ce",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "mangifer": {
+      "k": "木",
+      "id": "mf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "kreks": {
+      "k": "鸟",
+      "id": "ks",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "porfiri": {
+      "k": "鸟",
+      "id": "po",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    },
+    "focen": {
+      "k": "兽",
+      "id": "f",
+      "band": "piv",
+      "F": 1,
+      "P": 0.271
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "木ᶜᴱ": "ceratoni",
+    "木ᴹᶠ": "mangifer",
+    "鸟ᴷˢ": "kreks",
+    "鸟ᴾᴼ": "porfiri",
+    "兽ᶠ": "focen",
+    "拼ᴾ": "parget"
+  },
+  "edition_proofs": [
+    {
+      "line": 28818,
+      "learner_rendered_head": "orto/grafi/o⟦直ᴼ/志ᴳ/o⟧",
+      "academic_rendered_head": "ortografi/o⟦直ᴼ志ᴳ/o⟧"
+    },
+    {
+      "line": 29370,
+      "learner_rendered_head": "parget/er/o⟦拼/粒/o⟧",
+      "academic_rendered_head": "parget/er/o⟦拼/粒/o⟧"
+    },
+    {
+      "line": 29371,
+      "learner_rendered_head": "parget/i⟦拼/i⟧",
+      "academic_rendered_head": "parget/i⟦拼/i⟧"
+    },
+    {
+      "line": 29372,
+      "learner_rendered_head": "parget/o⟦拼/o⟧",
+      "academic_rendered_head": "parget/o⟦拼/o⟧"
+    },
+    {
+      "line": 46257,
+      "learner_rendered_head": "ceratoni/o⟦角豆ᶜ/o⟧",
+      "academic_rendered_head": "ceratoni/o⟦角豆ᶜ/o⟧"
+    },
+    {
+      "line": 47899,
+      "learner_rendered_head": "focen/o⟦海豚ᶠ/o⟧",
+      "academic_rendered_head": "focen/o⟦海豚ᶠ/o⟧"
+    },
+    {
+      "line": 50915,
+      "learner_rendered_head": "kreks/o⟦秧鸡ᴷ/o⟧",
+      "academic_rendered_head": "kreks/o⟦秧鸡ᴷ/o⟧"
+    },
+    {
+      "line": 51728,
+      "learner_rendered_head": "mangifer/o⟦芒果ᴹᶠ/o⟧",
+      "academic_rendered_head": "mangifer/o⟦芒果ᴹᶠ/o⟧"
+    },
+    {
+      "line": 52849,
+      "learner_rendered_head": "orto/grafi/a⟦直ᴼ/志ᴳ/a⟧",
+      "academic_rendered_head": "ortografi/a⟦直ᴼ志ᴳ/a⟧"
+    },
+    {
+      "line": 53714,
+      "learner_rendered_head": "porfiri/o⟦秧鸡ᴾ/o⟧",
+      "academic_rendered_head": "porfiri/o⟦秧鸡ᴾ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "ceratoni": "イナゴマメ属 Ceratonia。学名の由来は小さな角。湾曲したさやの形を「角」で、マメ科を「豆」で示す。実の karob に無印の角豆を残し、属に ᶜ を添える。",
+    "mangifer": "マンゴー属 Mangifera。実をつける木を表す。マンゴーの実 mang の芒果を共用し、音の手掛かりの芒と果実の果を残す。属は従来の ᴹᶠ で区別する。",
+    "kreks": "ウズラクイナ Crex crex はクイナ科。日本語の秧鶏、中国語の秧鸡科から、ral などの秧鸡を共用する。コガモの krek＝鸭ᴷᴷ とは区別する。",
+    "porfiri": "セイケイの仲間 Porphyrio。種と属の両方をクイナ科の秧鸡で表し、ral の無印を保つ。秧は稲などの苗。秧鸡全体がクイナ類の名称で、ニワトリとは異なる。",
+    "focen": "ネズミイルカ属 Phocoena。ハクジラ類であるが、和名のイルカや中国語の鼠海豚から姿を連想しやすい海豚を採用。delfen＝海豚との区別に ᶠ を残す。",
+    "ortografi": "正書法。ギリシャ語の「正しい」と「書く」に対応する orto＝直ᴼ、grafi＝志ᴳ をそのまま連結し、既存の通常変換と語根指定の表記をそろえる。kakografi＝劣ᴷ志ᴳ とも対応する。",
+    "parget": "寄せ木張りの床。木片を組み合わせる意味を持つ拼を残す。ortografi が直ᴼ志ᴳへ移ったので無印とし、従来の拼ᴾの復元も保つ。"
+  },
+  "references": {
+    "ceratoni": "https://www.mnhn.fr/en/carob-tree",
+    "mangifer": "https://www.iplant.cn/fsz/info/Mangifera",
+    "kreks": "https://www.vogelwarte.ch/en/birds-of-switzerland/corn-crake/",
+    "porfiri": "https://datacenter.kiz.ac.cn/DataBase/BirdDetail/116",
+    "focen": "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/p_phocoena.html",
+    "ortografi": "https://dictionnaire-academie.fr/article/A9O0807"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_chemistry_ten_followup_20261219.json": "fc3c85e734c044a560d8cde5a6641e2eedd587e784daf7ad033595f03777c2d4"
+  },
+  "reserved_component_identifiers": {
+    "拼": [
+      "p"
+    ]
+  },
+  "reassigned_bare": {
+    "拼": {
+      "fixed": "ortografi",
+      "current": "parget"
+    }
+  }
+}
