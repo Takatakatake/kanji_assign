@@ -342,7 +342,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 239件
+【木】 237件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -424,7 +424,6 @@
   ceib           木ᶜ         F=1     piv     
   c^at           木ᶜ̂        F=1     piv     
   cedrel         木ᶜᴰ        F=1     piv     
-  ceratoni       木ᶜᴱ        F=1     piv     
   cercidifil     木ᶜᶠ        F=1     piv     
   cikas          木ᶜᴷ        F=1     piv     
   celtid         木ᶜᴸ        F=1     piv     
@@ -518,7 +517,6 @@
   lavsoni        木ᴸⱽ        F=1     piv     
   manilkar       木ᴹᴬ        F=1     piv     
   maduk          木ᴹᴰ        F=1     piv     
-  mangifer       木ᴹᶠ        F=1     piv     
   mahagon        木ᴹᴴ        F=1     piv     
   miristik       木ᴹᴵ        F=1     piv     
   miroksil       木ᴹᴵᴿ       F=1     piv     
@@ -583,7 +581,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 114件
+【鸟】 112件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -660,7 +658,6 @@
   kondor         鸟ᴷᴼ        F=1     piv     
   koturn         鸟ᴷᴼᵀ       F=1     piv     
   krakt          鸟ᴷᴿᴬ       F=1     piv     
-  kreks          鸟ᴷˢ        F=1     piv     
   kuruk          鸟ᴷᵁ        F=1     piv     
   kurl           鸟ᴷᵁᴿ       F=1     piv     
   kvecal         鸟ᴷⱽ        F=1     piv     
@@ -681,7 +678,6 @@
   pufin          鸟ᴾᶠ        F=1     piv     
   pirokorak      鸟ᴾᴵ        F=1     piv     
   pronel         鸟ᴾᴺ        F=1     piv     
-  porfiri        鸟ᴾᴼ        F=1     piv     
   pipi           鸟ᴾᴾ        F=1     piv     
   perisore       鸟ᴾˢ        F=1     piv     
   petrel         鸟ᴾᵀ        F=1     piv     
@@ -1214,7 +1210,7 @@
   sezel          伞ˢᶻ        F=1     piv     
   tapsi          伞ᵀ         F=1     piv     
 
-【兽】 34件
+【兽】 33件
   best           兽          F=49    basic   
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
@@ -1234,7 +1230,6 @@
   dazipod        兽ᴰᶻ        F=1     piv     
   ekidn          兽ᴱᴰ        F=1     piv     
   eh^idn         兽ᴱᴴ̂       F=1     piv     
-  focen          兽ᶠ         F=1     piv     
   gau^r          兽ᴳ         F=1     piv     
   hin            兽ᴴ         F=1     piv     
   herpest        兽ᴴᴿ        F=1     piv     
@@ -2816,6 +2811,14 @@
   album          册ᴬ         F=3     basic   
   volum          册ⱽ         F=3     basic   
   prospekt       册ᴾ         F=2     pejvo   
+
+【秧鸡】 6件
+  ral            秧鸡         F=2     piv     【動】クイナ
+  fulik          秧鸡ᶠ        F=1     pejvo   
+  galinol        秧鸡ᴳ        F=1     pejvo   
+  galinul        秧鸡ᴳᵁ       F=1     pejvo   
+  kreks          秧鸡ᴷ        F=1     piv     
+  porfiri        秧鸡ᴾ        F=1     piv     
 
 【蝠】 6件
   vespert        蝠          F=1     pejvo   
@@ -4444,12 +4447,6 @@
   c^impanz       猩ᶜ̂        F=1     pejvo   
   orangutang     猩ᴼᴳ        F=1     pejvo   
   orangutan      猩ᴼ         F=1     piv     
-
-【秧鸡】 4件
-  ral            秧鸡         F=2     piv     【動】クイナ
-  fulik          秧鸡ᶠ        F=1     pejvo   
-  galinol        秧鸡ᴳ        F=1     pejvo   
-  galinul        秧鸡ᴳᵁ       F=1     pejvo   
 
 【艾】 4件
   moks           艾          F=4     pejvo   
@@ -6718,6 +6715,10 @@
   manat          海牛         F=1     pejvo   
   dugong         海牛ᴰ        F=1     piv     
 
+【海豚】 2件
+  delfen         海豚         F=2     pejvo   
+  focen          海豚ᶠ        F=1     piv     
+
 【芥】 2件
   mustard        芥          F=4     basic   
   sinap          芥ˢ         F=3     pejvo   
@@ -6737,6 +6738,10 @@
 【核ᴺ配ᴳ】 2件
   nuklegami      核ᴺ配ᴳ       F=1     piv     
   nukleogami     核ᴺ配ᴳᴺᴼ     F=1     piv     
+
+【角豆】 2件
+  karob          角豆         F=3     pejvo   
+  ceratoni       角豆ᶜ        F=1     piv     
 
 【革】 2件
   led            革          F=28    basic   
@@ -8478,6 +8483,10 @@
   pug            臀          F=8     pejvo   
   grop           臀ᴳ         F=4     piv     【動】尻
 
+【芒果】 2件
+  mang           芒果         F=3     pejvo   
+  mangifer       芒果ᴹᶠ       F=1     piv     
+
 【苹】 2件
   pom            苹          F=33    basic   
   malus          苹ᴹ         F=1     piv     
@@ -8769,10 +8778,6 @@
 【拧】 2件
   tord           拧          F=30    basic   
   vring          拧ⱽ         F=3     pejvo   
-
-【拼】 2件
-  ortografi      拼          F=0     basic   
-  parget         拼ᴾ         F=3     pejvo   
 
 【换】 2件
   komut          换          F=11    pejvo   
