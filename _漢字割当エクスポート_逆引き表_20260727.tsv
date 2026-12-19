@@ -75,8 +75,8 @@ kuri疗	kuriterapi	語根表
 专制ᴬᴵ	au^tokrati	語根表	
 专员	komisar	語根表	
 丘脑	talam	語根表	
-丙	prop	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-丙	propil	語根表	曖昧(候補複数)
+丙	propil	語根表	
+丙ᴾᴿ	prop	文脈トークン表	
 业	industri	語根表	
 丛	tuf	語根表	
 丛ᴹ	makis	語根表	
@@ -180,8 +180,8 @@ kuri疗	kuriterapi	語根表
 乐迷	meloman	語根表	
 乘	vetur	語根表	
 乘ᴹ	multiplik	語根表	
-乙	et	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-乙	etil	語根表	曖昧(候補複数)
+乙	etil	語根表	
+乙ᴱᵀ	et	文脈トークン表	
 乙氧	etoksi	語根表	
 九	nau^	語根表	
 九月	septembr	語根表	
@@ -2787,8 +2787,8 @@ kuri疗	kuriterapi	語根表
 巫	mag	語根表	
 巫ˢ̂	s^aman	語根表	
 差	aberaci	語根表	
-己	heks	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-己	si	語根表	曖昧(候補複数)
+己	si	語根表	
+己ᴴ	heks	文脈トークン表	
 己ᴾ	propr	語根表	
 己ᴾᵀ	propriet	語根表	
 已	jam	語根表	
@@ -5838,8 +5838,7 @@ kuri疗	kuriterapi	語根表
 田园	idili	語根表	
 田径	atletik	語根表	
 由	motiv	語根表	
-甲	kiras	語根表	曖昧(候補複数)
-甲	met	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+甲	kiras	語根表	
 甲ˢ	skarab	語根表	
 甲ᴬ	anobi	語根表	
 甲ᴮ	blend	語根表	
@@ -6676,12 +6675,12 @@ kuri疗	kuriterapi	語根表
 粒	er	語根表	
 粒ᴳ	grajn	語根表	
 粒ᴳᴺ	granul	語根表	
+粒ᴳᴺ瘤	granulom	語根表	
 粒ᴳᴺ胞ᶜᴵ	granulocit	語根表	
 粒ᴳᴺ胞ᶜᴵ血ᴱ	granulocitemi	語根表	
 粒ᴳᴼ	granol	語根表	
 粒ᴷ	korpuskl	語根表	
 粒ᴾ	partikl	語根表	
-粒瘤	granulom	語根表	
 粗	krud	語根表	
 粗ᴬ	aspr	語根表	
 粗ᴿ	rasp	語根表	
@@ -7308,6 +7307,7 @@ kuri疗	kuriterapi	語根表
 脉ᴬᴺ	angi	語根表	
 脉ᴬᴺ学ᴸᴳ	angiologi	語根表	
 脉ᴬᴺ炎ᵀ	angiit	語根表	
+脉ᴬᴺ瘤	angiom	語根表	
 脉ᴬᴺ种ˢᴿ	angiosperm	語根表	
 脉ᴬ炎ᵀ	arteriit	語根表	
 脉ᴬ除ᴱᴷ	arteriektomi	語根表	
@@ -8393,7 +8393,6 @@ kuri疗	kuriterapi	語根表
 虫ᴳᴸ	goliat	語根表	
 虫ᴳᴿ	gordi	語根表	
 虫ᴵᴰ	iksod	語根表	
-虫ᴵᴷ	ikneu^mon	語根表	
 虫ᴷ	koral	語根表	
 虫ᴷᴷ	koriks	語根表	
 虫ᴷᴹ	komatul	語根表	
@@ -8544,6 +8543,7 @@ kuri疗	kuriterapi	語根表
 蜂	abel	語根表	
 蜂ˢ	sfeg	語根表	
 蜂ᴮ	burd	語根表	
+蜂ᴵ	ikneu^mon	語根表	
 蜂ᴷ	krabr	語根表	
 蜂ᶜ	cinip	語根表	
 蜂ⱽ	vesp	語根表	
@@ -8622,7 +8622,6 @@ kuri疗	kuriterapi	語根表
 血清学ᴸᴳ	serologi	語根表	
 血球	globul	語根表	
 血球血ᴱ	globulemi	語根表	
-血管瘤	angiom	語根表	
 血虫	bilharzi	語根表	
 血虫ˢ	skistosom	語根表	
 行	ad	語根表	

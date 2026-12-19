@@ -945,7 +945,7 @@
   tekneci        金ᵀᴷ        F=1     piv     
   tuli           金ᵀᴸ        F=1     piv     
 
-【虫】 61件
+【虫】 60件
   insekt         虫          F=19    basic   
   verm           虫ⱽ         F=22    basic   
   koral          虫ᴷ         F=11    pejvo   
@@ -990,7 +990,6 @@
   frigan         虫ᶠᴿ        F=1     piv     
   fuzulin        虫ᶠᶻ        F=1     piv     
   geris          虫ᴳˢ        F=1     piv     
-  ikneu^mon      虫ᴵᴷ        F=1     piv     
   koriks         虫ᴷᴷ        F=1     piv     
   krizop         虫ᴷᶻ        F=1     piv     
   lig^e          虫ᴸᴳ̂       F=1     piv     
@@ -2385,6 +2384,15 @@
   gros^          分ᴳ         F=6     pejvo   
   deci           分ᴰᶜ        F=3     pejvo   
 
+【蜂】 7件
+  abel           蜂          F=21    basic   
+  vesp           蜂ⱽ         F=4     basic   
+  krabr          蜂ᴷ         F=1     pejvo   
+  burd           蜂ᴮ         F=1     piv     
+  cinip          蜂ᶜ         F=1     piv     
+  ikneu^mon      蜂ᴵ         F=1     piv     
+  sfeg           蜂ˢ         F=1     piv     
+
 【魔】 7件
   sorĉ           魔          F=20    basic   
   diabl          魔ᴰ         F=14    basic   
@@ -2776,14 +2784,6 @@
   infuz          泡ᴵ         F=5     pejvo   
   efervesk       泡ᴱ         F=3     pejvo   
   blaz           泡ᴮᴸ        F=3     piv     【医】水疱
-
-【蜂】 6件
-  abel           蜂          F=21    basic   
-  vesp           蜂ⱽ         F=4     basic   
-  krabr          蜂ᴷ         F=1     pejvo   
-  burd           蜂ᴮ         F=1     piv     
-  cinip          蜂ᶜ         F=1     piv     
-  sfeg           蜂ˢ         F=1     piv     
 
 【名】 6件
   nom            名          F=80    basic   
