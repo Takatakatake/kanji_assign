@@ -102,6 +102,11 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                 owners = disp2root.get(k)
                 if not owners or s in owners:
                     continue
+                # Only the learner form of this idiom uses 习 and 语 across the retained split.
+                if (ed == '学習者版' and (head, kanji) == ('idiot/ism/o', '习/语/o')
+                        and ((s, k) == ('idiot', '习') and owners == {'kutim'}
+                             or (s, k) == ('ism', '语') and owners == {'lingv'})):
+                    continue
                 # 2026-12-19　抗生物質の語中に限る。布地の tik と素の所有者 element は変えない。
                 if (ed == '学習者版' and (s, k) == ('tik', '素') and owners == {'element'}
                         and (head, kanji) == ('anti/bio/tik/o', '反ᴬᴺ/生ᴮᴼ/素/o')):

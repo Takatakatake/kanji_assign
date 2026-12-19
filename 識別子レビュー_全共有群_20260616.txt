@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 361件
+【草】 340件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -40,9 +40,7 @@
   eki            草ᴱᴷᴵ       F=1     pejvo   
   erizim         草ᴱᴹ        F=1     pejvo   
   eriofor        草ᴱᴼ        F=1     pejvo   
-  falar          草ᶠᴬ        F=1     pejvo   
   farbit         草ᶠᴮ        F=1     pejvo   
-  festuk         草ᶠᴱ        F=1     pejvo   
   filant         草ᶠᴵᴸ       F=1     pejvo   
   fumari         草ᶠᴹ        F=1     pejvo   
   globulari      草ᴳᴮ        F=1     pejvo   
@@ -67,7 +65,6 @@
   kvino          草ᴷⱽ        F=1     pejvo   
   lobeli         草ᴸᴼᴮ       F=1     pejvo   
   miozot         草ᴹᴵᴼ       F=1     pejvo   
-  miskant        草ᴹᴷ        F=1     pejvo   
   melampir       草ᴹᴹ        F=1     pejvo   
   merkurial      草ᴹᵁ        F=1     pejvo   
   nigel          草ᴺᴳ        F=1     pejvo   
@@ -95,7 +92,6 @@
   armoraci       草ᴬᶜ        F=1     piv     
   androzac       草ᴬᴰ        F=1     piv     
   armeri         草ᴬᴱ        F=1     piv     
-  amofil         草ᴬᶠ        F=1     piv     
   argemon        草ᴬᴳ        F=1     piv     
   anil           草ᴬᴵ        F=1     piv     
   ajug           草ᴬᴶ        F=1     piv     
@@ -105,12 +101,9 @@
   alsin          草ᴬᴸˢ       F=1     piv     
   arum           草ᴬᴹ        F=1     piv     
   anastatik      草ᴬᴺᴬ       F=1     piv     
-  andropogon     草ᴬᴺᴰ       F=1     piv     
   anturi         草ᴬᴺᵀ       F=1     piv     
-  antoksant      草ᴬᴺᵀᴼ      F=1     piv     
   akor           草ᴬᴼ        F=1     piv     
   apocin         草ᴬᴾ        F=1     piv     
-  air            草ᴬᴿ        F=1     piv     
   arabis         草ᴬᴿᴬ       F=1     piv     
   arabidops      草ᴬᴿᴬᴮ      F=1     piv     
   arenari        草ᴬᴿᴱ       F=1     piv     
@@ -127,12 +120,10 @@
   balote         草ᴮᴸ        F=1     piv     
   butom          草ᴮᴹ        F=1     piv     
   brunel         草ᴮᴺ        F=1     piv     
-  bromus         草ᴮˢ        F=1     piv     
   bistort        草ᴮᵀ        F=1     piv     
   biskutel       草ᴮᵁ        F=1     piv     
   bazili         草ᴮᶻ        F=1     piv     
   cimicifug      草ᶜᶜ        F=1     piv     
-  cinodont       草ᶜᴰ        F=1     piv     
   centrant       草ᶜᴱ        F=1     piv     
   ceratofil      草ᶜᶠ        F=1     piv     
   cinoglos       草ᶜᴳ        F=1     piv     
@@ -148,11 +139,8 @@
   diktamn        草ᴰᴷ        F=1     piv     
   drimi          草ᴰᴹ        F=1     piv     
   dione          草ᴰᴺ        F=1     piv     
-  daktilis       草ᴰˢ        F=1     piv     
   drozer         草ᴰᶻ        F=1     piv     
   erofil         草ᴱᶠ        F=1     piv     
-  egilop         草ᴱᴳ        F=1     piv     
-  elitrigi       草ᴱᴵ        F=1     piv     
   ejs^horni      草ᴱᴶ        F=1     piv     
   eleokarit      草ᴱᴷ        F=1     piv     
   elode          草ᴱᴸ        F=1     piv     
@@ -160,8 +148,6 @@
   erodi          草ᴱᴿ        F=1     piv     
   es^olzi        草ᴱˢ̂       F=1     piv     
   eu^frazi       草ᴱᶻ        F=1     piv     
-  fle            草ᶠ         F=1     piv     
-  falarid        草ᶠᴰ        F=1     piv     
   fragari        草ᶠᴳ        F=1     piv     
   fikari         草ᶠᴵ        F=1     piv     
   floks          草ᶠᴷ        F=1     piv     
@@ -190,7 +176,6 @@
   hidrokarid     草ᴴᴵᴰᴿ      F=1     piv     
   humul          草ᴴᴹ        F=1     piv     
   hemant         草ᴴᴺ        F=1     piv     
-  hordelim       草ᴴᴼ        F=1     piv     
   hipurid        草ᴴᴾ        F=1     piv     
   herniari       草ᴴᴿ        F=1     piv     
   holost         草ᴴˢ        F=1     piv     
@@ -214,7 +199,6 @@
   kaladi         草ᴷᴰ        F=1     piv     
   kalate         草ᴷᴱ        F=1     piv     
   krozofor       草ᴷᶠ        F=1     piv     
-  kalamagrostid  草ᴷᴳ        F=1     piv     
   keir           草ᴷᴵ        F=1     piv     
   klematit       草ᴷᴸᴱ       F=1     piv     
   kleom          草ᴷᴹ        F=1     piv     
@@ -234,7 +218,6 @@
   leguzi         草ᴸᴱ        F=1     piv     
   lentibulari    草ᴸᴵ        F=1     piv     
   levkoj         草ᴸᴷ        F=1     piv     
-  loli           草ᴸᴸ        F=1     piv     
   litrum         草ᴸᴹ        F=1     piv     
   linari         草ᴸᴺ        F=1     piv     
   limoni         草ᴸᴼ        F=1     piv     
@@ -250,12 +233,10 @@
   moldavik       草ᴹᴰ        F=1     piv     
   meniant        草ᴹᴱ        F=1     piv     
   mirabil        草ᴹᴵ        F=1     piv     
-  molini         草ᴹᴸ        F=1     piv     
   monard         草ᴹᴺ        F=1     piv     
   monster        草ᴹᴼ        F=1     piv     
   menisperm      草ᴹᴾ        F=1     piv     
   marant         草ᴹᴿ        F=1     piv     
-  mish^ant       草ᴹˢ        F=1     piv     
   matiol         草ᴹᵀ        F=1     piv     
   mezembriant    草ᴹᶻ        F=1     piv     
   napel          草ᴺ         F=1     piv     
@@ -332,7 +313,6 @@
   spergulari     草ˢᴾᴱ       F=1     piv     
   spekulari      草ˢᴾᴱᴷ      F=1     piv     
   sklare         草ˢᴿ        F=1     piv     
-  sesleri        草ˢˢ        F=1     piv     
   sature         草ˢᵀ        F=1     piv     
   stratiot       草ˢᵀᴿ       F=1     piv     
   strelici       草ˢᵀᴿᴱ      F=1     piv     
@@ -359,7 +339,6 @@
   vincetoksik    草ⱽᶜ        F=1     piv     
   vakari         草ⱽᴷ        F=1     piv     
   valerianel     草ⱽᴸ        F=1     piv     
-  ze             草ᶻ         F=1     piv     
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
@@ -606,7 +585,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 120件
+【鸟】 119件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -686,7 +665,6 @@
   kormoran       鸟ᴷᴹ        F=1     piv     
   kondor         鸟ᴷᴼ        F=1     piv     
   koturn         鸟ᴷᴼᵀ       F=1     piv     
-  krek           鸟ᴷᴿ        F=1     piv     
   krakt          鸟ᴷᴿᴬ       F=1     piv     
   kreks          鸟ᴷˢ        F=1     piv     
   kuruk          鸟ᴷᵁ        F=1     piv     
@@ -1312,6 +1290,38 @@
   nekrofor       甲ᴺ         F=1     piv     
   tenebri        甲ᵀ         F=1     piv     
 
+【禾】 30件
+  gramine        禾          F=1     pejvo   
+  agrostid       禾ᴬ         F=1     pejvo   
+  falar          禾ᶠᴬ        F=1     pejvo   
+  festuk         禾ᶠˢ        F=1     pejvo   
+  gliceri        禾ᴳᴸ        F=1     pejvo   
+  gramin         禾ᴳᴿ        F=1     pejvo   
+  miskant        禾ᴹᴷ        F=1     pejvo   
+  andropogon     禾ᴬᴰ        F=1     piv     
+  alopekur       禾ᴬᴸ        F=1     piv     
+  amofil         禾ᴬᴹ        F=1     piv     
+  antoksant      禾ᴬᴺ        F=1     piv     
+  air            禾ᴬᴿ        F=1     piv     
+  bromus         禾ᴮ         F=1     piv     
+  cinozur        禾ᶜ         F=1     piv     
+  cinodont       禾ᶜᴺ        F=1     piv     
+  digitari       禾ᴰ         F=1     piv     
+  daktilis       禾ᴰᴷ        F=1     piv     
+  egilop         禾ᴱ         F=1     piv     
+  elitrigi       禾ᴱᴸ        F=1     piv     
+  fle            禾ᶠ         F=1     piv     
+  falarid        禾ᶠᴿ        F=1     piv     
+  holk           禾ᴴ         F=1     piv     
+  hordelim       禾ᴴᴿ        F=1     piv     
+  kalamagrostid  禾ᴷ         F=1     piv     
+  lige           禾ᴸ         F=1     piv     
+  loli           禾ᴸᴸ        F=1     piv     
+  molini         禾ᴹ         F=1     piv     
+  mish^ant       禾ᴹˢ        F=1     piv     
+  sesleri        禾ˢ         F=1     piv     
+  ze             禾ᶻ         F=1     piv     
+
 【猴】 30件
   ceb            猴          F=1     piv     
   makak          猴ᴹᴷ        F=1     pejvo   
@@ -1775,17 +1785,6 @@
   akme           顶ᴬ         F=1     piv     
   kulminaci      顶ᴷᶜ        F=1     piv     
 
-【禾】 9件
-  gramine        禾          F=1     pejvo   
-  agrostid       禾ᴬ         F=1     pejvo   
-  gliceri        禾ᴳᴸ        F=1     pejvo   
-  gramin         禾ᴳᴿ        F=1     pejvo   
-  alopekur       禾ᴬᴸ        F=1     piv     
-  cinozur        禾ᶜ         F=1     piv     
-  digitari       禾ᴰ         F=1     piv     
-  holk           禾ᴴ         F=1     piv     
-  lige           禾ᴸ         F=1     piv     
-
 【狂】 9件
   mani           狂          F=28    basic   
   frenez         狂ᶠ         F=14    basic   
@@ -1939,6 +1938,17 @@
   kraken         饼ᴷᴷ        F=2     pejvo   
   oblat          饼ᴼ         F=2     pejvo   
   keks           饼ᴷˢ        F=1     pejvo   
+
+【鸭】 9件
+  anas           鸭          F=14    basic   
+  fuligul        鸭ᶠ         F=1     pejvo   
+  klangul        鸭ᴷ         F=1     pejvo   
+  kerkedul       鸭ᴷᴿ        F=1     pejvo   
+  kairin         鸭ᴷᴬ        F=1     piv     
+  krek           鸭ᴷᴷ        F=1     piv     
+  merg^          鸭ᴹ         F=1     piv     
+  somateri       鸭ˢ         F=1     piv     
+  tadorn         鸭ᵀ         F=1     piv     
 
 【鹰】 9件
   falk           鹰          F=14    pejvo   
@@ -2150,16 +2160,6 @@
   reflektor      镜ᴿ         F=2     pejvo   
   binokl         镜ᴮ         F=1     pejvo   
   monokl         镜ᴹ         F=1     pejvo   
-
-【鸭】 8件
-  anas           鸭          F=14    basic   
-  fuligul        鸭ᶠ         F=1     pejvo   
-  klangul        鸭ᴷ         F=1     pejvo   
-  kerkedul       鸭ᴷᴿ        F=1     pejvo   
-  kairin         鸭ᴷᴬ        F=1     piv     
-  merg^          鸭ᴹ         F=1     piv     
-  somateri       鸭ˢ         F=1     piv     
-  tadorn         鸭ᵀ         F=1     piv     
 
 【印】 7件
   pres           印          F=44    basic   
@@ -7630,10 +7630,6 @@
 【窒】 2件
   sufok          窒          F=9     basic   
   asfiksi        窒ᴬ         F=2     pejvo   
-
-【中子】 2件
-  mezon          中子         F=1     piv     
-  neu^tron       中子ᴺ        F=1     piv     
 
 【忠】 2件
   fidel          忠          F=13    basic   
