@@ -1,0 +1,417 @@
+{
+  "approval": "好意・不協和音・鳥類3件と嫌気性の表示",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "s^tern",
+      "old_k": "鸟",
+      "new_k": "鸥",
+      "old_disp": "鸟ˢ̂",
+      "new_disp": "鸥ˢ̂",
+      "old_row": {
+        "root": "s^tern",
+        "kanji": "鸟",
+        "id": "ŝ",
+        "id_super": "ˢ̂",
+        "disp": "鸟ˢ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "s^tern",
+        "kanji": "鸥",
+        "id": "ŝ",
+        "id_super": "ˢ̂",
+        "disp": "鸥ˢ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸥"
+      },
+      "new_id": "ŝ",
+      "k_changed": true
+    },
+    {
+      "root": "bonvol",
+      "old_k": "愿",
+      "new_k": "良愿",
+      "old_disp": "愿ᴮ",
+      "new_disp": "良愿",
+      "old_row": {
+        "root": "bonvol",
+        "kanji": "愿",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "愿ᴮ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "愿"
+      },
+      "new_row": {
+        "root": "bonvol",
+        "kanji": "良愿",
+        "id": "",
+        "id_super": "",
+        "disp": "良愿",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "良愿"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cirku",
+      "old_k": "鸟",
+      "new_k": "鹰",
+      "old_disp": "鸟ᶜᵁ",
+      "new_disp": "鹰ᶜ",
+      "old_row": {
+        "root": "cirku",
+        "kanji": "鸟",
+        "id": "cu",
+        "id_super": "ᶜᵁ",
+        "disp": "鸟ᶜᵁ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "cirku",
+        "kanji": "鹰",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "鹰ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹰"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "cirkaet",
+      "old_k": "鸟",
+      "new_k": "鹰",
+      "old_disp": "鸟ᶜᵀ",
+      "new_disp": "鹰ᶜᵀ",
+      "old_row": {
+        "root": "cirkaet",
+        "kanji": "鸟",
+        "id": "ct",
+        "id_super": "ᶜᵀ",
+        "disp": "鸟ᶜᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "cirkaet",
+        "kanji": "鹰",
+        "id": "ct",
+        "id_super": "ᶜᵀ",
+        "disp": "鹰ᶜᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹰"
+      },
+      "new_id": "ct",
+      "k_changed": true
+    },
+    {
+      "root": "kakofoni",
+      "old_k": "噪",
+      "new_k": "劣ᴷ声ᶠᴼ",
+      "old_disp": "噪ᴷ",
+      "new_disp": "劣ᴷ声ᶠᴼ",
+      "old_row": {
+        "root": "kakofoni",
+        "kanji": "噪",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "噪ᴷ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "噪"
+      },
+      "new_row": {
+        "root": "kakofoni",
+        "kanji": "劣ᴷ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "劣ᴷ声ᶠᴼ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "劣ᴷ声ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "s^tern",
+    "bonvol",
+    "cirku",
+    "cirkaet",
+    "kakofoni"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "s^tern": {
+      "root": "s^tern",
+      "k": "鸥",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "0.040"
+    },
+    "bonvol": {
+      "root": "bonvol",
+      "k": "良愿",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "21",
+      "lat": "6",
+      "E": "0.2857",
+      "D": "21",
+      "P": "2.014"
+    },
+    "cirku": {
+      "root": "cirku",
+      "k": "鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "5",
+      "E": "0.2778",
+      "D": "18",
+      "P": "1.024"
+    },
+    "cirkaet": {
+      "root": "cirkaet",
+      "k": "鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "7",
+      "E": "0.3889",
+      "D": "18",
+      "P": "0.990"
+    },
+    "kakofoni": {
+      "root": "kakofoni",
+      "k": "劣ᴷ声ᶠᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "0.017"
+    }
+  },
+  "expected_master_classification": {
+    "s^tern": "piv",
+    "bonvol": "content",
+    "cirku": "piv",
+    "cirkaet": "piv",
+    "kakofoni": "content"
+  },
+  "verification_controls": {
+    "bon": "良",
+    "vol": "愿",
+    "volont": "愿ⱽᴺ",
+    "bru": "噪",
+    "kak": "屎",
+    "kakografi": "劣ᴷ志ᴳ",
+    "eu^foni": "良ᴱ声ᶠᴼ",
+    "foni": "声ᶠᴵ",
+    "mev": "鸥",
+    "lar": "鸥ᴸ",
+    "kiti": "鸥ᴷ",
+    "stern": "铺",
+    "falk": "鹰",
+    "akcipitr": "鹰ᴬ",
+    "gip": "鹰ᴳᴾ",
+    "gipaet": "鹰ᴳ",
+    "aerobi": "气生ᴮᴵ",
+    "anaerobi": "无ᴬ气生ᴮᴵ",
+    "manometr": "压ᴹᴺ计ᴹ",
+    "cinozur": "禾ᶜ",
+    "anti": "反ᴬᴺ",
+    "antibiotik": "反ᴬᴺ生ᴮᴼ素",
+    "anticiklon": "反ᴬᴺ气旋",
+    "antifon": "反ᴬᴺ声ᶠᴼ",
+    "antifraz": "反ᴬᴺ句",
+    "antigen": "反ᴬᴺ原ᴳ",
+    "antikorp": "反ᴬᴺ体",
+    "antipartikl": "反ᴬᴺ粒ᴾ",
+    "antikorpuskl": "反ᴬᴺ粒ᴷ",
+    "antineu^trin": "反ᴬᴺ中微子",
+    "antinomi": "反ᴬᴺ律ᴺ",
+    "antipati": "反ᴬᴺ情",
+    "antistrof": "反ᴬᴺ节ˢᵀ",
+    "antitez": "反ᴬᴺ题ᵀᶻ",
+    "antitoksin": "反ᴬᴺ毒ᵀᴺ",
+    "antipod": "反ᴬᴺ足ᴾᴼ",
+    "antiseps": "反ᴬᴺ腐ˢ",
+    "antiproton": "反ᴬᴺ质子子ᴼ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [
+    "鹰",
+    "鸥"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ/n/气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无ᴬ气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 46363,
+      "learner_rendered_head": "cirkaet/o⟦鸟ᶜᵀ/o⟧",
+      "academic_rendered_head": "cirkaet/o⟦鸟ᶜᵀ/o⟧"
+    },
+    {
+      "line": 46366,
+      "learner_rendered_head": "cirku/o⟦鸟ᶜᵁ/o⟧",
+      "academic_rendered_head": "cirku/o⟦鸟ᶜᵁ/o⟧"
+    },
+    {
+      "line": 49814,
+      "learner_rendered_head": "kakofoni/o⟦噪ᴷ/o⟧",
+      "academic_rendered_head": "kakofoni/o⟦噪ᴷ/o⟧"
+    },
+    {
+      "line": 49815,
+      "learner_rendered_head": "kakofoni/a⟦噪ᴷ/a⟧",
+      "academic_rendered_head": "kakofoni/a⟦噪ᴷ/a⟧"
+    },
+    {
+      "line": 55800,
+      "learner_rendered_head": "s^tern/o⟦鸟ˢ̂/o⟧",
+      "academic_rendered_head": "s^tern/o⟦鸟ˢ̂/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "通常の anaerobia も @anaerobi@a も 无ᴬ气生ᴮᴵa とする。学習者版の語根の区切りと原注は保ち、この見出しに限って無と気の間の n、気と生の間の o を表示しない。従来の 无ᴬn气o生ᴮᴵa の読みを保護する。",
+    "aerobi は好気性、anaerobi は嫌気性。通常の aerobia、malaerobia、neaerobia は従来の区切りを保つ。manometro の連結母音と独立指定の違いも維持する。",
+    "7月の kakografi の見直しでは kakofoni は別扱いだった。12月15日に比較した案を採用し、語根全体で kakofoni に戻せるようにする。独立した kak、foni の表記は保つ。"
+  ],
+  "retired_identifiers": {
+    "s^tern": {
+      "k": "鸟",
+      "id": "ŝ",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "bonvol": {
+      "k": "愿",
+      "id": "b",
+      "band": "basic",
+      "F": 0,
+      "P": 1.271
+    },
+    "cirku": {
+      "k": "鸟",
+      "id": "cu",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    },
+    "cirkaet": {
+      "k": "鸟",
+      "id": "ct",
+      "band": "piv",
+      "F": 1,
+      "P": -0.613
+    },
+    "kakofoni": {
+      "k": "噪",
+      "id": "k",
+      "band": "piv",
+      "F": 2,
+      "P": 0.351
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "鸟ˢ̂": "s^tern",
+    "愿ᴮ": "bonvol",
+    "鸟ᶜᵁ": "cirku",
+    "鸟ᶜᵀ": "cirkaet",
+    "噪ᴷ": "kakofoni"
+  },
+  "edition_proofs": [
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ气生ᴮᴵ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无ᴬ气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 46363,
+      "learner_rendered_head": "cirkaet/o⟦鹰ᶜᵀ/o⟧",
+      "academic_rendered_head": "cirkaet/o⟦鹰ᶜᵀ/o⟧"
+    },
+    {
+      "line": 46366,
+      "learner_rendered_head": "cirku/o⟦鹰ᶜ/o⟧",
+      "academic_rendered_head": "cirku/o⟦鹰ᶜ/o⟧"
+    },
+    {
+      "line": 49814,
+      "learner_rendered_head": "kakofoni/o⟦劣ᴷ声ᶠᴼ/o⟧",
+      "academic_rendered_head": "kakofoni/o⟦劣ᴷ声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 49815,
+      "learner_rendered_head": "kakofoni/a⟦劣ᴷ声ᶠᴼ/a⟧",
+      "academic_rendered_head": "kakofoni/a⟦劣ᴷ声ᶠᴼ/a⟧"
+    },
+    {
+      "line": 55800,
+      "learner_rendered_head": "s^tern/o⟦鸥ˢ̂/o⟧",
+      "academic_rendered_head": "s^tern/o⟦鸥ˢ̂/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "s^tern": "アジサシ類。PIV の ŝtern は Sterna 属とその近縁属を指す。カモメ科の共通点を mev、lar、kiti と同じ「鸥」で示す。燕鸥より短く、ŝ の識別子 ˢ̂ で stern とも区別できる。",
+    "bonvol": "好意をもって応じる。bon の「良」と vol の「愿」を合わせ、bonvolu の丁寧な頼み方にも善意が見える。通常の6見出しはすでにこの組み合わせなので、独立指定の表記をそろえる。",
+    "cirku": "チュウヒ属 Circus。鳥全般よりもタカ科を連想しやすい「鹰」を使い、短い語根に ᶜ を付ける。サーカスの cirk とは別の語根。",
+    "cirkaet": "チュウヒワシ属 Circaetus。タカ科に属し、cirku と同じ「鹰」で仲間を示す。従来の ᶜᵀ で二つを区別し、同義の serpentaglo の分解も保つ。",
+    "kakofoni": "音や語の不調和。ギリシャ語の「悪い」と「声、音」に対応させ、kakografi の 劣ᴷ と eŭfoni の 声ᶠᴼ を共用する。音が小さくても響きが悪い場合を表せる。"
+  },
+  "references": {
+    "s^tern": "https://www.godac.jamstec.go.jp/bismal/j/view/9033945",
+    "cirku": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=175280&source=to_print",
+    "cirkaet": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=175280&source=to_print",
+    "bonvol": "https://reta-vortaro.de/revo/art/vol.html",
+    "kakofoni": "https://www.cnrtl.fr/etymologie/cacophonie"
+  },
+  "reviewed_ja_glosses": {
+    "aerobi": "【生】好気性の",
+    "anaerobi": "【生】嫌気性の"
+  },
+  "preserved_ledger_sha256": {
+    "_anaerobi_manometr_and_seven_followup_20261219.json": "36c3f85c8151a6214d8fc20c887ef9a5a06987eace0ec32c3f720e83fb7361d5"
+  },
+  "reserved_component_identifiers": {}
+}

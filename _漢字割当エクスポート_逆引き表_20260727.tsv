@@ -1191,6 +1191,7 @@ kuri疗	kuriterapi	語根表
 务ᵀ	task	語根表	
 劣	ac^	語根表	
 劣ᴷ	kak	同綴異義台帳(sep)	
+劣ᴷ声ᶠᴼ	kakofoni	語根表	
 劣ᴷ志ᴳ	kakografi	語根表	
 动	mov	語根表	
 动ᴷ	kinet	語根表	
@@ -1893,7 +1894,6 @@ kuri疗	kuriterapi	語根表
 器ⱽ	vaz	語根表	
 器化	organizaci	語根表	
 噪	bru	語根表	
-噪ᴷ	kakofoni	語根表	
 嚎	hurl	語根表	
 嚎ᵁ	ulul	語根表	
 嚼	mac^	語根表	
@@ -3289,7 +3289,6 @@ kuri疗	kuriterapi	語根表
 感伤	sentimental	語根表	
 愤	indign	語根表	
 愿	vol	語根表	
-愿ᴮ	bonvol	語根表	
 愿ⱽᴺ	volont	語根表	
 慌	panik	語根表	
 慎	prudent	語根表	
@@ -7509,6 +7508,7 @@ kuri疗	kuriterapi	語根表
 良ᴱ声ᶠᴼ	eu^foni	語根表	
 良ᴱ律ᴿ	eu^ritm	語根表	
 良ᴷ	konscienc	語根表	
+良愿	bonvol	語根表	
 色	kolor	語根表	
 色ᴱ	erotik	語根表	
 色ᴱᴿ	erot	語根表	
@@ -10384,7 +10384,6 @@ kuri疗	kuriterapi	語根表
 鸟	bird	語根表	
 鸟ˢ	skolop	語根表	
 鸟ˢˢ	saksikol	語根表	
-鸟ˢ̂	s^tern	語根表	
 鸟ˢᴵ	sit	語根表	
 鸟ˢᴷ	sterkorari	語根表	
 鸟ˢᴸ	sul	語根表	
@@ -10495,8 +10494,6 @@ kuri疗	kuriterapi	語根表
 鸟ᶜ̂ᶠ	c^ifc^af	語根表	
 鸟ᶜᴺ	cinkl	語根表	
 鸟ᶜᴿ	certi	語根表	
-鸟ᶜᵀ	cirkaet	語根表	
-鸟ᶜᵁ	cirku	語根表	
 鸟ᶠ	fitis	語根表	
 鸟ᶠᴬ	falarop	語根表	
 鸟ᶠᴸ	fulmar	語根表	
@@ -10521,6 +10518,7 @@ kuri疗	kuriterapi	語根表
 鸣ᴿ	rukul	語根表	
 鸣ᶜ̂	c^irp	語根表	
 鸥	mev	語根表	
+鸥ˢ̂	s^tern	語根表	
 鸥ᴷ	kiti	語根表	
 鸥ᴸ	lar	語根表	
 鸦	korv	語根表	
@@ -10569,6 +10567,8 @@ kuri疗	kuriterapi	語根表
 鹰ᴺ	niz	語根表	
 鹰ᴺᶠ	neofron	語根表	
 鹰ᴾ	pandion	語根表	
+鹰ᶜ	cirku	語根表	
+鹰ᶜᵀ	cirkaet	語根表	
 鹿	cerv	語根表	
 鹿ᴮᴸ	blastocer	語根表	
 鹿ᴰ	dama	語根表	
