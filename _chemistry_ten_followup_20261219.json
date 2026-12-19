@@ -1,0 +1,772 @@
+{
+  "approval": "化学用の十干の読み分け、脈管腫・肉芽腫・ヒメバチ属",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "ikneu^mon",
+      "old_k": "虫",
+      "new_k": "蜂",
+      "old_disp": "虫ᴵᴷ",
+      "new_disp": "蜂ᴵ",
+      "old_row": {
+        "root": "ikneu^mon",
+        "kanji": "虫",
+        "id": "ik",
+        "id_super": "ᴵᴷ",
+        "disp": "虫ᴵᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "ikneu^mon",
+        "kanji": "蜂",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "蜂ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蜂"
+      },
+      "new_id": "i",
+      "k_changed": true
+    },
+    {
+      "root": "angiom",
+      "old_k": "血管瘤",
+      "new_k": "脉ᴬᴺ瘤",
+      "old_disp": "血管瘤",
+      "new_disp": "脉ᴬᴺ瘤",
+      "old_row": {
+        "root": "angiom",
+        "kanji": "血管瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "血管瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "血管瘤"
+      },
+      "new_row": {
+        "root": "angiom",
+        "kanji": "脉ᴬᴺ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "脉ᴬᴺ瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "脉ᴬᴺ瘤"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "granulom",
+      "old_k": "粒瘤",
+      "new_k": "粒ᴳᴺ瘤",
+      "old_disp": "粒瘤",
+      "new_disp": "粒ᴳᴺ瘤",
+      "old_row": {
+        "root": "granulom",
+        "kanji": "粒瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "粒瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "粒瘤"
+      },
+      "new_row": {
+        "root": "granulom",
+        "kanji": "粒ᴳᴺ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "粒ᴳᴺ瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "粒ᴳᴺ瘤"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "ikneu^mon",
+    "angiom",
+    "granulom"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "ikneu^mon": {
+      "root": "ikneu^mon",
+      "k": "蜂",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "0.422"
+    },
+    "angiom": {
+      "root": "angiom",
+      "k": "脉ᴬᴺ瘤",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "24",
+      "lat": "6",
+      "E": "0.25",
+      "D": "24",
+      "P": "1.226"
+    },
+    "granulom": {
+      "root": "granulom",
+      "k": "粒ᴳᴺ瘤",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "26",
+      "lat": "8",
+      "E": "0.3077",
+      "D": "26",
+      "P": "1.409"
+    }
+  },
+  "expected_master_classification": {
+    "ikneu^mon": "piv",
+    "angiom": "content",
+    "granulom": "content"
+  },
+  "verification_controls": {
+    "heks": "六ᴴ",
+    "et": "小",
+    "granul": "粒ᴳᴺ",
+    "si": "己",
+    "met": "置",
+    "melo": "甲ᴹᴼ",
+    "abel": "蜂",
+    "angi": "脉ᴬᴺ",
+    "veruk": "瘤",
+    "kiras": "甲",
+    "metil": "甲ᴹ",
+    "melolont": "甲ᴹᴸ",
+    "onk": "瘤ᴼ",
+    "propil": "丙",
+    "etil": "乙",
+    "metodologi": "方法学",
+    "izopropil": "等丙"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 10016,
+      "learner_rendered_head": "et/an/ol/o⟦乙/an/ol/o⟧",
+      "academic_rendered_head": "etanol/o"
+    },
+    {
+      "line": 10053,
+      "learner_rendered_head": "et/il/o⟦乙/基/o⟧",
+      "academic_rendered_head": "etil/o⟦乙/o⟧"
+    },
+    {
+      "line": 25180,
+      "learner_rendered_head": "met/an/a hidrat/o⟦甲/an/a 水合/o⟧",
+      "academic_rendered_head": "metan/a hidrat/o⟦沼气/a 水合/o⟧"
+    },
+    {
+      "line": 25181,
+      "learner_rendered_head": "met/an/o⟦甲/an/o⟧",
+      "academic_rendered_head": "metan/o⟦沼气/o⟧"
+    },
+    {
+      "line": 25182,
+      "learner_rendered_head": "met/an/ol/o⟦甲/an/ol/o⟧",
+      "academic_rendered_head": "metanol/o"
+    },
+    {
+      "line": 25209,
+      "learner_rendered_head": "met/il/alkohol/o⟦甲/基/醇/o⟧",
+      "academic_rendered_head": "metil/alkohol/o⟦甲ᴹ/醇/o⟧"
+    },
+    {
+      "line": 25214,
+      "learner_rendered_head": "met/il/hidrarg/o⟦甲/基/汞/o⟧",
+      "academic_rendered_head": "metil/hidrarg/o⟦甲ᴹ/汞/o⟧"
+    },
+    {
+      "line": 25215,
+      "learner_rendered_head": "met/il/klor/id/o⟦甲/基/氯/化ᴵᴰ/o⟧",
+      "academic_rendered_head": "metil/klorid/o⟦甲ᴹ/氯化ᴵᴰ/o⟧"
+    },
+    {
+      "line": 25216,
+      "learner_rendered_head": "met/il/o⟦甲/基/o⟧",
+      "academic_rendered_head": "metil/o⟦甲ᴹ/o⟧"
+    },
+    {
+      "line": 25217,
+      "learner_rendered_head": "met/il/viol/o⟦甲/基/紫花/o⟧",
+      "academic_rendered_head": "metil/viol/o⟦甲ᴹ/紫花/o⟧"
+    },
+    {
+      "line": 32329,
+      "learner_rendered_head": "prop/an/gas/o⟦丙/an/气ᴳ/o⟧",
+      "academic_rendered_head": "propan/gas/o⟦propan/气ᴳ/o⟧"
+    },
+    {
+      "line": 45033,
+      "learner_rendered_head": "angi/om/o⟦脉ᴬᴺ/瘤/o⟧",
+      "academic_rendered_head": "angiom/o⟦血管瘤/o⟧"
+    },
+    {
+      "line": 46701,
+      "learner_rendered_head": "diazo/met/an/o⟦diazo/甲/an/o⟧",
+      "academic_rendered_head": "diazometan/o"
+    },
+    {
+      "line": 47450,
+      "learner_rendered_head": "et/an/o⟦乙/an/o⟧",
+      "academic_rendered_head": "etan/o"
+    },
+    {
+      "line": 47451,
+      "learner_rendered_head": "et/an/al/o⟦乙/an/al/o⟧",
+      "academic_rendered_head": "etanal/o"
+    },
+    {
+      "line": 47452,
+      "learner_rendered_head": "1,2-et/an/di/ol/o⟦1,2-乙/an/二/ol/o⟧",
+      "academic_rendered_head": "1,2-etandiol/o"
+    },
+    {
+      "line": 47453,
+      "learner_rendered_head": "et/an/ol/at/o⟦乙/an/ol/盐ᴬ/o⟧",
+      "academic_rendered_head": "etanolat/o"
+    },
+    {
+      "line": 47454,
+      "learner_rendered_head": "et/en/o⟦乙/en/o⟧",
+      "academic_rendered_head": "eten/o"
+    },
+    {
+      "line": 47455,
+      "learner_rendered_head": "et/oksi/o⟦乙/氧/o⟧",
+      "academic_rendered_head": "etoksi/o⟦乙氧/o⟧"
+    },
+    {
+      "line": 47456,
+      "learner_rendered_head": "et/il/ism/o⟦乙/基/主义/o⟧",
+      "academic_rendered_head": "etil/ism/o⟦乙/主义/o⟧"
+    },
+    {
+      "line": 47457,
+      "learner_rendered_head": "et/in/o⟦乙/in/o⟧",
+      "academic_rendered_head": "etin/o"
+    },
+    {
+      "line": 48519,
+      "learner_rendered_head": "granul/om/o⟦粒ᴳᴺ/瘤/o⟧",
+      "academic_rendered_head": "granulom/o⟦粒瘤/o⟧"
+    },
+    {
+      "line": 48520,
+      "learner_rendered_head": "granul/om/oz/o⟦粒ᴳᴺ/om/症ᴼ/o⟧",
+      "academic_rendered_head": "granulom/oz/o⟦粒瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 48794,
+      "learner_rendered_head": "heks/⟦己/⟧",
+      "academic_rendered_head": "heks/⟦己/⟧"
+    },
+    {
+      "line": 48795,
+      "learner_rendered_head": "heks/an/o⟦己/an/o⟧",
+      "academic_rendered_head": "heksan/o"
+    },
+    {
+      "line": 49295,
+      "learner_rendered_head": "ikneu^mon/o⟦虫ᴵᴷ/o⟧",
+      "academic_rendered_head": "ikneu^mon/o⟦虫ᴵᴷ/o⟧"
+    },
+    {
+      "line": 51942,
+      "learner_rendered_head": "met/an/al/o⟦甲/an/al/o⟧",
+      "academic_rendered_head": "metanal/o"
+    },
+    {
+      "line": 51944,
+      "learner_rendered_head": "met/oksi/o⟦甲/氧/o⟧",
+      "academic_rendered_head": "metoksi/o⟦甲氧/o⟧"
+    },
+    {
+      "line": 51972,
+      "learner_rendered_head": "met/oksi/l/o⟦甲/氧/l/o⟧",
+      "academic_rendered_head": "metoksil/o"
+    },
+    {
+      "line": 53906,
+      "learner_rendered_head": "prop/⟦丙/⟧",
+      "academic_rendered_head": "prop/⟦丙/⟧"
+    },
+    {
+      "line": 53907,
+      "learner_rendered_head": "prop/an/o⟦丙/an/o⟧",
+      "academic_rendered_head": "propan/o"
+    },
+    {
+      "line": 53908,
+      "learner_rendered_head": "prop/an/al/o⟦丙/an/al/o⟧",
+      "academic_rendered_head": "propanal/o"
+    },
+    {
+      "line": 53909,
+      "learner_rendered_head": "prop/en/o⟦丙/en/o⟧",
+      "academic_rendered_head": "propen/o"
+    },
+    {
+      "line": 53910,
+      "learner_rendered_head": "prop/en/al/o⟦丙/en/al/o⟧",
+      "academic_rendered_head": "propenal/o"
+    },
+    {
+      "line": 53911,
+      "learner_rendered_head": "prop/en/at/o⟦丙/en/盐ᴬ/o⟧",
+      "academic_rendered_head": "propenat/o"
+    },
+    {
+      "line": 53912,
+      "learner_rendered_head": "prop/en/aldehid/o⟦丙/en/aldehid/o⟧",
+      "academic_rendered_head": "propen/aldehid/o"
+    },
+    {
+      "line": 53913,
+      "learner_rendered_head": "prop/il/o⟦丙/基/o⟧",
+      "academic_rendered_head": "propil/o⟦丙/o⟧"
+    },
+    {
+      "line": 53914,
+      "learner_rendered_head": "2-prop/en/il/o⟦2-丙/en/基/o⟧",
+      "academic_rendered_head": "2-propenil/o"
+    },
+    {
+      "line": 53915,
+      "learner_rendered_head": "2-prop/an/ol/o⟦2-丙/an/ol/o⟧",
+      "academic_rendered_head": "2-propanol/o"
+    },
+    {
+      "line": 53916,
+      "learner_rendered_head": "1,2-prop/an/di/ol/o⟦1,2-丙/an/二/ol/o⟧",
+      "academic_rendered_head": "1,2-propandiol/o"
+    },
+    {
+      "line": 57284,
+      "learner_rendered_head": "et/⟦乙/⟧",
+      "academic_rendered_head": "et/⟦乙/⟧"
+    },
+    {
+      "line": 57506,
+      "learner_rendered_head": "met/il/amin/o⟦甲/基/amin/o⟧",
+      "academic_rendered_head": "metil/amin/o⟦甲ᴹ/amin/o⟧"
+    },
+    {
+      "line": 57523,
+      "learner_rendered_head": "limf/angi/om/o⟦淋ᴸ/脉ᴬᴺ/om/o⟧",
+      "academic_rendered_head": "limf/angiom/o⟦淋ᴸ/血管瘤/o⟧"
+    },
+    {
+      "line": 57681,
+      "learner_rendered_head": "met/an/bakteri/oj⟦甲/an/菌ᴮ/oj⟧",
+      "academic_rendered_head": "metan/bakteri/oj⟦沼气/菌ᴮ/oj⟧"
+    },
+    {
+      "line": 57762,
+      "learner_rendered_head": "izo/prop/il/benzen/o⟦等ᴵ/丙/基/benzen/o⟧",
+      "academic_rendered_head": "izopropil/benzen/o⟦等丙/benzen/o⟧"
+    },
+    {
+      "line": 58238,
+      "learner_rendered_head": "poli/et/en/o⟦多ᴾ/乙/en/o⟧",
+      "academic_rendered_head": "poli/eten/o⟦多ᴾ/eten/o⟧"
+    },
+    {
+      "line": 58337,
+      "learner_rendered_head": "di/met/oksi/fen/ol/o⟦二/甲/氧/fen/ol/o⟧",
+      "academic_rendered_head": "dimetoksi/fenol/o⟦二甲氧/fenol/o⟧"
+    },
+    {
+      "line": 58771,
+      "learner_rendered_head": "met/il/glik/ol/o⟦甲/基/糖ᴳᴵ/ol/o⟧",
+      "academic_rendered_head": "metil/glikol/o⟦甲ᴹ/醇ᴳ/o⟧"
+    },
+    {
+      "line": 58936,
+      "learner_rendered_head": "cikl/o/heks/an/on/o⟦环ᶜ/o/己/an/on/o⟧",
+      "academic_rendered_head": "cikl/o/heksanon/o⟦环ᶜ/o/heksanon/o⟧"
+    },
+    {
+      "line": 59939,
+      "learner_rendered_head": "di/et/il/morfin/o⟦二/乙/基/morfin/o⟧",
+      "academic_rendered_head": "dietil/morfin/o⟦二乙基/morfin/o⟧"
+    },
+    {
+      "line": 60306,
+      "learner_rendered_head": "2,2,4-tri/met/il/pent/an/o⟦2,2,4-三/甲/基/戊/an/o⟧",
+      "academic_rendered_head": "2,2,4-trimetil/pentan/o"
+    },
+    {
+      "line": 60565,
+      "learner_rendered_head": "izo/prop/il/o⟦等ᴵ/丙/基/o⟧",
+      "academic_rendered_head": "izopropil/o⟦等丙/o⟧"
+    },
+    {
+      "line": 60566,
+      "learner_rendered_head": "izo/prop/ol/o⟦等ᴵ/丙/ol/o⟧",
+      "academic_rendered_head": "izopropol/o"
+    },
+    {
+      "line": 62120,
+      "learner_rendered_head": "met/⟦甲/⟧",
+      "academic_rendered_head": "met/⟦甲/⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "化学の炭素鎖に使う十干は残す。2026年7月の決定に基づく内容を保ち、既にほかの語根が使う甲、乙、丙、己に限り、化学用の読みを上付きで区別する。met＝甲ᴹᴱ、et＝乙ᴱᵀ、prop＝丙ᴾᴿ、heks＝己ᴴ。学習者版49見出しと学術版の接頭辞4見出しが対象。丁、戊、庚、辛、壬、癸は従来どおり。",
+    "独立語根の metil＝甲ᴹ、etil＝乙、propil＝丙と通常の met＝置、et＝小、heks＝六ᴴ は変更しない。甲の無印は kiras、己は si に残す。既存の化学判定を通った箇所のみ識別し、化学以外の読みには波及させない。",
+    "angiom と granulom は通常表記の逆変換で別語に戻ることを再検討の根拠とした。学習者版の既存の分解と、limfangiomo、granulomozo に残るラテン字の om は保つ。学術版では独立語根の変更を関連語にも反映する。"
+  ],
+  "retired_identifiers": {
+    "ikneu^mon": {
+      "k": "虫",
+      "id": "ik",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    }
+  },
+  "retired_whole_displays": {
+    "血管瘤": "angiom",
+    "粒瘤": "granulom"
+  },
+  "reverse_compatibility": {
+    "虫ᴵᴷ": "ikneu^mon",
+    "血管瘤": "angiom",
+    "粒瘤": "granulom"
+  },
+  "edition_proofs": [
+    {
+      "line": 10016,
+      "learner_rendered_head": "et/an/ol/o⟦乙ᴱᵀ/an/ol/o⟧",
+      "academic_rendered_head": "etanol/o"
+    },
+    {
+      "line": 10053,
+      "learner_rendered_head": "et/il/o⟦乙ᴱᵀ/基/o⟧",
+      "academic_rendered_head": "etil/o⟦乙/o⟧"
+    },
+    {
+      "line": 25180,
+      "learner_rendered_head": "met/an/a hidrat/o⟦甲ᴹᴱ/an/a 水合/o⟧",
+      "academic_rendered_head": "metan/a hidrat/o⟦沼气/a 水合/o⟧"
+    },
+    {
+      "line": 25181,
+      "learner_rendered_head": "met/an/o⟦甲ᴹᴱ/an/o⟧",
+      "academic_rendered_head": "metan/o⟦沼气/o⟧"
+    },
+    {
+      "line": 25182,
+      "learner_rendered_head": "met/an/ol/o⟦甲ᴹᴱ/an/ol/o⟧",
+      "academic_rendered_head": "metanol/o"
+    },
+    {
+      "line": 25209,
+      "learner_rendered_head": "met/il/alkohol/o⟦甲ᴹᴱ/基/醇/o⟧",
+      "academic_rendered_head": "metil/alkohol/o⟦甲ᴹ/醇/o⟧"
+    },
+    {
+      "line": 25214,
+      "learner_rendered_head": "met/il/hidrarg/o⟦甲ᴹᴱ/基/汞/o⟧",
+      "academic_rendered_head": "metil/hidrarg/o⟦甲ᴹ/汞/o⟧"
+    },
+    {
+      "line": 25215,
+      "learner_rendered_head": "met/il/klor/id/o⟦甲ᴹᴱ/基/氯/化ᴵᴰ/o⟧",
+      "academic_rendered_head": "metil/klorid/o⟦甲ᴹ/氯化ᴵᴰ/o⟧"
+    },
+    {
+      "line": 25216,
+      "learner_rendered_head": "met/il/o⟦甲ᴹᴱ/基/o⟧",
+      "academic_rendered_head": "metil/o⟦甲ᴹ/o⟧"
+    },
+    {
+      "line": 25217,
+      "learner_rendered_head": "met/il/viol/o⟦甲ᴹᴱ/基/紫花/o⟧",
+      "academic_rendered_head": "metil/viol/o⟦甲ᴹ/紫花/o⟧"
+    },
+    {
+      "line": 32329,
+      "learner_rendered_head": "prop/an/gas/o⟦丙ᴾᴿ/an/气ᴳ/o⟧",
+      "academic_rendered_head": "propan/gas/o⟦propan/气ᴳ/o⟧"
+    },
+    {
+      "line": 45033,
+      "learner_rendered_head": "angi/om/o⟦脉ᴬᴺ/瘤/o⟧",
+      "academic_rendered_head": "angiom/o⟦脉ᴬᴺ瘤/o⟧"
+    },
+    {
+      "line": 46701,
+      "learner_rendered_head": "diazo/met/an/o⟦diazo/甲ᴹᴱ/an/o⟧",
+      "academic_rendered_head": "diazometan/o"
+    },
+    {
+      "line": 47450,
+      "learner_rendered_head": "et/an/o⟦乙ᴱᵀ/an/o⟧",
+      "academic_rendered_head": "etan/o"
+    },
+    {
+      "line": 47451,
+      "learner_rendered_head": "et/an/al/o⟦乙ᴱᵀ/an/al/o⟧",
+      "academic_rendered_head": "etanal/o"
+    },
+    {
+      "line": 47452,
+      "learner_rendered_head": "1,2-et/an/di/ol/o⟦1,2-乙ᴱᵀ/an/二/ol/o⟧",
+      "academic_rendered_head": "1,2-etandiol/o"
+    },
+    {
+      "line": 47453,
+      "learner_rendered_head": "et/an/ol/at/o⟦乙ᴱᵀ/an/ol/盐ᴬ/o⟧",
+      "academic_rendered_head": "etanolat/o"
+    },
+    {
+      "line": 47454,
+      "learner_rendered_head": "et/en/o⟦乙ᴱᵀ/en/o⟧",
+      "academic_rendered_head": "eten/o"
+    },
+    {
+      "line": 47455,
+      "learner_rendered_head": "et/oksi/o⟦乙ᴱᵀ/氧/o⟧",
+      "academic_rendered_head": "etoksi/o⟦乙氧/o⟧"
+    },
+    {
+      "line": 47456,
+      "learner_rendered_head": "et/il/ism/o⟦乙ᴱᵀ/基/主义/o⟧",
+      "academic_rendered_head": "etil/ism/o⟦乙/主义/o⟧"
+    },
+    {
+      "line": 47457,
+      "learner_rendered_head": "et/in/o⟦乙ᴱᵀ/in/o⟧",
+      "academic_rendered_head": "etin/o"
+    },
+    {
+      "line": 48519,
+      "learner_rendered_head": "granul/om/o⟦粒ᴳᴺ/瘤/o⟧",
+      "academic_rendered_head": "granulom/o⟦粒ᴳᴺ瘤/o⟧"
+    },
+    {
+      "line": 48520,
+      "learner_rendered_head": "granul/om/oz/o⟦粒ᴳᴺ/om/症ᴼ/o⟧",
+      "academic_rendered_head": "granulom/oz/o⟦粒ᴳᴺ瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 48794,
+      "learner_rendered_head": "heks/⟦己ᴴ/⟧",
+      "academic_rendered_head": "heks/⟦己ᴴ/⟧"
+    },
+    {
+      "line": 48795,
+      "learner_rendered_head": "heks/an/o⟦己ᴴ/an/o⟧",
+      "academic_rendered_head": "heksan/o"
+    },
+    {
+      "line": 49295,
+      "learner_rendered_head": "ikneu^mon/o⟦蜂ᴵ/o⟧",
+      "academic_rendered_head": "ikneu^mon/o⟦蜂ᴵ/o⟧"
+    },
+    {
+      "line": 51942,
+      "learner_rendered_head": "met/an/al/o⟦甲ᴹᴱ/an/al/o⟧",
+      "academic_rendered_head": "metanal/o"
+    },
+    {
+      "line": 51944,
+      "learner_rendered_head": "met/oksi/o⟦甲ᴹᴱ/氧/o⟧",
+      "academic_rendered_head": "metoksi/o⟦甲氧/o⟧"
+    },
+    {
+      "line": 51972,
+      "learner_rendered_head": "met/oksi/l/o⟦甲ᴹᴱ/氧/l/o⟧",
+      "academic_rendered_head": "metoksil/o"
+    },
+    {
+      "line": 53906,
+      "learner_rendered_head": "prop/⟦丙ᴾᴿ/⟧",
+      "academic_rendered_head": "prop/⟦丙ᴾᴿ/⟧"
+    },
+    {
+      "line": 53907,
+      "learner_rendered_head": "prop/an/o⟦丙ᴾᴿ/an/o⟧",
+      "academic_rendered_head": "propan/o"
+    },
+    {
+      "line": 53908,
+      "learner_rendered_head": "prop/an/al/o⟦丙ᴾᴿ/an/al/o⟧",
+      "academic_rendered_head": "propanal/o"
+    },
+    {
+      "line": 53909,
+      "learner_rendered_head": "prop/en/o⟦丙ᴾᴿ/en/o⟧",
+      "academic_rendered_head": "propen/o"
+    },
+    {
+      "line": 53910,
+      "learner_rendered_head": "prop/en/al/o⟦丙ᴾᴿ/en/al/o⟧",
+      "academic_rendered_head": "propenal/o"
+    },
+    {
+      "line": 53911,
+      "learner_rendered_head": "prop/en/at/o⟦丙ᴾᴿ/en/盐ᴬ/o⟧",
+      "academic_rendered_head": "propenat/o"
+    },
+    {
+      "line": 53912,
+      "learner_rendered_head": "prop/en/aldehid/o⟦丙ᴾᴿ/en/aldehid/o⟧",
+      "academic_rendered_head": "propen/aldehid/o"
+    },
+    {
+      "line": 53913,
+      "learner_rendered_head": "prop/il/o⟦丙ᴾᴿ/基/o⟧",
+      "academic_rendered_head": "propil/o⟦丙/o⟧"
+    },
+    {
+      "line": 53914,
+      "learner_rendered_head": "2-prop/en/il/o⟦2-丙ᴾᴿ/en/基/o⟧",
+      "academic_rendered_head": "2-propenil/o"
+    },
+    {
+      "line": 53915,
+      "learner_rendered_head": "2-prop/an/ol/o⟦2-丙ᴾᴿ/an/ol/o⟧",
+      "academic_rendered_head": "2-propanol/o"
+    },
+    {
+      "line": 53916,
+      "learner_rendered_head": "1,2-prop/an/di/ol/o⟦1,2-丙ᴾᴿ/an/二/ol/o⟧",
+      "academic_rendered_head": "1,2-propandiol/o"
+    },
+    {
+      "line": 57284,
+      "learner_rendered_head": "et/⟦乙ᴱᵀ/⟧",
+      "academic_rendered_head": "et/⟦乙ᴱᵀ/⟧"
+    },
+    {
+      "line": 57506,
+      "learner_rendered_head": "met/il/amin/o⟦甲ᴹᴱ/基/amin/o⟧",
+      "academic_rendered_head": "metil/amin/o⟦甲ᴹ/amin/o⟧"
+    },
+    {
+      "line": 57523,
+      "learner_rendered_head": "limf/angi/om/o⟦淋ᴸ/脉ᴬᴺ/om/o⟧",
+      "academic_rendered_head": "limf/angiom/o⟦淋ᴸ/脉ᴬᴺ瘤/o⟧"
+    },
+    {
+      "line": 57681,
+      "learner_rendered_head": "met/an/bakteri/oj⟦甲ᴹᴱ/an/菌ᴮ/oj⟧",
+      "academic_rendered_head": "metan/bakteri/oj⟦沼气/菌ᴮ/oj⟧"
+    },
+    {
+      "line": 57762,
+      "learner_rendered_head": "izo/prop/il/benzen/o⟦等ᴵ/丙ᴾᴿ/基/benzen/o⟧",
+      "academic_rendered_head": "izopropil/benzen/o⟦等丙/benzen/o⟧"
+    },
+    {
+      "line": 58238,
+      "learner_rendered_head": "poli/et/en/o⟦多ᴾ/乙ᴱᵀ/en/o⟧",
+      "academic_rendered_head": "poli/eten/o⟦多ᴾ/eten/o⟧"
+    },
+    {
+      "line": 58337,
+      "learner_rendered_head": "di/met/oksi/fen/ol/o⟦二/甲ᴹᴱ/氧/fen/ol/o⟧",
+      "academic_rendered_head": "dimetoksi/fenol/o⟦二甲氧/fenol/o⟧"
+    },
+    {
+      "line": 58771,
+      "learner_rendered_head": "met/il/glik/ol/o⟦甲ᴹᴱ/基/糖ᴳᴵ/ol/o⟧",
+      "academic_rendered_head": "metil/glikol/o⟦甲ᴹ/醇ᴳ/o⟧"
+    },
+    {
+      "line": 58936,
+      "learner_rendered_head": "cikl/o/heks/an/on/o⟦环ᶜ/o/己ᴴ/an/on/o⟧",
+      "academic_rendered_head": "cikl/o/heksanon/o⟦环ᶜ/o/heksanon/o⟧"
+    },
+    {
+      "line": 59939,
+      "learner_rendered_head": "di/et/il/morfin/o⟦二/乙ᴱᵀ/基/morfin/o⟧",
+      "academic_rendered_head": "dietil/morfin/o⟦二乙基/morfin/o⟧"
+    },
+    {
+      "line": 60306,
+      "learner_rendered_head": "2,2,4-tri/met/il/pent/an/o⟦2,2,4-三/甲ᴹᴱ/基/戊/an/o⟧",
+      "academic_rendered_head": "2,2,4-trimetil/pentan/o"
+    },
+    {
+      "line": 60565,
+      "learner_rendered_head": "izo/prop/il/o⟦等ᴵ/丙ᴾᴿ/基/o⟧",
+      "academic_rendered_head": "izopropil/o⟦等丙/o⟧"
+    },
+    {
+      "line": 60566,
+      "learner_rendered_head": "izo/prop/ol/o⟦等ᴵ/丙ᴾᴿ/ol/o⟧",
+      "academic_rendered_head": "izopropol/o"
+    },
+    {
+      "line": 62120,
+      "learner_rendered_head": "met/⟦甲ᴹᴱ/⟧",
+      "academic_rendered_head": "met/⟦甲ᴹᴱ/⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "angiom": "angi の「脉ᴬᴺ」は血管とリンパ管の両方を表す。語末の om はここで腫瘍を表す「瘤」。通常の angiomo と独立表記をそろえ、angiveruko への誤復元を防ぐ。",
+    "granulom": "granul の「粒ᴳᴺ」と語末の om に当てる「瘤」を対応させる。肉芽腫の通常表記とそろえ、granulveruko への誤復元を防ぐ。",
+    "ikneu^mon": "PIVで第一義のヒメバチ属はハチ目。「蜂」を abel などと共用し、無印を abel に残す。マングースの意味はPIVで使用を避ける扱い。"
+  },
+  "references": {
+    "ikneu^mon": "https://www.gbif.org/taxon/87HR5",
+    "angiom": "https://www.larousse.fr/dictionnaires/francais/angiome/3479",
+    "granulom": "https://www.etymonline.com/word/granuloma"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_bonvol_five_followup_20261219.json": "cc3bf4b9afd5d924ecab3ee1a9dbdb47216ce55f4c0bf0b45ec5e5254c6224c6"
+  },
+  "reserved_component_identifiers": {
+    "甲": [
+      "me"
+    ],
+    "乙": [
+      "et"
+    ],
+    "丙": [
+      "pr"
+    ],
+    "己": [
+      "h"
+    ]
+  },
+  "chemical_context": {
+    "met": "甲ᴹᴱ",
+    "et": "乙ᴱᵀ",
+    "prop": "丙ᴾᴿ",
+    "heks": "己ᴴ"
+  }
+}
