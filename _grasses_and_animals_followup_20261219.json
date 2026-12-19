@@ -1,0 +1,671 @@
+{
+  "approval": "イネ科の五属とオオアリクイ、ハイイロアザラシ、ミツユビカモメ",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "digitari",
+      "old_k": "草",
+      "new_k": "禾",
+      "old_disp": "草ᴰᴳ",
+      "new_disp": "禾ᴰ",
+      "old_row": {
+        "root": "digitari",
+        "kanji": "草",
+        "id": "dg",
+        "id_super": "ᴰᴳ",
+        "disp": "草ᴰᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "digitari",
+        "kanji": "禾",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "禾ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "禾"
+      },
+      "new_id": "d",
+      "k_changed": true
+    },
+    {
+      "root": "holk",
+      "old_k": "草",
+      "new_k": "禾",
+      "old_disp": "草ᴴᴷ",
+      "new_disp": "禾ᴴ",
+      "old_row": {
+        "root": "holk",
+        "kanji": "草",
+        "id": "hk",
+        "id_super": "ᴴᴷ",
+        "disp": "草ᴴᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "holk",
+        "kanji": "禾",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "禾ᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "禾"
+      },
+      "new_id": "h",
+      "k_changed": true
+    },
+    {
+      "root": "cinozur",
+      "old_k": "草",
+      "new_k": "禾",
+      "old_disp": "草ᶜᶻ",
+      "new_disp": "禾ᶜ",
+      "old_row": {
+        "root": "cinozur",
+        "kanji": "草",
+        "id": "cz",
+        "id_super": "ᶜᶻ",
+        "disp": "草ᶜᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "cinozur",
+        "kanji": "禾",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "禾ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "禾"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "lige",
+      "old_k": "草",
+      "new_k": "禾",
+      "old_disp": "草ᴸᴳ",
+      "new_disp": "禾ᴸ",
+      "old_row": {
+        "root": "lige",
+        "kanji": "草",
+        "id": "lg",
+        "id_super": "ᴸᴳ",
+        "disp": "草ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "lige",
+        "kanji": "禾",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "禾ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "禾"
+      },
+      "new_id": "l",
+      "k_changed": true
+    },
+    {
+      "root": "alopekur",
+      "old_k": "草",
+      "new_k": "禾",
+      "old_disp": "草ᴬᴸᴼᴾ",
+      "new_disp": "禾ᴬᴸ",
+      "old_row": {
+        "root": "alopekur",
+        "kanji": "草",
+        "id": "alop",
+        "id_super": "ᴬᴸᴼᴾ",
+        "disp": "草ᴬᴸᴼᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "alopekur",
+        "kanji": "禾",
+        "id": "al",
+        "id_super": "ᴬᴸ",
+        "disp": "禾ᴬᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "禾"
+      },
+      "new_id": "al",
+      "k_changed": true
+    },
+    {
+      "root": "mirmekofag",
+      "old_k": "兽",
+      "new_k": "蚁吞",
+      "old_disp": "兽ᴹ",
+      "new_disp": "蚁吞",
+      "old_row": {
+        "root": "mirmekofag",
+        "kanji": "兽",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "兽ᴹ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "mirmekofag",
+        "kanji": "蚁吞",
+        "id": "",
+        "id_super": "",
+        "disp": "蚁吞",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蚁吞"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "haliker",
+      "old_k": "兽",
+      "new_k": "海豹",
+      "old_disp": "兽ᴴᴸ",
+      "new_disp": "海豹ᴴ",
+      "old_row": {
+        "root": "haliker",
+        "kanji": "兽",
+        "id": "hl",
+        "id_super": "ᴴᴸ",
+        "disp": "兽ᴴᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "haliker",
+        "kanji": "海豹",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "海豹ᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "海豹"
+      },
+      "new_id": "h",
+      "k_changed": true
+    },
+    {
+      "root": "halih^er",
+      "old_k": "兽",
+      "new_k": "海豹",
+      "old_disp": "兽ᴴᴴ̂",
+      "new_disp": "海豹ᴴᴴ̂",
+      "old_row": {
+        "root": "halih^er",
+        "kanji": "兽",
+        "id": "hĥ",
+        "id_super": "ᴴᴴ̂",
+        "disp": "兽ᴴᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "halih^er",
+        "kanji": "海豹",
+        "id": "hĥ",
+        "id_super": "ᴴᴴ̂",
+        "disp": "海豹ᴴᴴ̂",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "海豹"
+      },
+      "new_id": "hĥ",
+      "k_changed": true
+    },
+    {
+      "root": "kiti",
+      "old_k": "鸟",
+      "new_k": "鸥",
+      "old_disp": "鸟ᴷᵀ",
+      "new_disp": "鸥ᴷ",
+      "old_row": {
+        "root": "kiti",
+        "kanji": "鸟",
+        "id": "kt",
+        "id_super": "ᴷᵀ",
+        "disp": "鸟ᴷᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kiti",
+        "kanji": "鸥",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "鸥ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸥"
+      },
+      "new_id": "k",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "digitari",
+    "holk",
+    "cinozur",
+    "lige",
+    "alopekur",
+    "mirmekofag",
+    "haliker",
+    "halih^er",
+    "kiti"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "digitari": {
+      "root": "digitari",
+      "k": "禾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "-0.673"
+    },
+    "holk": {
+      "root": "holk",
+      "k": "禾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "4",
+      "E": "0.8",
+      "D": "5",
+      "P": "-0.433"
+    },
+    "cinozur": {
+      "root": "cinozur",
+      "k": "禾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "7",
+      "E": "1.4",
+      "D": "5",
+      "P": "-0.613"
+    },
+    "lige": {
+      "root": "lige",
+      "k": "禾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "4",
+      "E": "0.8",
+      "D": "5",
+      "P": "-0.433"
+    },
+    "alopekur": {
+      "root": "alopekur",
+      "k": "禾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "8",
+      "E": "1.6",
+      "D": "5",
+      "P": "-0.673"
+    },
+    "mirmekofag": {
+      "root": "mirmekofag",
+      "k": "蚁吞",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "0.719"
+    },
+    "haliker": {
+      "root": "haliker",
+      "k": "海豹",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "7",
+      "E": "0.35",
+      "D": "20",
+      "P": "1.202"
+    },
+    "halih^er": {
+      "root": "halih^er",
+      "k": "海豹",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "20",
+      "lat": "7",
+      "E": "0.35",
+      "D": "20",
+      "P": "5"
+    },
+    "kiti": {
+      "root": "kiti",
+      "k": "鸥",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "4",
+      "E": "0.4444",
+      "D": "9",
+      "P": "0.074"
+    }
+  },
+  "expected_master_classification": {
+    "digitari": "piv",
+    "holk": "piv",
+    "cinozur": "piv",
+    "lige": "piv",
+    "alopekur": "piv",
+    "mirmekofag": "pejvo",
+    "haliker": "piv",
+    "halih^er": "piv",
+    "kiti": "piv"
+  },
+  "verification_controls": {
+    "gramine": "禾",
+    "gramin": "禾ᴳᴿ",
+    "gliceri": "禾ᴳᴸ",
+    "agrostid": "禾ᴬ",
+    "fok": "海豹",
+    "mev": "鸥",
+    "lar": "鸥ᴸ",
+    "lig": "结",
+    "formik": "蚁",
+    "glut": "吞",
+    "silikv": "果ˢ",
+    "anti": "抗ᴬ",
+    "antibiotik": "抗ᴬ生ᴮᴼ布ᵀᴷ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "fixed_identifier_group": "禾",
+  "retained_group_identifiers": [
+    {
+      "root": "gramin",
+      "new_k": "禾",
+      "new_id": "gr"
+    },
+    {
+      "root": "gliceri",
+      "new_k": "禾",
+      "new_id": "gl"
+    },
+    {
+      "root": "agrostid",
+      "new_k": "禾",
+      "new_id": "a"
+    }
+  ],
+  "base_owners": {
+    "禾": "gramine"
+  },
+  "superseded_keeps": {
+    "_sorp_and_five_followup_20261206.json": {
+      "alopekur": "草ᴬᴸᴼᴾ"
+    }
+  },
+  "reserved_component_identifiers": {},
+  "component_readings": {},
+  "prior_edition_proofs": [
+    {
+      "line": 25657,
+      "learner_rendered_head": "mirmekofag/o⟦兽ᴹ/o⟧",
+      "academic_rendered_head": "mirmekofag/o⟦兽ᴹ/o⟧"
+    },
+    {
+      "line": 44820,
+      "learner_rendered_head": "alopekur/o⟦草ᴬᴸᴼᴾ/o⟧",
+      "academic_rendered_head": "alopekur/o⟦草ᴬᴸᴼᴾ/o⟧"
+    },
+    {
+      "line": 46348,
+      "learner_rendered_head": "cinozur/o⟦草ᶜᶻ/o⟧",
+      "academic_rendered_head": "cinozur/o⟦草ᶜᶻ/o⟧"
+    },
+    {
+      "line": 46729,
+      "learner_rendered_head": "digitari/o⟦草ᴰᴳ/o⟧",
+      "academic_rendered_head": "digitari/o⟦草ᴰᴳ/o⟧"
+    },
+    {
+      "line": 48711,
+      "learner_rendered_head": "halih^er/o⟦兽ᴴᴴ̂/o⟧",
+      "academic_rendered_head": "halih^er/o⟦兽ᴴᴴ̂/o⟧"
+    },
+    {
+      "line": 48712,
+      "learner_rendered_head": "haliker/o⟦兽ᴴᴸ/o⟧",
+      "academic_rendered_head": "haliker/o⟦兽ᴴᴸ/o⟧"
+    },
+    {
+      "line": 49103,
+      "learner_rendered_head": "holk/o⟦草ᴴᴷ/o⟧",
+      "academic_rendered_head": "holk/o⟦草ᴴᴷ/o⟧"
+    },
+    {
+      "line": 50327,
+      "learner_rendered_head": "kiti/o⟦鸟ᴷᵀ/o⟧",
+      "academic_rendered_head": "kiti/o⟦鸟ᴷᵀ/o⟧"
+    },
+    {
+      "line": 51433,
+      "learner_rendered_head": "lige/o⟦草ᴸᴳ/o⟧",
+      "academic_rendered_head": "lige/o⟦草ᴸᴳ/o⟧"
+    },
+    {
+      "line": 52101,
+      "learner_rendered_head": "mirmekofag/ed/oj⟦兽ᴹ/科ᴱ/oj⟧",
+      "academic_rendered_head": "mirmekofag/ed/oj⟦兽ᴹ/科ᴱ/oj⟧"
+    }
+  ],
+  "versioned_readings": {
+    "蚁吞o": {
+      "fixed": "formikgluto",
+      "current": "mirmekofago"
+    },
+    "蚁吞科ᴱoj": {
+      "fixed": "formikglutedoj",
+      "current": "mirmekofagedoj"
+    }
+  },
+  "decision_history": [
+    "7月に保留した麦ではイネ科の野草までムギに見える。今回比べた禾はイネ科の gramine と gramin、ヌカボ属とドジョウツナギ属にすでに使われている。",
+    "12月6日に alopekur で維持した草ᴬᴸᴼᴾを過去の記録に残す。当時は狐尾との比較であり、今回は禾の共用を評価する。",
+    "11月18日の kiti の判断では、鳥一般と注釈で十分とした。その後に複数のカモ科やアトリ科の鳥で、より具体的な字を共用した。"
+  ],
+  "retired_identifiers": {
+    "digitari": {
+      "k": "草",
+      "id": "dg",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    },
+    "holk": {
+      "k": "草",
+      "id": "hk",
+      "band": "piv",
+      "F": 1,
+      "P": 0.074
+    },
+    "cinozur": {
+      "k": "草",
+      "id": "cz",
+      "band": "piv",
+      "F": 1,
+      "P": -0.026
+    },
+    "lige": {
+      "k": "草",
+      "id": "lg",
+      "band": "piv",
+      "F": 1,
+      "P": 0.074
+    },
+    "alopekur": {
+      "k": "草",
+      "id": "alop",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    },
+    "mirmekofag": {
+      "k": "兽",
+      "id": "m",
+      "band": "pejvo",
+      "F": 1,
+      "P": 0.134
+    },
+    "haliker": {
+      "k": "兽",
+      "id": "hl",
+      "band": "piv",
+      "F": 1,
+      "P": 0.216
+    },
+    "halih^er": {
+      "k": "兽",
+      "id": "hĥ",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "kiti": {
+      "k": "鸟",
+      "id": "kt",
+      "band": "piv",
+      "F": 1,
+      "P": -0.433
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "草ᴰᴳ": "digitari",
+    "草ᴴᴷ": "holk",
+    "草ᶜᶻ": "cinozur",
+    "草ᴸᴳ": "lige",
+    "草ᴬᴸᴼᴾ": "alopekur",
+    "兽ᴹ": "mirmekofag",
+    "兽ᴴᴸ": "haliker",
+    "兽ᴴᴴ̂": "halih^er",
+    "鸟ᴷᵀ": "kiti"
+  },
+  "edition_proofs": [
+    {
+      "line": 25657,
+      "learner_rendered_head": "mirmekofag/o⟦蚁吞/o⟧",
+      "academic_rendered_head": "mirmekofag/o⟦蚁吞/o⟧"
+    },
+    {
+      "line": 44820,
+      "learner_rendered_head": "alopekur/o⟦禾ᴬᴸ/o⟧",
+      "academic_rendered_head": "alopekur/o⟦禾ᴬᴸ/o⟧"
+    },
+    {
+      "line": 46348,
+      "learner_rendered_head": "cinozur/o⟦禾ᶜ/o⟧",
+      "academic_rendered_head": "cinozur/o⟦禾ᶜ/o⟧"
+    },
+    {
+      "line": 46729,
+      "learner_rendered_head": "digitari/o⟦禾ᴰ/o⟧",
+      "academic_rendered_head": "digitari/o⟦禾ᴰ/o⟧"
+    },
+    {
+      "line": 48711,
+      "learner_rendered_head": "halih^er/o⟦海豹ᴴᴴ̂/o⟧",
+      "academic_rendered_head": "halih^er/o⟦海豹ᴴᴴ̂/o⟧"
+    },
+    {
+      "line": 48712,
+      "learner_rendered_head": "haliker/o⟦海豹ᴴ/o⟧",
+      "academic_rendered_head": "haliker/o⟦海豹ᴴ/o⟧"
+    },
+    {
+      "line": 49103,
+      "learner_rendered_head": "holk/o⟦禾ᴴ/o⟧",
+      "academic_rendered_head": "holk/o⟦禾ᴴ/o⟧"
+    },
+    {
+      "line": 50327,
+      "learner_rendered_head": "kiti/o⟦鸥ᴷ/o⟧",
+      "academic_rendered_head": "kiti/o⟦鸥ᴷ/o⟧"
+    },
+    {
+      "line": 51433,
+      "learner_rendered_head": "lige/o⟦禾ᴸ/o⟧",
+      "academic_rendered_head": "lige/o⟦禾ᴸ/o⟧"
+    },
+    {
+      "line": 52101,
+      "learner_rendered_head": "mirmekofag/ed/oj⟦蚁吞/科ᴱ/oj⟧",
+      "academic_rendered_head": "mirmekofag/ed/oj⟦蚁吞/科ᴱ/oj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "digitari": "イネ科のメヒシバ属 Digitaria。中国名は马唐属。イネ科を表す禾は穂のある姿を思わせ、ヌカボ属 agrostid と同じ字を使える。",
+    "holk": "シラゲガヤ属 Holcus はイネ科。植物を草と広く示すより、禾で仲間を示すと4画減り、識別子も頭文字 H で足りる。",
+    "cinozur": "イネ科の Cynosurus 属。PIV に同義の hundovosto もある。犬の尾という比喩に頼らず、禾でイネ科を示す。",
+    "lige": "地中海地域のイネ科 Lygeum 属。草本の仲間を穂の形から覚えやすい。lig＋e の副詞は従来どおり结eとする。",
+    "alopekur": "スズメノテッポウ属 Alopecurus はイネ科。以前の狐尾案には草を外す利点が乏しかった。今回は科を示す禾を共用でき、草の9画から5画へ減る。禾ᴬを使う agrostid の読みを守り、次の子音 L を添える。",
+    "mirmekofag": "オオアリクイ属 Myrmecophaga。学名の「アリを食べるもの」を、日本語のアリクイと同じ順で蚁と吞に表す。辞書の一語根を守り、属から科を作る mirmekofagedoj にも同じ表記を使う。",
+    "haliker": "ハイイロアザラシ属 Halichoerus。海で暮らすことと斑紋を思わせる海豹を共用する。無印の海豹は fok に、灰海豹は griz＋fok の組み合わせに残す。",
+    "halih^er": "PIV で halikero を参照する haliĥero の語根。同じ海豹に H と Ĥ を添え、綴りの違いを保つ。",
+    "kiti": "ミツユビカモメ。中国名は三趾鸥。PIV の定義にあるカモメ mev と鸥を共用し、鳥の形を字の中に残す。"
+  },
+  "references": {
+    "digitari": "https://www.iplant.cn/z/frps/27415",
+    "holk": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331212-2",
+    "cinozur": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17838-1",
+    "lige": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A18446-1",
+    "alopekur": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A17424-1",
+    "mirmekofag": "https://doi.org/10.1093/mspecies/sey001",
+    "haliker": "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/h_grypus.html",
+    "halih^er": "https://wszg.xmu.edu.cn/ExhibitionDetail?id=21056cd7-1392-47b6-a639-89f656df4e41",
+    "kiti": "https://www.town.koshimizu.hokkaido.jp/flower_bird/jp/bird-detail.php?no=71"
+  },
+  "reviewed_ja_glosses": {},
+  "preserved_ledger_sha256": {
+    "_aviation_and_birds_followup_20261219.json": "fc0b2674678059334ddecf8235ee54e5092e19843077b361d91977397213cb7c"
+  }
+}

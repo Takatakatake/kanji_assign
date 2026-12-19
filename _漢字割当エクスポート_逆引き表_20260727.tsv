@@ -828,14 +828,11 @@ kuri疗	kuriterapi	語根表
 兽ᴳᴺ	genot	語根表	
 兽ᴴ	hin	語根表	
 兽ᴴᴱ	hien	語根表	
-兽ᴴᴴ̂	halih^er	語根表	
-兽ᴴᴸ	haliker	語根表	
 兽ᴴᴿ	herpest	語根表	
 兽ᴷᴰ	koendu	語根表	
 兽ᴷᴳ	kaguang	語根表	
 兽ᴸ	lutr	語根表	
 兽ᴸᴸ	lutreol	語根表	
-兽ᴹ	mirmekofag	語根表	
 兽ᴹᴺ	monodelf	語根表	
 兽ᴹᴿ	marmoz	語根表	
 兽ᴹᵀ	martes	語根表	
@@ -5154,6 +5151,8 @@ kuri疗	kuriterapi	語根表
 海豚	delfen	語根表	
 海象	rosmar	語根表	
 海豹	fok	語根表	
+海豹ᴴ	haliker	語根表	
+海豹ᴴᴴ̂	halih^er	語根表	
 海雕	haliaet	語根表	
 浸	tremp	語根表	
 浸ᴵ	infiltr	語根表	
@@ -6433,8 +6432,13 @@ kuri疗	kuriterapi	語根表
 离心	centrifug	語根表	
 禾	gramine	語根表	
 禾ᴬ	agrostid	語根表	
+禾ᴬᴸ	alopekur	語根表	
+禾ᴰ	digitari	語根表	
 禾ᴳᴸ	gliceri	語根表	
 禾ᴳᴿ	gramin	語根表	
+禾ᴴ	holk	語根表	
+禾ᴸ	lige	語根表	
+禾ᶜ	cinozur	語根表	
 私	privat	語根表	
 私ᴾᵀ	partikular	語根表	
 私刑	linc^	語根表	
@@ -7742,7 +7746,6 @@ kuri疗	kuriterapi	語根表
 草ᴬᴸˢ	alsin	語根表	
 草ᴬᴸᴷ	alkemil	語根表	
 草ᴬᴸᴼ	alokazi	語根表	
-草ᴬᴸᴼᴾ	alopekur	語根表	
 草ᴬᴹ	arum	語根表	
 草ᴬᴹᴵ	amianti	語根表	
 草ᴬᴺ	anagal	語根表	
@@ -7787,7 +7790,6 @@ kuri疗	kuriterapi	語根表
 草ᴰˢ	daktilis	語根表	
 草ᴰᴬ	drakunkol	語根表	
 草ᴰᴮ	difenbaki	語根表	
-草ᴰᴳ	digitari	語根表	
 草ᴰᴵ	digital	語根表	
 草ᴰᴷ	diktamn	語根表	
 草ᴰᴸ	delfini	語根表	
@@ -7837,7 +7839,6 @@ kuri疗	kuriterapi	語根表
 草ᴴᴵᴰᴿ	hidrokarid	語根表	
 草ᴴᴵᴾ	hiperik	語根表	
 草ᴴᴶ	hotujni	語根表	
-草ᴴᴷ	holk	語根表	
 草ᴴᴸ	helebor	語根表	
 草ᴴᴹ	humul	語根表	
 草ᴴᴺ	hemant	語根表	
@@ -7898,7 +7899,6 @@ kuri疗	kuriterapi	語根表
 草ᴸˢ	litops	語根表	
 草ᴸᴬ	logani	語根表	
 草ᴸᴱ	leguzi	語根表	
-草ᴸᴳ	lige	語根表	
 草ᴸᴵ	lentibulari	語根表	
 草ᴸᴵᴺ	line	同綴異義台帳(amb)	
 草ᴸᴷ	levkoj	語根表	
@@ -8026,7 +8026,6 @@ kuri疗	kuriterapi	語根表
 草ᶜᵁ̆	centau^ri	語根表	
 草ᶜᶜ	cimicifug	語根表	
 草ᶜᶠ	ceratofil	語根表	
-草ᶜᶻ	cinozur	語根表	
 草ᶠ	fle	語根表	
 草ᶠˢ	fraksinel	語根表	
 草ᶠᴬ	falar	語根表	
@@ -8462,6 +8461,7 @@ kuri疗	kuriterapi	語根表
 蚀刻	akvafort	語根表	
 蚀变	alteraci	語根表	
 蚁	formik	語根表	
+蚁吞	mirmekofag	語根表	
 蚊	moskit	語根表	
 蚊ᴬ	anofel	語根表	
 蚊ᴷ	kul	語根表	
@@ -10436,7 +10436,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷᴼᵀ	koturn	語根表	
 鸟ᴷᴿ	krek	語根表	
 鸟ᴷᴿᴬ	krakt	語根表	
-鸟ᴷᵀ	kiti	語根表	
 鸟ᴷᵁ	kuruk	語根表	
 鸟ᴷᵁᴿ	kurl	語根表	
 鸟ᴷᶜ	koraci	語根表	
@@ -10521,6 +10520,7 @@ kuri疗	kuriterapi	語根表
 鸣ᴿ	rukul	語根表	
 鸣ᶜ̂	c^irp	語根表	
 鸥	mev	語根表	
+鸥ᴷ	kiti	語根表	
 鸥ᴸ	lar	語根表	
 鸦	korv	語根表	
 鸦ᴷᴺ	kornik	語根表	
