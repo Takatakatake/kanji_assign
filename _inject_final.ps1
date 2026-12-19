@@ -27,11 +27,15 @@ Get-Content "$dir\_homonym_disp.tsv" -Encoding UTF8 | Select-Object -Skip 1 | Fo
 }
 # 語釈scoped ルールで使う第2義disp(台帳から引く=識別子が再計算で変わっても自動追随。見つからなければ即throw=沈黙劣化を防ぐ)
 # In this single learner head the borrowed prefix has the same sense as ant in ant/onim/o.
-$antiOpposite = $hsep['ant/onim/o']['ant']
-if(-not $antiOpposite -or ($antiOpposite + (DispGet 'fraz')) -cne (DispGet 'antifraz')){
-  throw 'Learner anti/fraz and scholarly antifraz displays disagree'
+# anti is a prefix. Only the distinct ant spellings keep the earlier component.
+$antiPrefix = DispGet 'anti'
+if($antiPrefix -cne '反ᴬᴺ' -or $hsep['ant/onim/o']['ant'] -cne '反ᴬ' -or
+   ($antiPrefix + (DispGet 'fraz')) -cne (DispGet 'antifraz') -or
+   ($antiPrefix + (DispGet 'bio') + '素') -cne (DispGet 'antibiotik') -or (DispGet 'tik') -cne '布ᵀᴷ'){
+  throw 'Inconsistent prefix, antibiotic or cloth reading'
 }
-$hsep['anti/fraz/o'] = @{anti=$antiOpposite}
+# No changes to independent tik or other suffixes.
+$hsep['anti/bio/tik/o'] = @{tik='素'}
 # Keep boundaries in the learner edition. The wing sense of plan and the Greek
 # letter sense of delt are confined to the following three headwords.
 if ((DispGet 'plan') -cne '划' -or (DispGet 'delt') -cne '三角洲' -or
@@ -66,15 +70,8 @@ foreach($age in @('neo/lit/ik/o','paleo/lit/ik/o','epi/paleo/lit/ik/o','mez/o/li
   if($hsep[$age]['lit'] -cne '石ᴸᵀ' -or $hsep[$age].ContainsKey('ik')){ throw "Conflicting period exception: $age" }
   $hsep[$age]['ik'] = (DispGet 'epok')
 }
-# Preserve each dictionary's segmentation. Only the reviewed opposite and antiparticle readings share 反ᴬ.
-foreach($oppositeHead in @('anti/fon/o','anti/ciklon/o','anti/pati/a','anti/pati/i','anti/pati/o',
-    'anti/korpuskl/o','anti/materi/o','anti/nomi/o','anti/nomi/a','anti/neu^trin/o','anti/partikl/o',
-    'anti/pod/a','anti/pod/o','anti/pod/ul/oj','anti/prot/on/o','anti/strof/o','anti/tez/o','anti/neu^tr/on/o','anti/neu^tron/o')){
-  if(-not $hsep.ContainsKey($oppositeHead)){ $hsep[$oppositeHead]=@{} }
-  $hsep[$oppositeHead]['anti']=$antiOpposite
-}
 if(($hsep['ant/heli/o']['ant'] + $hsep['ant/heli/o']['heli']) -cne (DispGet 'antheli') -or
-   ($hsep['anti/strof/o']['anti'] + (DispGet 'strof')) -cne (DispGet 'antistrof')){
+   ($antiPrefix + (DispGet 'strof')) -cne (DispGet 'antistrof')){
   throw 'Inconsistent antheli or antistrof headword display'
 }
 # 生物を表す bionto は、既存の biontologio と同じ ont の読みを使う。

@@ -3090,13 +3090,6 @@
   felandri       芹ᶠ         F=1     pejvo   
   kriptoteni     芹ᴷ         F=1     pejvo   
 
-【抗】 5件
-  protest        抗          F=11    basic   
-  anti           抗ᴬ         F=55    pref    
-  rezist         抗ᴿ         F=28    basic   
-  protestant     抗ᴾᴺ        F=0     basic   
-  rezistanc      抗ᴿᴺ        F=4     pejvo   
-
 【硬】 5件
   rigid          硬          F=14    basic   
   hard           硬ᴴ         F=12    pejvo   
@@ -3362,6 +3355,13 @@
   sekt           派ˢ         F=6     pejvo   
   skol           派ˢᴸ        F=4     pejvo   
   konfesi        派ᴷ         F=2     pejvo   
+
+【反】 5件
+  mal            反          F=1357  pref    
+  anti           反ᴬᴺ        F=55    pref    
+  ironi          反ᴵ         F=7     basic   
+  opon           反ᴼ         F=6     basic   
+  kontra         反ᴷ         F=2     piv     【楽】コントラファゴット
 
 【叛】 5件
   ribel          叛          F=10    basic   
@@ -3900,6 +3900,12 @@
   luk            口ᴸ         F=4     basic   
   stomat         口ˢ         F=6     piv     【医】口腔
 
+【抗】 4件
+  protest        抗          F=11    basic   
+  rezist         抗ᴿ         F=28    basic   
+  protestant     抗ᴾᴺ        F=0     basic   
+  rezistanc      抗ᴿᴺ        F=4     pejvo   
+
 【攻】 4件
   atak           攻          F=23    basic   
   agres          攻ᴬᴳ        F=10    pejvo   
@@ -4181,12 +4187,6 @@
   kondamn        判ᴷ         F=8     basic   
   verdikt        判ⱽ         F=3     pejvo   
   konvikt        判ᴷⱽ        F=2     piv     有罪立証
-
-【反】 4件
-  mal            反          F=1357  pref    
-  ironi          反ᴵ         F=7     basic   
-  opon           反ᴼ         F=6     basic   
-  kontra         反ᴷ         F=2     piv     【楽】コントラファゴット
 
 【悲】 4件
   aflikt         悲          F=4     basic   

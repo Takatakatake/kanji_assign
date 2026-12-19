@@ -19,6 +19,8 @@ function JEsc([string]$s){
 
 $leucineGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | Where-Object root -ceq 'leu^cin')
 if($leucineGloss.Count -ne 1){throw 'Missing reviewed leucine gloss'}
+$cinozurGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | Where-Object root -ceq 'cinozur')
+if($cinozurGloss.Count -ne 1){throw 'Missing reviewed Cynosurus gloss'}
 $sugarGloss=@{}
 Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | ForEach-Object {
   if($_.root -cin @('sakar','sakarid')){ $sugarGloss[$_.root]=$_.gloss }
@@ -40,6 +42,7 @@ foreach($line in $lines){
   if($m.Success){ $lv = $m.Groups[1].Value; $rest = $rest.Substring($m.Length) }
   # 語義: 内部タグ ## 以降を除去・トリム・長すぎは切詰
   $g = ($rest -replace '##.*$','').Trim()
+  if($head -ceq 'cinozur/o'){ $g = $cinozurGloss[0].gloss }
   if($head -ceq 'leu^cin/o'){ $g = $leucineGloss[0].gloss }
   if($head -ceq 'sakar/o'){ $g = $sugarGloss['sakar'] }
   if($head -ceq 'sakar/id/o'){ $g = $sugarGloss['sakarid'] }
