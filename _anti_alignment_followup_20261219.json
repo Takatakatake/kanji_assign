@@ -1,0 +1,1457 @@
+{
+  "approval": "接頭辞 anti の統一とクシガヤ属の語釈",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-19",
+  "changes": [
+    {
+      "root": "anti",
+      "old_k": "抗",
+      "new_k": "反",
+      "old_disp": "抗ᴬ",
+      "new_disp": "反ᴬᴺ",
+      "old_row": {
+        "root": "anti",
+        "kanji": "抗",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "抗ᴬ",
+        "band": "pref",
+        "F": "55",
+        "groupkey": "抗"
+      },
+      "new_row": {
+        "root": "anti",
+        "kanji": "反",
+        "id": "an",
+        "id_super": "ᴬᴺ",
+        "disp": "反ᴬᴺ",
+        "band": "pref",
+        "F": "55",
+        "groupkey": "反"
+      },
+      "new_id": "an",
+      "k_changed": true
+    },
+    {
+      "root": "antibiotik",
+      "old_k": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+      "new_k": "反ᴬᴺ生ᴮᴼ素",
+      "old_disp": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+      "new_disp": "反ᴬᴺ生ᴮᴼ素",
+      "old_row": {
+        "root": "antibiotik",
+        "kanji": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ生ᴮᴼ布ᵀᴷ"
+      },
+      "new_row": {
+        "root": "antibiotik",
+        "kanji": "反ᴬᴺ生ᴮᴼ素",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ生ᴮᴼ素",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ生ᴮᴼ素"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anticiklon",
+      "old_k": "反ᴬ气旋",
+      "new_k": "反ᴬᴺ气旋",
+      "old_disp": "反ᴬ气旋",
+      "new_disp": "反ᴬᴺ气旋",
+      "old_row": {
+        "root": "anticiklon",
+        "kanji": "反ᴬ气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ气旋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ气旋"
+      },
+      "new_row": {
+        "root": "anticiklon",
+        "kanji": "反ᴬᴺ气旋",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ气旋",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ气旋"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antifon",
+      "old_k": "反ᴬ声ᶠᴼ",
+      "new_k": "反ᴬᴺ声ᶠᴼ",
+      "old_disp": "反ᴬ声ᶠᴼ",
+      "new_disp": "反ᴬᴺ声ᶠᴼ",
+      "old_row": {
+        "root": "antifon",
+        "kanji": "反ᴬ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ声ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ声ᶠᴼ"
+      },
+      "new_row": {
+        "root": "antifon",
+        "kanji": "反ᴬᴺ声ᶠᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ声ᶠᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ声ᶠᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antifraz",
+      "old_k": "反ᴬ句",
+      "new_k": "反ᴬᴺ句",
+      "old_disp": "反ᴬ句",
+      "new_disp": "反ᴬᴺ句",
+      "old_row": {
+        "root": "antifraz",
+        "kanji": "反ᴬ句",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ句",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ句"
+      },
+      "new_row": {
+        "root": "antifraz",
+        "kanji": "反ᴬᴺ句",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ句",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ句"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antigen",
+      "old_k": "抗ᴬ原ᴳ",
+      "new_k": "反ᴬᴺ原ᴳ",
+      "old_disp": "抗ᴬ原ᴳ",
+      "new_disp": "反ᴬᴺ原ᴳ",
+      "old_row": {
+        "root": "antigen",
+        "kanji": "抗ᴬ原ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ原ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ原ᴳ"
+      },
+      "new_row": {
+        "root": "antigen",
+        "kanji": "反ᴬᴺ原ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ原ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ原ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antikorp",
+      "old_k": "抗ᴬ体",
+      "new_k": "反ᴬᴺ体",
+      "old_disp": "抗ᴬ体",
+      "new_disp": "反ᴬᴺ体",
+      "old_row": {
+        "root": "antikorp",
+        "kanji": "抗ᴬ体",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ体",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ体"
+      },
+      "new_row": {
+        "root": "antikorp",
+        "kanji": "反ᴬᴺ体",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ体",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ体"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antipartikl",
+      "old_k": "反ᴬ粒ᴾ",
+      "new_k": "反ᴬᴺ粒ᴾ",
+      "old_disp": "反ᴬ粒ᴾ",
+      "new_disp": "反ᴬᴺ粒ᴾ",
+      "old_row": {
+        "root": "antipartikl",
+        "kanji": "反ᴬ粒ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ粒ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ粒ᴾ"
+      },
+      "new_row": {
+        "root": "antipartikl",
+        "kanji": "反ᴬᴺ粒ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ粒ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ粒ᴾ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antikorpuskl",
+      "old_k": "反ᴬ粒ᴷ",
+      "new_k": "反ᴬᴺ粒ᴷ",
+      "old_disp": "反ᴬ粒ᴷ",
+      "new_disp": "反ᴬᴺ粒ᴷ",
+      "old_row": {
+        "root": "antikorpuskl",
+        "kanji": "反ᴬ粒ᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ粒ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ粒ᴷ"
+      },
+      "new_row": {
+        "root": "antikorpuskl",
+        "kanji": "反ᴬᴺ粒ᴷ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ粒ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ粒ᴷ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antineu^trin",
+      "old_k": "反ᴬ中微子",
+      "new_k": "反ᴬᴺ中微子",
+      "old_disp": "反ᴬ中微子",
+      "new_disp": "反ᴬᴺ中微子",
+      "old_row": {
+        "root": "antineu^trin",
+        "kanji": "反ᴬ中微子",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ中微子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ中微子"
+      },
+      "new_row": {
+        "root": "antineu^trin",
+        "kanji": "反ᴬᴺ中微子",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ中微子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ中微子"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antinomi",
+      "old_k": "反ᴬ律ᴺ",
+      "new_k": "反ᴬᴺ律ᴺ",
+      "old_disp": "反ᴬ律ᴺ",
+      "new_disp": "反ᴬᴺ律ᴺ",
+      "old_row": {
+        "root": "antinomi",
+        "kanji": "反ᴬ律ᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ律ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ律ᴺ"
+      },
+      "new_row": {
+        "root": "antinomi",
+        "kanji": "反ᴬᴺ律ᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ律ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ律ᴺ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antipati",
+      "old_k": "反ᴬ情",
+      "new_k": "反ᴬᴺ情",
+      "old_disp": "反ᴬ情",
+      "new_disp": "反ᴬᴺ情",
+      "old_row": {
+        "root": "antipati",
+        "kanji": "反ᴬ情",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ情",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ情"
+      },
+      "new_row": {
+        "root": "antipati",
+        "kanji": "反ᴬᴺ情",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ情",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ情"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antistrof",
+      "old_k": "反ᴬ节ˢᵀ",
+      "new_k": "反ᴬᴺ节ˢᵀ",
+      "old_disp": "反ᴬ节ˢᵀ",
+      "new_disp": "反ᴬᴺ节ˢᵀ",
+      "old_row": {
+        "root": "antistrof",
+        "kanji": "反ᴬ节ˢᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ节ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ节ˢᵀ"
+      },
+      "new_row": {
+        "root": "antistrof",
+        "kanji": "反ᴬᴺ节ˢᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ节ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ节ˢᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antitez",
+      "old_k": "反ᴬ题ᵀᶻ",
+      "new_k": "反ᴬᴺ题ᵀᶻ",
+      "old_disp": "反ᴬ题ᵀᶻ",
+      "new_disp": "反ᴬᴺ题ᵀᶻ",
+      "old_row": {
+        "root": "antitez",
+        "kanji": "反ᴬ题ᵀᶻ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ题ᵀᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ题ᵀᶻ"
+      },
+      "new_row": {
+        "root": "antitez",
+        "kanji": "反ᴬᴺ题ᵀᶻ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ题ᵀᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ题ᵀᶻ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antitoksin",
+      "old_k": "抗ᴬ毒ᵀᴺ",
+      "new_k": "反ᴬᴺ毒ᵀᴺ",
+      "old_disp": "抗ᴬ毒ᵀᴺ",
+      "new_disp": "反ᴬᴺ毒ᵀᴺ",
+      "old_row": {
+        "root": "antitoksin",
+        "kanji": "抗ᴬ毒ᵀᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ毒ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ毒ᵀᴺ"
+      },
+      "new_row": {
+        "root": "antitoksin",
+        "kanji": "反ᴬᴺ毒ᵀᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ毒ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ毒ᵀᴺ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antipod",
+      "old_k": "反ᴬ足ᴾᴼ",
+      "new_k": "反ᴬᴺ足ᴾᴼ",
+      "old_disp": "反ᴬ足ᴾᴼ",
+      "new_disp": "反ᴬᴺ足ᴾᴼ",
+      "old_row": {
+        "root": "antipod",
+        "kanji": "反ᴬ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ足ᴾᴼ"
+      },
+      "new_row": {
+        "root": "antipod",
+        "kanji": "反ᴬᴺ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ足ᴾᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antiseps",
+      "old_k": "抗ᴬ腐ˢ",
+      "new_k": "反ᴬᴺ腐ˢ",
+      "old_disp": "抗ᴬ腐ˢ",
+      "new_disp": "反ᴬᴺ腐ˢ",
+      "old_row": {
+        "root": "antiseps",
+        "kanji": "抗ᴬ腐ˢ",
+        "id": "",
+        "id_super": "",
+        "disp": "抗ᴬ腐ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "抗ᴬ腐ˢ"
+      },
+      "new_row": {
+        "root": "antiseps",
+        "kanji": "反ᴬᴺ腐ˢ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ腐ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ腐ˢ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "antiproton",
+      "old_k": "反ᴬ质子子ᴼ",
+      "new_k": "反ᴬᴺ质子子ᴼ",
+      "old_disp": "反ᴬ质子子ᴼ",
+      "new_disp": "反ᴬᴺ质子子ᴼ",
+      "old_row": {
+        "root": "antiproton",
+        "kanji": "反ᴬ质子子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬ质子子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬ质子子ᴼ"
+      },
+      "new_row": {
+        "root": "antiproton",
+        "kanji": "反ᴬᴺ质子子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "反ᴬᴺ质子子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "反ᴬᴺ质子子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "anti",
+    "antibiotik",
+    "anticiklon",
+    "antifon",
+    "antifraz",
+    "antigen",
+    "antikorp",
+    "antipartikl",
+    "antikorpuskl",
+    "antineu^trin",
+    "antinomi",
+    "antipati",
+    "antistrof",
+    "antitez",
+    "antitoksin",
+    "antipod",
+    "antiseps",
+    "antiproton"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": {},
+  "expected_priority_rows": {
+    "anti": {
+      "root": "anti",
+      "k": "反",
+      "band": "pref",
+      "br": "1",
+      "F": "55",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-3.925"
+    },
+    "antibiotik": {
+      "root": "antibiotik",
+      "k": "反ᴬᴺ生ᴮᴼ素",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "10",
+      "E": "0.5263",
+      "D": "19",
+      "P": "5"
+    },
+    "anticiklon": {
+      "root": "anticiklon",
+      "k": "反ᴬᴺ气旋",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "10",
+      "E": "0.5263",
+      "D": "19",
+      "P": "5"
+    },
+    "antifon": {
+      "root": "antifon",
+      "k": "反ᴬᴺ声ᶠᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "antifraz": {
+      "root": "antifraz",
+      "k": "反ᴬᴺ句",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "5"
+    },
+    "antigen": {
+      "root": "antigen",
+      "k": "反ᴬᴺ原ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "7",
+      "E": "0.5",
+      "D": "14",
+      "P": "5"
+    },
+    "antikorp": {
+      "root": "antikorp",
+      "k": "反ᴬᴺ体",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "5"
+    },
+    "antipartikl": {
+      "root": "antipartikl",
+      "k": "反ᴬᴺ粒ᴾ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "11",
+      "E": "0.7333",
+      "D": "15",
+      "P": "5"
+    },
+    "antikorpuskl": {
+      "root": "antikorpuskl",
+      "k": "反ᴬᴺ粒ᴷ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "12",
+      "E": "0.8",
+      "D": "15",
+      "P": "5"
+    },
+    "antineu^trin": {
+      "root": "antineu^trin",
+      "k": "反ᴬᴺ中微子",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "24",
+      "lat": "11",
+      "E": "0.4583",
+      "D": "24",
+      "P": "5"
+    },
+    "antinomi": {
+      "root": "antinomi",
+      "k": "反ᴬᴺ律ᴺ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "5"
+    },
+    "antipati": {
+      "root": "antipati",
+      "k": "反ᴬᴺ情",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "8",
+      "E": "0.5333",
+      "D": "15",
+      "P": "5"
+    },
+    "antistrof": {
+      "root": "antistrof",
+      "k": "反ᴬᴺ节ˢᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "5"
+    },
+    "antitez": {
+      "root": "antitez",
+      "k": "反ᴬᴺ题ᵀᶻ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "5"
+    },
+    "antitoksin": {
+      "root": "antitoksin",
+      "k": "反ᴬᴺ毒ᵀᴺ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "10",
+      "E": "0.7692",
+      "D": "13",
+      "P": "5"
+    },
+    "antipod": {
+      "root": "antipod",
+      "k": "反ᴬᴺ足ᴾᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "5"
+    },
+    "antiseps": {
+      "root": "antiseps",
+      "k": "反ᴬᴺ腐ˢ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "8",
+      "E": "0.4444",
+      "D": "18",
+      "P": "5"
+    },
+    "antiproton": {
+      "root": "antiproton",
+      "k": "反ᴬᴺ质子子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "10",
+      "E": "0.5556",
+      "D": "18",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "anti": "pref",
+    "antibiotik": "piv",
+    "anticiklon": "piv",
+    "antifon": "piv",
+    "antifraz": "piv",
+    "antigen": "piv",
+    "antikorp": "piv",
+    "antipartikl": "piv",
+    "antikorpuskl": "piv",
+    "antineu^trin": "piv",
+    "antinomi": "piv",
+    "antipati": "piv",
+    "antistrof": "piv",
+    "antitez": "piv",
+    "antitoksin": "piv",
+    "antipod": "piv",
+    "antiseps": "piv",
+    "antiproton": "piv"
+  },
+  "verification_controls": {
+    "ant": "在",
+    "antarkt": "反ᴬ极ᴬ",
+    "antonim": "反ᴬ名ᴼ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "mal": "反",
+    "opon": "反ᴼ",
+    "ironi": "反ᴵ",
+    "kontra": "反ᴷ",
+    "protest": "抗",
+    "protestant": "抗ᴾᴺ",
+    "rezist": "抗ᴿ",
+    "rezistanc": "抗ᴿᴺ",
+    "bio": "生ᴮᴼ",
+    "tik": "布ᵀᴷ",
+    "cinozur": "禾ᶜ",
+    "agrostid": "禾ᴬ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {
+    "_antheli_antistrof_followup_20261216.json": {
+      "anti": "抗ᴬ"
+    },
+    "_tang_anti_and_five_followup_20261212.json": {
+      "anti": "抗ᴬ"
+    }
+  },
+  "reserved_component_identifiers": {
+    "反": [
+      "a"
+    ]
+  },
+  "component_readings": {
+    "反ᴬ": "ant"
+  },
+  "prior_edition_proofs": [
+    {
+      "line": 1998,
+      "learner_rendered_head": "anti/bio/tik/o⟦抗ᴬ/生ᴮᴼ/布ᵀᴷ/o⟧",
+      "academic_rendered_head": "antibiotik/o⟦抗ᴬ生ᴮᴼ布ᵀᴷ/o⟧"
+    },
+    {
+      "line": 1999,
+      "learner_rendered_head": "anti/ciklon/o⟦反ᴬ/气旋/o⟧",
+      "academic_rendered_head": "anticiklon/o⟦反ᴬ气旋/o⟧"
+    },
+    {
+      "line": 2003,
+      "learner_rendered_head": "anti/fon/o⟦反ᴬ/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "antifon/o⟦反ᴬ声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 2004,
+      "learner_rendered_head": "anti/fraz/o⟦反ᴬ/句/o⟧",
+      "academic_rendered_head": "antifraz/o⟦反ᴬ句/o⟧"
+    },
+    {
+      "line": 2005,
+      "learner_rendered_head": "anti/gen/o⟦抗ᴬ/原ᴳ/o⟧",
+      "academic_rendered_head": "antigen/o⟦抗ᴬ原ᴳ/o⟧"
+    },
+    {
+      "line": 2009,
+      "learner_rendered_head": "anti/korp/o⟦抗ᴬ/体/o⟧",
+      "academic_rendered_head": "antikorp/o⟦抗ᴬ体/o⟧"
+    },
+    {
+      "line": 2010,
+      "learner_rendered_head": "anti/korpuskl/o⟦反ᴬ/粒ᴷ/o⟧",
+      "academic_rendered_head": "antikorpuskl/o⟦反ᴬ粒ᴷ/o⟧"
+    },
+    {
+      "line": 2011,
+      "learner_rendered_head": "anti/krist/o⟦抗ᴬ/krist/o⟧",
+      "academic_rendered_head": "antikrist/o"
+    },
+    {
+      "line": 2023,
+      "learner_rendered_head": "anti/materi/o⟦反ᴬ/质ᴹ/o⟧",
+      "academic_rendered_head": "anti/materi/o⟦反ᴬ/质ᴹ/o⟧"
+    },
+    {
+      "line": 2025,
+      "learner_rendered_head": "anti/neu^trin/o⟦反ᴬ/中微子/o⟧",
+      "academic_rendered_head": "antineu^trin/o⟦反ᴬ中微子/o⟧"
+    },
+    {
+      "line": 2026,
+      "learner_rendered_head": "anti/nomi/o⟦反ᴬ/律ᴺ/o⟧",
+      "academic_rendered_head": "antinomi/o⟦反ᴬ律ᴺ/o⟧"
+    },
+    {
+      "line": 2027,
+      "learner_rendered_head": "anti/partikl/o⟦反ᴬ/粒ᴾ/o⟧",
+      "academic_rendered_head": "antipartikl/o⟦反ᴬ粒ᴾ/o⟧"
+    },
+    {
+      "line": 2028,
+      "learner_rendered_head": "anti/pati/a⟦反ᴬ/情/a⟧",
+      "academic_rendered_head": "antipati/a⟦反ᴬ情/a⟧"
+    },
+    {
+      "line": 2029,
+      "learner_rendered_head": "anti/pati/i⟦反ᴬ/情/i⟧",
+      "academic_rendered_head": "antipati/i⟦反ᴬ情/i⟧"
+    },
+    {
+      "line": 2030,
+      "learner_rendered_head": "anti/pati/o⟦反ᴬ/情/o⟧",
+      "academic_rendered_head": "antipati/o⟦反ᴬ情/o⟧"
+    },
+    {
+      "line": 2032,
+      "learner_rendered_head": "anti/pod/a⟦反ᴬ/足ᴾᴼ/a⟧",
+      "academic_rendered_head": "antipod/a⟦反ᴬ足ᴾᴼ/a⟧"
+    },
+    {
+      "line": 2033,
+      "learner_rendered_head": "anti/pod/o⟦反ᴬ/足ᴾᴼ/o⟧",
+      "academic_rendered_head": "antipod/o⟦反ᴬ足ᴾᴼ/o⟧"
+    },
+    {
+      "line": 2034,
+      "learner_rendered_head": "anti/prot/on/o⟦反ᴬ/质子/子ᴼ/o⟧",
+      "academic_rendered_head": "antiproton/o⟦反ᴬ质子子ᴼ/o⟧"
+    },
+    {
+      "line": 2039,
+      "learner_rendered_head": "anti/seps/a⟦抗ᴬ/腐ˢ/a⟧",
+      "academic_rendered_head": "antiseps/a⟦抗ᴬ腐ˢ/a⟧"
+    },
+    {
+      "line": 2040,
+      "learner_rendered_head": "anti/seps/aj^/o⟦抗ᴬ/腐ˢ/物/o⟧",
+      "academic_rendered_head": "antiseps/aj^/o⟦抗ᴬ腐ˢ/物/o⟧"
+    },
+    {
+      "line": 2041,
+      "learner_rendered_head": "anti/seps/i⟦抗ᴬ/腐ˢ/i⟧",
+      "academic_rendered_head": "antiseps/i⟦抗ᴬ腐ˢ/i⟧"
+    },
+    {
+      "line": 2042,
+      "learner_rendered_head": "anti/seps/o⟦抗ᴬ/腐ˢ/o⟧",
+      "academic_rendered_head": "antiseps/o⟦抗ᴬ腐ˢ/o⟧"
+    },
+    {
+      "line": 2043,
+      "learner_rendered_head": "anti/tez/o⟦反ᴬ/题ᵀᶻ/o⟧",
+      "academic_rendered_head": "antitez/o⟦反ᴬ题ᵀᶻ/o⟧"
+    },
+    {
+      "line": 2044,
+      "learner_rendered_head": "anti/toksin/o⟦抗ᴬ/毒ᵀᴺ/o⟧",
+      "academic_rendered_head": "antitoksin/o⟦抗ᴬ毒ᵀᴺ/o⟧"
+    },
+    {
+      "line": 25357,
+      "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 反ᴬ/气旋/o⟧",
+      "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 反ᴬ气旋/o⟧"
+    },
+    {
+      "line": 45105,
+      "learner_rendered_head": "anti/⟦抗ᴬ/⟧",
+      "academic_rendered_head": "anti/⟦抗ᴬ/⟧"
+    },
+    {
+      "line": 45114,
+      "learner_rendered_head": "anti/nomi/a⟦反ᴬ/律ᴺ/a⟧",
+      "academic_rendered_head": "antinomi/a⟦反ᴬ律ᴺ/a⟧"
+    },
+    {
+      "line": 45118,
+      "learner_rendered_head": "anti/pod/ul/oj⟦反ᴬ/足ᴾᴼ/者/oj⟧",
+      "academic_rendered_head": "antipod/ul/oj⟦反ᴬ足ᴾᴼ/者/oj⟧"
+    },
+    {
+      "line": 45119,
+      "learner_rendered_head": "anti/strof/o⟦反ᴬ/节ˢᵀ/o⟧",
+      "academic_rendered_head": "antistrof/o⟦反ᴬ节ˢᵀ/o⟧"
+    },
+    {
+      "line": 58026,
+      "learner_rendered_head": "anti/detonaci/ant/o⟦抗ᴬ/轰ᴰ/在/o⟧",
+      "academic_rendered_head": "anti/detonaci/ant/o⟦抗ᴬ/轰ᴰ/在/o⟧"
+    },
+    {
+      "line": 58327,
+      "learner_rendered_head": "anti/febr/a⟦抗ᴬ/烧/a⟧",
+      "academic_rendered_head": "anti/febr/a⟦抗ᴬ/烧/a⟧"
+    },
+    {
+      "line": 59024,
+      "learner_rendered_head": "anti/inflam/a⟦抗ᴬ/炎ᴵ/a⟧",
+      "academic_rendered_head": "anti/inflam/a⟦抗ᴬ/炎ᴵ/a⟧"
+    },
+    {
+      "line": 59327,
+      "learner_rendered_head": "anti/koagul/ant/o⟦抗ᴬ/凝ᴷᴳ/在/o⟧",
+      "academic_rendered_head": "anti/koagul/ant/o⟦抗ᴬ/凝ᴷᴳ/在/o⟧"
+    },
+    {
+      "line": 59331,
+      "learner_rendered_head": "anti/kod/on/o⟦抗ᴬ/码/on/o⟧",
+      "academic_rendered_head": "anti/kodon/o⟦抗ᴬ/密码子/o⟧"
+    },
+    {
+      "line": 59890,
+      "learner_rendered_head": "anti/mikrob/a⟦抗ᴬ/微生物/a⟧",
+      "academic_rendered_head": "anti/mikrob/a⟦抗ᴬ/微生物/a⟧"
+    },
+    {
+      "line": 59904,
+      "learner_rendered_head": "anti/militar/ism/o⟦抗ᴬ/军ᴹ/主义/o⟧",
+      "academic_rendered_head": "anti/militarism/o⟦抗ᴬ/军ᴹ主义/o⟧"
+    },
+    {
+      "line": 59905,
+      "learner_rendered_head": "anti/militar/ist/o⟦抗ᴬ/军ᴹ/家/o⟧",
+      "academic_rendered_head": "anti/militarist/o⟦抗ᴬ/军ᴹ家/o⟧"
+    },
+    {
+      "line": 59910,
+      "learner_rendered_head": "anti/misil/o⟦抗ᴬ/导弹/o⟧",
+      "academic_rendered_head": "anti/misil/o⟦抗ᴬ/导弹/o⟧"
+    },
+    {
+      "line": 59912,
+      "learner_rendered_head": "anti/mitoz/a⟦抗ᴬ/丝分/a⟧",
+      "academic_rendered_head": "anti/mitoz/a⟦抗ᴬ/丝分/a⟧"
+    },
+    {
+      "line": 60031,
+      "learner_rendered_head": "anti/neu^tr/on/o⟦反ᴬ/中ᴺᴱ/子ᴼ/o⟧",
+      "academic_rendered_head": "anti/neu^tron/o⟦反ᴬ/中子ᴺ/o⟧"
+    },
+    {
+      "line": 60106,
+      "learner_rendered_head": "anti/oksid/ant/o⟦抗ᴬ/氧化/在/o⟧",
+      "academic_rendered_head": "anti/oksid/ant/o⟦抗ᴬ/氧化/在/o⟧"
+    },
+    {
+      "line": 60207,
+      "learner_rendered_head": "anti/pap/o⟦抗ᴬ/教皇/o⟧",
+      "academic_rendered_head": "anti/pap/o⟦抗ᴬ/教皇/o⟧"
+    },
+    {
+      "line": 60222,
+      "learner_rendered_head": "anti/paralel/aj⟦抗ᴬ/并/aj⟧",
+      "academic_rendered_head": "anti/paralel/aj⟦抗ᴬ/并/aj⟧"
+    },
+    {
+      "line": 60637,
+      "learner_rendered_head": "anti/rabi/a⟦抗ᴬ/狂ᴿ/a⟧",
+      "academic_rendered_head": "anti/rabi/a⟦抗ᴬ/狂ᴿ/a⟧"
+    },
+    {
+      "line": 60940,
+      "learner_rendered_head": "anti/sifilis/a⟦抗ᴬ/梅毒/a⟧",
+      "academic_rendered_head": "anti/sifilis/a⟦抗ᴬ/梅毒/a⟧"
+    },
+    {
+      "line": 61050,
+      "learner_rendered_head": "anti/spasm/a⟦抗ᴬ/抽筋/a⟧",
+      "academic_rendered_head": "anti/spasm/a⟦抗ᴬ/抽筋/a⟧"
+    },
+    {
+      "line": 61240,
+      "learner_rendered_head": "anti/s^im/aj^/o⟦抗ᴬ/霉/物/o⟧",
+      "academic_rendered_head": "anti/s^im/aj^/o⟦抗ᴬ/霉/物/o⟧"
+    },
+    {
+      "line": 61475,
+      "learner_rendered_head": "anti/tetanos/a⟦抗ᴬ/破伤风/a⟧",
+      "academic_rendered_head": "anti/tetanos/a⟦抗ᴬ/破伤风/a⟧"
+    },
+    {
+      "line": 61501,
+      "learner_rendered_head": "anti/toks/o⟦抗ᴬ/毒ᵀ/o⟧",
+      "academic_rendered_head": "anti/toks/o⟦抗ᴬ/毒ᵀ/o⟧"
+    },
+    {
+      "line": 61622,
+      "learner_rendered_head": "anti/tus/a⟦抗ᴬ/咳/a⟧",
+      "academic_rendered_head": "anti/tus/a⟦抗ᴬ/咳/a⟧"
+    },
+    {
+      "line": 61687,
+      "learner_rendered_head": "anti/venen/o⟦抗ᴬ/毒/o⟧",
+      "academic_rendered_head": "anti/venen/o⟦抗ᴬ/毒/o⟧"
+    },
+    {
+      "line": 61695,
+      "learner_rendered_head": "anti/verm/aj^/o⟦抗ᴬ/虫ⱽ/物/o⟧",
+      "academic_rendered_head": "anti/verm/aj^/o⟦抗ᴬ/虫ⱽ/物/o⟧"
+    },
+    {
+      "line": 61835,
+      "learner_rendered_head": "anti/koncip/a⟦抗ᴬ/孕ᴷ/a⟧",
+      "academic_rendered_head": "anti/koncip/a⟦抗ᴬ/孕ᴷ/a⟧"
+    },
+    {
+      "line": 61840,
+      "learner_rendered_head": "anti/skorbut/a⟦抗ᴬ/坏血/a⟧",
+      "academic_rendered_head": "anti/skorbut/a⟦抗ᴬ/坏血/a⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "先の見直しでは、対抗・抑制に抗、逆向きや応答に反を使い分けた。今回は同じ綴り anti を一つの表記で読み取れることを優先した。旧表記は読み取り用に保つ。",
+    "反ᴬは ant の異形を含む antarkt・antonim・antheli に残す。分詞の ant は従来どおり在。",
+    "学習者版 anti＋bio＋tik と学術版 antibiotik の境界を保つ。素はこの語の中だけの意味上の対応で、tik 単独の布ᵀᴷは変えない。"
+  ],
+  "retired_identifiers": {
+    "anti": {
+      "k": "抗",
+      "id": "a",
+      "band": "pref",
+      "F": 55,
+      "P": -3.497
+    }
+  },
+  "retired_whole_displays": {
+    "抗ᴬ生ᴮᴼ布ᵀᴷ": "antibiotik",
+    "反ᴬ气旋": "anticiklon",
+    "反ᴬ声ᶠᴼ": "antifon",
+    "反ᴬ句": "antifraz",
+    "抗ᴬ原ᴳ": "antigen",
+    "抗ᴬ体": "antikorp",
+    "反ᴬ粒ᴾ": "antipartikl",
+    "反ᴬ粒ᴷ": "antikorpuskl",
+    "反ᴬ中微子": "antineu^trin",
+    "反ᴬ律ᴺ": "antinomi",
+    "反ᴬ情": "antipati",
+    "反ᴬ节ˢᵀ": "antistrof",
+    "反ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ毒ᵀᴺ": "antitoksin",
+    "反ᴬ足ᴾᴼ": "antipod",
+    "抗ᴬ腐ˢ": "antiseps",
+    "反ᴬ质子子ᴼ": "antiproton"
+  },
+  "reverse_compatibility": {
+    "抗ᴬ": "anti",
+    "抗ᴬ生ᴮᴼ布ᵀᴷ": "antibiotik",
+    "反ᴬ气旋": "anticiklon",
+    "反ᴬ声ᶠᴼ": "antifon",
+    "反ᴬ句": "antifraz",
+    "抗ᴬ原ᴳ": "antigen",
+    "抗ᴬ体": "antikorp",
+    "反ᴬ粒ᴾ": "antipartikl",
+    "反ᴬ粒ᴷ": "antikorpuskl",
+    "反ᴬ中微子": "antineu^trin",
+    "反ᴬ律ᴺ": "antinomi",
+    "反ᴬ情": "antipati",
+    "反ᴬ节ˢᵀ": "antistrof",
+    "反ᴬ题ᵀᶻ": "antitez",
+    "抗ᴬ毒ᵀᴺ": "antitoksin",
+    "反ᴬ足ᴾᴼ": "antipod",
+    "抗ᴬ腐ˢ": "antiseps",
+    "反ᴬ质子子ᴼ": "antiproton"
+  },
+  "edition_proofs": [
+    {
+      "line": 1998,
+      "learner_rendered_head": "anti/bio/tik/o⟦反ᴬᴺ/生ᴮᴼ/素/o⟧",
+      "academic_rendered_head": "antibiotik/o⟦反ᴬᴺ生ᴮᴼ素/o⟧"
+    },
+    {
+      "line": 1999,
+      "learner_rendered_head": "anti/ciklon/o⟦反ᴬᴺ/气旋/o⟧",
+      "academic_rendered_head": "anticiklon/o⟦反ᴬᴺ气旋/o⟧"
+    },
+    {
+      "line": 2003,
+      "learner_rendered_head": "anti/fon/o⟦反ᴬᴺ/声ᶠᴼ/o⟧",
+      "academic_rendered_head": "antifon/o⟦反ᴬᴺ声ᶠᴼ/o⟧"
+    },
+    {
+      "line": 2004,
+      "learner_rendered_head": "anti/fraz/o⟦反ᴬᴺ/句/o⟧",
+      "academic_rendered_head": "antifraz/o⟦反ᴬᴺ句/o⟧"
+    },
+    {
+      "line": 2005,
+      "learner_rendered_head": "anti/gen/o⟦反ᴬᴺ/原ᴳ/o⟧",
+      "academic_rendered_head": "antigen/o⟦反ᴬᴺ原ᴳ/o⟧"
+    },
+    {
+      "line": 2009,
+      "learner_rendered_head": "anti/korp/o⟦反ᴬᴺ/体/o⟧",
+      "academic_rendered_head": "antikorp/o⟦反ᴬᴺ体/o⟧"
+    },
+    {
+      "line": 2010,
+      "learner_rendered_head": "anti/korpuskl/o⟦反ᴬᴺ/粒ᴷ/o⟧",
+      "academic_rendered_head": "antikorpuskl/o⟦反ᴬᴺ粒ᴷ/o⟧"
+    },
+    {
+      "line": 2011,
+      "learner_rendered_head": "anti/krist/o⟦反ᴬᴺ/krist/o⟧",
+      "academic_rendered_head": "antikrist/o"
+    },
+    {
+      "line": 2023,
+      "learner_rendered_head": "anti/materi/o⟦反ᴬᴺ/质ᴹ/o⟧",
+      "academic_rendered_head": "anti/materi/o⟦反ᴬᴺ/质ᴹ/o⟧"
+    },
+    {
+      "line": 2025,
+      "learner_rendered_head": "anti/neu^trin/o⟦反ᴬᴺ/中微子/o⟧",
+      "academic_rendered_head": "antineu^trin/o⟦反ᴬᴺ中微子/o⟧"
+    },
+    {
+      "line": 2026,
+      "learner_rendered_head": "anti/nomi/o⟦反ᴬᴺ/律ᴺ/o⟧",
+      "academic_rendered_head": "antinomi/o⟦反ᴬᴺ律ᴺ/o⟧"
+    },
+    {
+      "line": 2027,
+      "learner_rendered_head": "anti/partikl/o⟦反ᴬᴺ/粒ᴾ/o⟧",
+      "academic_rendered_head": "antipartikl/o⟦反ᴬᴺ粒ᴾ/o⟧"
+    },
+    {
+      "line": 2028,
+      "learner_rendered_head": "anti/pati/a⟦反ᴬᴺ/情/a⟧",
+      "academic_rendered_head": "antipati/a⟦反ᴬᴺ情/a⟧"
+    },
+    {
+      "line": 2029,
+      "learner_rendered_head": "anti/pati/i⟦反ᴬᴺ/情/i⟧",
+      "academic_rendered_head": "antipati/i⟦反ᴬᴺ情/i⟧"
+    },
+    {
+      "line": 2030,
+      "learner_rendered_head": "anti/pati/o⟦反ᴬᴺ/情/o⟧",
+      "academic_rendered_head": "antipati/o⟦反ᴬᴺ情/o⟧"
+    },
+    {
+      "line": 2032,
+      "learner_rendered_head": "anti/pod/a⟦反ᴬᴺ/足ᴾᴼ/a⟧",
+      "academic_rendered_head": "antipod/a⟦反ᴬᴺ足ᴾᴼ/a⟧"
+    },
+    {
+      "line": 2033,
+      "learner_rendered_head": "anti/pod/o⟦反ᴬᴺ/足ᴾᴼ/o⟧",
+      "academic_rendered_head": "antipod/o⟦反ᴬᴺ足ᴾᴼ/o⟧"
+    },
+    {
+      "line": 2034,
+      "learner_rendered_head": "anti/prot/on/o⟦反ᴬᴺ/质子/子ᴼ/o⟧",
+      "academic_rendered_head": "antiproton/o⟦反ᴬᴺ质子子ᴼ/o⟧"
+    },
+    {
+      "line": 2039,
+      "learner_rendered_head": "anti/seps/a⟦反ᴬᴺ/腐ˢ/a⟧",
+      "academic_rendered_head": "antiseps/a⟦反ᴬᴺ腐ˢ/a⟧"
+    },
+    {
+      "line": 2040,
+      "learner_rendered_head": "anti/seps/aj^/o⟦反ᴬᴺ/腐ˢ/物/o⟧",
+      "academic_rendered_head": "antiseps/aj^/o⟦反ᴬᴺ腐ˢ/物/o⟧"
+    },
+    {
+      "line": 2041,
+      "learner_rendered_head": "anti/seps/i⟦反ᴬᴺ/腐ˢ/i⟧",
+      "academic_rendered_head": "antiseps/i⟦反ᴬᴺ腐ˢ/i⟧"
+    },
+    {
+      "line": 2042,
+      "learner_rendered_head": "anti/seps/o⟦反ᴬᴺ/腐ˢ/o⟧",
+      "academic_rendered_head": "antiseps/o⟦反ᴬᴺ腐ˢ/o⟧"
+    },
+    {
+      "line": 2043,
+      "learner_rendered_head": "anti/tez/o⟦反ᴬᴺ/题ᵀᶻ/o⟧",
+      "academic_rendered_head": "antitez/o⟦反ᴬᴺ题ᵀᶻ/o⟧"
+    },
+    {
+      "line": 2044,
+      "learner_rendered_head": "anti/toksin/o⟦反ᴬᴺ/毒ᵀᴺ/o⟧",
+      "academic_rendered_head": "antitoksin/o⟦反ᴬᴺ毒ᵀᴺ/o⟧"
+    },
+    {
+      "line": 25357,
+      "learner_rendered_head": "migr/a anti/ciklon/o⟦迁/a 反ᴬᴺ/气旋/o⟧",
+      "academic_rendered_head": "migr/a anticiklon/o⟦迁/a 反ᴬᴺ气旋/o⟧"
+    },
+    {
+      "line": 45105,
+      "learner_rendered_head": "anti/⟦反ᴬᴺ/⟧",
+      "academic_rendered_head": "anti/⟦反ᴬᴺ/⟧"
+    },
+    {
+      "line": 45114,
+      "learner_rendered_head": "anti/nomi/a⟦反ᴬᴺ/律ᴺ/a⟧",
+      "academic_rendered_head": "antinomi/a⟦反ᴬᴺ律ᴺ/a⟧"
+    },
+    {
+      "line": 45118,
+      "learner_rendered_head": "anti/pod/ul/oj⟦反ᴬᴺ/足ᴾᴼ/者/oj⟧",
+      "academic_rendered_head": "antipod/ul/oj⟦反ᴬᴺ足ᴾᴼ/者/oj⟧"
+    },
+    {
+      "line": 45119,
+      "learner_rendered_head": "anti/strof/o⟦反ᴬᴺ/节ˢᵀ/o⟧",
+      "academic_rendered_head": "antistrof/o⟦反ᴬᴺ节ˢᵀ/o⟧"
+    },
+    {
+      "line": 58026,
+      "learner_rendered_head": "anti/detonaci/ant/o⟦反ᴬᴺ/轰ᴰ/在/o⟧",
+      "academic_rendered_head": "anti/detonaci/ant/o⟦反ᴬᴺ/轰ᴰ/在/o⟧"
+    },
+    {
+      "line": 58327,
+      "learner_rendered_head": "anti/febr/a⟦反ᴬᴺ/烧/a⟧",
+      "academic_rendered_head": "anti/febr/a⟦反ᴬᴺ/烧/a⟧"
+    },
+    {
+      "line": 59024,
+      "learner_rendered_head": "anti/inflam/a⟦反ᴬᴺ/炎ᴵ/a⟧",
+      "academic_rendered_head": "anti/inflam/a⟦反ᴬᴺ/炎ᴵ/a⟧"
+    },
+    {
+      "line": 59327,
+      "learner_rendered_head": "anti/koagul/ant/o⟦反ᴬᴺ/凝ᴷᴳ/在/o⟧",
+      "academic_rendered_head": "anti/koagul/ant/o⟦反ᴬᴺ/凝ᴷᴳ/在/o⟧"
+    },
+    {
+      "line": 59331,
+      "learner_rendered_head": "anti/kod/on/o⟦反ᴬᴺ/码/on/o⟧",
+      "academic_rendered_head": "anti/kodon/o⟦反ᴬᴺ/密码子/o⟧"
+    },
+    {
+      "line": 59890,
+      "learner_rendered_head": "anti/mikrob/a⟦反ᴬᴺ/微生物/a⟧",
+      "academic_rendered_head": "anti/mikrob/a⟦反ᴬᴺ/微生物/a⟧"
+    },
+    {
+      "line": 59904,
+      "learner_rendered_head": "anti/militar/ism/o⟦反ᴬᴺ/军ᴹ/主义/o⟧",
+      "academic_rendered_head": "anti/militarism/o⟦反ᴬᴺ/军ᴹ主义/o⟧"
+    },
+    {
+      "line": 59905,
+      "learner_rendered_head": "anti/militar/ist/o⟦反ᴬᴺ/军ᴹ/家/o⟧",
+      "academic_rendered_head": "anti/militarist/o⟦反ᴬᴺ/军ᴹ家/o⟧"
+    },
+    {
+      "line": 59910,
+      "learner_rendered_head": "anti/misil/o⟦反ᴬᴺ/导弹/o⟧",
+      "academic_rendered_head": "anti/misil/o⟦反ᴬᴺ/导弹/o⟧"
+    },
+    {
+      "line": 59912,
+      "learner_rendered_head": "anti/mitoz/a⟦反ᴬᴺ/丝分/a⟧",
+      "academic_rendered_head": "anti/mitoz/a⟦反ᴬᴺ/丝分/a⟧"
+    },
+    {
+      "line": 60031,
+      "learner_rendered_head": "anti/neu^tr/on/o⟦反ᴬᴺ/中ᴺᴱ/子ᴼ/o⟧",
+      "academic_rendered_head": "anti/neu^tron/o⟦反ᴬᴺ/中子ᴺ/o⟧"
+    },
+    {
+      "line": 60106,
+      "learner_rendered_head": "anti/oksid/ant/o⟦反ᴬᴺ/氧化/在/o⟧",
+      "academic_rendered_head": "anti/oksid/ant/o⟦反ᴬᴺ/氧化/在/o⟧"
+    },
+    {
+      "line": 60207,
+      "learner_rendered_head": "anti/pap/o⟦反ᴬᴺ/教皇/o⟧",
+      "academic_rendered_head": "anti/pap/o⟦反ᴬᴺ/教皇/o⟧"
+    },
+    {
+      "line": 60222,
+      "learner_rendered_head": "anti/paralel/aj⟦反ᴬᴺ/并/aj⟧",
+      "academic_rendered_head": "anti/paralel/aj⟦反ᴬᴺ/并/aj⟧"
+    },
+    {
+      "line": 60637,
+      "learner_rendered_head": "anti/rabi/a⟦反ᴬᴺ/狂ᴿ/a⟧",
+      "academic_rendered_head": "anti/rabi/a⟦反ᴬᴺ/狂ᴿ/a⟧"
+    },
+    {
+      "line": 60940,
+      "learner_rendered_head": "anti/sifilis/a⟦反ᴬᴺ/梅毒/a⟧",
+      "academic_rendered_head": "anti/sifilis/a⟦反ᴬᴺ/梅毒/a⟧"
+    },
+    {
+      "line": 61050,
+      "learner_rendered_head": "anti/spasm/a⟦反ᴬᴺ/抽筋/a⟧",
+      "academic_rendered_head": "anti/spasm/a⟦反ᴬᴺ/抽筋/a⟧"
+    },
+    {
+      "line": 61240,
+      "learner_rendered_head": "anti/s^im/aj^/o⟦反ᴬᴺ/霉/物/o⟧",
+      "academic_rendered_head": "anti/s^im/aj^/o⟦反ᴬᴺ/霉/物/o⟧"
+    },
+    {
+      "line": 61475,
+      "learner_rendered_head": "anti/tetanos/a⟦反ᴬᴺ/破伤风/a⟧",
+      "academic_rendered_head": "anti/tetanos/a⟦反ᴬᴺ/破伤风/a⟧"
+    },
+    {
+      "line": 61501,
+      "learner_rendered_head": "anti/toks/o⟦反ᴬᴺ/毒ᵀ/o⟧",
+      "academic_rendered_head": "anti/toks/o⟦反ᴬᴺ/毒ᵀ/o⟧"
+    },
+    {
+      "line": 61622,
+      "learner_rendered_head": "anti/tus/a⟦反ᴬᴺ/咳/a⟧",
+      "academic_rendered_head": "anti/tus/a⟦反ᴬᴺ/咳/a⟧"
+    },
+    {
+      "line": 61687,
+      "learner_rendered_head": "anti/venen/o⟦反ᴬᴺ/毒/o⟧",
+      "academic_rendered_head": "anti/venen/o⟦反ᴬᴺ/毒/o⟧"
+    },
+    {
+      "line": 61695,
+      "learner_rendered_head": "anti/verm/aj^/o⟦反ᴬᴺ/虫ⱽ/物/o⟧",
+      "academic_rendered_head": "anti/verm/aj^/o⟦反ᴬᴺ/虫ⱽ/物/o⟧"
+    },
+    {
+      "line": 61835,
+      "learner_rendered_head": "anti/koncip/a⟦反ᴬᴺ/孕ᴷ/a⟧",
+      "academic_rendered_head": "anti/koncip/a⟦反ᴬᴺ/孕ᴷ/a⟧"
+    },
+    {
+      "line": 61840,
+      "learner_rendered_head": "anti/skorbut/a⟦反ᴬᴺ/坏血/a⟧",
+      "academic_rendered_head": "anti/skorbut/a⟦反ᴬᴺ/坏血/a⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "anti": "対抗・反対・逆向きを表す接頭辞に「反」を共用する。異形 ant の反ᴬを守り、anti は次の子音 N を添える。無印は mal のまま。",
+    "antibiotik": "抗生物質。反ᴬᴺは anti、生命の生ᴮᴼは bio、素は中国語の抗生素に通じる物質の手掛かり。ここでの tik を布地と解さず、この語に限って素と書く。",
+    "anticiklon": "高気圧。気旋と逆の向きに回ることを反で示し、移動性高気圧でも anti の表記を保つ。",
+    "antifon": "交唱。相手の声に応答する関係を反で表し、音声の声ᶠᴼを残す。",
+    "antifraz": "反語。反対の意味を込めた言い回しを反と句で表し、anti の識別子をそろえる。",
+    "antigen": "抗原。抗体を生じさせるもの。原ᴳの字義を生かし、語頭は抗体と同じ反ᴬᴺにする。",
+    "antikorp": "抗体。日中の既成名である抗体を語釈に残し、体と組み合わせる接頭辞を反ᴬᴺにそろえる。",
+    "antipartikl": "反粒子。対をなす関係を反、粒子を粒ᴾで示す。partikl の識別子を保つ。",
+    "antikorpuskl": "反粒子の旧称。粒ᴷの K で korpuskl を示し、反ᴬᴺは antipartikl と共用する。",
+    "antineu^trin": "反ニュートリノ。中微子を保ち、反粒子の仲間と同じ反ᴬᴺを使う。",
+    "antinomi": "二律背反。相反する法則を反と律ᴺで示し、anti をほかの語と同じ識別子で読む。",
+    "antipati": "反感、嫌悪。感情を表す情を残し、反感の反を他の anti 系と共用する。",
+    "antistrof": "先の詩節に応じる対の詩節。反で応答関係を表し、節の字と strof の識別子を残す。",
+    "antitez": "反定立、対照法。反と命題を表す题ᵀᶻを組み合わせ、反対を示す anti の識別子をそろえる。",
+    "antitoksin": "抗毒素。毒ᵀᴺは toksin に対応し、毒の作用を抑える側を反ᴬᴺで示す。",
+    "antipod": "対蹠地など。地球の反対側で足が逆向きになる語源のイメージを反と足ᴾᴼに残す。",
+    "antiseps": "防腐、消毒。腐敗に対抗する意味を反と腐ˢで示す。医学用語でも anti の読みを統一する。",
+    "antiproton": "反陽子。質を表す部分と粒子の接尾要素を含む质子子ᴼを保ち、反だけに anti の識別子を付ける。"
+  },
+  "references": {
+    "cinozur-ja": "https://flora-kanagawa2.sakura.ne.jp/fk/fk57.pdf#page=4",
+    "cinozur-zh": "https://www.iplant.cn/frps/pdf/9%282%29/090y.pdf#page=1",
+    "cinozur-ko": "https://www.yes24.com/product/goods/25689459"
+  },
+  "reviewed_ja_glosses": {
+    "cinozur": "【植】クシガヤ属（イネ科、Cynosurus）"
+  },
+  "preserved_ledger_sha256": {
+    "_grasses_and_animals_followup_20261219.json": "aded336cc90db93c2239bc92a6130c12ad09c68be7b9a35ad5372a4ffef98a55"
+  }
+}
