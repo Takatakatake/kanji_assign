@@ -386,7 +386,13 @@ foreach($pair in $pairs){
         if($mergeNext -and $parts.Count -gt 0){ $parts[$parts.Count-1]=$parts[$parts.Count-1]+$tok; $mergeNext=$false } else { $parts.Add($tok) }
         $prevMapped=$thisMapped
       }
-      ($parts -join '/')
+      # Match the scholarly form for this one whole word. Keep the learner head and original notes.
+      if($head -ceq 'a/n/aer/o/bi/a'){
+        if(($parts -join '/') -cne '无ᴬ/n/气/o/生ᴮᴵ/a' -or (DispGet 'anaerobi') -cne '无ᴬ气生ᴮᴵ'){
+          throw 'Check anaerobia reading and its learner segmentation'
+        }
+        (DispGet 'anaerobi') + '/a'
+      } else { ($parts -join '/') }
     }
     if($anyMapped){ $inj++; $out.Add("$head⟦$($kwords -join ' ')⟧$rest") } else { $out.Add($line) }
   }

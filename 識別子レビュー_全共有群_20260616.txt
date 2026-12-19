@@ -583,7 +583,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 117件
+【鸟】 114件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -633,8 +633,6 @@
   c^ifc^af       鸟ᶜ̂ᶠ       F=1     piv     
   cinkl          鸟ᶜᴺ        F=1     piv     
   certi          鸟ᶜᴿ        F=1     piv     
-  cirkaet        鸟ᶜᵀ        F=1     piv     
-  cirku          鸟ᶜᵁ        F=1     piv     
   did            鸟ᴰ         F=1     piv     
   dromaj         鸟ᴰᴶ        F=1     piv     
   diomede        鸟ᴰᴹ        F=1     piv     
@@ -689,7 +687,6 @@
   petrel         鸟ᴾᵀ        F=1     piv     
   ptilonorink    鸟ᴾᵀᴵ       F=1     piv     
   rubetr         鸟ᴿ         F=1     piv     
-  s^tern         鸟ˢ̂        F=1     piv     
   sterkorari     鸟ˢᴷ        F=1     piv     
   sul            鸟ˢᴸ        F=1     piv     
   serpentari     鸟ˢᴺ        F=1     piv     
@@ -1671,6 +1668,20 @@
   cintur         带ᶜ         F=1     piv     
   zonul          带ᶻᴸ        F=1     piv     
 
+【鹰】 12件
+  falk           鹰          F=14    pejvo   
+  akcipitr       鹰ᴬ         F=4     pejvo   
+  bute           鹰ᴮ         F=4     pejvo   
+  niz            鹰ᴺ         F=2     pejvo   
+  gipaet         鹰ᴳ         F=1     pejvo   
+  pandion        鹰ᴾ         F=1     pejvo   
+  cirku          鹰ᶜ         F=1     piv     
+  cirkaet        鹰ᶜᵀ        F=1     piv     
+  elani          鹰ᴱ         F=1     piv     
+  gip            鹰ᴳᴾ        F=1     piv     
+  milv           鹰ᴹ         F=1     piv     
+  neofron        鹰ᴺᶠ        F=1     piv     
+
 【蛙】 11件
   ran            蛙          F=8     basic   
   batrak         蛙ᴮ         F=2     pejvo   
@@ -1783,18 +1794,6 @@
   klimaks        顶ᴷᴷ        F=2     piv     【文】クライマックス
   akme           顶ᴬ         F=1     piv     
   kulminaci      顶ᴷᶜ        F=1     piv     
-
-【鹰】 10件
-  falk           鹰          F=14    pejvo   
-  akcipitr       鹰ᴬ         F=4     pejvo   
-  bute           鹰ᴮ         F=4     pejvo   
-  niz            鹰ᴺ         F=2     pejvo   
-  gipaet         鹰ᴳ         F=1     pejvo   
-  pandion        鹰ᴾ         F=1     pejvo   
-  elani          鹰ᴱ         F=1     piv     
-  gip            鹰ᴳᴾ        F=1     piv     
-  milv           鹰ᴹ         F=1     piv     
-  neofron        鹰ᴺᶠ        F=1     piv     
 
 【狂】 9件
   mani           狂          F=28    basic   
@@ -4884,6 +4883,12 @@
   gavial         鳄ᴳ         F=1     pejvo   
   kajman         鳄ᴷᴶ        F=1     pejvo   
 
+【鸥】 4件
+  mev            鸥          F=3     basic   
+  lar            鸥ᴸ         F=3     pejvo   
+  kiti           鸥ᴷ         F=1     piv     
+  s^tern         鸥ˢ̂        F=1     piv     
+
 【鸦】 4件
   korv           鸦          F=7     basic   
   kornik         鸦ᴷᴺ        F=3     basic   
@@ -5965,11 +5970,6 @@
   fobi           怕ᶠ         F=8     pejvo   
   fob            怕ᶠᴼ        F=2     piv     恐怖症
 
-【愿】 3件
-  vol            愿          F=48    basic   
-  volont         愿ⱽᴺ        F=10    basic   
-  bonvol         愿ᴮ         F=0     basic   
-
 【扣】 3件
   buton          扣          F=20    basic   
   buk            扣ᴮᴷ        F=5     basic   
@@ -6559,11 +6559,6 @@
   kok            鸡          F=28    basic   
   galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
   bantam         鸡ᴮ         F=1     piv     
-
-【鸥】 3件
-  mev            鸥          F=3     basic   
-  lar            鸥ᴸ         F=3     pejvo   
-  kiti           鸥ᴷ         F=1     piv     
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -8307,10 +8302,6 @@
   grak           啼          F=2     pejvo   
   kokerik        啼ᴷ         F=2     pejvo   
 
-【噪】 2件
-  bru            噪          F=27    basic   
-  kakofoni       噪ᴷ         F=2     piv     不協和音、耳障りな音
-
 【圈】 2件
   boben          圈          F=15    pejvo   
   cirk           圈ᶜ         F=3     pejvo   
@@ -8338,6 +8329,10 @@
 【广】 2件
   vast           广          F=31    basic   
   ampleks        广ᴬ         F=14    basic   
+
+【愿】 2件
+  vol            愿          F=48    basic   
+  volont         愿ⱽᴺ        F=10    basic   
 
 【扁桃】 2件
   migdal         扁桃         F=10    pejvo   
