@@ -1,0 +1,206 @@
+{
+  "release": "but-simpati-20261220",
+  "approval": "simpati の好感と共感を表す共ˢ情",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "simpati",
+      "old_k": "亲",
+      "new_k": "共ˢ情",
+      "old_disp": "亲ˢ",
+      "new_disp": "共ˢ情",
+      "old_row": {
+        "root": "simpati",
+        "kanji": "亲",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "亲ˢ",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "亲"
+      },
+      "new_row": {
+        "root": "simpati",
+        "kanji": "共ˢ情",
+        "id": "",
+        "id_super": "",
+        "disp": "共ˢ情",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "共ˢ情"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "simpati"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "simpati": {
+      "root": "simpati",
+      "k": "共ˢ情",
+      "band": "basic",
+      "br": "0",
+      "F": "8",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "-0.621"
+    }
+  },
+  "expected_master_classification": {
+    "simpati": "content"
+  },
+  "verification_controls": {
+    "kar": "亲",
+    "intim": "亲ᴵ",
+    "parenc": "亲ᴾ",
+    "sin": "怀",
+    "simi": "猿",
+    "simpat": "交感",
+    "simetri": "称ˢ",
+    "simbioz": "共生",
+    "sinkron": "共ˢ时ᴷ",
+    "sinonim": "共ˢ名ᴼ",
+    "pati": "情",
+    "apati": "无ᴬ情",
+    "antipati": "反ᴬᴺ情",
+    "telepati": "远情",
+    "kompat": "怜",
+    "mal": "反",
+    "but": "培",
+    "buton": "扣"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 23941,
+      "learner_rendered_head": "mal/simpati/a⟦反/亲ˢ/a⟧",
+      "academic_rendered_head": "mal/simpati/a⟦反/亲ˢ/a⟧"
+    },
+    {
+      "line": 23942,
+      "learner_rendered_head": "mal/simpati/o⟦反/亲ˢ/o⟧",
+      "academic_rendered_head": "mal/simpati/o⟦反/亲ˢ/o⟧"
+    },
+    {
+      "line": 36626,
+      "learner_rendered_head": "simpati/a⟦亲ˢ/a⟧",
+      "academic_rendered_head": "simpati/a⟦亲ˢ/a⟧"
+    },
+    {
+      "line": 36627,
+      "learner_rendered_head": "simpati/ant/o⟦亲ˢ/在/o⟧",
+      "academic_rendered_head": "simpati/ant/o⟦亲ˢ/在/o⟧"
+    },
+    {
+      "line": 36628,
+      "learner_rendered_head": "simpati/e⟦亲ˢ/e⟧",
+      "academic_rendered_head": "simpati/e⟦亲ˢ/e⟧"
+    },
+    {
+      "line": 36629,
+      "learner_rendered_head": "simpati/e vi/a⟦亲ˢ/e 你/a⟧",
+      "academic_rendered_head": "simpati/e vi/a⟦亲ˢ/e 你/a⟧"
+    },
+    {
+      "line": 36630,
+      "learner_rendered_head": "simpati/i⟦亲ˢ/i⟧",
+      "academic_rendered_head": "simpati/i⟦亲ˢ/i⟧"
+    },
+    {
+      "line": 36631,
+      "learner_rendered_head": "simpati/o⟦亲ˢ/o⟧",
+      "academic_rendered_head": "simpati/o⟦亲ˢ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "共ˢ情o": {
+      "fixed": "sinpatio",
+      "current": "simpatio"
+    }
+  },
+  "decision_history": [
+    "7月19日の病名・療法の点検では、感情を表す語と親しみを表す simpati は従前のまま残した。前回は人柄の好ましさを表す simpatia や手紙の結び simpatie via にも合う亲ˢを比較のために維持した。今回、語源と関連語の対応を優先して共ˢ情を採用した。好感を抱かせる意味も含む。",
+    "独立語根 simpati の分解と既存の注釈を保つ。ˢ は共の識別子とし、全体に別の印を足さない。旧亲ˢは引き続き simpati 用に確保する。"
+  ],
+  "retired_identifiers": {
+    "simpati": {
+      "k": "亲",
+      "id": "s",
+      "band": "basic",
+      "F": 8,
+      "P": -1.531
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "亲ˢ": "simpati"
+  },
+  "edition_proofs": [
+    {
+      "line": 23941,
+      "learner_rendered_head": "mal/simpati/a⟦反/共ˢ情/a⟧",
+      "academic_rendered_head": "mal/simpati/a⟦反/共ˢ情/a⟧"
+    },
+    {
+      "line": 23942,
+      "learner_rendered_head": "mal/simpati/o⟦反/共ˢ情/o⟧",
+      "academic_rendered_head": "mal/simpati/o⟦反/共ˢ情/o⟧"
+    },
+    {
+      "line": 36626,
+      "learner_rendered_head": "simpati/a⟦共ˢ情/a⟧",
+      "academic_rendered_head": "simpati/a⟦共ˢ情/a⟧"
+    },
+    {
+      "line": 36627,
+      "learner_rendered_head": "simpati/ant/o⟦共ˢ情/在/o⟧",
+      "academic_rendered_head": "simpati/ant/o⟦共ˢ情/在/o⟧"
+    },
+    {
+      "line": 36628,
+      "learner_rendered_head": "simpati/e⟦共ˢ情/e⟧",
+      "academic_rendered_head": "simpati/e⟦共ˢ情/e⟧"
+    },
+    {
+      "line": 36629,
+      "learner_rendered_head": "simpati/e vi/a⟦共ˢ情/e 你/a⟧",
+      "academic_rendered_head": "simpati/e vi/a⟦共ˢ情/e 你/a⟧"
+    },
+    {
+      "line": 36630,
+      "learner_rendered_head": "simpati/i⟦共ˢ情/i⟧",
+      "academic_rendered_head": "simpati/i⟦共ˢ情/i⟧"
+    },
+    {
+      "line": 36631,
+      "learner_rendered_head": "simpati/o⟦共ˢ情/o⟧",
+      "academic_rendered_head": "simpati/o⟦共ˢ情/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "simpati": "好感や共感を抱くことを、ギリシャ語で「共に」を表す syn-（p の前で sym-）と感情を表す pathos に沿って共ˢと情で示す。sinkron・sinonim の共ˢを引き継ぎ、antipati・apati・telepati と情を共用する。"
+  },
+  "references": {
+    "simpati・ReVo": "https://reta-vortaro.de/revo/art/simpat.html",
+    "sympathy・語源": "https://www.etymonline.com/word/sympathy"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_pod_optics_20261220.json": "d29124a47a4d856a4cd472bd2882978f77960407de393694bb22e3f3bc56c22d"
+  },
+  "reserved_component_identifiers": {}
+}
