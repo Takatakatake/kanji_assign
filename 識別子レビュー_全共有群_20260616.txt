@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 338件
+【草】 336件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -79,8 +79,6 @@
   stau^d         草ˢᵁ̆       F=1     pejvo   
   tragant        草ᵀ         F=1     pejvo   
   valerian       草ⱽᴬ        F=1     pejvo   
-  trap           草ᵀᴾ        F=3     piv     
-  bas^o          草ᴮˢ̂       F=2     piv     
   ciper          草ᶜᴾ        F=2     piv     【植】カヤツリグサ属
   eritre         草ᴱᵀ        F=2     piv     
   paris          草ᴾᴿ        F=2     piv     
@@ -4678,6 +4676,12 @@
   topor          砍ᵀ         F=1     pejvo   
   tomahok        砍ᵀᴹ        F=1     pejvo   
 
+【视】 4件
+  televid        视          F=20    basic   
+  vide           视ⱽ         F=13    pejvo   
+  televizi       视ᵀᶻ        F=2     pejvo   
+  opt            视ᴼ         F=4     piv     【医】視力
+
 【签】 4件
   lot            签          F=13    basic   
   paraf          签ᴾ         F=2     pejvo   
@@ -4749,12 +4753,6 @@
   cirkel         规ᶜ         F=7     basic   
   preskrib       规ᴾ         F=2     basic   
   reglament      规ᴿᴹ        F=2     pejvo   
-
-【视】 4件
-  televid        视          F=20    basic   
-  vide           视ⱽ         F=13    pejvo   
-  televizi       视ᵀᶻ        F=2     pejvo   
-  opt            视ᴼ         F=4     piv     【医】視力
 
 【觉】 4件
   konsci         觉          F=27    basic   
@@ -5379,6 +5377,11 @@
   ilumin         照ᴵ         F=10    pejvo   
   iluminaci      照ᴵᶜ        F=1     piv     
 
+【蕉】 3件
+  banan          蕉          F=4     basic   
+  pizang         蕉ᴾ         F=1     pejvo   
+  bas^o          蕉ᴮˢ̂       F=2     piv     
+
 【条】 3件
   stri           条          F=24    basic   
   striat         条ˢᵀ        F=1     basic   
@@ -5784,6 +5787,11 @@
   kulas          尾ᴷ         F=4     pejvo   
   empen          尾ᴱ         F=1     pejvo   
 
+【菱】 3件
+  romb           菱          F=8     pejvo   
+  lozang^        菱ᴸ         F=2     pejvo   
+  trap           菱ᵀ         F=3     piv     
+
 【百】 3件
   cent           百          F=45    num     
   hekto          百ᴴ         F=6     pejvo   
@@ -6068,11 +6076,6 @@
   rav            醉          F=9     basic   
   ebri           醉ᴱ         F=11    basic   
   ekstaz         醉ᴱᴷ        F=5     pejvo   
-
-【黑】 3件
-  nigr           黑          F=60    basic   
-  negr           黑ᴺᴱ        F=7     pejvo   
-  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【专制】 3件
   despot         专制         F=4     pejvo   
@@ -6548,6 +6551,11 @@
   kok            鸡          F=28    basic   
   galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
   bantam         鸡ᴮ         F=1     piv     
+
+【黑】 3件
+  nigr           黑          F=60    basic   
+  negr           黑ᴺᴱ        F=7     pejvo   
+  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -7319,10 +7327,6 @@
   portret        肖          F=4     basic   
   sozi           肖ˢ         F=2     pejvo   
 
-【蕉】 2件
-  banan          蕉          F=4     basic   
-  pizang         蕉ᴾ         F=1     pejvo   
-
 【象甲】 2件
   kurkuli        象甲         F=2     pejvo   
   kalandra       象甲ᴷᴸ       F=1     pejvo   
@@ -7926,10 +7930,6 @@
 【膝】 2件
   genu           膝          F=18    basic   
   patel          膝ᴾ         F=1     pejvo   
-
-【菱】 2件
-  romb           菱          F=8     pejvo   
-  lozang^        菱ᴸ         F=2     pejvo   
 
 【必】 2件
   neces          必          F=18    basic   
@@ -8535,14 +8535,6 @@
   medolpati      髓ᴹᴰ病ᴾ      F=1     piv     
   medolopati     髓ᴹᴰ病ᴾᴹᴼ    F=1     piv     
 
-【德】 2件
-  virt           德          F=11    basic   
-  moral          德ᴹ         F=22    basic   
-
-【炫】 2件
-  parad          炫          F=8     pejvo   
-  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
-
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
@@ -8551,13 +8543,13 @@
   mitoz          丝分         F=2     piv     【生】有糸分裂
   kariokinez     丝分ᴷ        F=1     piv     
 
-【举】 2件
-  lev            举          F=44    basic   
-  kondut         举ᴷ         F=9     basic   
-
 【义】 2件
   justic         义          F=9     pejvo   
   deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
+
+【举】 2件
+  lev            举          F=44    basic   
+  kondut         举ᴷ         F=9     basic   
 
 【书】 2件
   libr           书          F=93    basic   
@@ -8739,6 +8731,10 @@
   atribu         归          F=3     pejvo   
   atribut        归ᴬᵀ        F=1     pejvo   
 
+【德】 2件
+  virt           德          F=11    basic   
+  moral          德ᴹ         F=22    basic   
+
 【忧】 2件
   angor          忧          F=5     pejvo   
   anksi          忧ᴬᴷ        F=2     piv     【医】不安
@@ -8894,6 +8890,10 @@
 【灵】 2件
   spirit         灵          F=23    basic   
   spiritual      灵ˢᴸ        F=2     pejvo   
+
+【炫】 2件
+  parad          炫          F=8     pejvo   
+  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
 
 【炼】 2件
   kupel          炼          F=3     piv     【化】灰吹きする
