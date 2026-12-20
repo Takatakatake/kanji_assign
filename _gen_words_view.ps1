@@ -21,6 +21,12 @@ $leucineGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Deli
 if($leucineGloss.Count -ne 1){throw 'Missing reviewed leucine gloss'}
 $cinozurGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | Where-Object root -ceq 'cinozur')
 if($cinozurGloss.Count -ne 1){throw 'Missing reviewed Cynosurus gloss'}
+# Whole headings have narrower meanings than the glosses of individual roots.
+$headGloss = [System.Collections.Generic.Dictionary[string,string]]::new([System.StringComparer]::Ordinal)
+$review = Get-Content (Join-Path $dir '_kokolit_four_20261220.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+foreach ($entry in $review.reviewed_word_glosses.PSObject.Properties) {
+  $headGloss.Add($entry.Name, $entry.Value)
+}
 $corvidGloss=@{}
 $sugarGloss=@{}
 Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Delimiter "`t" -Encoding UTF8 | ForEach-Object {
@@ -45,6 +51,7 @@ foreach($line in $lines){
   if($m.Success){ $lv = $m.Groups[1].Value; $rest = $rest.Substring($m.Length) }
   # 語義: 内部タグ ## 以降を除去・トリム・長すぎは切詰
   $g = ($rest -replace '##.*$','').Trim()
+  if($headGloss.ContainsKey($head)){ $g=$headGloss[$head] }
   if($corvidGloss.ContainsKey($head)){ $g=$corvidGloss[$head] }
   if($head -ceq 'cinozur/o'){ $g = $cinozurGloss[0].gloss }
   if($head -ceq 'leu^cin/o'){ $g = $leucineGloss[0].gloss }

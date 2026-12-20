@@ -1,0 +1,402 @@
+{
+  "approval": "円石、腰果属、マメ科2属と空調・気候順化の読み分け",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "kokolit",
+      "old_k": "颗石",
+      "new_k": "粒石ᴸᵀ",
+      "old_disp": "颗石",
+      "new_disp": "粒石ᴸᵀ",
+      "old_row": {
+        "root": "kokolit",
+        "kanji": "颗石",
+        "id": "",
+        "id_super": "",
+        "disp": "颗石",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "颗石"
+      },
+      "new_row": {
+        "root": "kokolit",
+        "kanji": "粒石ᴸᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "粒石ᴸᵀ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "粒石ᴸᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anakardi",
+      "old_k": "木",
+      "new_k": "腰果",
+      "old_disp": "木ᴬᴺᴬᴷ",
+      "new_disp": "腰果ᴬᴺ",
+      "old_row": {
+        "root": "anakardi",
+        "kanji": "木",
+        "id": "anak",
+        "id_super": "ᴬᴺᴬᴷ",
+        "disp": "木ᴬᴺᴬᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "anakardi",
+        "kanji": "腰果",
+        "id": "an",
+        "id_super": "ᴬᴺ",
+        "disp": "腰果ᴬᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "腰果"
+      },
+      "new_id": "an",
+      "k_changed": true
+    },
+    {
+      "root": "bau^hini",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴮᵁ̆",
+      "new_disp": "豆ᴮ",
+      "old_row": {
+        "root": "bau^hini",
+        "kanji": "木",
+        "id": "bŭ",
+        "id_super": "ᴮᵁ̆",
+        "disp": "木ᴮᵁ̆",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "bau^hini",
+        "kanji": "豆",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "豆ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "b",
+      "k_changed": true
+    },
+    {
+      "root": "der",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴰ",
+      "new_disp": "豆ᴰᴿ",
+      "old_row": {
+        "root": "der",
+        "kanji": "木",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "木ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "der",
+        "kanji": "豆",
+        "id": "dr",
+        "id_super": "ᴰᴿ",
+        "disp": "豆ᴰᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "dr",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "kokolit",
+    "anakardi",
+    "bau^hini",
+    "der"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [
+    "spam",
+    "trap",
+    "bas^o"
+  ],
+  "expected_priority_rows": {
+    "kokolit": {
+      "root": "kokolit",
+      "k": "粒石ᴸᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "0.370"
+    },
+    "anakardi": {
+      "root": "anakardi",
+      "k": "腰果",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "8",
+      "E": "0.381",
+      "D": "21",
+      "P": "1.293"
+    },
+    "bau^hini": {
+      "root": "bau^hini",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    },
+    "der": {
+      "root": "der",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "3",
+      "E": "0.4286",
+      "D": "7",
+      "P": "-0.122"
+    }
+  },
+  "expected_master_classification": {
+    "kokolit": "content",
+    "anakardi": "piv",
+    "bau^hini": "piv",
+    "der": "piv"
+  },
+  "verification_controls": {
+    "er": "粒",
+    "ceratoni": "角豆ᶜ",
+    "mangifer": "芒果ᴹᶠ",
+    "lit": "床",
+    "trap": "草ᵀᴾ",
+    "bas^o": "草ᴮˢ̂",
+    "klimatiz": "调ᴷ",
+    "fab": "豆",
+    "kampec^": "豆ᴷᴹ",
+    "desmodi": "豆ᴰ",
+    "vistari": "豆ⱽ",
+    "klimat": "气候",
+    "latir": "豆ᴸᵀ",
+    "akaj^u": "腰果",
+    "karob": "角豆",
+    "mang": "芒果",
+    "spam": "垃圾",
+    "aklimatiz": "气候化",
+    "kuriterapi": "kuri疗",
+    "megalit": "巨ᴹᴱ石ᴸᵀ",
+    "pizolit": "豌石ᴸᵀ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 18038,
+      "learner_rendered_head": "klimat/iz/i⟦气候/化/i⟧",
+      "academic_rendered_head": "klimat/iz/i⟦气候/化/i⟧"
+    },
+    {
+      "line": 18039,
+      "learner_rendered_head": "klimat/iz/il/o⟦气候/化/具/o⟧",
+      "academic_rendered_head": "klimat/iz/il/o⟦气候/化/具/o⟧"
+    },
+    {
+      "line": 18040,
+      "learner_rendered_head": "klimat/iz/it/a⟦气候/化/受/a⟧",
+      "academic_rendered_head": "klimat/iz/it/a⟦气候/化/受/a⟧"
+    },
+    {
+      "line": 18041,
+      "learner_rendered_head": "klimat/iz/o⟦气候/化/o⟧",
+      "academic_rendered_head": "klimat/iz/o⟦气候/化/o⟧"
+    },
+    {
+      "line": 44971,
+      "learner_rendered_head": "anakardi/o⟦木ᴬᴺᴬᴷ/o⟧",
+      "academic_rendered_head": "anakardi/o⟦木ᴬᴺᴬᴷ/o⟧"
+    },
+    {
+      "line": 44972,
+      "learner_rendered_head": "anakardi/ac/oj⟦木ᴬᴺᴬᴷ/科ᴬ/oj⟧",
+      "academic_rendered_head": "anakardi/ac/oj⟦木ᴬᴺᴬᴷ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 45714,
+      "learner_rendered_head": "bau^hini/o⟦木ᴮᵁ̆/o⟧",
+      "academic_rendered_head": "bau^hini/o⟦木ᴮᵁ̆/o⟧"
+    },
+    {
+      "line": 46638,
+      "learner_rendered_head": "der/o⟦木ᴰ/o⟧",
+      "academic_rendered_head": "der/o⟦木ᴰ/o⟧"
+    },
+    {
+      "line": 50503,
+      "learner_rendered_head": "kokolit/o⟦颗石/o⟧",
+      "academic_rendered_head": "kokolit/o⟦颗石/o⟧"
+    },
+    {
+      "line": 50504,
+      "learner_rendered_head": "kokolit/ul/oj⟦颗石/者/oj⟧",
+      "academic_rendered_head": "kokolit/ul/oj⟦颗石/者/oj⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "klimatizi など空調を指す語は独立語根の调ᴷを用い、元の見出しの klimat と iz の分解は残す。気候順化の aklimatizi は学習者版で a气候化i、@aklimatiz@i は气候化i。a は否定を示す无にしない。",
+    "spam の短縮は保留。trap と baŝo は植物と修道会・人名との区別があるため、割り当てを変えず、検索の説明に両方を残す。"
+  ],
+  "retired_identifiers": {
+    "anakardi": {
+      "k": "木",
+      "id": "anak",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "bau^hini": {
+      "k": "木",
+      "id": "bŭ",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    },
+    "der": {
+      "k": "木",
+      "id": "d",
+      "band": "piv",
+      "F": 1,
+      "P": -0.518
+    }
+  },
+  "retired_whole_displays": {
+    "颗石": "kokolit"
+  },
+  "reverse_compatibility": {
+    "颗石": "kokolit",
+    "木ᴬᴺᴬᴷ": "anakardi",
+    "木ᴮᵁ̆": "bau^hini",
+    "木ᴰ": "der"
+  },
+  "edition_proofs": [
+    {
+      "line": 18038,
+      "learner_rendered_head": "klimat/iz/i⟦调ᴷ/i⟧",
+      "academic_rendered_head": "klimat/iz/i⟦调ᴷ/i⟧"
+    },
+    {
+      "line": 18039,
+      "learner_rendered_head": "klimat/iz/il/o⟦调ᴷ/具/o⟧",
+      "academic_rendered_head": "klimat/iz/il/o⟦调ᴷ/具/o⟧"
+    },
+    {
+      "line": 18040,
+      "learner_rendered_head": "klimat/iz/it/a⟦调ᴷ/受/a⟧",
+      "academic_rendered_head": "klimat/iz/it/a⟦调ᴷ/受/a⟧"
+    },
+    {
+      "line": 18041,
+      "learner_rendered_head": "klimat/iz/o⟦调ᴷ/o⟧",
+      "academic_rendered_head": "klimat/iz/o⟦调ᴷ/o⟧"
+    },
+    {
+      "line": 44971,
+      "learner_rendered_head": "anakardi/o⟦腰果ᴬᴺ/o⟧",
+      "academic_rendered_head": "anakardi/o⟦腰果ᴬᴺ/o⟧"
+    },
+    {
+      "line": 44972,
+      "learner_rendered_head": "anakardi/ac/oj⟦腰果ᴬᴺ/科ᴬ/oj⟧",
+      "academic_rendered_head": "anakardi/ac/oj⟦腰果ᴬᴺ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 45714,
+      "learner_rendered_head": "bau^hini/o⟦豆ᴮ/o⟧",
+      "academic_rendered_head": "bau^hini/o⟦豆ᴮ/o⟧"
+    },
+    {
+      "line": 46638,
+      "learner_rendered_head": "der/o⟦豆ᴰᴿ/o⟧",
+      "academic_rendered_head": "der/o⟦豆ᴰᴿ/o⟧"
+    },
+    {
+      "line": 50503,
+      "learner_rendered_head": "kokolit/o⟦粒石ᴸᵀ/o⟧",
+      "academic_rendered_head": "kokolit/o⟦粒石ᴸᵀ/o⟧"
+    },
+    {
+      "line": 50504,
+      "learner_rendered_head": "kokolit/ul/oj⟦粒石ᴸᵀ/者/oj⟧",
+      "academic_rendered_head": "kokolit/ul/oj⟦粒石ᴸᵀ/者/oj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "kokolit": "円石藻の一属と石灰質の小板。語源の粒と石を表し、pizolit と同じ石ᴸᵀを引き継ぐ。粒はこの語のための意味上の対応で、個別の印を増やさない。颗をほかの語根で使わず、粒の共用で3画と1字種を減らせる。",
+    "anakardi": "カシューナットノキ属。中国語の腰果属と実の形を手掛かりにする。mang と mangifer のように、実の akaĵu は腰果のまま、属にはᴬᴺを付ける。科の名称はウルシ科。",
+    "bau^hini": "ハカマカズラ属 Bauhinia はマメ科。木やつる植物の仲間を、フジの vistari などと同じ豆で示す。識別子はᴮに短縮。",
+    "der": "デリス属 Derris はマメ科。さやと植物の分類を思い出しやすい豆を使い、既存の desmodi＝豆ᴰと区別する。"
+  },
+  "references": {
+    "円石": "https://www.collinsdictionary.com/dictionary/english/coccolith",
+    "腰果属": "https://www.iplant.cn/z/frps/25562",
+    "Bauhinia": "https://powo.science.kew.org/taxon/327181-2",
+    "Derris": "https://powo.science.kew.org/taxon/331547-2"
+  },
+  "reviewed_ja_glosses": {
+    "kokolit": "円石藻・円石",
+    "anakardi": "カシューナットノキ属",
+    "bau^hini": "ハカマカズラ属",
+    "der": "デリス属",
+    "trap": "ヒシ属・トラピスト",
+    "bas^o": "バショウ・松尾芭蕉",
+    "kuriterapi": "キュリー療法",
+    "aklimatiz": "気候に順応させる",
+    "klimatiz": "空調する"
+  },
+  "reviewed_word_glosses": {
+    "kokolit/o": "円石藻・円石",
+    "kokolit/ul/oj": "円石藻類",
+    "anakardi/o": "カシューナットノキ属",
+    "anakardi/ac/oj": "ウルシ科",
+    "bau^hini/o": "ハカマカズラ属",
+    "der/o": "デリス属",
+    "trap/o": "ヒシ属",
+    "bas^o/o": "バショウ（植物）",
+    "kuri/terapi/o": "キュリー療法",
+    "a/klimat/iz/i": "気候に順応させる"
+  },
+  "preserved_ledger_sha256": {
+    "_rhino_six_20261220.json": "a0dcecd0088503ca27e7c76610bef10f50bf77c9d6d53d407ac362a13c896a0e"
+  },
+  "reserved_component_identifiers": {}
+}

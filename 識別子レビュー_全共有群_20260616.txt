@@ -340,7 +340,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 236件
+【木】 233件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -397,7 +397,6 @@
   amirid         木ᴬᴹ        F=1     piv     
   anagir         木ᴬᴺ        F=1     piv     
   anamirt        木ᴬᴺᴬ       F=1     piv     
-  anakardi       木ᴬᴺᴬᴷ      F=1     piv     
   arktostafil    木ᴬᴼ        F=1     piv     
   artokarp       木ᴬᴾ        F=1     piv     
   arali          木ᴬᴿ        F=1     piv     
@@ -417,7 +416,6 @@
   bosveli        木ᴮˢ        F=1     piv     
   balat          木ᴮᵀ        F=1     piv     
   burser         木ᴮᵁ        F=1     piv     
-  bau^hini       木ᴮᵁ̆       F=1     piv     
   bugenvil       木ᴮⱽ        F=1     piv     
   ceib           木ᶜ         F=1     piv     
   c^at           木ᶜ̂        F=1     piv     
@@ -429,7 +427,6 @@
   cercid         木ᶜᴿ        F=1     piv     
   celastr        木ᶜᵀ        F=1     piv     
   cezalpini      木ᶜᶻ        F=1     piv     
-  der            木ᴰ         F=1     piv     
   dalbergi       木ᴰᴮ        F=1     piv     
   delonik        木ᴰᴷ        F=1     piv     
   dileni         木ᴰᴸ        F=1     piv     
@@ -1087,6 +1084,46 @@
   ustilag        菌ᵁᵀ        F=1     piv     
   verticili      菌ⱽ         F=1     piv     
 
+【豆】 38件
+  fab            豆          F=9     basic   
+  fazeol         豆ᶠᶻ        F=3     basic   
+  latir          豆ᴸᵀ        F=5     pejvo   
+  astragal       豆ᴬ         F=1     pejvo   
+  citiz          豆ᶜ         F=1     pejvo   
+  desmodi        豆ᴰ         F=1     pejvo   
+  gus^           豆ᴳ         F=1     pejvo   
+  genist         豆ᴳᴺ        F=1     pejvo   
+  hedisar        豆ᴴ         F=1     pejvo   
+  indigofer      豆ᴵ         F=1     pejvo   
+  kiker          豆ᴷ         F=1     pejvo   
+  kampec^        豆ᴷᴹ        F=1     pejvo   
+  legumen        豆ᴸ         F=1     pejvo   
+  lent           豆ᴸᴺ        F=1     pejvo   
+  lupen          豆ᴸᴾ        F=1     pejvo   
+  leguminoz      豆ᴸᶻ        F=1     pejvo   
+  melilot        豆ᴹ         F=1     pejvo   
+  onobrik        豆ᴼ         F=1     pejvo   
+  uleks          豆ᵁ         F=1     pejvo   
+  vistari        豆ⱽ         F=1     pejvo   
+  visteri        豆ⱽᴱ        F=1     pejvo   
+  antilid        豆ᴬᴺ        F=1     piv     
+  apios          豆ᴬᴾ        F=1     piv     
+  azuki          豆ᴬᶻ        F=1     piv     
+  bau^hini       豆ᴮ         F=1     piv     
+  der            豆ᴰᴿ        F=1     piv     
+  fenugrek       豆ᶠᴺ        F=1     piv     
+  fazeolus       豆ᶠˢ        F=1     piv     
+  galg           豆ᴳᴸ        F=1     piv     
+  hedizar        豆ᴴᶻ        F=1     piv     
+  klitori        豆ᴷᴸ        F=1     piv     
+  koronil        豆ᴷᴿ        F=1     piv     
+  krotalari      豆ᴷᵀ        F=1     piv     
+  ononid         豆ᴼᴺ        F=1     piv     
+  skorpiur       豆ˢ         F=1     piv     
+  trigonel       豆ᵀ         F=1     piv     
+  vign           豆ⱽᴳ        F=1     piv     
+  voandze        豆ⱽᴺ        F=1     piv     
+
 【鼠】 37件
   mus            鼠          F=15    basic   
   rat            鼠ᴿ         F=6     basic   
@@ -1125,44 +1162,6 @@
   ondatr         鼠ᴼ         F=1     piv     
   skunk          鼠ˢᴷ        F=1     piv     
   tuku           鼠ᵀ         F=1     piv     
-
-【豆】 36件
-  fab            豆          F=9     basic   
-  fazeol         豆ᶠᶻ        F=3     basic   
-  latir          豆ᴸᵀ        F=5     pejvo   
-  astragal       豆ᴬ         F=1     pejvo   
-  citiz          豆ᶜ         F=1     pejvo   
-  desmodi        豆ᴰ         F=1     pejvo   
-  gus^           豆ᴳ         F=1     pejvo   
-  genist         豆ᴳᴺ        F=1     pejvo   
-  hedisar        豆ᴴ         F=1     pejvo   
-  indigofer      豆ᴵ         F=1     pejvo   
-  kiker          豆ᴷ         F=1     pejvo   
-  kampec^        豆ᴷᴹ        F=1     pejvo   
-  legumen        豆ᴸ         F=1     pejvo   
-  lent           豆ᴸᴺ        F=1     pejvo   
-  lupen          豆ᴸᴾ        F=1     pejvo   
-  leguminoz      豆ᴸᶻ        F=1     pejvo   
-  melilot        豆ᴹ         F=1     pejvo   
-  onobrik        豆ᴼ         F=1     pejvo   
-  uleks          豆ᵁ         F=1     pejvo   
-  vistari        豆ⱽ         F=1     pejvo   
-  visteri        豆ⱽᴱ        F=1     pejvo   
-  antilid        豆ᴬᴺ        F=1     piv     
-  apios          豆ᴬᴾ        F=1     piv     
-  azuki          豆ᴬᶻ        F=1     piv     
-  fenugrek       豆ᶠᴺ        F=1     piv     
-  fazeolus       豆ᶠˢ        F=1     piv     
-  galg           豆ᴳᴸ        F=1     piv     
-  hedizar        豆ᴴᶻ        F=1     piv     
-  klitori        豆ᴷᴸ        F=1     piv     
-  koronil        豆ᴷᴿ        F=1     piv     
-  krotalari      豆ᴷᵀ        F=1     piv     
-  ononid         豆ᴼᴺ        F=1     piv     
-  skorpiur       豆ˢ         F=1     piv     
-  trigonel       豆ᵀ         F=1     piv     
-  vign           豆ⱽᴳ        F=1     piv     
-  voandze        豆ⱽᴺ        F=1     piv     
 
 【伞】 35件
   ombrel         伞          F=5     basic   
@@ -7019,6 +7018,10 @@
 【腰】 2件
   tali           腰          F=9     basic   
   lumb           腰ᴸ         F=5     basic   
+
+【腰果】 2件
+  akaj^u         腰果         F=4     pejvo   
+  anakardi       腰果ᴬᴺ       F=1     piv     
 
 【忽】 2件
   ignor          忽          F=6     basic   
