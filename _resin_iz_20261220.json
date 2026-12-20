@@ -1,0 +1,221 @@
+{
+  "release": "resin-iz-20261220",
+  "approval": "コパイバの樹脂、スパムと接尾辞 iz",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "kopaiv",
+      "old_k": "木",
+      "new_k": "脂",
+      "old_disp": "木ᴷᴾ",
+      "new_disp": "脂ᴷⱽ",
+      "old_row": {
+        "root": "kopaiv",
+        "kanji": "木",
+        "id": "kp",
+        "id_super": "ᴷᴾ",
+        "disp": "木ᴷᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kopaiv",
+        "kanji": "脂",
+        "id": "kv",
+        "id_super": "ᴷⱽ",
+        "disp": "脂ᴷⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂"
+      },
+      "new_id": "kv",
+      "k_changed": true
+    },
+    {
+      "root": "spam",
+      "old_k": "垃圾",
+      "new_k": "废",
+      "old_disp": "垃圾",
+      "new_disp": "废ˢ",
+      "old_row": {
+        "root": "spam",
+        "kanji": "垃圾",
+        "id": "",
+        "id_super": "",
+        "disp": "垃圾",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "垃圾"
+      },
+      "new_row": {
+        "root": "spam",
+        "kanji": "废",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "废ˢ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "废"
+      },
+      "new_id": "s",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "kopaiv",
+    "spam"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [
+    "kopaifer",
+    "robini",
+    "sarak",
+    "pterokarp",
+    "dipterokarp"
+  ],
+  "expected_priority_rows": {
+    "kopaiv": {
+      "root": "kopaiv",
+      "k": "脂",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "6",
+      "E": "0.6",
+      "D": "10",
+      "P": "0.127"
+    },
+    "spam": {
+      "root": "spam",
+      "k": "废",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "8",
+      "lat": "4",
+      "E": "0.5",
+      "D": "8",
+      "P": "-0.449"
+    }
+  },
+  "expected_master_classification": {
+    "kopaiv": "piv",
+    "spam": "content"
+  },
+  "verification_controls": {
+    "kopaifer": "木ᴷᴼᴾ",
+    "gras": "脂",
+    "rezin": "脂ᴿ",
+    "kopal": "脂ᴷ",
+    "rub": "废",
+    "iz": "化",
+    "trap": "菱ᵀ",
+    "bas^o": "蕉ᴮˢ̂",
+    "simetri": "称ˢ",
+    "aklimatiz": "气候化",
+    "klimatiz": "调ᴷ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 37488,
+      "learner_rendered_head": "spam/ist/o⟦垃圾/家/o⟧",
+      "academic_rendered_head": "spam/ist/o⟦垃圾/家/o⟧"
+    },
+    {
+      "line": 37489,
+      "learner_rendered_head": "spam/o⟦垃圾/o⟧",
+      "academic_rendered_head": "spam/o⟦垃圾/o⟧"
+    },
+    {
+      "line": 50781,
+      "learner_rendered_head": "kopaiv/o⟦木ᴷᴾ/o⟧",
+      "academic_rendered_head": "kopaiv/o⟦木ᴷᴾ/o⟧"
+    },
+    {
+      "line": 50782,
+      "learner_rendered_head": "kopaiv/arb/o⟦木ᴷᴾ/树/o⟧",
+      "academic_rendered_head": "kopaiv/arb/o⟦木ᴷᴾ/树/o⟧"
+    },
+    {
+      "line": 50783,
+      "learner_rendered_head": "kopaiv/uj/o⟦木ᴷᴾ/器/o⟧",
+      "academic_rendered_head": "kopaiv/uj/o⟦木ᴷᴾ/器/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "前回保留した spam は今回採用。kopaivarbo、kopaivujo、spamisto にも同じ表記を用いる。",
+    "漢字一覧の iz＝化 は接尾辞の働きを示す。複合語の例から拾った「【環】集中冷暖房」は該当する単語の語釈に残す。",
+    "kopaiv の漢字一覧は、途中で切れた辞書の書誌記号を「【旧】コパイバ（樹脂）」に直す。単語一覧の PIV 語釈と本文ルビは維持する。"
+  ],
+  "retired_identifiers": {
+    "kopaiv": {
+      "k": "木",
+      "id": "kp",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    }
+  },
+  "retired_whole_displays": {
+    "垃圾": "spam"
+  },
+  "reverse_compatibility": {
+    "木ᴷᴾ": "kopaiv",
+    "垃圾": "spam"
+  },
+  "edition_proofs": [
+    {
+      "line": 37488,
+      "learner_rendered_head": "spam/ist/o⟦废ˢ/家/o⟧",
+      "academic_rendered_head": "spam/ist/o⟦废ˢ/家/o⟧"
+    },
+    {
+      "line": 37489,
+      "learner_rendered_head": "spam/o⟦废ˢ/o⟧",
+      "academic_rendered_head": "spam/o⟦废ˢ/o⟧"
+    },
+    {
+      "line": 50781,
+      "learner_rendered_head": "kopaiv/o⟦脂ᴷⱽ/o⟧",
+      "academic_rendered_head": "kopaiv/o⟦脂ᴷⱽ/o⟧"
+    },
+    {
+      "line": 50782,
+      "learner_rendered_head": "kopaiv/arb/o⟦脂ᴷⱽ/树/o⟧",
+      "academic_rendered_head": "kopaiv/arb/o⟦脂ᴷⱽ/树/o⟧"
+    },
+    {
+      "line": 50783,
+      "learner_rendered_head": "kopaiv/uj/o⟦脂ᴷⱽ/器/o⟧",
+      "academic_rendered_head": "kopaiv/uj/o⟦脂ᴷⱽ/器/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "kopaiv": "PIV2020 で kopaivo は木から採れる樹脂性の分泌物。rezin＝脂ᴿ、kopal＝脂ᴷと同じ脂を使い、木を指す kopaifero は木ᴷᴼᴾのまま区別する。",
+    "spam": "受け手にとって不用なメッセージという点で rub＝废 と共用する。専用の垃と圾を省き、無差別な大量配信という詳しい意味は語釈で補う。"
+  },
+  "references": {
+    "キュー王立植物園・コパイバ": "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=brazilian+copaiba",
+    "Reta Vortaro・spamo": "https://reta-vortaro.de/revo/art/spam.html"
+  },
+  "reviewed_ja_glosses": {
+    "iz": "【接尾】物質を施す・方法を適用する",
+    "kopaiv": "【旧】コパイバ（樹脂）"
+  },
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_trap_two_20261220.json": "145adb3f97187f31978c5ee1737dee92e69f9824d4d8fd0dd9fe31ec8e8fed52"
+  },
+  "reserved_component_identifiers": {}
+}
