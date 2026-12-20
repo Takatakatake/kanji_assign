@@ -630,9 +630,9 @@ agres/iv/a⟦攻ᴬᴳ/能ᴵ/a⟧:=agresema（攻撃的な）
 agres/milit/o⟦攻ᴬᴳ/战/o⟧:侵略戦争
 agres/o⟦攻ᴬᴳ/o⟧:侵略,攻撃
 Agrigent/o:【地名】アグリジェント（イタリア）
-agrikultur/a ekonomi/o⟦农ᴬᴷ/a 经济/o⟧:農業経済,=terkultiva ekonomio
-agrikultur/ist/o⟦农ᴬᴷ/家/o⟧:農民,=terkultivisto
-agrikultur/o⟦农ᴬᴷ/o⟧:農業,=terkultivado,>>bredado
+agrikultur/a ekonomi/o⟦农耕/a 经济/o⟧:農業経済,=terkultiva ekonomio
+agrikultur/ist/o⟦农耕/家/o⟧:農民,=terkultivisto
+agrikultur/o⟦农耕/o⟧:農業,=terkultivado,>>bredado
 agrimoni/o⟦草ᴬᴳᴿ/o⟧:【植】キンミズヒキ（金水引）（属）
 Agrip/in/o:（女子名）アグリッピナ;【人名】アグリッピナ（ローマ皇帝ネロの母）,>>Nerono
 Agrip/o:（男子名）アグリッパ;【人名】アグリッパ（古代ローマの軍人・政治家、前63頃-前1）
@@ -6277,7 +6277,7 @@ de/mam/ig/i⟦从/乳ᴹ/使/i⟧:［他］離乳させる
 demand/a⟦问/a⟧:質問の;【Ｇ】疑問の
 demand/a gest/o⟦问/a 姿/o⟧:物問いたげなそぶり
 demand/ant/o⟦问/在/o⟧:質問者
-demand/a pronom/o⟦问/a 代ᴾ/o⟧:【Ｇ】疑問代名詞
+demand/a pronom/o⟦问/a 代名/o⟧:【Ｇ】疑問代名詞
 demand/a rigard/o⟦问/a 看/o⟧:いぶかしげな目つき
 demand/ar/o⟦问/群/o⟧:質問集,問題集
 demand/a sign/o⟦问/a 符/o⟧:【Ｇ】疑問符
@@ -19961,7 +19961,7 @@ koton/sem/a ole/o⟦棉ᴷ/种/a 油/o⟧:綿実油
 koton/uj/o⟦棉ᴷ/器/o⟧:【植】ワタ
 kotorn/o:【劇】（古代ギリシア悲劇の俳優が履いた）厚底の半長靴
 kot/s^irm/il/o⟦泥/庇/具/o⟧:（自転車などの車輪の）泥よけ,フェンダー
-koturn/o⟦鸟ᴷᴼᵀ/o⟧:{Ｏ}【鳥】ウズラ（属）（鶉）
+koturn/o⟦野鸡ᴷ/o⟧:{Ｏ}【鳥】ウズラ（属）（鶉）
 kov/ad/o⟦孵/行/o⟧:抱卵,孵化
 kovalent/a lig/o⟦kovalent/a 结/o⟧:【理】共有結合
 kovard/a:《稀》=malnobla（ひきょうな）
@@ -26118,7 +26118,7 @@ montr/a⟦示/a⟧:指示用の,提示用の;【Ｇ】指示の
 montr/ad/o⟦示/行/o⟧:陳列,展示
 montr/a fenestr/o⟦示/a 窗/o⟧:飾り窓,ショーウインドー
 montr/a fingr/o⟦示/a 指/o⟧:人差指
-montr/a pronom/o⟦示/a 代ᴾ/o⟧:【Ｇ】指示代名詞
+montr/a pronom/o⟦示/a 代名/o⟧:【Ｇ】指示代名詞
 Montreal/o:【地名】モントリオール（カナダ）
 montr/i⟦示/i⟧:{Ｂ}［他］示す,見せる,提示する;指さす,指し示す;教示する,教える;表す,発揮する
 mont/ric^/a⟦山/富/a⟧:山の多い
@@ -27072,7 +27072,7 @@ neg^/leopard/o⟦雪/豹ᴸ/o⟧:【動】ユキヒョウ（雪豹）,=uncio
 neg^/lepor/o⟦雪/兔/o⟧:【動】ユキウサギ（雪兎）（種）,エゾユキウサギ
 neg^/o⟦雪/o⟧:{Ｂ}【気】雪
 neg^/o/flor/o⟦雪/o/花/o⟧:【植】エーデルワイス,=edelvejso
-neg^/o/strig/o⟦雪/o/猫头鹰/o⟧:【鳥】シロフクロウ（白梟）（種）
+neg^/o/strig/o⟦雪/o/枭/o⟧:【鳥】シロフクロウ（白梟）（種）
 neg^/o/s^torm/o⟦雪/o/暴/o⟧:雪嵐（ゆきあらし）;【気】猛吹雪（もうふぶき）,暴風雪
 neg^/o/s^u/o⟦雪/o/鞋/o⟧:雪靴
 neg^/pluv/o⟦雪/雨/o⟧:【気】みぞれ
@@ -27686,7 +27686,7 @@ nokt/o/vaz/o⟦夜/o/器ⱽ/o⟧:しびん（尿瓶）
 nokt/o/vest/o⟦夜/o/衣/o⟧:【服】寝間着
 nokt/o/vid/a⟦夜/o/见/a⟧:夜目のきく
 nokt/ul/o⟦夜/者/o⟧:夜遊びする人;【動】夜行性動物
-noktu/o⟦猫头鹰ᴺ/o⟧:{Ｏ}【鳥】コキンメフクロウ（小金目梟）（種）
+noktu/o⟦枭ᴺ/o⟧:{Ｏ}【鳥】コキンメフクロウ（小金目梟）（種）
 nokturn/o⟦夜曲/o⟧:【楽】夜想曲,ノクターン
 nomad/i⟦牧ᴺ/i⟧:［自］遊牧生活を営む;放浪する
 nomad/ism/o⟦牧ᴺ/主义/o⟧:遊牧生活;放浪生活
@@ -28644,7 +28644,7 @@ orel/o⟦耳/o⟧:{Ｂ}耳;耳状のもの;【解】耳;《転》聴覚
 orel/ornam/o⟦耳/饰/o⟧:耳飾り
 orel/pur/ig/il/o⟦耳/纯/使/具/o⟧:耳かき
 orel/ring/o⟦耳/环/o⟧:耳輪,イヤリング
-orel/strig/o⟦耳/猫头鹰/o⟧:【鳥】トラフズク（虎斑木菟）（種）;《般》ミミズク（木菟）（の類）
+orel/strig/o⟦耳/枭/o⟧:【鳥】トラフズク（虎斑木菟）（種）;《般》ミミズク（木菟）（の類）
 orel/tambur/o⟦耳/鼓/o⟧:【解】中耳,=timpano
 orel/um/o⟦耳/um/o⟧:（帽子などの）耳おおい;（電話の）受話器
 orel/vaks/o⟦耳/蜡/o⟧:耳あか,=cerumeno
@@ -28666,7 +28666,7 @@ organ/a⟦器ᴼ/a⟧:器官の,器官を備えた
 organ/ar/o⟦器ᴼ/群/o⟧:【解】（器官の）系統,系
 organ/don/ant/o⟦器ᴼ/给/在/o⟧:臓器提供者
 organik/a⟦有机/a⟧:{Ｏ}有機物の;【化】有機の
-organik/a agrikultur/o⟦有机/a 农ᴬᴷ/o⟧:【環】有機農業,=organika terkultivado
+organik/a agrikultur/o⟦有机/a 农耕/o⟧:【環】有機農業,=organika terkultivado
 organik/a kemi/o⟦有机/a 化学/o⟧:有機化学
 organik/a kombin/aj^/o⟦有机/a 合/物/o⟧:【化】有機化合物
 organik/a korp/o⟦有机/a 体/o⟧:有機体
@@ -28877,7 +28877,7 @@ otid/o⟦鸟ᴼᵀ/o⟧:【鳥】ノガン（野雁）（属）
 otit/o⟦耳ᴼᵀ炎ᵀ/o⟧:【病】耳炎（じえん）,=orelinflamo
 otoman/o:【史】オスマントルコ人,トルコ人,>>turko
 otorinolaringologi/o⟦耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ/o⟧:【医】耳鼻咽喉科
-otus/o⟦猫头鹰ᴼ/o⟧:【鳥】=orelstrigo（ミミズク）
+otus/o⟦枭ᴼ/o⟧:【鳥】=orelstrigo（ミミズク）
 ovaci/i⟦赞ᴼ/i⟧:［他］大喝采する,熱烈に歓迎する
 ovaci/o⟦赞ᴼ/o⟧:{Ｏ}大喝采（かっさい）,熱烈な歓迎;【史】（古代ローマの）略式の凱旋（がいせん）祝い,>>triumfo
 ov/aj^/o⟦卵/物/o⟧:【料】卵料理
@@ -30084,7 +30084,7 @@ person/aj inform/oj⟦人ᴾ/aj 告/oj⟧:個人情報
 person/a nom/o⟦人ᴾ/a 名/o⟧:名,個人名,=antau^nomo,>>familia nomo
 person/a opini/o⟦人ᴾ/a 想/o⟧:個人的意見
 person/a pli/ric^/ig^/o⟦人ᴾ/a 更/富/成/o⟧:個々人の生活・教養・人生などを豊かにすること
-person/a pronom/o⟦人ᴾ/a 代ᴾ/o⟧:【Ｇ】人称代名詞
+person/a pronom/o⟦人ᴾ/a 代名/o⟧:【Ｇ】人称代名詞
 person/ar/o⟦人ᴾ/群/o⟧:（集合的）職員,従業員,要員,スタッフ;【劇】配役,登場人物（全員）
 person/au^t/o⟦人ᴾ/车/o⟧:乗用車
 person/e⟦人ᴾ/e⟧:個人的に,個人として;自分自身で,自ら
@@ -31355,7 +31355,7 @@ por/viv/aj^/o⟦为/活/物/o⟧:生活の糧,食糧
 posed/a⟦有ᴾ/a⟧:所有の
 posed/aj^/o⟦有ᴾ/物/o⟧:所有物,財産,=proprietaj^o
 posed/ant/o⟦有ᴾ/在/o⟧:所有者
-posed/a pronom/o⟦有ᴾ/a 代ᴾ/o⟧:【Ｇ】所有代名詞
+posed/a pronom/o⟦有ᴾ/a 代名/o⟧:【Ｇ】所有代名詞
 posed/i⟦有ᴾ/i⟧:{Ｂ}［他］所有する,占有する;持っている;精通する
 posed/o⟦有ᴾ/o⟧:所有;精通
 posed/pren/i⟦有ᴾ/拿/i⟧:［他］征服する,獲得する,>>konkeri
@@ -32310,7 +32310,7 @@ promoci/it/a tur/o⟦升ᴾ/受/a 塔/o⟧:【遊】（将棋の）竜王（竜�
 promoci/o⟦升ᴾ/o⟧:昇進,昇格,昇級,進級,=rangaltig^o;【遊】（チェス・将棋の）成り;【情】アップグレード,バージョンアップ
 promontor/o⟦海角/o⟧:{Ｏ}【地理】岬（みさき）
 Promontor/o de Bon/a Esper/o⟦Promontor/o 从 Bon/a Esper/o⟧:（la 〜）【地名】喜望峰（南アフリカ共和国）
-pronom/o⟦代ᴾ/o⟧:{Ｂ}【Ｇ】代名詞
+pronom/o⟦代名/o⟧:{Ｂ}【Ｇ】代名詞
 prononc/ad/o⟦音/行/o⟧:発音（すること）
 prononc/ebl/a⟦音/可/a⟧:発音できる
 prononc/i⟦音/i⟧:{Ｂ}［他］発音する,>>elparoli
@@ -34247,7 +34247,7 @@ rikolt/o⟦获ᴿ/o⟧:=rikoltado（収穫）;=rikoltaj^o（収穫物）
 rikord/o:【情】レコード
 rilaks/o⟦缓ᴿ/o⟧:【理】緩和,=relaso
 rilat/a⟦关/a⟧:関係の,関連ある
-rilat/a pronom/o⟦关/a 代ᴾ/o⟧:【Ｇ】関係代名詞
+rilat/a pronom/o⟦关/a 代名/o⟧:【Ｇ】関係代名詞
 rilat/e⟦关/e⟧:（〜on）〜に関して
 rilat/e al⟦关/e 向⟧:〜に関して
 rilat/i⟦关/i⟧:{Ｂ}［自］関係する,関連がある,かかわる;交際する
@@ -38118,7 +38118,7 @@ stri/a grafik/aj^/o⟦条/a 图ᴳ/物/o⟧:棒グラフ
 stri/a korp/o⟦条/a 体/o⟧:【解】（大脳の）線状体
 strigl/i⟦刷ˢ/i⟧:{Ｏ}［他］（馬に）櫛をかける
 strigl/il/o⟦刷ˢ/具/o⟧:馬ぐし
-strig/o⟦猫头鹰/o⟧:{Ｂ}【鳥】フクロウ（梟）（の類）
+strig/o⟦枭/o⟧:{Ｂ}【鳥】フクロウ（梟）（の類）
 stri/i⟦条/i⟧:［他］筋をつける,線条をつける
 stri/it/a⟦条/受/a⟧:縞模様の,筋のついた
 strik/ant/o⟦罢/在/o⟧:スト参加者
@@ -41879,7 +41879,7 @@ turn/o/vent/o⟦转/o/风/o⟧:旋風,つむじ風
 tur/o⟦塔/o⟧:{Ｂ}塔,やぐら,鐘楼;【運】（高飛び込みの）飛び込み台;【遊】（チェスの）ルーク,（将棋の）飛車
 Tur/o:【地名】トゥール（フランス）
 turp/a:《詩》=malbela（醜い）
-tur/strig/o⟦塔/猫头鹰/o⟧:【鳥】メンフクロウ（仮面梟）（種）
+tur/strig/o⟦塔/枭/o⟧:【鳥】メンフクロウ（仮面梟）（種）
 turt/o⟦鸽ᵀ/o⟧:{Ｏ}【鳥】コキジバト（小雉鳩）（種）;【鳥】キジバト（雉鳩）（属）
 tus/ad/o⟦咳/行/o⟧:（持続する）せき（咳）
 tus/i⟦咳/i⟧:{Ｂ}［自］せきをする,>>terni;せき払いをする
@@ -42039,8 +42039,8 @@ unik/ec/o⟦独/性/o⟧:独自性,ユニークさ;【学】単一性,一意性
 Unikod/o:【情】ユニコード,Unicode（多言語文字集合）
 Uniks/o:【情】ユニックス,Unix
 uni/o⟦联/o⟧:{Ｏ}【政】同盟,連合,>>unuig^o,>>federacio,>>konfederacio
-unison/e⟦同ᵁ/e⟧:ユニゾンで,斉唱で;《転》一致して
-unison/o⟦同ᵁ/o⟧:{Ｏ}【楽】ユニゾン,同音;斉唱
+unison/e⟦同声/e⟧:ユニゾンで,斉唱で;《転》一致して
+unison/o⟦同声/o⟧:{Ｏ}【楽】ユニゾン,同音;斉唱
 unit/a vektor/o⟦单位/a 矢量/o⟧:【理】単位ベクトル
 unit/o⟦单位/o⟧:【学】単位,=unuo
 unit/sistem/o⟦单位/系/o⟧:【学】単位系
@@ -44965,7 +44965,7 @@ anaerobi/a⟦无ᴬ气生ᴮᴵ/a⟧:【PIV】(evi (evitinda)) = malaerobia, aer
 anafaz/o:【生】【PIV】Fazo de la mitozo au^ mejozo, dum kiu la kromosomoj disig^as.
 anafor/o⟦复ᴬ/o⟧:【PIV】1 Ritmofiguro, konsistanta en la ripeto de unu sama vorto au^ vortgrupo komence de sinsekvaj prop-oj, frazoj au^ versoj, ekz.: «Lando de libereco, lando de estonteco, mi vin salutas! Lando, pri kiu revis ». 2 Sintaksa procedo, per kiu ripetig^as sub alia formo, i.a. per pron., antau^a vorto au^ sintagmo de la frazo. Vd kataforo.
 anafor/a⟦复ᴬ/a⟧:【PIV】(pp (se paroli pri) pron. (pronomo)) Referencanta al antau^a elemento, ekz. (ekzemple) «Virinoj, infanoj, maljunuloj, c^iuj venis».
-anagir/o⟦木ᴬᴺ/o⟧:【植】【PIV】G. (Genro) (Anagyris el fabacoj) de arbustoj; 1 au^ 2 Mediteraneaj k Kanariaj sp-oj (specioj)
+anagir/o⟦豆ᴬᴳ/o⟧:【植】【PIV】G. (Genro) (Anagyris el fabacoj) de arbustoj; 1 au^ 2 Mediteraneaj k Kanariaj sp-oj (specioj)
 anaglif/o⟦雕ᴬᴺ/o⟧:【PIV】1 Ornamo bareliefe skulptita au^ c^izita sur vazo, sarkofago ks (kaj simile, kaj similaj). 2 Stereoskopa foto au^ projekcio en du komplementaj koloroj.
 anaglif/a⟦雕ᴬᴺ/a⟧:【PIV】1 Rilata al anaglifo 1 au^ 2. 2 Rilata al reliefa procedo de skribado por la blinduloj.
 anakardi/o⟦腰果ᴬᴺ/o⟧:【植】【PIV】G. (Genro) (Anacardium el anakardiacoj) de arbetoj k arbustoj, kies frukto (s^ajnfrukto) konsistas el s^velinta, karna pedunklo, kiu portas renforman, unuseman drupon (veran frukton) kun tre malmola s^elo, enhavanta semon; 11 sp-oj (specioj) el tropika Ameriko.
@@ -46256,7 +46256,7 @@ ceratin/o:【PIV】= keratino.
 ceratofil/o⟦草ᶜᶠ/o⟧:【植】【PIV】G. (Genro) (Ceratophyllum el ceratofilacoj) de plurjaraj dolc^akvaj plantoj g^enerale senradikaj, kreskantaj sub la akvosurfaco, kun verticilaj, disdue branc^aj, liniformaj folioj k kun akselaj, malgrandaj floroj; kosmopolita g. (genro) de 2−6 sp-oj (specioj) diversformaj.
 ceratoni/o⟦角豆ᶜ/o⟧:【植】【PIV】G. (Genro) (Ceratonia el fabacoj) de du sp-oj (specioj) originaj el Arabio k Somalio; pli konata sp.: C. siliqua, disvastig^inta en la Mediteranea regiono, dau^rafolia, dioika au^ poligamia arbo kun briletaj, plume kunmetaj folioj 4−8-folieraj, kun malgrandaj, rug^aj floroj en mallongaj grapoloj k kun 10−20 cm (centimetro) longaj, plataj, nigre brunaj, nedehiskaj gus^oj (see karobo), havantaj ledecan s^elon, sukerhavan internon k semojn po 10−16. Sin. (sinonimo) karobujo.
 cerbatan/o:【PIV】Longa tubo, per kiu oni povas, enblovante, pafi maldikajn bulojn, berojn ks (kaj simile, kaj similaj).
-cercid/o⟦豆ᶜᴿ/o⟧:【植】【PIV】G. (Genro) (Cercis el fabacoj) de falfoliaj arboj k trunkarbustoj kun rozaj, violetaj au^ blankaj floroj ofte elbranc^aj, aperantaj antau^ au^ kun la folioj; 6 sp-oj (specioj) el S Eu^ropo, Azio k N Ameriko, pluraj kultivataj por ornamo k por ligno uzata i.a. (interalie, inter aliaj) por mebloj, i.a. (interalie, inter aliaj) la Judea arbo (C. siliquastrum).
+cercid/o⟦木ᶜᴿ/o⟧:【植】【PIV】G. (Genro) (Cercis el fabacoj) de falfoliaj arboj k trunkarbustoj kun rozaj, violetaj au^ blankaj floroj ofte elbranc^aj, aperantaj antau^ au^ kun la folioj; 6 sp-oj (specioj) el S Eu^ropo, Azio k N Ameriko, pluraj kultivataj por ornamo k por ligno uzata i.a. (interalie, inter aliaj) por mebloj, i.a. (interalie, inter aliaj) la Judea arbo (C. siliquastrum).
 cercidifil/o⟦木ᶜᶠ/o⟧:【植】【PIV】G. (Genro) (Cercidiphyllum el cercidifilacoj) de dioikaj arboj au^ (kiam kultivataj) trunkarbustoj; 2 sp-oj (specioj) el C^inio k Japanio, kultivataj por au^tune intense kolorig^anta foliaro.
 cerebr/o⟦脑ᶜᴿ/o⟧:【解】【PIV】(cerebrum) La supra parto de la encefalo, kun siaj hemisferoj k pedunkloj: la cerebro estas la centro de la sensado, de la volaj movoj k de la psika aktiveco. Sin. (sinonimo) cerbo 2.
 cerebr/o-spin/a⟦脑ᶜᴿ/o-脊/a⟧:【解】【PIV】Koncernanta k la cerebron k la spinon: cerebro-spina likvo (liquor cerebrospinalis).
@@ -46329,7 +46329,7 @@ cimicifug/o⟦草ᶜᶜ/o⟧:【植】【PIV】G. (Genro) (Cimicifuga el ranunko
 cimitar/o⟦刀ᶜ/o⟧:【軍】【PIV】Araba glavo kun klingo larg^a k kurba.
 cinam/uj/o⟦桂/器/o⟧:【植】【PIV】C^iu arbo au^ trunkarbusto el la g. (genro) cinamomo k kun s^elo utiligebla kiel cinamo. Vd kamforarbo.
 cinamal/o:【化】【PIV】Aldehido, C 6 H 5-CH=CH-CHO, c^efa odora komponanto de cinamo.
-cinamom/o⟦木ᶜᴺ/o⟧:【植】【PIV】G. (Genro) (Cinnamomum el lau^racoj) de dau^rafoliaj arboj k trunkarbustoj kun folioj g^enerale havantaj 3−5 paralelajn c^efripojn, kun malgrandaj floroj en akselaj panikloj k kun fruktoj (beroj) unuope portataj de karna kupulo; c^. (c^irkau^) 350 sp-oj (specioj) hejmaj de E k SE Azio g^is Au^stralio, i.a. (interalie, inter aliaj):
+cinamom/o⟦桂ᶜ/o⟧:【植】【PIV】G. (Genro) (Cinnamomum el lau^racoj) de dau^rafoliaj arboj k trunkarbustoj kun folioj g^enerale havantaj 3−5 paralelajn c^efripojn, kun malgrandaj floroj en akselaj panikloj k kun fruktoj (beroj) unuope portataj de karna kupulo; c^. (c^irkau^) 350 sp-oj (specioj) hejmaj de E k SE Azio g^is Au^stralio, i.a. (interalie, inter aliaj):
 cinar/o⟦草ᶜᴺ/o⟧:【植】【PIV】G. (Genro) (Cynara el asteracoj) de plurjaraj herboj kun rozeto el suprendirektaj, grandaj, plume lobaj folioj k kun 3−20-opaj kapituloj el grandaj brakteoj, karna receptaklo k tubformaj floroj; 8 sp-oj (specioj) el la Mediteranea regiono k Kanarioj, 2 kultivataj kiel legomo: C. scolymus (see artis^oko) k C. cardunculus (see kardono).
 cindr/a⟦灰ᶜ/a⟧:【PIV】1 El cindro, rilata al cindro. 2 Cindrogriza.
 cindr/ec/o⟦灰ᶜ/性/o⟧:【PIV】Stato de io cindrigita: oni forbruligis g^in (la sanktan stangon) g^is cindreco .
@@ -50570,7 +50570,7 @@ Kolumbi/o:【PIV】Federacia distrikto de Usono (Vas^ingtono, 77°U, 39°N).
 kolumbari/o:【PIV】Nekropolo, kies muroj prezentas nic^ojn, en kiuj oni tenas la cindron de la mortintoj. Vd katakombo.
 kolumel/o:【植】【PIV】1 Sterila centra akso interne de la sporujo au^ bazidiujo de iuj fungoj (miksomikotoj k gasteromicetoj) k de la kapsulo de muskoj. 2【動】 Malkava interna akso i.a. (interalie, inter aliaj) de la konko de gastropodoj. 3 Osto de la meza orelo de iuj vertebruloj (amfibioj, reptilioj, birdoj).
 kolur/o:【天】【PIV】Nomo de la du c^efcirkloj c^ielaj, el kiuj unu trapasas la c^ielajn polusojn k la ekvinoksajn punktojn, la alia la c^ielajn polusojn k la solsticajn punktojn.
-kolute/o⟦豆ᴷᴼ/o⟧:【植】【PIV】G. (Genro) (Colutea el fabacoj) de arbustoj kun nepare plume kunmetaj folioj, kun floroj en akselaj grapoloj k kun vezike pufaj gus^oj, plejofte nedehiskaj, kiuj eksplodetas c^e premo; 28 sp-oj (specioj) el S Eu^ropo, E k NE Afriko k Azio, kelkaj g^ardene kultivataj. Sin. (sinonimo) vezikarbusto.
+kolute/o⟦木ᴷᴼ/o⟧:【植】【PIV】G. (Genro) (Colutea el fabacoj) de arbustoj kun nepare plume kunmetaj folioj, kun floroj en akselaj grapoloj k kun vezike pufaj gus^oj, plejofte nedehiskaj, kiuj eksplodetas c^e premo; 28 sp-oj (specioj) el S Eu^ropo, E k NE Afriko k Azio, kelkaj g^ardene kultivataj. Sin. (sinonimo) vezikarbusto.
 kolutori/o:【PIV】Medikamento por s^miri la gingivojn au^ la bus^parietojn.
 komandit/a⟦令ᴷ受/a⟧:【PIV】Funkcianta lau^ komandito: komandita societo.
 komasaci/o:【PIV】Regrupigo de parceloj, por faciligi la kultivadon per mekanikaj rimedoj.
@@ -52474,7 +52474,7 @@ nikrom/o:【技】【PIV】Alojo el nikelo k kromo.
 niks/in/o⟦精ᴺᴷ/女/o⟧:【PIV】Akva feino.
 niktag/o⟦草ᴺᴷ/o⟧:【植】【PIV】Alia nomo (Nyctago), nomenklature ne legitima, de la g. (genro) mirabilo.
 niktag/ac/oj⟦草ᴺᴷ/科ᴬ/oj⟧:【植】【PIV】Fam. (Familio) (Nyctaginaceae) de lignecaj au^ herbecaj, dukotiledonaj plantoj kun senkorolaj floroj, kies petalecan kalikon c^irkau^as kromkaliko el sepalecaj brakteoj; c^. (c^irkau^) 390 sp-oj (specioj) el 30 g-oj (genroj), i.a. (interalie, inter aliaj) mirabilo k bugenvilo.
-nikte/o⟦鸟ᴺᴷ/o⟧:【動】【PIV】Neg^ostrigo.
+nikte/o⟦枭ᴺᴷ/o⟧:【動】【PIV】Neg^ostrigo.
 niktit/o:【動】【PIV】La tria palpebro de la birdoj k reptilioj.
 Nim/o:【PIV】Langvedoka urbo, kun Romana amfiteatro (4°21′E, 43°50′N).
 nimf/ej/o⟦精ᴺ/所/o⟧:【PIV】Groto, dedic^ita al kulto de la nimfoj.
@@ -54472,7 +54472,7 @@ roe/oj:【PIV】Tribo (Rhoeae) el la fam. (familio) anakardiacoj.
 robai/o:【PIV】Persdevena fiksforma poemeto, konsistanta el versokvaro, en kiu la unua, dua k lasta versoj rimig^as inter si.
 robaj/o:【PIV】= robaio.
 robb/o:【PIV】Ekstrakto de fruktosuko, preparita antau^ fermentado per elvaporigo g^is firmeco de mielo.
-robini/o⟦木ᴿᴵ/o⟧:【植】【PIV】G. (Genro) (Robinia el fabacoj) de trunkarbustoj k arboj kun plume kunmetaj folioj, kiuj c^ebaze plejofte havas dornojn po du, modifig^intajn stipulojn, restantajn plu kelkajn jarojn post la falo de la folio, k kun blankaj, rozaj au^ rug^aj floroj en pendaj grapoloj; c^. (c^irkau^) 4 sp-oj (specioj) el N Ameriko, pororname kultivataj.
+robini/o⟦豆ᴿ/o⟧:【植】【PIV】G. (Genro) (Robinia el fabacoj) de trunkarbustoj k arboj kun plume kunmetaj folioj, kiuj c^ebaze plejofte havas dornojn po du, modifig^intajn stipulojn, restantajn plu kelkajn jarojn post la falo de la folio, k kun blankaj, rozaj au^ rug^aj floroj en pendaj grapoloj; c^. (c^irkau^) 4 sp-oj (specioj) el N Ameriko, pororname kultivataj.
 robot/ig/o⟦机器人/使/o⟧:【PIV】Transformo en roboton: robotigo de la homo.
 robot/ik/o⟦机器人/学ᴵ/o⟧:【PIV】Scienco pri la uzo de la robotoj.
 robr/o:【PIV】En brig^o, c^iu el la partioj ludataj kun la sama kunludanto.
@@ -54699,7 +54699,7 @@ Sar/land/o:【PIV】Lando de FRG (Sarbruko, 6°59′E, 49°14′N).
 saraband/o:【楽】【PIV】Malrapida hispana danco lau^ tri taktoj, k muzikpeco tiurilata.
 saraceni/o⟦草ˢᴵ/o⟧:【植】【PIV】G. (Genro) (Sarracenia el saraceniacoj) de insektomang^antaj plantoj, havantaj urnojn similajn al tiuj de nepento, sed unuope konsistantajn el tuta folio (nur parto el folio c^e nepento); 8 sp-oj (specioj), NE-Amerikaj, marc^ejaj, pluraj pororname kultivataj.
 sarafan/o:【服】【PIV】Virina vesto longa k senmanika, tradicia vesto de rusaj kamparaninoj. Rim. (Rimarko) Grabowski malg^uste uzis tiun vorton kiel nomon de vira vesto simila al kaftano.
-sarak/o⟦木ˢᴿ/o⟧:【植】【PIV】G. (Genro) (Saraca el fabacoj) de arboj kun nepare plume kunmetaj folioj k kun okulfrape koloraj, senpetalaj floroj en etaj grupoj senpere kreskantaj el la trunko au^ branc^oj; 11 sp-oj (specioj) el Hindio k Malajzio, i.a. (interalie, inter aliaj) as^oko.
+sarak/o⟦豆ˢᴿ/o⟧:【植】【PIV】G. (Genro) (Saraca el fabacoj) de arboj kun nepare plume kunmetaj folioj k kun okulfrape koloraj, senpetalaj floroj en etaj grupoj senpere kreskantaj el la trunko au^ branc^oj; 11 sp-oj (specioj) el Hindio k Malajzio, i.a. (interalie, inter aliaj) as^oko.
 sarcin/o:【生】【PIV】G. (Genro) (Sarcina) de globformaj eu^bakterioj, kies c^eloj formas kuboformajn amasojn, c^ar dividig^intaj lau^ tri perpendiklaj direktoj.
 sard/a:【PIV】Rilata al sardoj au^ Sardio. -> sardonikso.
 Sardi/o:【PIV】Insulo de U Mediteraneo, apartenanta al Italio (9°E, 40°N).
@@ -55270,7 +55270,7 @@ Spart/a:【PIV】Rilata al Sparto au^ al la Spartanoj: Sparta (tre severa) eduka
 Spart/an/o:【PIV】Civitano de Sparto, trejnita al intensa gimnastikado k vivanta en speco de militista komunismo: la Spartaninoj gimnastikis nudaj.
 Spartak/an/o:【PIV】Ano de germana revolucia movado en 1918.
 Spartak/ist/o:【PIV】Ano de germana revolucia movado en 1918.
-sparti/o⟦豆ˢᴾ/o⟧:【植】【PIV】G. (Genro) (Spartium el fabacoj) de nur unu sp. (S. junceum), tufarbusto parenca al genisto, kun maldikaj, verdaj, malmultafoliaj s^osoj k kun multaj flavaj, bonodoraj floroj; hejma en S Eu^ropo, U Azio k N Afriko, enkondukita en S Amerikon, uzata por espartado.
+sparti/o⟦木ˢᴬ/o⟧:【植】【PIV】G. (Genro) (Spartium el fabacoj) de nur unu sp. (S. junceum), tufarbusto parenca al genisto, kun maldikaj, verdaj, malmultafoliaj s^osoj k kun multaj flavaj, bonodoraj floroj; hejma en S Eu^ropo, U Azio k N Afriko, enkondukita en S Amerikon, uzata por espartado.
 spasm/ig/a⟦抽筋/使/a⟧:【PIV】Estiganta spasmojn: tabako havas spasmigan efikon sur la kapilarojn.
 spatang/o⟦海胆ˢ/o⟧:【動】【PIV】G. (Genro) (Spatangus) de plate korformaj ekinoidoj, kiuj log^as en kota sablo marborda.
 spatul/o:【PIV】(ark. (arkaismo, arkaisme)) = kuleranaso.
@@ -55517,8 +55517,8 @@ stret/lok/o⟦窄/处/o⟧:【PIV】Mallarg^a peco de strato, malhelpanta la tra
 striat/o⟦条ˢᵀ/o⟧:【PIV】= stria korpo.
 strid/a⟦刺ˢᵀ/a⟧:【PIV】Akre, orels^ire sibla.
 strid/i⟦刺ˢᵀ/i⟧:【PIV】(ntr (netransitiva)) Eligi stridan sonon.
-strig/ed/oj⟦猫头鹰/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Strigidae) de noktaj rabobirdoj kun antau^endirektaj okuloj k plumkovritaj piedfingroj.
-strig/o/form/aj⟦猫头鹰/o/形/aj⟧:【動】【PIV】Ordo (Strigiformes) de birdoj kun mola plumaro, granda kapo, antau^endirektaj okuloj, g^enerale c^irkau^itaj de radia plumaro, kun longaj, larg^aj flugiloj, g^enerale plumkovritaj tarsoj k piedfingroj k turnebla ekstera piedfingro. Sin. (sinonimo) noktaj rabobirdoj.
+strig/ed/oj⟦枭/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Strigidae) de noktaj rabobirdoj kun antau^endirektaj okuloj k plumkovritaj piedfingroj.
+strig/o/form/aj⟦枭/o/形/aj⟧:【動】【PIV】Ordo (Strigiformes) de birdoj kun mola plumaro, granda kapo, antau^endirektaj okuloj, g^enerale c^irkau^itaj de radia plumaro, kun longaj, larg^aj flugiloj, g^enerale plumkovritaj tarsoj k piedfingroj k turnebla ekstera piedfingro. Sin. (sinonimo) noktaj rabobirdoj.
 strik/estr/ar/o⟦罢/长ᴱ/群/o⟧:【PIV】Aro de la gvidantoj de striko, ordinare elektitaj de siaj kamaradoj.
 strikn/o⟦木ˢᴺ/o⟧:【植】【PIV】G. (Genro) (Strychnos el loganiacoj) de plantoj - arboj, trunkarbustoj, lignecaj lianoj - kun s^osoj ofte volvig^antaj au^ grimpaj per c^iroj, kun kontrau^e duopaj, sidaj folioj k kun globaj beroj kelkfoje mang^eblaj escepte de la semoj venenaj pro striknino; c^. (c^irkau^) 190 sp-oj (specioj) el la tropikaj k subtropikaj regionoj.
 string/o⟦勒ˢ/o⟧:【PIV】Ag(ad)o stringi: els^ovi sin el la stringo de la s^limo.
@@ -61156,7 +61156,7 @@ seg/ad/o/strek/o⟦锯/行/o/划ˢ/o⟧:【PIV】Interspaco, lasita de la segilo
 bild/o/stri/o⟦画/o/条/o⟧:【PIV】Bildrakonto, konsistanta el nur unu strio.
 blu/stri/a⟦蓝/条/a⟧:【PIV】Prezentanta bluajn striojn: blustriaj vualoj .
 film/stri/o⟦影ᶠ/条/o⟧:【PIV】Bendo de filmo.
-tuf/o/strig/o⟦丛/o/猫头鹰/o⟧:【PIV】(kn (kolektiva nomo)) Strigo kun du elstarig^aj plumtufoj sur la kapo: orel strigo k gufo estas tufo strigoj.
+tuf/o/strig/o⟦丛/o/枭/o⟧:【PIV】(kn (kolektiva nomo)) Strigo kun du elstarig^aj plumtufoj sur la kapo: orel strigo k gufo estas tufo strigoj.
 sid/o/strik/o⟦坐/o/罢/o⟧:【PIV】Loktena striko.
 bend/o/struktur/o⟦带ᴮ/o/构/o⟧:【理】【PIV】Strukturo de energibendoj en kristalo.
 daten/struktur/o⟦数据/构/o⟧:【情】【PIV】Maniero arang^i kolekton da datenoj en komputila memoro. Vd tabelo, listo.
