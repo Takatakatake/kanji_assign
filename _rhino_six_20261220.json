@@ -1,0 +1,494 @@
+{
+  "approval": "カラス科4語、ヒノキ属、美食学とサイの表記",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "nucifrag",
+      "old_k": "鸟",
+      "new_k": "鸦",
+      "old_disp": "鸟ᴺᶜ",
+      "new_disp": "鸦ᴺ",
+      "old_row": {
+        "root": "nucifrag",
+        "kanji": "鸟",
+        "id": "nc",
+        "id_super": "ᴺᶜ",
+        "disp": "鸟ᴺᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "nucifrag",
+        "kanji": "鸦",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "鸦ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸦"
+      },
+      "new_id": "n",
+      "k_changed": true
+    },
+    {
+      "root": "perisore",
+      "old_k": "鸟",
+      "new_k": "鸦",
+      "old_disp": "鸟ᴾˢ",
+      "new_disp": "鸦ᴾ",
+      "old_row": {
+        "root": "perisore",
+        "kanji": "鸟",
+        "id": "ps",
+        "id_super": "ᴾˢ",
+        "disp": "鸟ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "perisore",
+        "kanji": "鸦",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "鸦ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸦"
+      },
+      "new_id": "p",
+      "k_changed": true
+    },
+    {
+      "root": "pirokorak",
+      "old_k": "鸟",
+      "new_k": "鸦",
+      "old_disp": "鸟ᴾᴵ",
+      "new_disp": "鸦ᴾᴷ",
+      "old_row": {
+        "root": "pirokorak",
+        "kanji": "鸟",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "鸟ᴾᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "pirokorak",
+        "kanji": "鸦",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "鸦ᴾᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸦"
+      },
+      "new_id": "pk",
+      "k_changed": true
+    },
+    {
+      "root": "krakt",
+      "old_k": "鸟",
+      "new_k": "鸦",
+      "old_disp": "鸟ᴷᴿᴬ",
+      "new_disp": "鸦ᴷᴷ",
+      "old_row": {
+        "root": "krakt",
+        "kanji": "鸟",
+        "id": "kra",
+        "id_super": "ᴷᴿᴬ",
+        "disp": "鸟ᴷᴿᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "krakt",
+        "kanji": "鸦",
+        "id": "kk",
+        "id_super": "ᴷᴷ",
+        "disp": "鸦ᴷᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸦"
+      },
+      "new_id": "kk",
+      "k_changed": true
+    },
+    {
+      "root": "kameciparis",
+      "old_k": "木",
+      "new_k": "柏",
+      "old_disp": "木ᴷᴬᴹᴱ",
+      "new_disp": "柏ᴷᴹ",
+      "old_row": {
+        "root": "kameciparis",
+        "kanji": "木",
+        "id": "kame",
+        "id_super": "ᴷᴬᴹᴱ",
+        "disp": "木ᴷᴬᴹᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kameciparis",
+        "kanji": "柏",
+        "id": "km",
+        "id_super": "ᴷᴹ",
+        "disp": "柏ᴷᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柏"
+      },
+      "new_id": "km",
+      "k_changed": true
+    },
+    {
+      "root": "gastronomi",
+      "old_k": "烹",
+      "new_k": "胃ᴳ学ᴺ",
+      "old_disp": "烹ᴳ",
+      "new_disp": "胃ᴳ学ᴺ",
+      "old_row": {
+        "root": "gastronomi",
+        "kanji": "烹",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "烹ᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "烹"
+      },
+      "new_row": {
+        "root": "gastronomi",
+        "kanji": "胃ᴳ学ᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "胃ᴳ学ᴺ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "胃ᴳ学ᴺ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "nucifrag",
+    "perisore",
+    "pirokorak",
+    "krakt",
+    "kameciparis",
+    "gastronomi"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "nucifrag": {
+      "root": "nucifrag",
+      "k": "鸦",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.060"
+    },
+    "perisore": {
+      "root": "perisore",
+      "k": "鸦",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.060"
+    },
+    "pirokorak": {
+      "root": "pirokorak",
+      "k": "鸦",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "-0.093"
+    },
+    "krakt": {
+      "root": "krakt",
+      "k": "鸦",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "5"
+    },
+    "kameciparis": {
+      "root": "kameciparis",
+      "k": "柏",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "11",
+      "E": "1.2222",
+      "D": "9",
+      "P": "-0.160"
+    },
+    "gastronomi": {
+      "root": "gastronomi",
+      "k": "胃ᴳ学ᴺ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "17",
+      "lat": "10",
+      "E": "0.5882",
+      "D": "17",
+      "P": "1.524"
+    }
+  },
+  "expected_master_classification": {
+    "nucifrag": "piv",
+    "perisore": "piv",
+    "pirokorak": "piv",
+    "krakt": "piv",
+    "kameciparis": "piv",
+    "gastronomi": "content"
+  },
+  "verification_controls": {
+    "kupres": "柏ᴷ",
+    "nomi": "学ᴺ",
+    "nom": "名",
+    "it": "受",
+    "kuir": "烹",
+    "kulinar": "烹ᴷᴸ",
+    "rin": "鼻ᴿ",
+    "angul": "角",
+    "korn": "角ᴷ",
+    "gastr": "胃ᴳ",
+    "astronomi": "星ᴬ学ᴺ",
+    "korv": "鸦",
+    "kornik": "鸦ᴷᴺ",
+    "moned": "鸦ᴹ",
+    "frugileg": "鸦ᶠ",
+    "cipres": "柏",
+    "taksus": "柏ᵀ",
+    "rinocer": "犀",
+    "tapir": "犀ᵀ",
+    "agronomi": "农学ᴺ",
+    "gastronom": "胃ᴳ学ᴺᴼ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "explicit_keep": {
+    "gastronom": "胃ᴳ学ᴺᴼ",
+    "rinocer": "犀",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "retained_reasons": {
+    "gastronom": "美食家を表し、天文学者 astronom と同様に学ᴺᴼで人を表す形を区別する。",
+    "rinocer": "サイそのものを指す犀を維持し、通常変換でも使う。鼻と角の語源分解は学習資料に残す。",
+    "trilobit": "語末 it に当てた虫は三葉虫の名称を表すこの語だけの例外。通常の it＝受 の規則を変えず、虫に識別子を足さない。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 12675,
+      "learner_rendered_head": "gastr/o/nomi/a⟦胃ᴳ/o/学ᴺ/a⟧",
+      "academic_rendered_head": "gastronomi/a⟦烹ᴳ/a⟧"
+    },
+    {
+      "line": 12676,
+      "learner_rendered_head": "gastr/o/nomi/o⟦胃ᴳ/o/学ᴺ/o⟧",
+      "academic_rendered_head": "gastronomi/o⟦烹ᴳ/o⟧"
+    },
+    {
+      "line": 34292,
+      "learner_rendered_head": "rin/o/cer/o⟦鼻ᴿ/o/角/o⟧",
+      "academic_rendered_head": "rinocer/o⟦犀/o⟧"
+    },
+    {
+      "line": 49907,
+      "learner_rendered_head": "kameciparis/o⟦木ᴷᴬᴹᴱ/o⟧",
+      "academic_rendered_head": "kameciparis/o⟦木ᴷᴬᴹᴱ/o⟧"
+    },
+    {
+      "line": 50893,
+      "learner_rendered_head": "krakt/o⟦鸟ᴷᴿᴬ/o⟧",
+      "academic_rendered_head": "krakt/o⟦鸟ᴷᴿᴬ/o⟧"
+    },
+    {
+      "line": 52565,
+      "learner_rendered_head": "nucifrag/o⟦鸟ᴺᶜ/o⟧",
+      "academic_rendered_head": "nucifrag/o⟦鸟ᴺᶜ/o⟧"
+    },
+    {
+      "line": 53285,
+      "learner_rendered_head": "perisore/o⟦鸟ᴾˢ/o⟧",
+      "academic_rendered_head": "perisore/o⟦鸟ᴾˢ/o⟧"
+    },
+    {
+      "line": 53459,
+      "learner_rendered_head": "pirokorak/o⟦鸟ᴾᴵ/o⟧",
+      "academic_rendered_head": "pirokorak/o⟦鸟ᴾᴵ/o⟧"
+    },
+    {
+      "line": 54440,
+      "learner_rendered_head": "rin/o/cer/ed/oj⟦鼻ᴿ/o/角/科ᴱ/oj⟧",
+      "academic_rendered_head": "rinocer/ed/oj⟦犀/科ᴱ/oj⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "複数の既存の割り当てで一語根を表すときは、それぞれの識別子も原則として引き継ぐ。gastronomi は gastr＝胃ᴳ と nomi＝学ᴺ で胃ᴳ学ᴺ。trilobit＝三叶ᴸ虫の虫のように、一語限りの意味を表す例外には、識別子を機械的に付けない。",
+    "通常の gastronomio、gastronomia、gastronomo は接続の o を残し、胃ᴳo学ᴺo、胃ᴳo学ᴺa、胃ᴳo学ᴺᴼo とする。@gastronomi@o は胃ᴳ学ᴺo。語義ルビは先頭の g を切り離さず、美食学と天文学を区別する。",
+    "サイの通常表記を犀o、科名を犀科ᴱoj とする。学習者版の「鼻＋角」は語源を説明する分解で、PIV の見出しは rinocer/o。語源を示す見出しと注釈は保ち、漢字表記は独立語根を用い、科の ed と語尾も保つ。鼻ᴿo角o は rinoangulo とも重なるため、角＝angul の読みは変更しない。"
+  ],
+  "retired_identifiers": {
+    "nucifrag": {
+      "k": "鸟",
+      "id": "nc",
+      "band": "piv",
+      "F": 1,
+      "P": -0.673
+    },
+    "perisore": {
+      "k": "鸟",
+      "id": "ps",
+      "band": "piv",
+      "F": 1,
+      "P": -0.673
+    },
+    "pirokorak": {
+      "k": "鸟",
+      "id": "pi",
+      "band": "piv",
+      "F": 1,
+      "P": -0.733
+    },
+    "krakt": {
+      "k": "鸟",
+      "id": "kra",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "kameciparis": {
+      "k": "木",
+      "id": "kame",
+      "band": "piv",
+      "F": 1,
+      "P": -1.118
+    },
+    "gastronomi": {
+      "k": "烹",
+      "id": "g",
+      "band": "basic",
+      "F": 0,
+      "P": 0.827
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "鸟ᴺᶜ": "nucifrag",
+    "鸟ᴾˢ": "perisore",
+    "鸟ᴾᴵ": "pirokorak",
+    "鸟ᴷᴿᴬ": "krakt",
+    "木ᴷᴬᴹᴱ": "kameciparis",
+    "烹ᴳ": "gastronomi"
+  },
+  "edition_proofs": [
+    {
+      "line": 12675,
+      "learner_rendered_head": "gastr/o/nomi/a⟦胃ᴳ/o/学ᴺ/a⟧",
+      "academic_rendered_head": "gastronomi/a⟦胃ᴳ学ᴺ/a⟧"
+    },
+    {
+      "line": 12676,
+      "learner_rendered_head": "gastr/o/nomi/o⟦胃ᴳ/o/学ᴺ/o⟧",
+      "academic_rendered_head": "gastronomi/o⟦胃ᴳ学ᴺ/o⟧"
+    },
+    {
+      "line": 34292,
+      "learner_rendered_head": "rin/o/cer/o⟦犀/o⟧",
+      "academic_rendered_head": "rinocer/o⟦犀/o⟧"
+    },
+    {
+      "line": 49907,
+      "learner_rendered_head": "kameciparis/o⟦柏ᴷᴹ/o⟧",
+      "academic_rendered_head": "kameciparis/o⟦柏ᴷᴹ/o⟧"
+    },
+    {
+      "line": 50893,
+      "learner_rendered_head": "krakt/o⟦鸦ᴷᴷ/o⟧",
+      "academic_rendered_head": "krakt/o⟦鸦ᴷᴷ/o⟧"
+    },
+    {
+      "line": 52565,
+      "learner_rendered_head": "nucifrag/o⟦鸦ᴺ/o⟧",
+      "academic_rendered_head": "nucifrag/o⟦鸦ᴺ/o⟧"
+    },
+    {
+      "line": 53285,
+      "learner_rendered_head": "perisore/o⟦鸦ᴾ/o⟧",
+      "academic_rendered_head": "perisore/o⟦鸦ᴾ/o⟧"
+    },
+    {
+      "line": 53459,
+      "learner_rendered_head": "pirokorak/o⟦鸦ᴾᴷ/o⟧",
+      "academic_rendered_head": "pirokorak/o⟦鸦ᴾᴷ/o⟧"
+    },
+    {
+      "line": 54440,
+      "learner_rendered_head": "rin/o/cer/ed/oj⟦犀/科ᴱ/oj⟧",
+      "academic_rendered_head": "rinocer/ed/oj⟦犀/科ᴱ/oj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "nucifrag": "ホシガラス属 Nucifraga はカラス科。鳥類全般を表す鸟から korv と同じ鸦に絞り、識別子はᴺに短縮する。",
+    "perisore": "アカオカケス属 Perisoreus はカラス科。カケス属 Garrulus と区別し、古い同義語 krakt と鸦を共用する。",
+    "pirokorak": "ベニハシガラス属 Pyrrhocorax はカラス科。鸦を共用し、perisore のᴾと区別する。",
+    "krakt": "PIV で perisoreo の古い同義語。同じカラス科の鸦とし、kornik のᴷᴺも保つ。",
+    "kameciparis": "ヒノキ属 Chamaecyparis はヒノキ科で、中国名は扁柏属。cipres と柏を共用し、kupres のᴷを保つ。",
+    "gastronomi": "美食学・料理法。胃ᴳと学ᴺを組み合わせ、gastronom＝胃ᴳ学ᴺᴼのほか astronomi・agronomi の語形とそろえる。7月26日には版ごとの分解の違いを認め烹ᴳを保ったが、今回は独立語根でも構成を示す。"
+  },
+  "references": {
+    "カラス科": "https://www.nic.funet.fi/pub/sci/bio/life/aves/passeriformes/corvidae/index.html",
+    "アカオカケス属": "https://kotobank.jp/word/%E3%81%8B%E3%81%91%E3%81%99-3147225",
+    "ヒノキ属": "https://www.iplant.cn/foc/pdf/Cupressaceae.pdf#page=7",
+    "美食学": "https://www.cnrtl.fr/etymologie/gastronomie",
+    "サイの語源": "https://rhinos.org/blog/25-things-you-might-not-know-about-rhinos/"
+  },
+  "reviewed_ja_glosses": {
+    "nucifrag": "ホシガラス属",
+    "perisore": "アカオカケス属",
+    "pirokorak": "ベニハシガラス属",
+    "krakt": "アカオカケス属（古）",
+    "kameciparis": "ヒノキ属",
+    "gastronom": "美食家・食通",
+    "gastronomi": "美食学・料理法",
+    "rinocer": "サイ（犀）"
+  },
+  "preserved_ledger_sha256": {
+    "_antlion_four_20261220.json": "86b95a8e6d11cbfc25967c1639b12584e51cde8218d22bd54931705fe66ce451"
+  },
+  "reserved_component_identifiers": {}
+}

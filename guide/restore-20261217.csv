@@ -1496,6 +1496,7 @@ nefropati,肾ᴺ病ᴾ,0
 piel,肾盆ᴾᴸ,0
 pjelit,肾盆炎ᵀ,0
 onkogen,肿瘤生ᴳ,0
+gastronomi,胃ᴳ学ᴺ,0
 gastrokamer,胃ᴳ室ᴷ,0
 gastrospasm,胃ᴳ抽筋,0
 gastrostomi,胃ᴳ漏ˢ,0
@@ -1823,6 +1824,7 @@ timpanit,鼓室炎ᵀ,0
 miringit,鼓膜炎ᵀ,0
 doliĥot,鼠ᴰᴴ̂,0
 hidroĥer,鼠ᴴᴴ̂,0
+rinocer,鼻ᴿo角,0
 rinit,鼻ᴿ炎ᵀ,0
 moloĥ,龙ᴹᴴ̂,0
 juka,龙舌兰ᴶ,0
@@ -2842,6 +2844,7 @@ fruktolog,果学家,0
 fruktoz,果糖ᴼ,0
 skafald,架ˢᴷ,0
 ĉarpent,架ᶜ̂,0
+kameciparis,柏ᴷᴹ,0
 citrat,柑盐ᴬ,0
 kromosom,染色体,0
 kromatin,染色质,0
@@ -4621,7 +4624,9 @@ kvak,鸣ᴷᴷ,0
 kuku,鸣ᴷᵁ,0
 ĉirp,鸣ᶜ̂,0
 ŝtern,鸥ˢ̂,0
+krakt,鸦ᴷᴷ,0
 kornik,鸦ᴷᴺ,0
+pirokorak,鸦ᴾᴷ,0
 teba,鸦片ᵀ,0
 kairin,鸭ᴷᴬ,0
 krek,鸭ᴷᴷ,0
@@ -8954,6 +8959,8 @@ rukul,鸣ᴿ,0
 kiti,鸥ᴷ,0
 lar,鸥ᴸ,0
 moned,鸦ᴹ,0
+nucifrag,鸦ᴺ,0
+perisore,鸦ᴾ,0
 frugileg,鸦ᶠ,0
 opi,鸦片,0
 somateri,鸭ˢ,0

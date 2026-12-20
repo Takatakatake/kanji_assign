@@ -41,6 +41,7 @@ def tsv(path: Path) -> list[dict]:
 
 def injected_rows(path: Path) -> list[dict]:
     sugar = {r['root']:r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root'] in ('sakar','sakarid')}
+    corvid = {r['root']+'/o':r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root'] in ('perisore','krakt')}
     cinozur, = (r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root']=='cinozur')
     leucine, = (r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root']=='leu^cin')
     result = []
@@ -57,7 +58,9 @@ def injected_rows(path: Path) -> list[dict]:
         if match:
             level, gloss = match[1], gloss[match.end():]
         gloss = re.sub(r'##.*$', '', gloss).strip()
-        if line[:left]=='cinozur/o':
+        if line[:left] in corvid:
+            gloss=corvid[line[:left]]
+        elif line[:left]=='cinozur/o':
             gloss=cinozur
         elif line[:left]=='leu^cin/o':
             gloss=leucine

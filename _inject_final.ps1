@@ -387,7 +387,13 @@ foreach($pair in $pairs){
         $prevMapped=$thisMapped
       }
       # Match the scholarly form for this one whole word. Keep the learner head and original notes.
-      if($head -ceq 'a/n/aer/o/bi/a'){
+      if ($head -cin @('rin/o/cer/o', 'rin/o/cer/ed/oj')) {
+        # Keep the etymological learner head. Only the printed stem becomes rinocer.
+        if (($parts[0..2] -join '/') -cne '鼻ᴿ/o/角' -or (DispGet 'rinocer') -cne '犀') {
+          throw 'Check rhinoceros head and its learner segmentation'
+        }
+        (DispGet 'rinocer') + '/' + ($parts[3..($parts.Count-1)] -join '/')
+      } elseif($head -ceq 'a/n/aer/o/bi/a'){
         if(($parts -join '/') -cne '无ᴬ/n/气/o/生ᴮᴵ/a' -or (DispGet 'anaerobi') -cne '无ᴬ气生ᴮᴵ'){
           throw 'Check anaerobia reading and its learner segmentation'
         }
