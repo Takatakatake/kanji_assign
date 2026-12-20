@@ -338,7 +338,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 233件
+【木】 232件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -490,7 +490,6 @@
   kombret        木ᴷᴼᴹ       F=1     piv     
   komifor        木ᴷᴼᴹᴵ      F=1     piv     
   kopaifer       木ᴷᴼᴾ       F=1     piv     
-  kopaiv         木ᴷᴾ        F=1     piv     
   krescenti      木ᴷᴿᴱ       F=1     piv     
   ksiloste       木ᴷˢᴵ       F=1     piv     
   karite         木ᴷᵀ        F=1     piv     
@@ -1678,6 +1677,19 @@
   bomben         蛙ᴮᴹ        F=1     piv     
   bombinator     蛙ᴮᵀ        F=1     piv     
 
+【脂】 11件
+  gras           脂          F=36    basic   
+  lard           脂ᴸ         F=11    basic   
+  rezin          脂ᴿ         F=12    pejvo   
+  seb            脂ˢ         F=8     pejvo   
+  bedeli         脂ᴮ         F=1     pejvo   
+  lipid          脂ᴸᴾ        F=7     piv     【生化】脂質
+  adip           脂ᴬ         F=4     piv     【化】脂肪
+  steat          脂ˢᵀ        F=4     piv     脂肪
+  kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
+  s^malc         脂ˢ̂        F=2     piv     ラード
+  kopaiv         脂ᴷⱽ        F=1     piv     
+
 【团】 11件
   grup           团          F=26    basic   
   mas            团ᴹ         F=36    basic   
@@ -1741,18 +1753,6 @@
   kimer          幻ᴷ         F=1     pejvo   
   mirag^         幻ᴹ         F=1     pejvo   
   fantast        幻ᶠˢ        F=2     piv     幻想文学
-
-【脂】 10件
-  gras           脂          F=36    basic   
-  lard           脂ᴸ         F=11    basic   
-  rezin          脂ᴿ         F=12    pejvo   
-  seb            脂ˢ         F=8     pejvo   
-  bedeli         脂ᴮ         F=1     pejvo   
-  lipid          脂ᴸᴾ        F=7     piv     【生化】脂質
-  adip           脂ᴬ         F=4     piv     【化】脂肪
-  steat          脂ˢᵀ        F=4     piv     脂肪
-  kopal          脂ᴷ         F=3     piv     【化】コーパル樹脂
-  s^malc         脂ˢ̂        F=2     piv     ラード
 
 【异】 10件
   fremd          异          F=19    basic   
@@ -2103,6 +2103,16 @@
   anaglif        雕ᴬᴺ        F=2     piv     浮彫り装飾;アナグリフ
   skulptur       雕ˢᴿ        F=2     piv     彫刻
 
+【废】 8件
+  rub            废          F=22    basic   
+  ruin           废ᴿᴺ        F=13    basic   
+  abol           废ᴬ         F=3     pejvo   
+  abolici        废ᴬᶜ        F=3     pejvo   
+  spam           废ˢ         F=2     pejvo   
+  kasaci         废ᴷ         F=1     pejvo   
+  abrog          废ᴬᴿ        F=2     piv     廃止・撤廃
+  abrogaci       废ᴬᴮ        F=1     piv     
+
 【矿】 8件
   min            矿          F=43    basic   
   mineral        矿ᴹᴿ        F=9     basic   
@@ -2440,15 +2450,6 @@
   alcelaf        羚ᴬᴸ        F=1     piv     
   boselaf        羚ᴮ         F=1     piv     
   tragelaf       羚ᵀ         F=1     piv     
-
-【废】 7件
-  rub            废          F=22    basic   
-  ruin           废ᴿᴺ        F=13    basic   
-  abol           废ᴬ         F=3     pejvo   
-  abolici        废ᴬᶜ        F=3     pejvo   
-  kasaci         废ᴷ         F=1     pejvo   
-  abrog          废ᴬᴿ        F=2     piv     廃止・撤廃
-  abrogaci       废ᴬᴮ        F=1     piv     
 
 【报】 7件
   gazet          报          F=30    basic   
