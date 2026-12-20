@@ -1,0 +1,996 @@
+{
+  "release": "pod-optics-20261220",
+  "approval": "翼果を表す翅果、光学器具と植物由来の語根",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-20",
+  "changes": [
+    {
+      "root": "pterokarp",
+      "old_k": "木",
+      "new_k": "翅果",
+      "old_disp": "木ᴾᴱ",
+      "new_disp": "翅果",
+      "old_row": {
+        "root": "pterokarp",
+        "kanji": "木",
+        "id": "pe",
+        "id_super": "ᴾᴱ",
+        "disp": "木ᴾᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "pterokarp",
+        "kanji": "翅果",
+        "id": "",
+        "id_super": "",
+        "disp": "翅果",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "翅果"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dipterokarp",
+      "old_k": "木",
+      "new_k": "二ᴰᴵ翅果",
+      "old_disp": "木ᴰᵀ",
+      "new_disp": "二ᴰᴵ翅果",
+      "old_row": {
+        "root": "dipterokarp",
+        "kanji": "木",
+        "id": "dt",
+        "id_super": "ᴰᵀ",
+        "disp": "木ᴰᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "dipterokarp",
+        "kanji": "二ᴰᴵ翅果",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴰᴵ翅果",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二ᴰᴵ翅果"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tragant",
+      "old_k": "草",
+      "new_k": "胶",
+      "old_disp": "草ᵀ",
+      "new_disp": "胶ᵀ",
+      "old_row": {
+        "root": "tragant",
+        "kanji": "草",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "草ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "tragant",
+        "kanji": "胶",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "胶ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "胶"
+      },
+      "new_id": "t",
+      "k_changed": true
+    },
+    {
+      "root": "monokl",
+      "old_k": "镜",
+      "new_k": "单镜",
+      "old_disp": "镜ᴹ",
+      "new_disp": "单镜",
+      "old_row": {
+        "root": "monokl",
+        "kanji": "镜",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "镜ᴹ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "镜"
+      },
+      "new_row": {
+        "root": "monokl",
+        "kanji": "单镜",
+        "id": "",
+        "id_super": "",
+        "disp": "单镜",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "单镜"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "binokl",
+      "old_k": "镜",
+      "new_k": "二ᴮ镜",
+      "old_disp": "镜ᴮ",
+      "new_disp": "二ᴮ镜",
+      "old_row": {
+        "root": "binokl",
+        "kanji": "镜",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "镜ᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "镜"
+      },
+      "new_row": {
+        "root": "binokl",
+        "kanji": "二ᴮ镜",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴮ镜",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "二ᴮ镜"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kopaifer",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴷᴼᴾ",
+      "new_disp": "豆ᴷᴾ",
+      "old_row": {
+        "root": "kopaifer",
+        "kanji": "木",
+        "id": "kop",
+        "id_super": "ᴷᴼᴾ",
+        "disp": "木ᴷᴼᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kopaifer",
+        "kanji": "豆",
+        "id": "kp",
+        "id_super": "ᴷᴾ",
+        "disp": "豆ᴷᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "kp",
+      "k_changed": true
+    },
+    {
+      "root": "karagan",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴷᴬᴿ",
+      "new_disp": "豆ᴷᴳ",
+      "old_row": {
+        "root": "karagan",
+        "kanji": "木",
+        "id": "kar",
+        "id_super": "ᴷᴬᴿ",
+        "disp": "木ᴷᴬᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "karagan",
+        "kanji": "豆",
+        "id": "kg",
+        "id_super": "ᴷᴳ",
+        "disp": "豆ᴷᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "kg",
+      "k_changed": true
+    },
+    {
+      "root": "himene",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴴᴹ",
+      "new_disp": "豆ᴴᴹ",
+      "old_row": {
+        "root": "himene",
+        "kanji": "木",
+        "id": "hm",
+        "id_super": "ᴴᴹ",
+        "disp": "木ᴴᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "himene",
+        "kanji": "豆",
+        "id": "hm",
+        "id_super": "ᴴᴹ",
+        "disp": "豆ᴴᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "hm",
+      "k_changed": true
+    },
+    {
+      "root": "sparti",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ˢᴬ",
+      "new_disp": "豆ˢᴾ",
+      "old_row": {
+        "root": "sparti",
+        "kanji": "木",
+        "id": "sa",
+        "id_super": "ˢᴬ",
+        "disp": "木ˢᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sparti",
+        "kanji": "豆",
+        "id": "sp",
+        "id_super": "ˢᴾ",
+        "disp": "豆ˢᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "sp",
+      "k_changed": true
+    },
+    {
+      "root": "cercid",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᶜᴿ",
+      "new_disp": "豆ᶜᴿ",
+      "old_row": {
+        "root": "cercid",
+        "kanji": "木",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "木ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "cercid",
+        "kanji": "豆",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "豆ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "cr",
+      "k_changed": true
+    },
+    {
+      "root": "delonik",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴰᴷ",
+      "new_disp": "豆ᴰᴸ",
+      "old_row": {
+        "root": "delonik",
+        "kanji": "木",
+        "id": "dk",
+        "id_super": "ᴰᴷ",
+        "disp": "木ᴰᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "delonik",
+        "kanji": "豆",
+        "id": "dl",
+        "id_super": "ᴰᴸ",
+        "disp": "豆ᴰᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "dl",
+      "k_changed": true
+    },
+    {
+      "root": "eritren",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴱᴺ",
+      "new_disp": "豆ᴱ",
+      "old_row": {
+        "root": "eritren",
+        "kanji": "木",
+        "id": "en",
+        "id_super": "ᴱᴺ",
+        "disp": "木ᴱᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "eritren",
+        "kanji": "豆",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "豆ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "e",
+      "k_changed": true
+    },
+    {
+      "root": "kolute",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴷᴼ",
+      "new_disp": "豆ᴷᴼ",
+      "old_row": {
+        "root": "kolute",
+        "kanji": "木",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "木ᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kolute",
+        "kanji": "豆",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "豆ᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "ko",
+      "k_changed": true
+    },
+    {
+      "root": "sofor",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ˢᶠ",
+      "new_disp": "豆ˢᶠ",
+      "old_row": {
+        "root": "sofor",
+        "kanji": "木",
+        "id": "sf",
+        "id_super": "ˢᶠ",
+        "disp": "木ˢᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sofor",
+        "kanji": "豆",
+        "id": "sf",
+        "id_super": "ˢᶠ",
+        "disp": "豆ˢᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "sf",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "pterokarp",
+    "dipterokarp",
+    "tragant",
+    "monokl",
+    "binokl",
+    "kopaifer",
+    "karagan",
+    "himene",
+    "sparti",
+    "cercid",
+    "delonik",
+    "eritren",
+    "kolute",
+    "sofor"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [
+    "simpati"
+  ],
+  "expected_priority_rows": {
+    "pterokarp": {
+      "root": "pterokarp",
+      "k": "翅果",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "18",
+      "lat": "9",
+      "E": "0.5",
+      "D": "18",
+      "P": "0.957"
+    },
+    "dipterokarp": {
+      "root": "dipterokarp",
+      "k": "二ᴰᴵ翅果",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "11",
+      "E": "0.55",
+      "D": "20",
+      "P": "1.142"
+    },
+    "tragant": {
+      "root": "tragant",
+      "k": "胶",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "0.097"
+    },
+    "monokl": {
+      "root": "monokl",
+      "k": "单镜",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "24",
+      "lat": "6",
+      "E": "0.25",
+      "D": "24",
+      "P": "5"
+    },
+    "binokl": {
+      "root": "binokl",
+      "k": "二ᴮ镜",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "18",
+      "lat": "6",
+      "E": "0.3333",
+      "D": "18",
+      "P": "5"
+    },
+    "kopaifer": {
+      "root": "kopaifer",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "8",
+      "E": "1.1429",
+      "D": "7",
+      "P": "-0.336"
+    },
+    "karagan": {
+      "root": "karagan",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    },
+    "himene": {
+      "root": "himene",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "sparti": {
+      "root": "sparti",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "cercid": {
+      "root": "cercid",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "delonik": {
+      "root": "delonik",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    },
+    "eritren": {
+      "root": "eritren",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    },
+    "kolute": {
+      "root": "kolute",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "sofor": {
+      "root": "sofor",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "5",
+      "E": "0.7143",
+      "D": "7",
+      "P": "-0.207"
+    }
+  },
+  "expected_master_classification": {
+    "pterokarp": "piv",
+    "dipterokarp": "piv",
+    "tragant": "pejvo",
+    "monokl": "pejvo",
+    "binokl": "pejvo",
+    "kopaifer": "piv",
+    "karagan": "piv",
+    "himene": "piv",
+    "sparti": "piv",
+    "cercid": "piv",
+    "delonik": "piv",
+    "eritren": "piv",
+    "kolute": "piv",
+    "sofor": "piv"
+  },
+  "verification_controls": {
+    "kopaiv": "脂ᴷⱽ",
+    "spam": "废ˢ",
+    "simpati": "亲ˢ",
+    "trap": "菱ᵀ",
+    "bas^o": "蕉ᴮˢ̂",
+    "simetri": "称ˢ",
+    "gum": "胶ᴳᴹ",
+    "genist": "豆ᴳᴺ",
+    "bau^hini": "豆ᴮ",
+    "der": "豆ᴰᴿ",
+    "iz": "化",
+    "fab": "豆",
+    "gus^": "豆ᴳ",
+    "legumen": "豆ᴸ",
+    "pter": "翅",
+    "frukt": "果",
+    "mono": "单",
+    "spegul": "镜",
+    "karp": "鲤",
+    "but": "培",
+    "robini": "木ᴿᴵ",
+    "sarak": "木ˢᴿ",
+    "anagir": "木ᴬᴺ",
+    "cezalpini": "木ᶜᶻ",
+    "dalbergi": "木ᴰᴮ",
+    "hematoksil": "木ᴴᵀ",
+    "makeri": "木ᴹᴷ",
+    "miroksil": "木ᴹᴵᴿ",
+    "tipuan": "木ᵀᴵ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 3731,
+      "learner_rendered_head": "binokl/o⟦镜ᴮ/o⟧",
+      "academic_rendered_head": "binokl/o⟦镜ᴮ/o⟧"
+    },
+    {
+      "line": 26029,
+      "learner_rendered_head": "monokl/o⟦镜ᴹ/o⟧",
+      "academic_rendered_head": "monokl/o⟦镜ᴹ/o⟧"
+    },
+    {
+      "line": 40967,
+      "learner_rendered_head": "tragant/a gum/o⟦草ᵀ/a 胶ᴳᴹ/o⟧",
+      "academic_rendered_head": "tragant/a gum/o⟦草ᵀ/a 胶ᴳᴹ/o⟧"
+    },
+    {
+      "line": 46259,
+      "learner_rendered_head": "cercid/o⟦木ᶜᴿ/o⟧",
+      "academic_rendered_head": "cercid/o⟦木ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46592,
+      "learner_rendered_head": "delonik/o⟦木ᴰᴷ/o⟧",
+      "academic_rendered_head": "delonik/o⟦木ᴰᴷ/o⟧"
+    },
+    {
+      "line": 46807,
+      "learner_rendered_head": "dipterokarp/o⟦木ᴰᵀ/o⟧",
+      "academic_rendered_head": "dipterokarp/o⟦木ᴰᵀ/o⟧"
+    },
+    {
+      "line": 46808,
+      "learner_rendered_head": "dipterokarp/ac/oj⟦木ᴰᵀ/科ᴬ/oj⟧",
+      "academic_rendered_head": "dipterokarp/ac/oj⟦木ᴰᵀ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 47374,
+      "learner_rendered_head": "eritren/o⟦木ᴱᴺ/o⟧",
+      "academic_rendered_head": "eritren/o⟦木ᴱᴺ/o⟧"
+    },
+    {
+      "line": 48998,
+      "learner_rendered_head": "himene/o⟦木ᴴᴹ/o⟧",
+      "academic_rendered_head": "himene/o⟦木ᴴᴹ/o⟧"
+    },
+    {
+      "line": 50011,
+      "learner_rendered_head": "karagan/o⟦木ᴷᴬᴿ/o⟧",
+      "academic_rendered_head": "karagan/o⟦木ᴷᴬᴿ/o⟧"
+    },
+    {
+      "line": 50573,
+      "learner_rendered_head": "kolute/o⟦木ᴷᴼ/o⟧",
+      "academic_rendered_head": "kolute/o⟦木ᴷᴼ/o⟧"
+    },
+    {
+      "line": 50780,
+      "learner_rendered_head": "kopaifer/o⟦木ᴷᴼᴾ/o⟧",
+      "academic_rendered_head": "kopaifer/o⟦木ᴷᴼᴾ/o⟧"
+    },
+    {
+      "line": 54027,
+      "learner_rendered_head": "pterokarp/o⟦木ᴾᴱ/o⟧",
+      "academic_rendered_head": "pterokarp/o⟦木ᴾᴱ/o⟧"
+    },
+    {
+      "line": 55189,
+      "learner_rendered_head": "sofor/o⟦木ˢᶠ/o⟧",
+      "academic_rendered_head": "sofor/o⟦木ˢᶠ/o⟧"
+    },
+    {
+      "line": 55273,
+      "learner_rendered_head": "sparti/o⟦木ˢᴬ/o⟧",
+      "academic_rendered_head": "sparti/o⟦木ˢᴬ/o⟧"
+    },
+    {
+      "line": 56342,
+      "learner_rendered_head": "tragant/o⟦草ᵀ/o⟧",
+      "academic_rendered_head": "tragant/o⟦草ᵀ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "翅果o": {
+      "fixed": "pterfrukto",
+      "current": "pterokarpo"
+    },
+    "二ᴰᴵ翅果o": {
+      "fixed": "dipterfrukto",
+      "current": "dipterokarpo"
+    },
+    "单镜o": {
+      "fixed": "monospegulo",
+      "current": "monoklo"
+    },
+    "二ᴮ镜o": {
+      "fixed": "bispegulo",
+      "current": "binoklo"
+    }
+  },
+  "decision_history": [
+    "7月10日に镜で共用した monokl と binokl に、片眼と両眼の違いを加える。11月14日の初回点検で木を支持した pterokarp は、語源と実の形を評価し直した。語源上の構成を漢字に示しても、辞書の語根分解は保つ。",
+    "マメ科18属のうち、莢や種子が目立つ9属で豆を共用する。豆は莢も表し、食用を示さない。残る9属は樹木の姿や材、花、樹脂などの手掛かりを引き続き木で表す。",
+    "simpati＝亲ˢ は好感を抱かせる形容詞の用法もある。共ˢ情 は引き続き比較し、今回は変更しない。",
+    "同じ表記は新版と固定旧版で読み分ける。翅果o は pterokarpo と pterfrukto、二ᴰᴵ翅果o は dipterokarpo と dipterfrukto、单镜o は monoklo と monospegulo、二ᴮ镜o は binoklo と bispegulo の順。"
+  ],
+  "retired_identifiers": {
+    "pterokarp": {
+      "k": "木",
+      "id": "pe",
+      "band": "piv",
+      "F": 1,
+      "P": -0.968
+    },
+    "dipterokarp": {
+      "k": "木",
+      "id": "dt",
+      "band": "piv",
+      "F": 1,
+      "P": -1.118
+    },
+    "tragant": {
+      "k": "草",
+      "id": "t",
+      "band": "pejvo",
+      "F": 1,
+      "P": -0.026
+    },
+    "monokl": {
+      "k": "镜",
+      "id": "m",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "binokl": {
+      "k": "镜",
+      "id": "b",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "kopaifer": {
+      "k": "木",
+      "id": "kop",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "karagan": {
+      "k": "木",
+      "id": "kar",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    },
+    "himene": {
+      "k": "木",
+      "id": "hm",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "sparti": {
+      "k": "木",
+      "id": "sa",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "cercid": {
+      "k": "木",
+      "id": "cr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "delonik": {
+      "k": "木",
+      "id": "dk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    },
+    "eritren": {
+      "k": "木",
+      "id": "en",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    },
+    "kolute": {
+      "k": "木",
+      "id": "ko",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "sofor": {
+      "k": "木",
+      "id": "sf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "木ᴾᴱ": "pterokarp",
+    "木ᴰᵀ": "dipterokarp",
+    "草ᵀ": "tragant",
+    "镜ᴹ": "monokl",
+    "镜ᴮ": "binokl",
+    "木ᴷᴼᴾ": "kopaifer",
+    "木ᴷᴬᴿ": "karagan",
+    "木ᴴᴹ": "himene",
+    "木ˢᴬ": "sparti",
+    "木ᶜᴿ": "cercid",
+    "木ᴰᴷ": "delonik",
+    "木ᴱᴺ": "eritren",
+    "木ᴷᴼ": "kolute",
+    "木ˢᶠ": "sofor"
+  },
+  "edition_proofs": [
+    {
+      "line": 3731,
+      "learner_rendered_head": "binokl/o⟦二ᴮ镜/o⟧",
+      "academic_rendered_head": "binokl/o⟦二ᴮ镜/o⟧"
+    },
+    {
+      "line": 26029,
+      "learner_rendered_head": "monokl/o⟦单镜/o⟧",
+      "academic_rendered_head": "monokl/o⟦单镜/o⟧"
+    },
+    {
+      "line": 40967,
+      "learner_rendered_head": "tragant/a gum/o⟦胶ᵀ/a 胶ᴳᴹ/o⟧",
+      "academic_rendered_head": "tragant/a gum/o⟦胶ᵀ/a 胶ᴳᴹ/o⟧"
+    },
+    {
+      "line": 46259,
+      "learner_rendered_head": "cercid/o⟦豆ᶜᴿ/o⟧",
+      "academic_rendered_head": "cercid/o⟦豆ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46592,
+      "learner_rendered_head": "delonik/o⟦豆ᴰᴸ/o⟧",
+      "academic_rendered_head": "delonik/o⟦豆ᴰᴸ/o⟧"
+    },
+    {
+      "line": 46807,
+      "learner_rendered_head": "dipterokarp/o⟦二ᴰᴵ翅果/o⟧",
+      "academic_rendered_head": "dipterokarp/o⟦二ᴰᴵ翅果/o⟧"
+    },
+    {
+      "line": 46808,
+      "learner_rendered_head": "dipterokarp/ac/oj⟦二ᴰᴵ翅果/科ᴬ/oj⟧",
+      "academic_rendered_head": "dipterokarp/ac/oj⟦二ᴰᴵ翅果/科ᴬ/oj⟧"
+    },
+    {
+      "line": 47374,
+      "learner_rendered_head": "eritren/o⟦豆ᴱ/o⟧",
+      "academic_rendered_head": "eritren/o⟦豆ᴱ/o⟧"
+    },
+    {
+      "line": 48998,
+      "learner_rendered_head": "himene/o⟦豆ᴴᴹ/o⟧",
+      "academic_rendered_head": "himene/o⟦豆ᴴᴹ/o⟧"
+    },
+    {
+      "line": 50011,
+      "learner_rendered_head": "karagan/o⟦豆ᴷᴳ/o⟧",
+      "academic_rendered_head": "karagan/o⟦豆ᴷᴳ/o⟧"
+    },
+    {
+      "line": 50573,
+      "learner_rendered_head": "kolute/o⟦豆ᴷᴼ/o⟧",
+      "academic_rendered_head": "kolute/o⟦豆ᴷᴼ/o⟧"
+    },
+    {
+      "line": 50780,
+      "learner_rendered_head": "kopaifer/o⟦豆ᴷᴾ/o⟧",
+      "academic_rendered_head": "kopaifer/o⟦豆ᴷᴾ/o⟧"
+    },
+    {
+      "line": 54027,
+      "learner_rendered_head": "pterokarp/o⟦翅果/o⟧",
+      "academic_rendered_head": "pterokarp/o⟦翅果/o⟧"
+    },
+    {
+      "line": 55189,
+      "learner_rendered_head": "sofor/o⟦豆ˢᶠ/o⟧",
+      "academic_rendered_head": "sofor/o⟦豆ˢᶠ/o⟧"
+    },
+    {
+      "line": 55273,
+      "learner_rendered_head": "sparti/o⟦豆ˢᴾ/o⟧",
+      "academic_rendered_head": "sparti/o⟦豆ˢᴾ/o⟧"
+    },
+    {
+      "line": 56342,
+      "learner_rendered_head": "tragant/o⟦胶ᵀ/o⟧",
+      "academic_rendered_head": "tragant/o⟦胶ᵀ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "pterokarp": "属名のギリシャ語の pteron（翼）と karpos（果実）を翅・果に対応させ、翼のある果実を表す。魚の karp＝鲤 とは区別する。",
+    "dipterokarp": "二つの翼がある果実から、数の di-＝二ᴰᴵ と翅果を組み合わせる。フタバガキ属とマメ科の pterokarp は別属。",
+    "tragant": "トラガントゴムを表す。草よりも物質の性質が伝わる gum＝胶ᴳᴹ と共用し、上付きᵀは保つ。traganta gumo の各語にも対応させる。",
+    "monokl": "片眼鏡。mono- に单、片目用の光学器具に镜を当て、binokl と対にする。",
+    "binokl": "両眼用の眼鏡・双眼鏡。数を示す bi- の二ᴮと、光学器具を示す镜を組み合わせる。",
+    "kopaifer": "コパイバノキ属には丸い実に黒い種子と橙色の仮種皮が目立つ種があり、中国名の香漆豆属とも結び付く。樹脂 kopaiv＝脂ᴷⱽ と区別する。",
+    "karagan": "ムレスズメ属。細長い円筒形の莢（さや）が特徴で、熟すと開いて種子を飛ばす種もある。",
+    "himene": "Hymenaea 属。硬い莢と、食用にもなる種子の周りの果肉が特徴。中国名の孪叶豆属にも豆を含む。",
+    "sparti": "レダマ属。熟した莢が二つに裂け、らせん状に巻く様子が手掛かり。genist＝豆ᴳᴺともそろう。",
+    "cercid": "ハナズオウ属。平たい莢が長く残る。莢の形は、属名の由来とされる織機の杼（ひ）を思い出す手掛かりにもなる。",
+    "delonik": "ホウオウボク属。多数の種子を収める長く平たい丈夫な莢が目立つ。",
+    "eritren": "デイゴ属。種子の間でくびれる莢や、豆らしい形・色の種子が目立つ種類がある。",
+    "kolute": "Colutea 属。薄い莢が袋のように膨らむ。別名 vezikarbusto とも結び付く。",
+    "sofor": "クララ属。円柱形の莢が特徴で、数珠のように種子の間がくびれる種類もある。"
+  },
+  "references": {
+    "kopaifer・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331514-2/general-information",
+    "karagan・長居植物園": "https://zukan.nagai-park.jp/official/20230421170843/",
+    "himene・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A22635-1/general-information",
+    "sparti・California Invasive Plant Council": "https://www.cal-ipc.org/resources/library/publications/ipcw/report79/",
+    "cercid・国際樹木学会": "https://www.treesandshrubsonline.org/articles/cercis/",
+    "delonik・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30339041-2/general-information",
+    "eritren・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30007957-2/general-information",
+    "kolute・Flora of China": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=107734",
+    "sofor・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30012214-2/general-information"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_resin_iz_20261220.json": "ed2a856d487499a781c15cc3e10d5dad5376f6b29900177f150f15035e97af2f"
+  },
+  "reserved_component_identifiers": {}
+}

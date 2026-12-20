@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 336件
+【草】 335件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -77,7 +77,6 @@
   salikari       草ˢᴬᴸᴵ      F=1     pejvo   
   sisirinki      草ˢᴵˢ       F=1     pejvo   
   stau^d         草ˢᵁ̆       F=1     pejvo   
-  tragant        草ᵀ         F=1     pejvo   
   valerian       草ⱽᴬ        F=1     pejvo   
   ciper          草ᶜᴾ        F=2     piv     【植】カヤツリグサ属
   eritre         草ᴱᵀ        F=2     piv     
@@ -338,7 +337,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 232件
+【木】 221件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -422,20 +421,16 @@
   cikas          木ᶜᴷ        F=1     piv     
   celtid         木ᶜᴸ        F=1     piv     
   cinamom        木ᶜᴺ        F=1     piv     
-  cercid         木ᶜᴿ        F=1     piv     
   celastr        木ᶜᵀ        F=1     piv     
   cezalpini      木ᶜᶻ        F=1     piv     
   dalbergi       木ᴰᴮ        F=1     piv     
-  delonik        木ᴰᴷ        F=1     piv     
   dileni         木ᴰᴸ        F=1     piv     
   damar          木ᴰᴹ        F=1     piv     
   dipterik       木ᴰᴾ        F=1     piv     
   drimis         木ᴰᴿ        F=1     piv     
-  dipterokarp    木ᴰᵀ        F=1     piv     
   duri           木ᴰᵁ        F=1     piv     
   eritroksil     木ᴱᴷ        F=1     piv     
   empetr         木ᴱᴹ        F=1     piv     
-  eritren        木ᴱᴺ        F=1     piv     
   epakrid        木ᴱᴾ        F=1     piv     
   ereti          木ᴱᴿ        F=1     piv     
   eskul          木ᴱˢ        F=1     piv     
@@ -455,7 +450,6 @@
   heve           木ᴴ         F=1     piv     
   hikori         木ᴴᴷ        F=1     piv     
   hamamelid      木ᴴᴸ        F=1     piv     
-  himene         木ᴴᴹ        F=1     piv     
   hipoman        木ᴴᴺ        F=1     piv     
   hipofe         木ᴴᴾ        F=1     piv     
   hur            木ᴴᴿ        F=1     piv     
@@ -469,7 +463,6 @@
   kvasi          木ᴷᴬ        F=1     piv     
   kalitris       木ᴷᴬᴸ       F=1     piv     
   kalam          木ᴷᴬᴸᴬ      F=1     piv     
-  karagan        木ᴷᴬᴿ       F=1     piv     
   kaskaril       木ᴷᴬˢᴷ      F=1     piv     
   katalp         木ᴷᴬᵀ       F=1     piv     
   kazuaren       木ᴷᴬᶻ       F=1     piv     
@@ -485,11 +478,9 @@
   klerodendr     木ᴷᴸᴱᴿ      F=1     piv     
   kumar          木ᴷᴹ        F=1     piv     
   kalun          木ᴷᴺ        F=1     piv     
-  kolute         木ᴷᴼ        F=1     piv     
   kokolob        木ᴷᴼᴷ       F=1     piv     
   kombret        木ᴷᴼᴹ       F=1     piv     
   komifor        木ᴷᴼᴹᴵ      F=1     piv     
-  kopaifer       木ᴷᴼᴾ       F=1     piv     
   krescenti      木ᴷᴿᴱ       F=1     piv     
   ksiloste       木ᴷˢᴵ       F=1     piv     
   karite         木ᴷᵀ        F=1     piv     
@@ -527,7 +518,6 @@
   palisandr      木ᴾᴬᴸ       F=1     piv     
   pistaci        木ᴾᶜ        F=1     piv     
   podokarp       木ᴾᴰ        F=1     piv     
-  pterokarp      木ᴾᴱ        F=1     piv     
   pajen          木ᴾᴶ        F=1     piv     
   pilokarp       木ᴾᴷ        F=1     piv     
   palakvi        木ᴾᴸ        F=1     piv     
@@ -543,12 +533,10 @@
   rusk           木ᴿˢ        F=1     piv     
   rambutan       木ᴿᵀ        F=1     piv     
   ravenal        木ᴿⱽ        F=1     piv     
-  sparti         木ˢᴬ        F=1     piv     
   santal         木ˢᴬᴺ       F=1     piv     
   sorbus         木ˢᴮ        F=1     piv     
   sapind         木ˢᴰ        F=1     piv     
   semekarp       木ˢᴱ        F=1     piv     
-  sofor          木ˢᶠ        F=1     piv     
   skin           木ˢᴷ        F=1     piv     
   sterkuli       木ˢᴸ        F=1     piv     
   simarub        木ˢᴹ        F=1     piv     
@@ -1038,6 +1026,55 @@
   tremel         茸ᵀᴹ        F=1     piv     
   volvariel      茸ⱽᴸ        F=1     piv     
 
+【豆】 47件
+  fab            豆          F=9     basic   
+  fazeol         豆ᶠᶻ        F=3     basic   
+  latir          豆ᴸᵀ        F=5     pejvo   
+  astragal       豆ᴬ         F=1     pejvo   
+  citiz          豆ᶜ         F=1     pejvo   
+  desmodi        豆ᴰ         F=1     pejvo   
+  gus^           豆ᴳ         F=1     pejvo   
+  genist         豆ᴳᴺ        F=1     pejvo   
+  hedisar        豆ᴴ         F=1     pejvo   
+  indigofer      豆ᴵ         F=1     pejvo   
+  kiker          豆ᴷ         F=1     pejvo   
+  kampec^        豆ᴷᴹ        F=1     pejvo   
+  legumen        豆ᴸ         F=1     pejvo   
+  lent           豆ᴸᴺ        F=1     pejvo   
+  lupen          豆ᴸᴾ        F=1     pejvo   
+  leguminoz      豆ᴸᶻ        F=1     pejvo   
+  melilot        豆ᴹ         F=1     pejvo   
+  onobrik        豆ᴼ         F=1     pejvo   
+  uleks          豆ᵁ         F=1     pejvo   
+  vistari        豆ⱽ         F=1     pejvo   
+  visteri        豆ⱽᴱ        F=1     pejvo   
+  antilid        豆ᴬᴺ        F=1     piv     
+  apios          豆ᴬᴾ        F=1     piv     
+  azuki          豆ᴬᶻ        F=1     piv     
+  bau^hini       豆ᴮ         F=1     piv     
+  cercid         豆ᶜᴿ        F=1     piv     
+  delonik        豆ᴰᴸ        F=1     piv     
+  der            豆ᴰᴿ        F=1     piv     
+  eritren        豆ᴱ         F=1     piv     
+  fenugrek       豆ᶠᴺ        F=1     piv     
+  fazeolus       豆ᶠˢ        F=1     piv     
+  galg           豆ᴳᴸ        F=1     piv     
+  himene         豆ᴴᴹ        F=1     piv     
+  hedizar        豆ᴴᶻ        F=1     piv     
+  karagan        豆ᴷᴳ        F=1     piv     
+  klitori        豆ᴷᴸ        F=1     piv     
+  kolute         豆ᴷᴼ        F=1     piv     
+  kopaifer       豆ᴷᴾ        F=1     piv     
+  koronil        豆ᴷᴿ        F=1     piv     
+  krotalari      豆ᴷᵀ        F=1     piv     
+  ononid         豆ᴼᴺ        F=1     piv     
+  skorpiur       豆ˢ         F=1     piv     
+  sofor          豆ˢᶠ        F=1     piv     
+  sparti         豆ˢᴾ        F=1     piv     
+  trigonel       豆ᵀ         F=1     piv     
+  vign           豆ⱽᴳ        F=1     piv     
+  voandze        豆ⱽᴺ        F=1     piv     
+
 【菌】 41件
   fung           菌          F=42    basic   
   bakteri        菌ᴮ         F=36    basic   
@@ -1080,46 +1117,6 @@
   umbilikari     菌ᵁᴹ        F=1     piv     
   ustilag        菌ᵁᵀ        F=1     piv     
   verticili      菌ⱽ         F=1     piv     
-
-【豆】 38件
-  fab            豆          F=9     basic   
-  fazeol         豆ᶠᶻ        F=3     basic   
-  latir          豆ᴸᵀ        F=5     pejvo   
-  astragal       豆ᴬ         F=1     pejvo   
-  citiz          豆ᶜ         F=1     pejvo   
-  desmodi        豆ᴰ         F=1     pejvo   
-  gus^           豆ᴳ         F=1     pejvo   
-  genist         豆ᴳᴺ        F=1     pejvo   
-  hedisar        豆ᴴ         F=1     pejvo   
-  indigofer      豆ᴵ         F=1     pejvo   
-  kiker          豆ᴷ         F=1     pejvo   
-  kampec^        豆ᴷᴹ        F=1     pejvo   
-  legumen        豆ᴸ         F=1     pejvo   
-  lent           豆ᴸᴺ        F=1     pejvo   
-  lupen          豆ᴸᴾ        F=1     pejvo   
-  leguminoz      豆ᴸᶻ        F=1     pejvo   
-  melilot        豆ᴹ         F=1     pejvo   
-  onobrik        豆ᴼ         F=1     pejvo   
-  uleks          豆ᵁ         F=1     pejvo   
-  vistari        豆ⱽ         F=1     pejvo   
-  visteri        豆ⱽᴱ        F=1     pejvo   
-  antilid        豆ᴬᴺ        F=1     piv     
-  apios          豆ᴬᴾ        F=1     piv     
-  azuki          豆ᴬᶻ        F=1     piv     
-  bau^hini       豆ᴮ         F=1     piv     
-  der            豆ᴰᴿ        F=1     piv     
-  fenugrek       豆ᶠᴺ        F=1     piv     
-  fazeolus       豆ᶠˢ        F=1     piv     
-  galg           豆ᴳᴸ        F=1     piv     
-  hedizar        豆ᴴᶻ        F=1     piv     
-  klitori        豆ᴷᴸ        F=1     piv     
-  koronil        豆ᴷᴿ        F=1     piv     
-  krotalari      豆ᴷᵀ        F=1     piv     
-  ononid         豆ᴼᴺ        F=1     piv     
-  skorpiur       豆ˢ         F=1     piv     
-  trigonel       豆ᵀ         F=1     piv     
-  vign           豆ⱽᴳ        F=1     piv     
-  voandze        豆ⱽᴺ        F=1     piv     
 
 【鼠】 37件
   mus            鼠          F=15    basic   
@@ -2143,16 +2140,6 @@
   transpon       转ᵀˢ        F=4     pejvo   
   relaj          转ᴿᴱ        F=1     pejvo   
 
-【镜】 8件
-  spegul         镜          F=22    basic   
-  lupe           镜ᴸ         F=1     basic   
-  skop           镜ˢᴷ        F=89    sci     
-  lens           镜ᴸᴺ        F=16    pejvo   
-  lorn           镜ᴸᴿ        F=3     pejvo   
-  reflektor      镜ᴿ         F=2     pejvo   
-  binokl         镜ᴮ         F=1     pejvo   
-  monokl         镜ᴹ         F=1     pejvo   
-
 【鸦】 8件
   korv           鸦          F=7     basic   
   kornik         鸦ᴷᴺ        F=3     basic   
@@ -2486,6 +2473,15 @@
   tuberkul       结ᵀ         F=7     pejvo   
   komisur        结ᴷᴹ        F=1     pejvo   
   ligatur        结ᴸᵀ        F=2     piv     【医】結紮(結紮糸)
+
+【胶】 7件
+  glu            胶          F=32    basic   
+  gum            胶ᴳᴹ        F=19    basic   
+  kaŭĉuk         胶ᴷ         F=17    basic   
+  koloid         胶ᴷᴸ        F=5     pejvo   
+  aglutin        胶ᴬ         F=3     pejvo   
+  mastik         胶ᴹ         F=3     pejvo   
+  tragant        胶ᵀ         F=1     pejvo   
 
 【蝇】 7件
   muŝ            蝇          F=20    basic   
@@ -2932,14 +2928,6 @@
   jejun          肠ᴶ         F=1     pejvo   
   mortadel       肠ᴹ         F=1     piv     
 
-【胶】 6件
-  glu            胶          F=32    basic   
-  gum            胶ᴳᴹ        F=19    basic   
-  kaŭĉuk         胶ᴷ         F=17    basic   
-  koloid         胶ᴷᴸ        F=5     pejvo   
-  aglutin        胶ᴬ         F=3     pejvo   
-  mastik         胶ᴹ         F=3     pejvo   
-
 【论】 6件
   diskut         论          F=18    basic   
   teori          论ᵀ         F=25    basic   
@@ -2971,6 +2959,14 @@
   adapt          适ᴬ         F=9     basic   
   akomod         适ᴬᴷ        F=3     pejvo   
   adekvat        适ᴬᴰ        F=1     pejvo   
+
+【镜】 6件
+  spegul         镜          F=22    basic   
+  lupe           镜ᴸ         F=1     basic   
+  skop           镜ˢᴷ        F=89    sci     
+  lens           镜ᴸᴺ        F=16    pejvo   
+  lorn           镜ᴸᴿ        F=3     pejvo   
+  reflektor      镜ᴿ         F=2     pejvo   
 
 【鸽】 6件
   kolomb         鸽          F=22    basic   
