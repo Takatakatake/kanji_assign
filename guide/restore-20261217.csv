@@ -1490,6 +1490,7 @@ cistopterid,羊齿ᶜˢ,0
 pteraspidmorf,翅甲形ᴹ,0
 pteropod,翅足ᴾᴼ,0
 pteraspidmorf,翼甲形ᴹ,0
+orelstrig,耳猫头鹰,0
 pubi,耻骨ᴾᴵ,0
 enterit,肠ᴱ炎ᵀ,0
 enteralgi,肠ᴱ痛ᴬ,0
@@ -2849,6 +2850,7 @@ flakurti,果ᶠᴸ,0
 framb,果ᶠᴹ,0
 fruktolog,果学家,0
 fruktoz,果糖ᴼ,0
+nikte,枭ᴺᴷ,0
 skafald,架ˢᴷ,0
 ĉarpent,架ᶜ̂,0
 kameciparis,柏ᴷᴹ,0
@@ -4125,7 +4127,9 @@ proverbolog,谚学家,0
 spektrometr,谱计ᴹ,0
 spektrograf,谱记ᴳ,0
 sparti,豆ˢᴾ,0
+sarak,豆ˢᴿ,0
 sofor,豆ˢᶠ,0
+anagir,豆ᴬᴳ,0
 antilid,豆ᴬᴺ,0
 apios,豆ᴬᴾ,0
 azuki,豆ᴬᶻ,0
@@ -4261,6 +4265,7 @@ barit,重晶石,0
 lami,野芝麻,0
 vici,野豌豆,0
 alektor,野鸡ᴬ,0
+koturn,野鸡ᴷ,0
 poliplektr,野鸡ᴾ,0
 tetra,野鸡ᵀ,0
 urogal,野鸡ᵁ,0
@@ -4904,6 +4909,7 @@ surogat,代ˢ,0
 era,代ᴱ,0
 generaci,代ᴳ,0
 pronom,代ᴾ,0
+pronom,代名,0
 algebr,代数,0
 metabol,代谢,0
 edikt,令ᴱ,0
@@ -5179,6 +5185,7 @@ oficir,军官,0
 kep,军帽,0
 furier,军需,0
 kolĥoz,农社,0
+agrikultur,农耕,0
 pesticid,农药,0
 diadem,冠ᴰ,0
 mitr,冠ᴹ,0
@@ -5511,6 +5518,7 @@ homo,同ᴴ,0
 ident,同ᴵ,0
 unison,同ᵁ,0
 homotop,同伦,0
+unison,同声,0
 gej,同性,0
 simultan,同时,0
 komplic,同谋,0
@@ -6621,6 +6629,8 @@ jujub,枣ᴶ,0
 zizif,枣ᶻ,0
 pistol,枪ᴾ,0
 negund,枫ᴺ,0
+noktu,枭ᴺ,0
+otus,枭ᴼ,0
 stabl,架ˢ,0
 trus,架ᵀ,0
 stip,柄ˢ,0
@@ -6692,6 +6702,7 @@ deklinaci,格ᴰ,0
 latis,格ᴸ,0
 maksim,格言,0
 laŭr,桂ᴸ,0
+cinamom,桂ᶜ,0
 fram,框ᶠ,0
 arkiv,档ᴬ,0
 briĝ,桥牌,0
@@ -8374,6 +8385,7 @@ kiker,豆ᴷ,0
 legumen,豆ᴸ,0
 melilot,豆ᴹ,0
 onobrik,豆ᴼ,0
+robini,豆ᴿ,0
 trigonel,豆ᵀ,0
 uleks,豆ᵁ,0
 citiz,豆ᶜ,0
@@ -10091,6 +10103,7 @@ branĉ,枝,0
 daktil,枣,0
 fusil,枪,0
 acer,枫,0
+strig,枭,0
 velk,枯,0
 rak,架,0
 ans,柄,0

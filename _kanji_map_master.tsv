@@ -2168,7 +2168,7 @@ content	princip	则
 content	profesor	授
 content	program	程
 content	projekt	案
-content	pronom	代
+content	pronom	代名
 content	prosper	荣
 content	proverb	谚
 content	provinc	省
@@ -2638,7 +2638,7 @@ content	stamen	雄蕊
 content	start	起
 content	sterk	粪
 content	ŝtip	木块
-content	strig	猫头鹰
+content	strig	枭
 content	strut	鸵
 content	substanc	质
 content	subtil	精细
@@ -3691,7 +3691,7 @@ pejvo	rar	稀
 pejvo	hermafrodit	两ᴴ性ᴬᶠ
 pejvo	servut	役
 pejvo	fosili	化石
-pejvo	agrikultur	农
+pejvo	agrikultur	农耕
 pejvo	obtuz	钝
 pejvo	glim	云母
 pejvo	ekstaz	醉
@@ -5723,7 +5723,7 @@ content	vokoid	元
 content	klip	夹
 content	pund	镑
 content	pleu^r	胸膜
-content	unison	同
+content	unison	同声
 content	apopleksi	卒中
 content	stret	窄
 content	amfibrak	短长短
@@ -6679,7 +6679,7 @@ piv	amirid	木
 piv	amofil	禾
 piv	amom	姜
 piv	ampelopraz	葱
-piv	anagir	木
+piv	anagir	豆
 piv	anakond	蛇
 piv	anamirt	木
 piv	anarik	鱼
@@ -6807,7 +6807,7 @@ piv	cerast	蛇
 piv	cerasti	草
 piv	ceratofil	草
 piv	ceratoni	角豆
-piv	cercid	豆
+piv	cercid	木
 piv	cercidifil	木
 piv	cerkari	虫
 piv	certi	鸟
@@ -6822,7 +6822,7 @@ piv	cimbalari	草
 piv	cimbidi	兰
 piv	cimbopogon	香茅
 piv	cimicifug	草
-piv	cinamom	木
+piv	cinamom	桂
 piv	cinar	草
 piv	cinerari	菊
 piv	cinodont	禾
@@ -7122,7 +7122,7 @@ piv	kokolob	木
 piv	kokotrau^st	雀
 piv	kolibi	茸
 piv	kolokazi	芋
-piv	kolute	豆
+piv	kolute	木
 piv	kombret	木
 piv	kombu	藻
 piv	komelin	草
@@ -7311,7 +7311,7 @@ piv	nepa	虫
 piv	nepent	草
 piv	nepet	草
 piv	nereid	虫
-piv	nikte	鸟
+piv	nikte	枭
 piv	nitel	藻
 piv	nopal	草
 piv	notonekt	虫
@@ -7449,7 +7449,7 @@ piv	reum	草
 piv	rinant	草
 piv	rizokarp	菌
 piv	ro	木
-piv	robini	木
+piv	robini	豆
 piv	robur	橡
 piv	rokcel	菌
 piv	rubetr	鸟
@@ -7472,7 +7472,7 @@ piv	sansevier	草
 piv	sapind	木
 piv	saponari	草
 piv	saraceni	草
-piv	sarak	木
+piv	sarak	豆
 piv	sarkopt	虫
 piv	sasafras	木
 piv	sature	草
@@ -7523,7 +7523,7 @@ piv	somateri	鸭
 piv	sonk	菊
 piv	sorbus	木
 piv	spargani	草
-piv	sparti	豆
+piv	sparti	木
 piv	spatang	海胆
 piv	spergul	草
 piv	spergulari	草
@@ -8279,7 +8279,7 @@ piv	kondor	鸟
 piv	ibis	鸟
 piv	guf	鸟
 piv	hipsipet	鸟
-piv	koturn	鸟
+piv	koturn	野鸡
 piv	ugvis	莺
 piv	ara	鹦
 piv	milv	鹰
@@ -10399,10 +10399,10 @@ content	mahoni	天竹
 content	majoran	香草
 content	miogal	地鼠
 content	mirh	香脂
-content	noktu	猫头鹰
+content	noktu	枭
 content	nufar	睡莲
 content	osmund	羊齿
-content	otus	猫头鹰
+content	otus	枭
 content	pac^ul	香草
 content	palinur	龙虾
 content	pentatom	臭虫

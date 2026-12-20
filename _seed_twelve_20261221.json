@@ -1,0 +1,1244 @@
+{
+  "release": "seed-twelve-20261221",
+  "approval": "フクロウの枭、種子から見直した豆と木、ウズラ・代名詞・斉唱・ニッケイ・農業の表記",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-21",
+  "changes": [
+    {
+      "root": "koturn",
+      "old_k": "鸟",
+      "new_k": "野鸡",
+      "old_disp": "鸟ᴷᴼᵀ",
+      "new_disp": "野鸡ᴷ",
+      "old_row": {
+        "root": "koturn",
+        "kanji": "鸟",
+        "id": "kot",
+        "id_super": "ᴷᴼᵀ",
+        "disp": "鸟ᴷᴼᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "koturn",
+        "kanji": "野鸡",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "野鸡ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "野鸡"
+      },
+      "new_id": "k",
+      "k_changed": true
+    },
+    {
+      "root": "pronom",
+      "old_k": "代",
+      "new_k": "代名",
+      "old_disp": "代ᴾ",
+      "new_disp": "代名",
+      "old_row": {
+        "root": "pronom",
+        "kanji": "代",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "代ᴾ",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "代"
+      },
+      "new_row": {
+        "root": "pronom",
+        "kanji": "代名",
+        "id": "",
+        "id_super": "",
+        "disp": "代名",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "代名"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "unison",
+      "old_k": "同",
+      "new_k": "同声",
+      "old_disp": "同ᵁ",
+      "new_disp": "同声",
+      "old_row": {
+        "root": "unison",
+        "kanji": "同",
+        "id": "u",
+        "id_super": "ᵁ",
+        "disp": "同ᵁ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "同"
+      },
+      "new_row": {
+        "root": "unison",
+        "kanji": "同声",
+        "id": "",
+        "id_super": "",
+        "disp": "同声",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "同声"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "cinamom",
+      "old_k": "木",
+      "new_k": "桂",
+      "old_disp": "木ᶜᴺ",
+      "new_disp": "桂ᶜ",
+      "old_row": {
+        "root": "cinamom",
+        "kanji": "木",
+        "id": "cn",
+        "id_super": "ᶜᴺ",
+        "disp": "木ᶜᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "cinamom",
+        "kanji": "桂",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "桂ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "桂"
+      },
+      "new_id": "c",
+      "k_changed": true
+    },
+    {
+      "root": "agrikultur",
+      "old_k": "农",
+      "new_k": "农耕",
+      "old_disp": "农ᴬᴷ",
+      "new_disp": "农耕",
+      "old_row": {
+        "root": "agrikultur",
+        "kanji": "农",
+        "id": "ak",
+        "id_super": "ᴬᴷ",
+        "disp": "农ᴬᴷ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "农"
+      },
+      "new_row": {
+        "root": "agrikultur",
+        "kanji": "农耕",
+        "id": "",
+        "id_super": "",
+        "disp": "农耕",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "农耕"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anagir",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴬᴺ",
+      "new_disp": "豆ᴬᴳ",
+      "old_row": {
+        "root": "anagir",
+        "kanji": "木",
+        "id": "an",
+        "id_super": "ᴬᴺ",
+        "disp": "木ᴬᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "anagir",
+        "kanji": "豆",
+        "id": "ag",
+        "id_super": "ᴬᴳ",
+        "disp": "豆ᴬᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "ag",
+      "k_changed": true
+    },
+    {
+      "root": "sarak",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ˢᴿ",
+      "new_disp": "豆ˢᴿ",
+      "old_row": {
+        "root": "sarak",
+        "kanji": "木",
+        "id": "sr",
+        "id_super": "ˢᴿ",
+        "disp": "木ˢᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sarak",
+        "kanji": "豆",
+        "id": "sr",
+        "id_super": "ˢᴿ",
+        "disp": "豆ˢᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "sr",
+      "k_changed": true
+    },
+    {
+      "root": "robini",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᴿᴵ",
+      "new_disp": "豆ᴿ",
+      "old_row": {
+        "root": "robini",
+        "kanji": "木",
+        "id": "ri",
+        "id_super": "ᴿᴵ",
+        "disp": "木ᴿᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "robini",
+        "kanji": "豆",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "豆ᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "r",
+      "k_changed": true
+    },
+    {
+      "root": "sparti",
+      "old_k": "豆",
+      "new_k": "木",
+      "old_disp": "豆ˢᴾ",
+      "new_disp": "木ˢᴬ",
+      "old_row": {
+        "root": "sparti",
+        "kanji": "豆",
+        "id": "sp",
+        "id_super": "ˢᴾ",
+        "disp": "豆ˢᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_row": {
+        "root": "sparti",
+        "kanji": "木",
+        "id": "sa",
+        "id_super": "ˢᴬ",
+        "disp": "木ˢᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "sa",
+      "k_changed": true
+    },
+    {
+      "root": "kolute",
+      "old_k": "豆",
+      "new_k": "木",
+      "old_disp": "豆ᴷᴼ",
+      "new_disp": "木ᴷᴼ",
+      "old_row": {
+        "root": "kolute",
+        "kanji": "豆",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "豆ᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_row": {
+        "root": "kolute",
+        "kanji": "木",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "木ᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "ko",
+      "k_changed": true
+    },
+    {
+      "root": "cercid",
+      "old_k": "豆",
+      "new_k": "木",
+      "old_disp": "豆ᶜᴿ",
+      "new_disp": "木ᶜᴿ",
+      "old_row": {
+        "root": "cercid",
+        "kanji": "豆",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "豆ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_row": {
+        "root": "cercid",
+        "kanji": "木",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "木ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "cr",
+      "k_changed": true
+    },
+    {
+      "root": "strig",
+      "old_k": "猫头鹰",
+      "new_k": "枭",
+      "old_disp": "猫头鹰",
+      "new_disp": "枭",
+      "old_row": {
+        "root": "strig",
+        "kanji": "猫头鹰",
+        "id": "",
+        "id_super": "",
+        "disp": "猫头鹰",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "猫头鹰"
+      },
+      "new_row": {
+        "root": "strig",
+        "kanji": "枭",
+        "id": "",
+        "id_super": "",
+        "disp": "枭",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "枭"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "otus",
+      "old_k": "猫头鹰",
+      "new_k": "枭",
+      "old_disp": "猫头鹰ᴼ",
+      "new_disp": "枭ᴼ",
+      "old_row": {
+        "root": "otus",
+        "kanji": "猫头鹰",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "猫头鹰ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "猫头鹰"
+      },
+      "new_row": {
+        "root": "otus",
+        "kanji": "枭",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "枭ᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "枭"
+      },
+      "new_id": "o",
+      "k_changed": true
+    },
+    {
+      "root": "noktu",
+      "old_k": "猫头鹰",
+      "new_k": "枭",
+      "old_disp": "猫头鹰ᴺ",
+      "new_disp": "枭ᴺ",
+      "old_row": {
+        "root": "noktu",
+        "kanji": "猫头鹰",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "猫头鹰ᴺ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "猫头鹰"
+      },
+      "new_row": {
+        "root": "noktu",
+        "kanji": "枭",
+        "id": "n",
+        "id_super": "ᴺ",
+        "disp": "枭ᴺ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "枭"
+      },
+      "new_id": "n",
+      "k_changed": true
+    },
+    {
+      "root": "nikte",
+      "old_k": "鸟",
+      "new_k": "枭",
+      "old_disp": "鸟ᴺᴷ",
+      "new_disp": "枭ᴺᴷ",
+      "old_row": {
+        "root": "nikte",
+        "kanji": "鸟",
+        "id": "nk",
+        "id_super": "ᴺᴷ",
+        "disp": "鸟ᴺᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "nikte",
+        "kanji": "枭",
+        "id": "nk",
+        "id_super": "ᴺᴷ",
+        "disp": "枭ᴺᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "枭"
+      },
+      "new_id": "nk",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "koturn",
+    "pronom",
+    "unison",
+    "cinamom",
+    "agrikultur",
+    "anagir",
+    "sarak",
+    "robini",
+    "sparti",
+    "kolute",
+    "cercid",
+    "strig",
+    "otus",
+    "noktu",
+    "nikte"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "koturn": {
+      "root": "koturn",
+      "k": "野鸡",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "18",
+      "lat": "6",
+      "E": "0.3333",
+      "D": "18",
+      "P": "5"
+    },
+    "pronom": {
+      "root": "pronom",
+      "k": "代名",
+      "band": "basic",
+      "br": "0",
+      "F": "6",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "-1.010"
+    },
+    "unison": {
+      "root": "unison",
+      "k": "同声",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "13",
+      "lat": "6",
+      "E": "0.4615",
+      "D": "13",
+      "P": "0.063"
+    },
+    "cinamom": {
+      "root": "cinamom",
+      "k": "桂",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "0.097"
+    },
+    "agrikultur": {
+      "root": "agrikultur",
+      "k": "农耕",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "-0.379"
+    },
+    "anagir": {
+      "root": "anagir",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "sarak": {
+      "root": "sarak",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "5",
+      "E": "0.7143",
+      "D": "7",
+      "P": "-0.207"
+    },
+    "robini": {
+      "root": "robini",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "6",
+      "E": "0.8571",
+      "D": "7",
+      "P": "-0.250"
+    },
+    "sparti": {
+      "root": "sparti",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "kolute": {
+      "root": "kolute",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "cercid": {
+      "root": "cercid",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "strig": {
+      "root": "strig",
+      "k": "枭",
+      "band": "basic",
+      "br": "0",
+      "F": "6",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-1.333"
+    },
+    "otus": {
+      "root": "otus",
+      "k": "枭",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "4",
+      "E": "0.5",
+      "D": "8",
+      "P": "5"
+    },
+    "noktu": {
+      "root": "noktu",
+      "k": "枭",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "5"
+    },
+    "nikte": {
+      "root": "nikte",
+      "k": "枭",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.081"
+    }
+  },
+  "expected_master_classification": {
+    "koturn": "piv",
+    "pronom": "content",
+    "unison": "content",
+    "cinamom": "piv",
+    "agrikultur": "pejvo",
+    "anagir": "piv",
+    "sarak": "piv",
+    "robini": "piv",
+    "sparti": "piv",
+    "kolute": "piv",
+    "cercid": "piv",
+    "strig": "content",
+    "otus": "content",
+    "noktu": "content",
+    "nikte": "piv"
+  },
+  "verification_controls": {
+    "bonazi": "野鸡",
+    "perdrik": "野鸡ᴾᴿ",
+    "sam": "同",
+    "son": "声",
+    "nom": "名",
+    "homofon": "同ᴴ声ᶠᴼ",
+    "kamfor": "樟",
+    "cinam": "桂",
+    "lau^r": "桂ᴸ",
+    "agr": "农",
+    "kultur": "耕",
+    "kopaifer": "豆ᴷᴾ",
+    "karagan": "豆ᴷᴳ",
+    "himene": "豆ᴴᴹ",
+    "delonik": "豆ᴰᴸ",
+    "eritren": "豆ᴱ",
+    "sofor": "豆ˢᶠ",
+    "fab": "豆",
+    "gus^": "豆ᴳ",
+    "legumen": "豆ᴸ",
+    "cezalpini": "木ᶜᶻ",
+    "dalbergi": "木ᴰᴮ",
+    "hematoksil": "木ᴴᵀ",
+    "makeri": "木ᴹᴷ",
+    "miroksil": "木ᴹᴵᴿ",
+    "tipuan": "木ᵀᴵ",
+    "simpati": "共ˢ情",
+    "but": "培"
+  },
+  "explicit_keep": {
+    "kopaifer": "豆ᴷᴾ",
+    "karagan": "豆ᴷᴳ",
+    "himene": "豆ᴴᴹ",
+    "delonik": "豆ᴰᴸ",
+    "eritren": "豆ᴱ",
+    "sofor": "豆ˢᶠ"
+  },
+  "retained_reasons": {
+    "kopaifer": "Copaifera 属。長さ13〜28 mmの、つやのある黒や褐色の種子が手掛かり。仮種皮の色は含めない。",
+    "karagan": "ムレスズメ属。赤褐色系の種子で、斑や筋のある例もある。形には幅があり、腎形の粒も見られる。",
+    "himene": "Hymenaea 属。大きく硬い褐色の種子が手掛かり。種子を包む果肉は評価から外した。",
+    "delonik": "ホウオウボク属。長さ15〜24 mmの大きく硬い種子に、光沢と斑模様が見られる。",
+    "eritren": "デイゴ属。アメリカデイゴには、ウズラ豆を思わせる平たい楕円形に淡い紫黒色の斑がある種子が見られる。",
+    "sofor": "クララ属。S. microphylla に黄色から淡い黄褐色の粒が見られる。色は種によって異なる。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "anagir": "木ᴬᴺ",
+    "sarak": "木ˢᴿ",
+    "robini": "木ᴿᴵ"
+  },
+  "additional_identifier_groups": [
+    "桂",
+    "枭"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 633,
+      "learner_rendered_head": "agrikultur/a ekonomi/o⟦农ᴬᴷ/a 经济/o⟧",
+      "academic_rendered_head": "agrikultur/a ekonomi/o⟦农ᴬᴷ/a 经济/o⟧"
+    },
+    {
+      "line": 634,
+      "learner_rendered_head": "agrikultur/ist/o⟦农ᴬᴷ/家/o⟧",
+      "academic_rendered_head": "agrikultur/ist/o⟦农ᴬᴷ/家/o⟧"
+    },
+    {
+      "line": 635,
+      "learner_rendered_head": "agrikultur/o⟦农ᴬᴷ/o⟧",
+      "academic_rendered_head": "agrikultur/o⟦农ᴬᴷ/o⟧"
+    },
+    {
+      "line": 6280,
+      "learner_rendered_head": "demand/a pronom/o⟦问/a 代ᴾ/o⟧",
+      "academic_rendered_head": "demand/a pronom/o⟦问/a 代ᴾ/o⟧"
+    },
+    {
+      "line": 19964,
+      "learner_rendered_head": "koturn/o⟦鸟ᴷᴼᵀ/o⟧",
+      "academic_rendered_head": "koturn/o⟦鸟ᴷᴼᵀ/o⟧"
+    },
+    {
+      "line": 26121,
+      "learner_rendered_head": "montr/a pronom/o⟦示/a 代ᴾ/o⟧",
+      "academic_rendered_head": "montr/a pronom/o⟦示/a 代ᴾ/o⟧"
+    },
+    {
+      "line": 27075,
+      "learner_rendered_head": "neg^/o/strig/o⟦雪/o/猫头鹰/o⟧",
+      "academic_rendered_head": "neg^/o/strig/o⟦雪/o/猫头鹰/o⟧"
+    },
+    {
+      "line": 27689,
+      "learner_rendered_head": "noktu/o⟦猫头鹰ᴺ/o⟧",
+      "academic_rendered_head": "noktu/o⟦猫头鹰ᴺ/o⟧"
+    },
+    {
+      "line": 28647,
+      "learner_rendered_head": "orel/strig/o⟦耳/猫头鹰/o⟧",
+      "academic_rendered_head": "orel/strig/o⟦耳/猫头鹰/o⟧"
+    },
+    {
+      "line": 28669,
+      "learner_rendered_head": "organik/a agrikultur/o⟦有机/a 农ᴬᴷ/o⟧",
+      "academic_rendered_head": "organik/a agrikultur/o⟦有机/a 农ᴬᴷ/o⟧"
+    },
+    {
+      "line": 28880,
+      "learner_rendered_head": "otus/o⟦猫头鹰ᴼ/o⟧",
+      "academic_rendered_head": "otus/o⟦猫头鹰ᴼ/o⟧"
+    },
+    {
+      "line": 30087,
+      "learner_rendered_head": "person/a pronom/o⟦人ᴾ/a 代ᴾ/o⟧",
+      "academic_rendered_head": "person/a pronom/o⟦人ᴾ/a 代ᴾ/o⟧"
+    },
+    {
+      "line": 31358,
+      "learner_rendered_head": "posed/a pronom/o⟦有ᴾ/a 代ᴾ/o⟧",
+      "academic_rendered_head": "posed/a pronom/o⟦有ᴾ/a 代ᴾ/o⟧"
+    },
+    {
+      "line": 32313,
+      "learner_rendered_head": "pronom/o⟦代ᴾ/o⟧",
+      "academic_rendered_head": "pronom/o⟦代ᴾ/o⟧"
+    },
+    {
+      "line": 34250,
+      "learner_rendered_head": "rilat/a pronom/o⟦关/a 代ᴾ/o⟧",
+      "academic_rendered_head": "rilat/a pronom/o⟦关/a 代ᴾ/o⟧"
+    },
+    {
+      "line": 38121,
+      "learner_rendered_head": "strig/o⟦猫头鹰/o⟧",
+      "academic_rendered_head": "strig/o⟦猫头鹰/o⟧"
+    },
+    {
+      "line": 41882,
+      "learner_rendered_head": "tur/strig/o⟦塔/猫头鹰/o⟧",
+      "academic_rendered_head": "tur/strig/o⟦塔/猫头鹰/o⟧"
+    },
+    {
+      "line": 42042,
+      "learner_rendered_head": "unison/e⟦同ᵁ/e⟧",
+      "academic_rendered_head": "unison/e⟦同ᵁ/e⟧"
+    },
+    {
+      "line": 42043,
+      "learner_rendered_head": "unison/o⟦同ᵁ/o⟧",
+      "academic_rendered_head": "unison/o⟦同ᵁ/o⟧"
+    },
+    {
+      "line": 44968,
+      "learner_rendered_head": "anagir/o⟦木ᴬᴺ/o⟧",
+      "academic_rendered_head": "anagir/o⟦木ᴬᴺ/o⟧"
+    },
+    {
+      "line": 46259,
+      "learner_rendered_head": "cercid/o⟦豆ᶜᴿ/o⟧",
+      "academic_rendered_head": "cercid/o⟦豆ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46332,
+      "learner_rendered_head": "cinamom/o⟦木ᶜᴺ/o⟧",
+      "academic_rendered_head": "cinamom/o⟦木ᶜᴺ/o⟧"
+    },
+    {
+      "line": 50573,
+      "learner_rendered_head": "kolute/o⟦豆ᴷᴼ/o⟧",
+      "academic_rendered_head": "kolute/o⟦豆ᴷᴼ/o⟧"
+    },
+    {
+      "line": 52477,
+      "learner_rendered_head": "nikte/o⟦鸟ᴺᴷ/o⟧",
+      "academic_rendered_head": "nikte/o⟦鸟ᴺᴷ/o⟧"
+    },
+    {
+      "line": 54475,
+      "learner_rendered_head": "robini/o⟦木ᴿᴵ/o⟧",
+      "academic_rendered_head": "robini/o⟦木ᴿᴵ/o⟧"
+    },
+    {
+      "line": 54702,
+      "learner_rendered_head": "sarak/o⟦木ˢᴿ/o⟧",
+      "academic_rendered_head": "sarak/o⟦木ˢᴿ/o⟧"
+    },
+    {
+      "line": 55273,
+      "learner_rendered_head": "sparti/o⟦豆ˢᴾ/o⟧",
+      "academic_rendered_head": "sparti/o⟦豆ˢᴾ/o⟧"
+    },
+    {
+      "line": 55520,
+      "learner_rendered_head": "strig/ed/oj⟦猫头鹰/科ᴱ/oj⟧",
+      "academic_rendered_head": "strig/ed/oj⟦猫头鹰/科ᴱ/oj⟧"
+    },
+    {
+      "line": 55521,
+      "learner_rendered_head": "strig/o/form/aj⟦猫头鹰/o/形/aj⟧",
+      "academic_rendered_head": "strig/o/form/aj⟦猫头鹰/o/形/aj⟧"
+    },
+    {
+      "line": 61159,
+      "learner_rendered_head": "tuf/o/strig/o⟦丛/o/猫头鹰/o⟧",
+      "academic_rendered_head": "tuf/o/strig/o⟦丛/o/猫头鹰/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "同声o": {
+      "fixed": "homofono",
+      "current": "unisono"
+    },
+    "代名o": {
+      "fixed": "anstataŭnomo",
+      "current": "pronomo"
+    },
+    "农耕o": {
+      "fixed": "agrkulturo",
+      "current": "agrikulturo"
+    }
+  },
+  "decision_history": [
+    "7月26日の記録では、フクロウ科の otus と noktu を strig と同じ猫头鹰にそろえた。今回もこの関係を保ち、nikte を加えた4語根で「梟」の簡体字「枭」を共用する。木の上にフクロウがとまっている姿を思い浮かべると覚えやすい。これは字の形を利用した覚え方で、字源を説明するものではない。",
+    "前回比較したマメ科18属について、莢から取り出した種子の大きさ、形、色や模様に注目した。科名や莢の特徴だけでは豆を採用しない。ここでの豆は食べられることを示す印でもない。",
+    "anagir・sarak・robini を木から豆に移す。sparti・kolute・cercid は12月20日の改訂前の木と識別子を復帰させる。ほかの12属と、莢そのものを示す guŝ＝豆ᴳ は従来どおり。",
+    "種子の寸法と色は、米国農務省の属別資料で調査された標本や、個別の植物誌に記載された例を参照した。属全体の平均や全種に共通する特徴を示すものではない。",
+    "桂は cinam に、桂ᴸは laŭr に残し、cinamom のᶜを指定する。枭は strig に、枭ᴺは noktu に残し、枭ᴼと枭ᴺᴷもそれぞれ otus、nikte の印を引き継ぐ。",
+    "代名o、同声o、农耕o は新版で pronomo、unisono、agrikulturo と読む。固定旧版では順に anstataŭnomo、homofono、agrkulturo となる。直前の新版では同声o を samsono と読んでいた。"
+  ],
+  "retired_identifiers": {
+    "koturn": {
+      "k": "鸟",
+      "id": "kot",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "pronom": {
+      "k": "代",
+      "id": "p",
+      "band": "basic",
+      "F": 6,
+      "P": -1.806
+    },
+    "unison": {
+      "k": "同",
+      "id": "u",
+      "band": "pejvo",
+      "F": 2,
+      "P": -0.799
+    },
+    "cinamom": {
+      "k": "木",
+      "id": "cn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.818
+    },
+    "agrikultur": {
+      "k": "农",
+      "id": "ak",
+      "band": "pejvo",
+      "F": 5,
+      "P": -1.692
+    },
+    "anagir": {
+      "k": "木",
+      "id": "an",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "sarak": {
+      "k": "木",
+      "id": "sr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.668
+    },
+    "robini": {
+      "k": "木",
+      "id": "ri",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "sparti": {
+      "k": "豆",
+      "id": "sp",
+      "band": "piv",
+      "F": 1,
+      "P": -0.25
+    },
+    "kolute": {
+      "k": "豆",
+      "id": "ko",
+      "band": "piv",
+      "F": 1,
+      "P": -0.25
+    },
+    "cercid": {
+      "k": "豆",
+      "id": "cr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.25
+    },
+    "otus": {
+      "k": "猫头鹰",
+      "id": "o",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "noktu": {
+      "k": "猫头鹰",
+      "id": "n",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    },
+    "nikte": {
+      "k": "鸟",
+      "id": "nk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.493
+    }
+  },
+  "retired_whole_displays": {
+    "猫头鹰": "strig"
+  },
+  "reverse_compatibility": {
+    "鸟ᴷᴼᵀ": "koturn",
+    "代ᴾ": "pronom",
+    "同ᵁ": "unison",
+    "木ᶜᴺ": "cinamom",
+    "农ᴬᴷ": "agrikultur",
+    "木ᴬᴺ": "anagir",
+    "木ˢᴿ": "sarak",
+    "木ᴿᴵ": "robini",
+    "豆ˢᴾ": "sparti",
+    "豆ᴷᴼ": "kolute",
+    "豆ᶜᴿ": "cercid",
+    "猫头鹰": "strig",
+    "猫头鹰ᴼ": "otus",
+    "猫头鹰ᴺ": "noktu",
+    "鸟ᴺᴷ": "nikte"
+  },
+  "edition_proofs": [
+    {
+      "line": 633,
+      "learner_rendered_head": "agrikultur/a ekonomi/o⟦农耕/a 经济/o⟧",
+      "academic_rendered_head": "agrikultur/a ekonomi/o⟦农耕/a 经济/o⟧"
+    },
+    {
+      "line": 634,
+      "learner_rendered_head": "agrikultur/ist/o⟦农耕/家/o⟧",
+      "academic_rendered_head": "agrikultur/ist/o⟦农耕/家/o⟧"
+    },
+    {
+      "line": 635,
+      "learner_rendered_head": "agrikultur/o⟦农耕/o⟧",
+      "academic_rendered_head": "agrikultur/o⟦农耕/o⟧"
+    },
+    {
+      "line": 6280,
+      "learner_rendered_head": "demand/a pronom/o⟦问/a 代名/o⟧",
+      "academic_rendered_head": "demand/a pronom/o⟦问/a 代名/o⟧"
+    },
+    {
+      "line": 19964,
+      "learner_rendered_head": "koturn/o⟦野鸡ᴷ/o⟧",
+      "academic_rendered_head": "koturn/o⟦野鸡ᴷ/o⟧"
+    },
+    {
+      "line": 26121,
+      "learner_rendered_head": "montr/a pronom/o⟦示/a 代名/o⟧",
+      "academic_rendered_head": "montr/a pronom/o⟦示/a 代名/o⟧"
+    },
+    {
+      "line": 27075,
+      "learner_rendered_head": "neg^/o/strig/o⟦雪/o/枭/o⟧",
+      "academic_rendered_head": "neg^/o/strig/o⟦雪/o/枭/o⟧"
+    },
+    {
+      "line": 27689,
+      "learner_rendered_head": "noktu/o⟦枭ᴺ/o⟧",
+      "academic_rendered_head": "noktu/o⟦枭ᴺ/o⟧"
+    },
+    {
+      "line": 28647,
+      "learner_rendered_head": "orel/strig/o⟦耳/枭/o⟧",
+      "academic_rendered_head": "orel/strig/o⟦耳/枭/o⟧"
+    },
+    {
+      "line": 28669,
+      "learner_rendered_head": "organik/a agrikultur/o⟦有机/a 农耕/o⟧",
+      "academic_rendered_head": "organik/a agrikultur/o⟦有机/a 农耕/o⟧"
+    },
+    {
+      "line": 28880,
+      "learner_rendered_head": "otus/o⟦枭ᴼ/o⟧",
+      "academic_rendered_head": "otus/o⟦枭ᴼ/o⟧"
+    },
+    {
+      "line": 30087,
+      "learner_rendered_head": "person/a pronom/o⟦人ᴾ/a 代名/o⟧",
+      "academic_rendered_head": "person/a pronom/o⟦人ᴾ/a 代名/o⟧"
+    },
+    {
+      "line": 31358,
+      "learner_rendered_head": "posed/a pronom/o⟦有ᴾ/a 代名/o⟧",
+      "academic_rendered_head": "posed/a pronom/o⟦有ᴾ/a 代名/o⟧"
+    },
+    {
+      "line": 32313,
+      "learner_rendered_head": "pronom/o⟦代名/o⟧",
+      "academic_rendered_head": "pronom/o⟦代名/o⟧"
+    },
+    {
+      "line": 34250,
+      "learner_rendered_head": "rilat/a pronom/o⟦关/a 代名/o⟧",
+      "academic_rendered_head": "rilat/a pronom/o⟦关/a 代名/o⟧"
+    },
+    {
+      "line": 38121,
+      "learner_rendered_head": "strig/o⟦枭/o⟧",
+      "academic_rendered_head": "strig/o⟦枭/o⟧"
+    },
+    {
+      "line": 41882,
+      "learner_rendered_head": "tur/strig/o⟦塔/枭/o⟧",
+      "academic_rendered_head": "tur/strig/o⟦塔/枭/o⟧"
+    },
+    {
+      "line": 42042,
+      "learner_rendered_head": "unison/e⟦同声/e⟧",
+      "academic_rendered_head": "unison/e⟦同声/e⟧"
+    },
+    {
+      "line": 42043,
+      "learner_rendered_head": "unison/o⟦同声/o⟧",
+      "academic_rendered_head": "unison/o⟦同声/o⟧"
+    },
+    {
+      "line": 44968,
+      "learner_rendered_head": "anagir/o⟦豆ᴬᴳ/o⟧",
+      "academic_rendered_head": "anagir/o⟦豆ᴬᴳ/o⟧"
+    },
+    {
+      "line": 46259,
+      "learner_rendered_head": "cercid/o⟦木ᶜᴿ/o⟧",
+      "academic_rendered_head": "cercid/o⟦木ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46332,
+      "learner_rendered_head": "cinamom/o⟦桂ᶜ/o⟧",
+      "academic_rendered_head": "cinamom/o⟦桂ᶜ/o⟧"
+    },
+    {
+      "line": 50573,
+      "learner_rendered_head": "kolute/o⟦木ᴷᴼ/o⟧",
+      "academic_rendered_head": "kolute/o⟦木ᴷᴼ/o⟧"
+    },
+    {
+      "line": 52477,
+      "learner_rendered_head": "nikte/o⟦枭ᴺᴷ/o⟧",
+      "academic_rendered_head": "nikte/o⟦枭ᴺᴷ/o⟧"
+    },
+    {
+      "line": 54475,
+      "learner_rendered_head": "robini/o⟦豆ᴿ/o⟧",
+      "academic_rendered_head": "robini/o⟦豆ᴿ/o⟧"
+    },
+    {
+      "line": 54702,
+      "learner_rendered_head": "sarak/o⟦豆ˢᴿ/o⟧",
+      "academic_rendered_head": "sarak/o⟦豆ˢᴿ/o⟧"
+    },
+    {
+      "line": 55273,
+      "learner_rendered_head": "sparti/o⟦木ˢᴬ/o⟧",
+      "academic_rendered_head": "sparti/o⟦木ˢᴬ/o⟧"
+    },
+    {
+      "line": 55520,
+      "learner_rendered_head": "strig/ed/oj⟦枭/科ᴱ/oj⟧",
+      "academic_rendered_head": "strig/ed/oj⟦枭/科ᴱ/oj⟧"
+    },
+    {
+      "line": 55521,
+      "learner_rendered_head": "strig/o/form/aj⟦枭/o/形/aj⟧",
+      "academic_rendered_head": "strig/o/form/aj⟦枭/o/形/aj⟧"
+    },
+    {
+      "line": 61159,
+      "learner_rendered_head": "tuf/o/strig/o⟦丛/o/枭/o⟧",
+      "academic_rendered_head": "tuf/o/strig/o⟦丛/o/枭/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "koturn": "ウズラ属。キジ科の鳥をまとめる野鸡を perdrik（ヤマウズラ属）などと共用し、頭文字のᴷで区別する。飼育されるウズラも含む。",
+    "pronom": "代名詞。ラテン語 pronomen の「代わり」と「名」を示す。前置詞 pro から始まる複合語には分けず、pronom の一語根を保つ。",
+    "unison": "斉唱や斉奏で音をそろえることを同と声で示す。「異口同声」から、意見が一致する比喩も思い出せる。声は son と同じく楽器の音にも使う。",
+    "cinamom": "クスノキ属。シナモンの原料となる木を、香辛料の cinam＝桂 からたどれるようにする。樟の案も比べ、肉桂や桂皮とのつながりを優先した。属名にはᶜを付ける。",
+    "agrikultur": "農業。農地を耕す様子を agr＝农 と kultur＝耕 で示す。畜産を含む広い語義も保つ。agrokulturo＝农o耕o と区別し、agrikultur は一語根で扱う。",
+    "anagir": "Anagyris 属。大粒で硬く、つやのある種子を手掛かりにする。A. foetida には幅の広い腎形の粒がある。",
+    "sarak": "Saraca 属。平たく大きな種子が目を引く。S. asoca には一粒が長さ2〜3 cmの例がある。",
+    "robini": "ハリエンジュ属。ハリエンジュの種子は約5 mmの腎形で、斑入りの小さな豆を思わせる。属内には無地の粒もある。",
+    "sparti": "レダマ属。以前の決め手は莢の裂け方だった。小さな平たい種子だけでは他と区別しにくく、木に戻す。",
+    "kolute": "Colutea 属。袋のように膨らむのは莢の特徴で、種子の形からは連想しにくい。木に戻す。",
+    "cercid": "ハナズオウ属。枝に長く残る平たい莢を前回は重視した。粒だけを取り出したときの手掛かりは弱く、木に戻す。",
+    "strig": "フクロウ。梟の簡体字「枭」を、木の上にフクロウがとまっている姿として覚える。これは記憶の手掛かり。字源とは区別する。基本の strig には上付きを付けない。",
+    "otus": "ミミズク。フクロウを表す枭を strig と共用し、これまでの頭文字ᴼを保つ。orelstrigo＝耳枭o とも結び付く。",
+    "noktu": "コキンメフクロウ。枭に、旧表記の猫头鹰ᴺと同じᴺを付ける。nikte にも頭文字 n があるため、従来の読みを優先した。",
+    "nikte": "シロフクロウ。鳥一般を表す鸟から枭にそろえ、従来のᴺᴷを残す。複合語 neĝostrigo＝雪o枭o の接続の o も保つ。"
+  },
+  "references": {
+    "枭・漢典": "https://zdic.net/hans/%E6%9E%AD",
+    "7月26日のフクロウの記録": "_bio_final_existing_only_20260726.tsv#L349-L352",
+    "koturn・ReVo": "https://reta-vortaro.de/revo/art/koturn.html",
+    "pronomen・Oxford": "https://www.oxfordlearnersdictionaries.com/us/definition/english/pronoun",
+    "unison・ReVo": "https://reta-vortaro.de/revo/art/unison.html",
+    "cinam・cinamom・ReVo": "https://reta-vortaro.de/revo/art/cinam.html",
+    "agrikultur・ReVo": "https://reta-vortaro.de/revo/art/agriku.html",
+    "anagir・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55537&packageID=2215",
+    "sarak・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=56080&packageID=2215",
+    "robini・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=56073&packageID=2215",
+    "sparti・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=56103&packageID=2215",
+    "kolute・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55667&packageID=2215",
+    "cercid・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55639&packageID=2215",
+    "eritren・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55765&packageID=2215",
+    "delonik・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55703&packageID=2215",
+    "himene・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55832&packageID=2215",
+    "kopaifer・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55670&packageID=2215",
+    "sofor・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=56101&packageID=2215",
+    "karagan・USDA": "https://idtools.org/fabaceae/index.cfm?entityID=55629&packageID=2215",
+    "Anagyris foetida・マルタ植物誌": "https://maltawildflowers.com/FABC/Anagyris_foetida_detailed.php",
+    "Saraca asoca・Flora Malesiana": "https://caesalpinioideae.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=91918",
+    "Robinia pseudoacacia・ビクトリア州植物誌": "https://vicflora.rbg.vic.gov.au/flora/taxon/f219cee9-4fe3-4883-893e-f612a529339f",
+    "デイゴ・森林総合研究所": "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/deigo.html",
+    "Sophora microphylla・NZPCN": "https://www.nzpcn.org.nz/flora/species/sophora-microphylla/"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_but_simpati_20261220.json": "66e265b0570e9afb55075c5f6c6c795bea42ee4782780fb3d18d02699edc9fdd",
+    "_pod_optics_20261220.json": "d29124a47a4d856a4cd472bd2882978f77960407de393694bb22e3f3bc56c22d"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {
+    "同声o": "samsono",
+    "代名o": "anstataŭnomo",
+    "农耕o": "agrkulturo"
+  },
+  "user_mnemonic": "「枭」は、木の上にフクロウがとまっている姿として覚えやすい。字源についての主張ではない。",
+  "restored_identifiers": {
+    "sparti": {
+      "k": "木",
+      "id": "sa",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "kolute": {
+      "k": "木",
+      "id": "ko",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "cercid": {
+      "k": "木",
+      "id": "cr",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    }
+  }
+}

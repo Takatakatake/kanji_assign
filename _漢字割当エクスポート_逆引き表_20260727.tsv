@@ -369,8 +369,8 @@ kuri疗	kuriterapi	語根表
 代ᴬᴳ	agent	語根表	
 代ᴱ	era	語根表	
 代ᴳ	generaci	語根表	
-代ᴾ	pronom	語根表	
 代ᴾᴷ	prokur	語根表	
+代名	pronom	語根表	
 代数	algebr	語根表	
 代谢	metabol	語根表	
 令	ordon	語根表	
@@ -917,10 +917,10 @@ kuri疗	kuriterapi	語根表
 军帽	kep	語根表	
 军需	furier	語根表	
 农	agr	語根表	
-农ᴬᴷ	agrikultur	語根表	
 农学ᴺ	agronomi	語根表	
 农学ᴺᴼ	agronom	語根表	
 农社	kolh^oz	語根表	
+农耕	agrikultur	語根表	
 农药	pesticid	語根表	
 冠	kron	語根表	
 冠ᴰ	diadem	語根表	
@@ -1666,10 +1666,10 @@ kuri疗	kuriterapi	語根表
 同ᴴ翅	homopter	語根表	
 同ᴴ色ᴷᴵ	homokromi	語根表	
 同ᴵ	ident	語根表	
-同ᵁ	unison	語根表	
 同伦	homotop	語根表	
 同伦ᴴᴵ	homotopi	語根表	
 同位素	izotop	語根表	
+同声	unison	語根表	
 同性	gej	語根表	
 同时	simultan	語根表	
 同谋	komplic	語根表	
@@ -4004,6 +4004,7 @@ kuri疗	kuriterapi	語根表
 期ᵀ	trimestr	語根表	
 木	lign	語根表	
 木ˢˢ	sasafras	語根表	
+木ˢᴬ	sparti	語根表	
 木ˢᴬᴺ	santal	語根表	
 木ˢᴮ	sorbus	語根表	
 木ˢᴰ	sapind	語根表	
@@ -4015,7 +4016,6 @@ kuri疗	kuriterapi	語根表
 木ˢᴺ	strikn	語根表	
 木ˢᴼ	strofant	語根表	
 木ˢᴾ	spire	語根表	
-木ˢᴿ	sarak	語根表	
 木ˢᵁ	sumak	語根表	
 木ˢⱽ	sviteni	語根表	
 木ᴬ	anon	語根表	
@@ -4032,7 +4032,6 @@ kuri疗	kuriterapi	語根表
 木ᴬᴸ	albizi	語根表	
 木ᴬᴸᴱ	aleu^rit	語根表	
 木ᴬᴹ	amirid	語根表	
-木ᴬᴺ	anagir	語根表	
 木ᴬᴺᴬ	anamirt	語根表	
 木ᴬᴼ	arktostafil	語根表	
 木ᴬᴾ	artokarp	語根表	
@@ -4123,6 +4122,7 @@ kuri疗	kuriterapi	語根表
 木ᴷᴹ	kumar	語根表	
 木ᴷᴹ盐ᴬ	kumarat	語根表	
 木ᴷᴺ	kalun	語根表	
+木ᴷᴼ	kolute	語根表	
 木ᴷᴼᴷ	kokolob	語根表	
 木ᴷᴼᴷᴬ	koka	語根表	
 木ᴷᴼᴹ	kombret	語根表	
@@ -4193,7 +4193,6 @@ kuri疗	kuriterapi	語根表
 木ᴾⱽ	pau^lovni	語根表	
 木ᴿ	ro	語根表	
 木ᴿˢ	rusk	語根表	
-木ᴿᴵ	robini	語根表	
 木ᴿᴹ	ramn	語根表	
 木ᴿᵀ	rambutan	語根表	
 木ᴿᶜ̂	ramonc^	語根表	
@@ -4216,7 +4215,7 @@ kuri疗	kuriterapi	語根表
 木ᶜᴰ	cedrel	語根表	
 木ᶜᴷ	cikas	語根表	
 木ᶜᴸ	celtid	語根表	
-木ᶜᴺ	cinamom	語根表	
+木ᶜᴿ	cercid	語根表	
 木ᶜᵀ	celastr	語根表	
 木ᶜᶠ	cercidifil	語根表	
 木ᶜᶻ	cezalpini	語根表	
@@ -4402,6 +4401,10 @@ kuri疗	kuriterapi	語根表
 枪ᴾ	pistol	語根表	
 枫	acer	語根表	
 枫ᴺ	negund	語根表	
+枭	strig	語根表	
+枭ᴺ	noktu	語根表	
+枭ᴺᴷ	nikte	語根表	
+枭ᴼ	otus	語根表	
 枯	velk	語根表	
 架	rak	語根表	
 架ˢ	stabl	語根表	
@@ -4545,6 +4548,7 @@ kuri疗	kuriterapi	語根表
 栽具ᴬ	kultivator	語根表	
 桂	cinam	語根表	
 桂ᴸ	lau^r	語根表	
+桂ᶜ	cinamom	語根表	
 桃	persik	語根表	
 框	kadr	語根表	
 框ᶠ	fram	語根表	
@@ -5627,9 +5631,6 @@ kuri疗	kuriterapi	語根表
 猫ᴼ	ocelot	語根表	
 猫ᶠ	felis	語根表	
 猫ᶠᴰ	feloid	語根表	
-猫头鹰	strig	語根表	
-猫头鹰ᴺ	noktu	語根表	
-猫头鹰ᴼ	otus	語根表	
 猬	erinac	語根表	
 献	ofer	語根表	
 献ᴰ	dedic^	語根表	
@@ -8956,9 +8957,10 @@ kuri疗	kuriterapi	語根表
 谷氨盐ᴬ	glutamat	語根表	
 豆	fab	語根表	
 豆ˢ	skorpiur	語根表	
-豆ˢᴾ	sparti	語根表	
+豆ˢᴿ	sarak	語根表	
 豆ˢᶠ	sofor	語根表	
 豆ᴬ	astragal	語根表	
+豆ᴬᴳ	anagir	語根表	
 豆ᴬᴺ	antilid	語根表	
 豆ᴬᴾ	apios	語根表	
 豆ᴬᶻ	azuki	語根表	
@@ -8978,7 +8980,6 @@ kuri疗	kuriterapi	語根表
 豆ᴷᴳ	karagan	語根表	
 豆ᴷᴸ	klitori	語根表	
 豆ᴷᴹ	kampec^	語根表	
-豆ᴷᴼ	kolute	語根表	
 豆ᴷᴾ	kopaifer	語根表	
 豆ᴷᴿ	koronil	語根表	
 豆ᴷᵀ	krotalari	語根表	
@@ -8991,10 +8992,10 @@ kuri疗	kuriterapi	語根表
 豆ᴹ	melilot	語根表	
 豆ᴼ	onobrik	語根表	
 豆ᴼᴺ	ononid	語根表	
+豆ᴿ	robini	語根表	
 豆ᵀ	trigonel	語根表	
 豆ᵁ	uleks	語根表	
 豆ᶜ	citiz	語根表	
-豆ᶜᴿ	cercid	語根表	
 豆ᶠˢ	fazeolus	語根表	
 豆ᶠᴺ	fenugrek	語根表	
 豆ᶠᶻ	fazeol	語根表	
@@ -9507,6 +9508,7 @@ kuri疗	kuriterapi	語根表
 野餐	piknik	語根表	
 野鸡	bonazi	語根表	
 野鸡ᴬ	alektor	語根表	
+野鸡ᴷ	koturn	語根表	
 野鸡ᴾ	poliplektr	語根表	
 野鸡ᴾᴿ	perdrik	語根表	
 野鸡ᵀ	tetra	語根表	
@@ -10433,7 +10435,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷᴸ	kalidr	語根表	
 鸟ᴷᴹ	kormoran	語根表	
 鸟ᴷᴼ	kondor	語根表	
-鸟ᴷᴼᵀ	koturn	語根表	
 鸟ᴷᵁ	kuruk	語根表	
 鸟ᴷᵁᴿ	kurl	語根表	
 鸟ᴷᶜ	koraci	語根表	
@@ -10452,7 +10453,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴹᴾ	merop	語根表	
 鸟ᴹᵀ	motacil	語根表	
 鸟ᴺ	nandu	語根表	
-鸟ᴺᴷ	nikte	語根表	
 鸟ᴺᴹ	numeni	語根表	
 鸟ᴼ	ornit	語根表	
 鸟ᴼᴸ	oriol	語根表	

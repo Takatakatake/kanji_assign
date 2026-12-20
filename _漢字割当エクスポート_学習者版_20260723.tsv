@@ -633,9 +633,9 @@ agres/iv/a	攻ᴬᴳ/能ᴵ/a	agresiva	攻ᴬᴳ能ᴵa
 agres/milit/o	攻ᴬᴳ/战/o	agresmilito	攻ᴬᴳ战o
 agres/o	攻ᴬᴳ/o	agreso	攻ᴬᴳo
 Agrigent/o	Agrigent/o	Agrigento	Agrigento
-agrikultur/a ekonomi/o	农ᴬᴷ/a 经济/o	agrikultura ekonomio	农ᴬᴷa 经济o
-agrikultur/ist/o	农ᴬᴷ/家/o	agrikulturisto	农ᴬᴷ家o
-agrikultur/o	农ᴬᴷ/o	agrikulturo	农ᴬᴷo
+agrikultur/a ekonomi/o	农耕/a 经济/o	agrikultura ekonomio	农耕a 经济o
+agrikultur/ist/o	农耕/家/o	agrikulturisto	农耕家o
+agrikultur/o	农耕/o	agrikulturo	农耕o
 agrimoni/o	草ᴬᴳᴿ/o	agrimonio	草ᴬᴳᴿo
 Agrip/in/o	Agrip/in/o	Agripino	Agripino
 Agrip/o	Agrip/o	Agripo	Agripo
@@ -6280,7 +6280,7 @@ de/mam/ig/i	从/乳ᴹ/使/i	demamigi	从乳ᴹ使i
 demand/a	问/a	demanda	问a
 demand/a gest/o	问/a 姿/o	demanda gesto	问a 姿o
 demand/ant/o	问/在/o	demandanto	问在o
-demand/a pronom/o	问/a 代ᴾ/o	demanda pronomo	问a 代ᴾo
+demand/a pronom/o	问/a 代名/o	demanda pronomo	问a 代名o
 demand/a rigard/o	问/a 看/o	demanda rigardo	问a 看o
 demand/ar/o	问/群/o	demandaro	问群o
 demand/a sign/o	问/a 符/o	demanda signo	问a 符o
@@ -19964,7 +19964,7 @@ koton/sem/a ole/o	棉ᴷ/种/a 油/o	kotonsema oleo	棉ᴷ种a 油o
 koton/uj/o	棉ᴷ/器/o	kotonujo	棉ᴷ器o
 kotorn/o	kotorn/o	kotorno	kotorno
 kot/s^irm/il/o	泥/庇/具/o	kots^irmilo	泥庇具o
-koturn/o	鸟ᴷᴼᵀ/o	koturno	鸟ᴷᴼᵀo
+koturn/o	野鸡ᴷ/o	koturno	野鸡ᴷo
 kov/ad/o	孵/行/o	kovado	孵行o
 ko/valent/a lig/o	ko/价ⱽ/a 结/o	kovalenta ligo	ko价ⱽa 结o
 kovard/a	kovard/a	kovarda	kovarda
@@ -26121,7 +26121,7 @@ montr/a	示/a	montra	示a
 montr/ad/o	示/行/o	montrado	示行o
 montr/a fenestr/o	示/a 窗/o	montra fenestro	示a 窗o
 montr/a fingr/o	示/a 指/o	montra fingro	示a 指o
-montr/a pronom/o	示/a 代ᴾ/o	montra pronomo	示a 代ᴾo
+montr/a pronom/o	示/a 代名/o	montra pronomo	示a 代名o
 Montreal/o	Montreal/o	Montrealo	Montrealo
 montr/i	示/i	montri	示i
 mont/ric^/a	山/富/a	montric^a	山富a
@@ -27075,7 +27075,7 @@ neg^/leopard/o	雪/豹ᴸ/o	neg^leopardo	雪豹ᴸo
 neg^/lepor/o	雪/兔/o	neg^leporo	雪兔o
 neg^/o	雪/o	neg^o	雪o
 neg^/o/flor/o	雪/o/花/o	neg^ofloro	雪o花o
-neg^/o/strig/o	雪/o/猫头鹰/o	neg^ostrigo	雪o猫头鹰o
+neg^/o/strig/o	雪/o/枭/o	neg^ostrigo	雪o枭o
 neg^/o/s^torm/o	雪/o/暴/o	neg^os^tormo	雪o暴o
 neg^/o/s^u/o	雪/o/鞋/o	neg^os^uo	雪o鞋o
 neg^/pluv/o	雪/雨/o	neg^pluvo	雪雨o
@@ -27689,7 +27689,7 @@ nokt/o/vaz/o	夜/o/器ⱽ/o	noktovazo	夜o器ⱽo
 nokt/o/vest/o	夜/o/衣/o	noktovesto	夜o衣o
 nokt/o/vid/a	夜/o/见/a	noktovida	夜o见a
 nokt/ul/o	夜/者/o	noktulo	夜者o
-noktu/o	猫头鹰ᴺ/o	noktuo	猫头鹰ᴺo
+noktu/o	枭ᴺ/o	noktuo	枭ᴺo
 nokturn/o	夜曲/o	nokturno	夜曲o
 nomad/i	牧ᴺ/i	nomadi	牧ᴺi
 nomad/ism/o	牧ᴺ/主义/o	nomadismo	牧ᴺ主义o
@@ -28647,7 +28647,7 @@ orel/o	耳/o	orelo	耳o
 orel/ornam/o	耳/饰/o	orelornamo	耳饰o
 orel/pur/ig/il/o	耳/纯/使/具/o	orelpurigilo	耳纯使具o
 orel/ring/o	耳/环/o	orelringo	耳环o
-orel/strig/o	耳/猫头鹰/o	orelstrigo	耳猫头鹰o
+orel/strig/o	耳/枭/o	orelstrigo	耳枭o
 orel/tambur/o	耳/鼓/o	oreltamburo	耳鼓o
 orel/um/o	耳/um/o	orelumo	耳umo
 orel/vaks/o	耳/蜡/o	orelvakso	耳蜡o
@@ -28669,7 +28669,7 @@ organ/a	器ᴼ/a	organa	器ᴼa
 organ/ar/o	器ᴼ/群/o	organaro	器ᴼ群o
 organ/don/ant/o	器ᴼ/给/在/o	organdonanto	器ᴼ给在o
 organik/a	有机/a	organika	有机a
-organik/a agrikultur/o	有机/a 农ᴬᴷ/o	organika agrikulturo	有机a 农ᴬᴷo
+organik/a agrikultur/o	有机/a 农耕/o	organika agrikulturo	有机a 农耕o
 organik/a kemi/o	有机/a 化学/o	organika kemio	有机a 化学o
 organik/a kombin/aj^/o	有机/a 合/物/o	organika kombinaj^o	有机a 合物o
 organik/a korp/o	有机/a 体/o	organika korpo	有机a 体o
@@ -28880,7 +28880,7 @@ otid/o	鸟ᴼᵀ/o	otido	鸟ᴼᵀo
 ot/it/o	耳ᴼᵀ/炎ᵀ/o	otito	耳ᴼᵀ炎ᵀo
 otoman/o	otoman/o	otomano	otomano
 ot/o/rin/o/laring/o/logi/o	耳ᴼᵀ/o/鼻ᴿ/o/喉ᴸ/o/学ᴸᴳ/o	otorinolaringologio	耳ᴼᵀo鼻ᴿo喉ᴸo学ᴸᴳo
-otus/o	猫头鹰ᴼ/o	otuso	猫头鹰ᴼo
+otus/o	枭ᴼ/o	otuso	枭ᴼo
 ovaci/i	赞ᴼ/i	ovacii	赞ᴼi
 ovaci/o	赞ᴼ/o	ovacio	赞ᴼo
 ov/aj^/o	卵/物/o	ovaj^o	卵物o
@@ -30087,7 +30087,7 @@ person/aj inform/oj	人ᴾ/aj 告/oj	personaj informoj	人ᴾaj 告oj
 person/a nom/o	人ᴾ/a 名/o	persona nomo	人ᴾa 名o
 person/a opini/o	人ᴾ/a 想/o	persona opinio	人ᴾa 想o
 person/a pli/ric^/ig^/o	人ᴾ/a 更/富/成/o	persona pliric^ig^o	人ᴾa 更富成o
-person/a pronom/o	人ᴾ/a 代ᴾ/o	persona pronomo	人ᴾa 代ᴾo
+person/a pronom/o	人ᴾ/a 代名/o	persona pronomo	人ᴾa 代名o
 person/ar/o	人ᴾ/群/o	personaro	人ᴾ群o
 person/au^t/o	人ᴾ/车/o	personau^to	人ᴾ车o
 person/e	人ᴾ/e	persone	人ᴾe
@@ -31358,7 +31358,7 @@ por/viv/aj^/o	为/活/物/o	porvivaj^o	为活物o
 posed/a	有ᴾ/a	poseda	有ᴾa
 posed/aj^/o	有ᴾ/物/o	posedaj^o	有ᴾ物o
 posed/ant/o	有ᴾ/在/o	posedanto	有ᴾ在o
-posed/a pronom/o	有ᴾ/a 代ᴾ/o	poseda pronomo	有ᴾa 代ᴾo
+posed/a pronom/o	有ᴾ/a 代名/o	poseda pronomo	有ᴾa 代名o
 posed/i	有ᴾ/i	posedi	有ᴾi
 posed/o	有ᴾ/o	posedo	有ᴾo
 posed/pren/i	有ᴾ/拿/i	posedpreni	有ᴾ拿i
@@ -32313,7 +32313,7 @@ promoci/it/a tur/o	升ᴾ/受/a 塔/o	promociita turo	升ᴾ受a 塔o
 promoci/o	升ᴾ/o	promocio	升ᴾo
 promontor/o	海角/o	promontoro	海角o
 Promontor/o de Bon/a Esper/o	Promontor/o 从 Bon/a Esper/o	Promontoro de Bona Espero	Promontoro 从 Bona Espero
-pronom/o	代ᴾ/o	pronomo	代ᴾo
+pronom/o	代名/o	pronomo	代名o
 prononc/ad/o	音/行/o	prononcado	音行o
 prononc/ebl/a	音/可/a	prononcebla	音可a
 prononc/i	音/i	prononci	音i
@@ -34250,7 +34250,7 @@ rikolt/o	获ᴿ/o	rikolto	获ᴿo
 rikord/o	rikord/o	rikordo	rikordo
 rilaks/o	缓ᴿ/o	rilakso	缓ᴿo
 rilat/a	关/a	rilata	关a
-rilat/a pronom/o	关/a 代ᴾ/o	rilata pronomo	关a 代ᴾo
+rilat/a pronom/o	关/a 代名/o	rilata pronomo	关a 代名o
 rilat/e	关/e	rilate	关e
 rilat/e al	关/e 向	rilate al	关e 向
 rilat/i	关/i	rilati	关i
@@ -38121,7 +38121,7 @@ stri/a grafik/aj^/o	条/a 图ᴳ/物/o	stria grafikaj^o	条a 图ᴳ物o
 stri/a korp/o	条/a 体/o	stria korpo	条a 体o
 strigl/i	刷ˢ/i	strigli	刷ˢi
 strigl/il/o	刷ˢ/具/o	striglilo	刷ˢ具o
-strig/o	猫头鹰/o	strigo	猫头鹰o
+strig/o	枭/o	strigo	枭o
 stri/i	条/i	strii	条i
 stri/it/a	条/受/a	striita	条受a
 strik/ant/o	罢/在/o	strikanto	罢在o
@@ -41882,7 +41882,7 @@ turn/o/vent/o	转/o/风/o	turnovento	转o风o
 tur/o	塔/o	turo	塔o
 Tur/o	Tur/o	Turo	Turo
 turp/a	turp/a	turpa	turpa
-tur/strig/o	塔/猫头鹰/o	turstrigo	塔猫头鹰o
+tur/strig/o	塔/枭/o	turstrigo	塔枭o
 turt/o	鸽ᵀ/o	turto	鸽ᵀo
 tus/ad/o	咳/行/o	tusado	咳行o
 tus/i	咳/i	tusi	咳i
@@ -42042,8 +42042,8 @@ unik/ec/o	独/性/o	unikeco	独性o
 Unikod/o	Unikod/o	Unikodo	Unikodo
 Uniks/o	Uniks/o	Unikso	Unikso
 uni/o	联/o	unio	联o
-unison/e	同ᵁ/e	unisone	同ᵁe
-unison/o	同ᵁ/o	unisono	同ᵁo
+unison/e	同声/e	unisone	同声e
+unison/o	同声/o	unisono	同声o
 unit/a vektor/o	单位/a 矢量/o	unita vektoro	单位a 矢量o
 unit/o	单位/o	unito	单位o
 unit/sistem/o	单位/系/o	unitsistemo	单位系o
@@ -44967,7 +44967,7 @@ a/n/aer/o/bi/a	无ᴬ气生ᴮᴵ/a	anaerobia	无ᴬ气生ᴮᴵa
 anafaz/o	anafaz/o	anafazo	anafazo
 anafor/o	复ᴬ/o	anaforo	复ᴬo
 anafor/a	复ᴬ/a	anafora	复ᴬa
-anagir/o	木ᴬᴺ/o	anagiro	木ᴬᴺo
+anagir/o	豆ᴬᴳ/o	anagiro	豆ᴬᴳo
 anaglif/o	雕ᴬᴺ/o	anaglifo	雕ᴬᴺo
 anaglif/a	雕ᴬᴺ/a	anaglifa	雕ᴬᴺa
 anakardi/o	腰果ᴬᴺ/o	anakardio	腰果ᴬᴺo
@@ -46257,7 +46257,7 @@ ceratin/o	ceratin/o	ceratino	ceratino
 ceratofil/o	草ᶜᶠ/o	ceratofilo	草ᶜᶠo
 ceratoni/o	角豆ᶜ/o	ceratonio	角豆ᶜo
 cerbatan/o	cerbatan/o	cerbatano	cerbatano
-cercid/o	豆ᶜᴿ/o	cercido	豆ᶜᴿo
+cercid/o	木ᶜᴿ/o	cercido	木ᶜᴿo
 cercidifil/o	木ᶜᶠ/o	cercidifilo	木ᶜᶠo
 cerebr/o	脑ᶜᴿ/o	cerebro	脑ᶜᴿo
 cerebr/o-spin/a	脑ᶜᴿ/o-脊/a	cerebro-spina	脑ᶜᴿo-脊a
@@ -46330,7 +46330,7 @@ cimicifug/o	草ᶜᶜ/o	cimicifugo	草ᶜᶜo
 cimitar/o	刀ᶜ/o	cimitaro	刀ᶜo
 cinam/uj/o	桂/器/o	cinamujo	桂器o
 cinam/al/o	桂/al/o	cinamalo	桂alo
-cinamom/o	木ᶜᴺ/o	cinamomo	木ᶜᴺo
+cinamom/o	桂ᶜ/o	cinamomo	桂ᶜo
 cinar/o	草ᶜᴺ/o	cinaro	草ᶜᴺo
 cindr/a	灰ᶜ/a	cindra	灰ᶜa
 cindr/ec/o	灰ᶜ/性/o	cindreco	灰ᶜ性o
@@ -50569,7 +50569,7 @@ Kolumbi/o	Kolumbi/o	Kolumbio	Kolumbio
 kolumbari/o	kolumbari/o	kolumbario	kolumbario
 kolumel/o	kolumel/o	kolumelo	kolumelo
 kolur/o	kolur/o	koluro	koluro
-kolute/o	豆ᴷᴼ/o	koluteo	豆ᴷᴼo
+kolute/o	木ᴷᴼ/o	koluteo	木ᴷᴼo
 kolutori/o	kolutori/o	kolutorio	kolutorio
 komand/it/a	令ᴷ/受/a	komandita	令ᴷ受a
 komasaci/o	komasaci/o	komasacio	komasacio
@@ -52472,7 +52472,7 @@ nikrom/o	nikrom/o	nikromo	nikromo
 niks/in/o	精ᴺᴷ/女/o	niksino	精ᴺᴷ女o
 niktag/o	草ᴺᴷ/o	niktago	草ᴺᴷo
 niktag/ac/oj	草ᴺᴷ/科ᴬ/oj	niktagacoj	草ᴺᴷ科ᴬoj
-nikte/o	鸟ᴺᴷ/o	nikteo	鸟ᴺᴷo
+nikte/o	枭ᴺᴷ/o	nikteo	枭ᴺᴷo
 niktit/o	niktit/o	niktito	niktito
 Nim/o	Nim/o	Nimo	Nimo
 nimf/ej/o	精ᴺ/所/o	nimfejo	精ᴺ所o
@@ -54470,7 +54470,7 @@ ro/e/oj	木ᴿ/e/oj	roeoj	木ᴿeoj
 robai/o	robai/o	robaio	robaio
 robaj/o	robaj/o	robajo	robajo
 robb/o	robb/o	robbo	robbo
-robini/o	木ᴿᴵ/o	robinio	木ᴿᴵo
+robini/o	豆ᴿ/o	robinio	豆ᴿo
 robot/ig/o	机器人/使/o	robotigo	机器人使o
 robot/ik/o	机器人/学ᴵ/o	robotiko	机器人学ᴵo
 robr/o	robr/o	robro	robro
@@ -54697,7 +54697,7 @@ Sar/land/o	Sar/land/o	Sarlando	Sarlando
 saraband/o	saraband/o	sarabando	sarabando
 saraceni/o	草ˢᴵ/o	saracenio	草ˢᴵo
 sarafan/o	sarafan/o	sarafano	sarafano
-sarak/o	木ˢᴿ/o	sarako	木ˢᴿo
+sarak/o	豆ˢᴿ/o	sarako	豆ˢᴿo
 sarcin/o	sarcin/o	sarcino	sarcino
 sard/a	sard/a	sarda	sarda
 Sardi/o	Sardi/o	Sardio	Sardio
@@ -55268,7 +55268,7 @@ Spart/a	Spart/a	Sparta	Sparta
 Spart/an/o	Spart/an/o	Spartano	Spartano
 Spartak/an/o	Spartak/an/o	Spartakano	Spartakano
 Spartak/ist/o	Spartak/ist/o	Spartakisto	Spartakisto
-sparti/o	豆ˢᴾ/o	spartio	豆ˢᴾo
+sparti/o	木ˢᴬ/o	spartio	木ˢᴬo
 spasm/ig/a	抽筋/使/a	spasmiga	抽筋使a
 spatang/o	海胆ˢ/o	spatango	海胆ˢo
 spatul/o	spatul/o	spatulo	spatulo
@@ -55515,8 +55515,8 @@ stret/lok/o	窄/处/o	stretloko	窄处o
 striat/o	条ˢᵀ/o	striato	条ˢᵀo
 strid/a	刺ˢᵀ/a	strida	刺ˢᵀa
 strid/i	刺ˢᵀ/i	stridi	刺ˢᵀi
-strig/ed/oj	猫头鹰/科ᴱ/oj	strigedoj	猫头鹰科ᴱoj
-strig/o/form/aj	猫头鹰/o/形/aj	strigoformaj	猫头鹰o形aj
+strig/ed/oj	枭/科ᴱ/oj	strigedoj	枭科ᴱoj
+strig/o/form/aj	枭/o/形/aj	strigoformaj	枭o形aj
 strik/estr/ar/o	罢/长ᴱ/群/o	strikestraro	罢长ᴱ群o
 strikn/o	木ˢᴺ/o	strikno	木ˢᴺo
 string/o	勒ˢ/o	stringo	勒ˢo
@@ -61121,7 +61121,7 @@ seg/ad/o/strek/o	锯/行/o/划ˢ/o	segadostreko	锯行o划ˢo
 bild/o/stri/o	画/o/条/o	bildostrio	画o条o
 blu/stri/a	蓝/条/a	blustria	蓝条a
 film/stri/o	影ᶠ/条/o	filmstrio	影ᶠ条o
-tuf/o/strig/o	丛/o/猫头鹰/o	tufostrigo	丛o猫头鹰o
+tuf/o/strig/o	丛/o/枭/o	tufostrigo	丛o枭o
 sid/o/strik/o	坐/o/罢/o	sidostriko	坐o罢o
 bend/o/struktur/o	带ᴮ/o/构/o	bendostrukturo	带ᴮo构o
 daten/struktur/o	数据/构/o	datenstrukturo	数据构o
