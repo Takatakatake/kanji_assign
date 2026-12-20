@@ -4113,7 +4113,6 @@ kuri疗	kuriterapi	語根表
 木ᴷᴬˢᴷ	kaskaril	語根表	
 木ᴷᴬᴸ	kalitris	語根表	
 木ᴷᴬᴸᴬ	kalam	語根表	
-木ᴷᴬᴹᴱ	kameciparis	語根表	
 木ᴷᴬᴿ	karagan	語根表	
 木ᴷᴬᴿᴾ	karpen	語根表	
 木ᴷᴬᵀ	katalp	語根表	
@@ -4427,6 +4426,7 @@ kuri疗	kuriterapi	語根表
 柄ˢ	stip	語根表	
 柏	cipres	語根表	
 柏ᴷ	kupres	語根表	
+柏ᴷᴹ	kameciparis	語根表	
 柏ᵀ	taksus	語根表	
 某a	ia	語根表	
 某e	ie	語根表	
@@ -5462,7 +5462,6 @@ kuri疗	kuriterapi	語根表
 热ᶠᴿ	furor	語根表	
 热带	tropik	語根表	
 烹	kuir	語根表	
-烹ᴳ	gastronomi	語根表	
 烹ᴷᴸ	kulinar	語根表	
 焊	lut	語根表	
 焊ⱽ	veld	語根表	
@@ -7185,6 +7184,7 @@ kuri疗	kuriterapi	語根表
 胃ᴳᴱ	gaster	語根表	
 胃ᴳᴱ菌ᴹᶜ	gasteromicet	語根表	
 胃ᴳ切ᵀᴹ	gastrotomi	語根表	
+胃ᴳ学ᴺ	gastronomi	語根表	
 胃ᴳ学ᴺᴼ	gastronom	語根表	
 胃ᴳ室ᴷ	gastrokamer	語根表	
 胃ᴳ抽筋	gastrospasm	語根表	
@@ -8745,8 +8745,7 @@ kuri疗	kuriterapi	語根表
 觉ᴮ	bodi	語根表	
 觉ᴾ	percept	語根表	
 觉ᴿ	rimark	語根表	
-角	angul	語根表	曖昧(候補複数)
-角	cer	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+角	angul	語根表	
 角ᴳ	goni	語根表	
 角ᴳ计ᴹ	goniometr	語根表	
 角ᴳ计ᴹᵀ	goniometri	語根表	
@@ -10435,7 +10434,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴷᴹ	kormoran	語根表	
 鸟ᴷᴼ	kondor	語根表	
 鸟ᴷᴼᵀ	koturn	語根表	
-鸟ᴷᴿᴬ	krakt	語根表	
 鸟ᴷᵁ	kuruk	語根表	
 鸟ᴷᵁᴿ	kurl	語根表	
 鸟ᴷᶜ	koraci	語根表	
@@ -10456,7 +10454,6 @@ kuri疗	kuriterapi	語根表
 鸟ᴺ	nandu	語根表	
 鸟ᴺᴷ	nikte	語根表	
 鸟ᴺᴹ	numeni	語根表	
-鸟ᴺᶜ	nucifrag	語根表	
 鸟ᴼ	ornit	語根表	
 鸟ᴼᴸ	oriol	語根表	
 鸟ᴼᵀ	otid	語根表	
@@ -10466,10 +10463,8 @@ kuri疗	kuriterapi	語根表
 鸟ᴼ学家	ornitolog	語根表	
 鸟ᴼ足ᴾᴼ	ornitopod	語根表	
 鸟ᴾ	paru	語根表	
-鸟ᴾˢ	perisore	語根表	
 鸟ᴾᴬ	platale	語根表	
 鸟ᴾᴱ	pterokl	語根表	
-鸟ᴾᴵ	pirokorak	語根表	
 鸟ᴾᴸ	pelikan	語根表	
 鸟ᴾᴹ	palmiped	語根表	
 鸟ᴾᴺ	pronel	語根表	
@@ -10521,8 +10516,12 @@ kuri疗	kuriterapi	語根表
 鸥ᴷ	kiti	語根表	
 鸥ᴸ	lar	語根表	
 鸦	korv	語根表	
+鸦ᴷᴷ	krakt	語根表	
 鸦ᴷᴺ	kornik	語根表	
 鸦ᴹ	moned	語根表	
+鸦ᴺ	nucifrag	語根表	
+鸦ᴾ	perisore	語根表	
+鸦ᴾᴷ	pirokorak	語根表	
 鸦ᶠ	frugileg	語根表	
 鸦片	opi	語根表	
 鸦片ᵀ	teba	語根表	

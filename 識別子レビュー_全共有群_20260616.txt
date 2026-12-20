@@ -340,7 +340,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 237件
+【木】 236件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -474,7 +474,6 @@
   kvasi          木ᴷᴬ        F=1     piv     
   kalitris       木ᴷᴬᴸ       F=1     piv     
   kalam          木ᴷᴬᴸᴬ      F=1     piv     
-  kameciparis    木ᴷᴬᴹᴱ      F=1     piv     
   karagan        木ᴷᴬᴿ       F=1     piv     
   kaskaril       木ᴷᴬˢᴷ      F=1     piv     
   katalp         木ᴷᴬᵀ       F=1     piv     
@@ -579,7 +578,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鸟】 112件
+【鸟】 108件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -655,7 +654,6 @@
   kormoran       鸟ᴷᴹ        F=1     piv     
   kondor         鸟ᴷᴼ        F=1     piv     
   koturn         鸟ᴷᴼᵀ       F=1     piv     
-  krakt          鸟ᴷᴿᴬ       F=1     piv     
   kuruk          鸟ᴷᵁ        F=1     piv     
   kurl           鸟ᴷᵁᴿ       F=1     piv     
   kvecal         鸟ᴷⱽ        F=1     piv     
@@ -667,17 +665,14 @@
   litorn         鸟ᴸᵀ        F=1     piv     
   mergul         鸟ᴹᴳ        F=1     piv     
   nandu          鸟ᴺ         F=1     piv     
-  nucifrag       鸟ᴺᶜ        F=1     piv     
   nikte          鸟ᴺᴷ        F=1     piv     
   numeni         鸟ᴺᴹ        F=1     piv     
   platale        鸟ᴾᴬ        F=1     piv     
   ploce          鸟ᴾᶜ        F=1     piv     
   pterokl        鸟ᴾᴱ        F=1     piv     
   pufin          鸟ᴾᶠ        F=1     piv     
-  pirokorak      鸟ᴾᴵ        F=1     piv     
   pronel         鸟ᴾᴺ        F=1     piv     
   pipi           鸟ᴾᴾ        F=1     piv     
-  perisore       鸟ᴾˢ        F=1     piv     
   petrel         鸟ᴾᵀ        F=1     piv     
   ptilonorink    鸟ᴾᵀᴵ       F=1     piv     
   rubetr         鸟ᴿ         F=1     piv     
@@ -2150,6 +2145,16 @@
   reflektor      镜ᴿ         F=2     pejvo   
   binokl         镜ᴮ         F=1     pejvo   
   monokl         镜ᴹ         F=1     pejvo   
+
+【鸦】 8件
+  korv           鸦          F=7     basic   
+  kornik         鸦ᴷᴺ        F=3     basic   
+  frugileg       鸦ᶠ         F=1     pejvo   
+  moned          鸦ᴹ         F=1     pejvo   
+  krakt          鸦ᴷᴷ        F=1     piv     
+  nucifrag       鸦ᴺ         F=1     piv     
+  perisore       鸦ᴾ         F=1     piv     
+  pirokorak      鸦ᴾᴷ        F=1     piv     
 
 【印】 7件
   pres           印          F=44    basic   
@@ -4182,6 +4187,12 @@
   raked          拍ᴿ         F=1     basic   
   ikt            拍ᴵ         F=2     piv     
 
+【柏】 4件
+  cipres         柏          F=2     pejvo   
+  taksus         柏ᵀ         F=1     pejvo   
+  kupres         柏ᴷ         F=1     piv     
+  kameciparis    柏ᴷᴹ        F=1     piv     
+
 【箱】 4件
   kest           箱          F=42    basic   
   valiz          箱ⱽ         F=4     basic   
@@ -4883,12 +4894,6 @@
   lar            鸥ᴸ         F=3     pejvo   
   kiti           鸥ᴷ         F=1     piv     
   s^tern         鸥ˢ̂        F=1     piv     
-
-【鸦】 4件
-  korv           鸦          F=7     basic   
-  kornik         鸦ᴷᴺ        F=3     basic   
-  frugileg       鸦ᶠ         F=1     pejvo   
-  moned          鸦ᴹ         F=1     pejvo   
 
 【哀】 3件
   kondolenc      哀          F=4     basic   
@@ -5745,11 +5750,6 @@
   pneu^mon       肺ᴾᴺ        F=7     pejvo   
   pneu^moni      肺ᴾᴵ        F=1     piv     
 
-【柏】 3件
-  cipres         柏          F=2     pejvo   
-  taksus         柏ᵀ         F=1     pejvo   
-  kupres         柏ᴷ         F=1     piv     
-
 【白】 3件
   blank          白          F=68    basic   
   albin          白ᴬ         F=3     pejvo   
@@ -5824,11 +5824,6 @@
   tomb           墓          F=17    basic   
   katakomb       墓ᴷ         F=1     pejvo   
   nekropol       墓ᴺ         F=1     pejvo   
-
-【烹】 3件
-  kuir           烹          F=41    basic   
-  gastronomi     烹ᴳ         F=0     basic   
-  kulinar        烹ᴷᴸ        F=1     pejvo   
 
 【牧草】 3件
   gres           牧草         F=3     pejvo   
@@ -8036,6 +8031,10 @@
 【放】 2件
   las            放          F=56    basic   
   emancip        放ᴱ         F=6     pejvo   
+
+【烹】 2件
+  kuir           烹          F=41    basic   
+  kulinar        烹ᴷᴸ        F=1     pejvo   
 
 【蓬】 2件
   vil            蓬          F=3     pejvo   
