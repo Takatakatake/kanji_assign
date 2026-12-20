@@ -393,6 +393,12 @@ foreach($pair in $pairs){
           throw 'Check rhinoceros head and its learner segmentation'
         }
         (DispGet 'rinocer') + '/' + ($parts[3..($parts.Count-1)] -join '/')
+      # Use the air-conditioning root only for these heads. Keep a/klimat/iz/i distinct.
+      } elseif ($head -cin @('klimat/iz/i', 'klimat/iz/il/o', 'klimat/iz/it/a', 'klimat/iz/o')) {
+        if (($parts[0..1] -join '/') -cne '气候/化' -or (DispGet 'klimatiz') -cne '调ᴷ') {
+          throw 'Check the air-conditioning stem and suffixes'
+        }
+        (DispGet 'klimatiz') + '/' + ($parts[2..($parts.Count-1)] -join '/')
       } elseif($head -ceq 'a/n/aer/o/bi/a'){
         if(($parts -join '/') -cne '无ᴬ/n/气/o/生ᴮᴵ/a' -or (DispGet 'anaerobi') -cne '无ᴬ气生ᴮᴵ'){
           throw 'Check anaerobia reading and its learner segmentation'
