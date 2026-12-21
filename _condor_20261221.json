@@ -1,0 +1,197 @@
+{
+  "release": "condor-20261221",
+  "approval": "コンドルとヒメコンドル属に共通の秃鹰",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-21",
+  "changes": [
+    {
+      "root": "kondor",
+      "old_k": "鸟",
+      "new_k": "秃鹰",
+      "old_disp": "鸟ᴷᴼ",
+      "new_disp": "秃鹰ᴷᴺ",
+      "old_row": {
+        "root": "kondor",
+        "kanji": "鸟",
+        "id": "ko",
+        "id_super": "ᴷᴼ",
+        "disp": "鸟ᴷᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kondor",
+        "kanji": "秃鹰",
+        "id": "kn",
+        "id_super": "ᴷᴺ",
+        "disp": "秃鹰ᴷᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "秃鹰"
+      },
+      "new_id": "kn",
+      "k_changed": true
+    },
+    {
+      "root": "katart",
+      "old_k": "鸟",
+      "new_k": "秃鹰",
+      "old_disp": "鸟ᴷᴬ",
+      "new_disp": "秃鹰ᴷ",
+      "old_row": {
+        "root": "katart",
+        "kanji": "鸟",
+        "id": "ka",
+        "id_super": "ᴷᴬ",
+        "disp": "鸟ᴷᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "katart",
+        "kanji": "秃鹰",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "秃鹰ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "秃鹰"
+      },
+      "new_id": "k",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "kondor",
+    "katart"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "kondor": {
+      "root": "kondor",
+      "k": "秃鹰",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "25",
+      "lat": "6",
+      "E": "0.24",
+      "D": "25",
+      "P": "5"
+    },
+    "katart": {
+      "root": "katart",
+      "k": "秃鹰",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "25",
+      "lat": "6",
+      "E": "0.24",
+      "D": "25",
+      "P": "1.735"
+    }
+  },
+  "expected_master_classification": {
+    "kondor": "piv",
+    "katart": "piv"
+  },
+  "verification_controls": {
+    "vultur": "秃鹰",
+    "bird": "鸟",
+    "ed": "科ᴱ",
+    "lentisk": "木ᴸˢ",
+    "neofron": "鹰ᴺᶠ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [
+    "秃鹰"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 18919,
+      "learner_rendered_head": "kondor/o⟦鸟ᴷᴼ/o⟧",
+      "academic_rendered_head": "kondor/o⟦鸟ᴷᴼ/o⟧"
+    },
+    {
+      "line": 50187,
+      "learner_rendered_head": "katart/o⟦鸟ᴷᴬ/o⟧",
+      "academic_rendered_head": "katart/o⟦鸟ᴷᴬ/o⟧"
+    },
+    {
+      "line": 50188,
+      "learner_rendered_head": "katart/ed/oj⟦鸟ᴷᴬ/科ᴱ/oj⟧",
+      "academic_rendered_head": "katart/ed/oj⟦鸟ᴷᴬ/科ᴱ/oj⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "PIV の katartedoj の項は、katarto と kondoro をともに novmondaj vulturoj（新世界のハゲタカ）の例に挙げる。秃鹰はこの共通点を表すために選んだ。中国語の正式な分類名を示すものではない。",
+    "識別子のない秃鹰は従来どおり vultur に使う。旧表記の鸟ᴷᴼと鸟ᴷᴬは、過去の文章をそれぞれ kondor と katart に読み戻せるように確保する。"
+  ],
+  "retired_identifiers": {
+    "kondor": {
+      "k": "鸟",
+      "id": "ko",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "katart": {
+      "k": "鸟",
+      "id": "ka",
+      "band": "piv",
+      "F": 1,
+      "P": -0.553
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "鸟ᴷᴼ": "kondor",
+    "鸟ᴷᴬ": "katart"
+  },
+  "edition_proofs": [
+    {
+      "line": 18919,
+      "learner_rendered_head": "kondor/o⟦秃鹰ᴷᴺ/o⟧",
+      "academic_rendered_head": "kondor/o⟦秃鹰ᴷᴺ/o⟧"
+    },
+    {
+      "line": 50187,
+      "learner_rendered_head": "katart/o⟦秃鹰ᴷ/o⟧",
+      "academic_rendered_head": "katart/o⟦秃鹰ᴷ/o⟧"
+    },
+    {
+      "line": 50188,
+      "learner_rendered_head": "katart/ed/oj⟦秃鹰ᴷ/科ᴱ/oj⟧",
+      "academic_rendered_head": "katart/ed/oj⟦秃鹰ᴷ/科ᴱ/oj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "kondor": "コンドル。PIV は kondoro を katarto とともに新世界のハゲタカの仲間に挙げる。成鳥の頭に羽毛がほとんどないことを秃、猛禽であることを鹰で示し、vultur と秃鹰を共用する。識別子は k と次の子音 n から取る。",
+    "katart": "ヒメコンドル属（Cathartes）。PIV の説明は「アメリカの大型のハゲタカの属」。成鳥の頭の特徴と猛禽であることが伝わる秃鹰を vultur、kondor と共用し、頭文字のᴷで区別する。科名 katartedoj は ed＝科ᴱ と複数語尾 oj を保って秃鹰ᴷ科ᴱoj と書く。"
+  },
+  "references": {
+    "PIV 2020・katarto、katartedoj": "https://vortaro.net/#katarto_kd",
+    "PIV 2020・kondoro": "https://vortaro.net/#kondoro_kd",
+    "ヒメコンドル属・国立国会図書館": "https://id.ndl.go.jp/auth/ndlsh/00563203",
+    "ヒメコンドル・コーネル大学": "https://www.allaboutbirds.org/guide/Turkey_Vulture/id",
+    "アンデスコンドル・ミシガン大学": "https://animaldiversity.org/accounts/Vultur_gryphus/"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_formi_nine_20261221.json": "1ec4508214d6ddeab3636fdcb7c04e39e50205d593470afe74d9307c01d77639"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {}
+}
