@@ -302,6 +302,8 @@ foreach($pair in $pairs){
         #   ★実装上の教訓は残す: この種の語釈scoped規則を書く時は、必ず下の $chemSaltLine(-it→盐ᴵ)と
         #   $medIt(-itis→炎ᵀ)より【前】に置くこと。klor は $chemAcid に、nefr/kord は $medStem に入っているため、
         #   後ろに置くと上流の分岐で食われ、規則が書かれているのに1行も発火しない dead code になる(実際になった)。
+        # In these two chemical forms, form+i represents formi (from formiko). Keep i and the original boundaries.
+        elseif($s -ceq 'form' -and $idx -eq 0 -and $w -cin @('form/i/at/o','form/i/il/o')){ $tok=(DispGet 'formik'); $thisMapped=$true }
         elseif($chemSaltLine -and ($s -eq 'at' -or $s -eq 'it') -and $idx -gt 0){ $tok=$(if($s -eq 'at'){$saltAt}else{$saltIt}); $thisMapped=$true } # 化学塩/酸 -at→盐ᴬ・-it→盐ᴵ(行レベル判定 $chemSaltLine)。酸根は下の hsep(krom/titan/bor=金/金/矿)/disp(acet=醋・fer=铁等)で。受動分詞-at(被)は非化学行で維持
         elseif(($s -eq 'it') -and $idx -gt 0 -and ($medSeen -or $medItWord.ContainsKey($w))){ $tok=$medIt; $thisMapped=$true }   # 医学-it-(-itis 炎症)→炎ᵀ: 前方に体部位/医学語幹($medStem)がある時、または語単位override($medItWord=mitr/it/o等)。受動分詞-it(動詞語幹・far/it=做/受、mitr/it/a=ミトラ授与/受 等)は非該当で 受 維持。化学塩-it(盐)は上で先取
         elseif(($s -eq 'ol') -and $nseg -gt 1){ $tok='ol' }   # 化学アルコール -ol(多分節)=ラテン保持(opaque)。比較ol=比(disp)は単独語のみ。他分節は通常どおり漢字化(偽分解尊重・2026-06-22)
