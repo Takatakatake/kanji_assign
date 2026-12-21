@@ -1,0 +1,622 @@
+{
+  "release": "formi-nine-20261221",
+  "approval": "蟻酸と新語の仲間、トンカ豆、動電現象、南猿、ゴムノキ、スフィンゴ脂質",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-21",
+  "changes": [
+    {
+      "root": "formiat",
+      "old_k": "形盐ᴬ",
+      "new_k": "蚁盐ᴬ",
+      "old_disp": "形盐ᴬ",
+      "new_disp": "蚁盐ᴬ",
+      "old_row": {
+        "root": "formiat",
+        "kanji": "形盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "形盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "形盐ᴬ"
+      },
+      "new_row": {
+        "root": "formiat",
+        "kanji": "蚁盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "蚁盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蚁盐ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "formiil",
+      "old_k": "形基ᴵ",
+      "new_k": "蚁基ᴵ",
+      "old_disp": "形基ᴵ",
+      "new_disp": "蚁基ᴵ",
+      "old_row": {
+        "root": "formiil",
+        "kanji": "形基ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "形基ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "形基ᴵ"
+      },
+      "new_row": {
+        "root": "formiil",
+        "kanji": "蚁基ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "蚁基ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蚁基ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "tonk",
+      "old_k": "木",
+      "new_k": "豆",
+      "old_disp": "木ᵀᴺ",
+      "new_disp": "豆ᵀᴺ",
+      "old_row": {
+        "root": "tonk",
+        "kanji": "木",
+        "id": "tn",
+        "id_super": "ᵀᴺ",
+        "disp": "木ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "tonk",
+        "kanji": "豆",
+        "id": "tn",
+        "id_super": "ᵀᴺ",
+        "disp": "豆ᵀᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "豆"
+      },
+      "new_id": "tn",
+      "k_changed": true
+    },
+    {
+      "root": "elektrodinamism",
+      "old_k": "电力主义",
+      "new_k": "电力ᴰᴵ主义",
+      "old_disp": "电力主义",
+      "new_disp": "电力ᴰᴵ主义",
+      "old_row": {
+        "root": "elektrodinamism",
+        "kanji": "电力主义",
+        "id": "",
+        "id_super": "",
+        "disp": "电力主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电力主义"
+      },
+      "new_row": {
+        "root": "elektrodinamism",
+        "kanji": "电力ᴰᴵ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "电力ᴰᴵ主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电力ᴰᴵ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "neologismem",
+      "old_k": "新话主义倾",
+      "new_k": "新ᴺᴱ话ᴸ主义倾",
+      "old_disp": "新话主义倾",
+      "new_disp": "新ᴺᴱ话ᴸ主义倾",
+      "old_row": {
+        "root": "neologismem",
+        "kanji": "新话主义倾",
+        "id": "",
+        "id_super": "",
+        "disp": "新话主义倾",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新话主义倾"
+      },
+      "new_row": {
+        "root": "neologismem",
+        "kanji": "新ᴺᴱ话ᴸ主义倾",
+        "id": "",
+        "id_super": "",
+        "disp": "新ᴺᴱ话ᴸ主义倾",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新ᴺᴱ话ᴸ主义倾"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "au^stralopitek",
+      "old_k": "猴",
+      "new_k": "南猿",
+      "old_disp": "猴ᴬᵁ̆",
+      "new_disp": "南猿",
+      "old_row": {
+        "root": "au^stralopitek",
+        "kanji": "猴",
+        "id": "aŭ",
+        "id_super": "ᴬᵁ̆",
+        "disp": "猴ᴬᵁ̆",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猴"
+      },
+      "new_row": {
+        "root": "au^stralopitek",
+        "kanji": "南猿",
+        "id": "",
+        "id_super": "",
+        "disp": "南猿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "南猿"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "neologism",
+      "old_k": "新",
+      "new_k": "新ᴺᴱ话ᴸ主义",
+      "old_disp": "新ᴺᴸ",
+      "new_disp": "新ᴺᴱ话ᴸ主义",
+      "old_row": {
+        "root": "neologism",
+        "kanji": "新",
+        "id": "nl",
+        "id_super": "ᴺᴸ",
+        "disp": "新ᴺᴸ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "新"
+      },
+      "new_row": {
+        "root": "neologism",
+        "kanji": "新ᴺᴱ话ᴸ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "新ᴺᴱ话ᴸ主义",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "新ᴺᴱ话ᴸ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "heve",
+      "old_k": "木",
+      "new_k": "胶",
+      "old_disp": "木ᴴ",
+      "new_disp": "胶ᴴ",
+      "old_row": {
+        "root": "heve",
+        "kanji": "木",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "木ᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "heve",
+        "kanji": "胶",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "胶ᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "胶"
+      },
+      "new_id": "h",
+      "k_changed": true
+    },
+    {
+      "root": "sfinglipid",
+      "old_k": "天蛾脂ᴸᴾ",
+      "new_k": "蛾ˢ脂ᴸᴾ",
+      "old_disp": "天蛾脂ᴸᴾ",
+      "new_disp": "蛾ˢ脂ᴸᴾ",
+      "old_row": {
+        "root": "sfinglipid",
+        "kanji": "天蛾脂ᴸᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "天蛾脂ᴸᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "天蛾脂ᴸᴾ"
+      },
+      "new_row": {
+        "root": "sfinglipid",
+        "kanji": "蛾ˢ脂ᴸᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "蛾ˢ脂ᴸᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蛾ˢ脂ᴸᴾ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "formiat",
+    "formiil",
+    "tonk",
+    "elektrodinamism",
+    "neologismem",
+    "au^stralopitek",
+    "neologism",
+    "heve",
+    "sfinglipid"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "formiat": {
+      "root": "formiat",
+      "k": "蚁盐ᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "7",
+      "E": "0.3684",
+      "D": "19",
+      "P": "5"
+    },
+    "formiil": {
+      "root": "formiil",
+      "k": "蚁基ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "7",
+      "E": "0.35",
+      "D": "20",
+      "P": "5"
+    },
+    "tonk": {
+      "root": "tonk",
+      "k": "豆",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "4",
+      "E": "0.5714",
+      "D": "7",
+      "P": "-0.165"
+    },
+    "elektrodinamism": {
+      "root": "elektrodinamism",
+      "k": "电力ᴰᴵ主义",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "15",
+      "lat": "15",
+      "E": "1",
+      "D": "15",
+      "P": "5"
+    },
+    "neologismem": {
+      "root": "neologismem",
+      "k": "新ᴺᴱ话ᴸ主义倾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "39",
+      "lat": "11",
+      "E": "0.2821",
+      "D": "39",
+      "P": "5"
+    },
+    "au^stralopitek": {
+      "root": "au^stralopitek",
+      "k": "南猿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "22",
+      "lat": "13",
+      "E": "0.5909",
+      "D": "22",
+      "P": "1.330"
+    },
+    "neologism": {
+      "root": "neologism",
+      "k": "新ᴺᴱ话ᴸ主义",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "29",
+      "lat": "9",
+      "E": "0.3103",
+      "D": "29",
+      "P": "2.807"
+    },
+    "heve": {
+      "root": "heve",
+      "k": "胶",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "4",
+      "E": "0.4",
+      "D": "10",
+      "P": "0.187"
+    },
+    "sfinglipid": {
+      "root": "sfinglipid",
+      "k": "蛾ˢ脂ᴸᴾ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "23",
+      "lat": "10",
+      "E": "0.4348",
+      "D": "23",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "formiat": "piv",
+    "formiil": "piv",
+    "tonk": "piv",
+    "elektrodinamism": "piv",
+    "neologismem": "piv",
+    "au^stralopitek": "piv",
+    "neologism": "content",
+    "heve": "piv",
+    "sfinglipid": "piv"
+  },
+  "verification_controls": {
+    "form": "形",
+    "formi": "草ᶠᴿ",
+    "formik": "蚁",
+    "fab": "豆",
+    "trigonel": "豆ᵀ",
+    "dipterik": "木ᴰᴾ",
+    "elektr": "电",
+    "dinamism": "力ᴰᴵ主义",
+    "dinamometr": "力ᴰᴵ计ᴹ",
+    "neo": "新ᴺᴱ",
+    "nov": "新",
+    "neolog": "新ᴺᴱ话ᴸ",
+    "ism": "主义",
+    "em": "倾",
+    "silogism": "论ˢ主义",
+    "simi": "猿",
+    "sud": "南",
+    "kaŭĉuk": "胶ᴷ",
+    "gum": "胶ᴳᴹ",
+    "tragant": "胶ᵀ",
+    "sfing": "蛾ˢ",
+    "sfinks": "人面狮",
+    "lipid": "脂ᴸᴾ",
+    "simetri": "称ˢ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {
+    "sfinglipid": "天蛾脂ᴸᴾ"
+  },
+  "additional_identifier_groups": [
+    "豆",
+    "胶"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 27252,
+      "learner_rendered_head": "neo/log/ism/o⟦新ᴺᴱ/话ᴸ/主义/o⟧",
+      "academic_rendered_head": "neologism/o⟦新ᴺᴸ/o⟧"
+    },
+    {
+      "line": 45500,
+      "learner_rendered_head": "au^stralopitek/o⟦猴ᴬᵁ̆/o⟧",
+      "academic_rendered_head": "au^stralopitek/o⟦猴ᴬᵁ̆/o⟧"
+    },
+    {
+      "line": 47948,
+      "learner_rendered_head": "form/i/at/o⟦形/i/盐ᴬ/o⟧",
+      "academic_rendered_head": "formiat/o⟦形盐ᴬ/o⟧"
+    },
+    {
+      "line": 47949,
+      "learner_rendered_head": "form/i/il/o⟦形/i/基ᴵ/o⟧",
+      "academic_rendered_head": "formiil/o⟦形基ᴵ/o⟧"
+    },
+    {
+      "line": 48923,
+      "learner_rendered_head": "heve/o⟦木ᴴ/o⟧",
+      "academic_rendered_head": "heve/o⟦木ᴴ/o⟧"
+    },
+    {
+      "line": 52411,
+      "learner_rendered_head": "neo/log/ism/em/o⟦新ᴺᴱ/话ᴸ/主义/倾/o⟧",
+      "academic_rendered_head": "neologism/em/o⟦新ᴺᴸ/倾/o⟧"
+    },
+    {
+      "line": 52412,
+      "learner_rendered_head": "neo/log/ism/em/ul/o⟦新ᴺᴱ/话ᴸ/主义/倾/者/o⟧",
+      "academic_rendered_head": "neologism/em/ul/o⟦新ᴺᴸ/倾/者/o⟧"
+    },
+    {
+      "line": 54930,
+      "learner_rendered_head": "sfing/lipid/o⟦蛾ˢ/脂ᴸᴾ/o⟧",
+      "academic_rendered_head": "sfinglipid/o⟦天蛾脂ᴸᴾ/o⟧"
+    },
+    {
+      "line": 56291,
+      "learner_rendered_head": "tonk/o⟦木ᵀᴺ/o⟧",
+      "academic_rendered_head": "tonk/o⟦木ᵀᴺ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "PIVで別項の化学用 formi を確認した。化学の二語だけで蚁を使い、形を示す form と植物を指す formi の一般の表記は変えない。",
+    "11月29日に独立語根 sfinglipid は天蛾脂ᴸᴾに据え置いた。今回は明示の選択により、化学義を保ったまま上付きも含めて学習者版の蛾ˢ脂ᴸᴾとそろえた。",
+    "構成要素を共用する場合は元の識別子も使う。trilobit＝三叶ᴸ虫 の虫のような語ごとの例外にまで印を足す必要はない。読み戻しの難しさは採否の基準から外し、旧表記の復元は別に照合する。"
+  ],
+  "retired_identifiers": {
+    "tonk": {
+      "k": "木",
+      "id": "tn",
+      "band": "piv",
+      "F": 1,
+      "P": -0.593
+    },
+    "au^stralopitek": {
+      "k": "猴",
+      "id": "aŭ",
+      "band": "piv",
+      "F": 1,
+      "P": 0.182
+    },
+    "neologism": {
+      "k": "新",
+      "id": "nl",
+      "band": "basic",
+      "F": 0,
+      "P": 1.092
+    },
+    "heve": {
+      "k": "木",
+      "id": "h",
+      "band": "piv",
+      "F": 1,
+      "P": -0.593
+    }
+  },
+  "retired_whole_displays": {
+    "形盐ᴬ": "formiat",
+    "形基ᴵ": "formiil",
+    "电力主义": "elektrodinamism",
+    "新话主义倾": "neologismem",
+    "天蛾脂ᴸᴾ": "sfinglipid"
+  },
+  "reverse_compatibility": {
+    "形盐ᴬ": "formiat",
+    "形基ᴵ": "formiil",
+    "木ᵀᴺ": "tonk",
+    "电力主义": "elektrodinamism",
+    "新话主义倾": "neologismem",
+    "猴ᴬᵁ̆": "au^stralopitek",
+    "新ᴺᴸ": "neologism",
+    "木ᴴ": "heve",
+    "天蛾脂ᴸᴾ": "sfinglipid"
+  },
+  "edition_proofs": [
+    {
+      "line": 27252,
+      "learner_rendered_head": "neo/log/ism/o⟦新ᴺᴱ/话ᴸ/主义/o⟧",
+      "academic_rendered_head": "neologism/o⟦新ᴺᴱ话ᴸ主义/o⟧"
+    },
+    {
+      "line": 45500,
+      "learner_rendered_head": "au^stralopitek/o⟦南猿/o⟧",
+      "academic_rendered_head": "au^stralopitek/o⟦南猿/o⟧"
+    },
+    {
+      "line": 47948,
+      "learner_rendered_head": "form/i/at/o⟦蚁/i/盐ᴬ/o⟧",
+      "academic_rendered_head": "formiat/o⟦蚁盐ᴬ/o⟧"
+    },
+    {
+      "line": 47949,
+      "learner_rendered_head": "form/i/il/o⟦蚁/i/基ᴵ/o⟧",
+      "academic_rendered_head": "formiil/o⟦蚁基ᴵ/o⟧"
+    },
+    {
+      "line": 48923,
+      "learner_rendered_head": "heve/o⟦胶ᴴ/o⟧",
+      "academic_rendered_head": "heve/o⟦胶ᴴ/o⟧"
+    },
+    {
+      "line": 52411,
+      "learner_rendered_head": "neo/log/ism/em/o⟦新ᴺᴱ/话ᴸ/主义/倾/o⟧",
+      "academic_rendered_head": "neologism/em/o⟦新ᴺᴱ话ᴸ主义/倾/o⟧"
+    },
+    {
+      "line": 52412,
+      "learner_rendered_head": "neo/log/ism/em/ul/o⟦新ᴺᴱ/话ᴸ/主义/倾/者/o⟧",
+      "academic_rendered_head": "neologism/em/ul/o⟦新ᴺᴱ话ᴸ主义/倾/者/o⟧"
+    },
+    {
+      "line": 54930,
+      "learner_rendered_head": "sfing/lipid/o⟦蛾ˢ/脂ᴸᴾ/o⟧",
+      "academic_rendered_head": "sfinglipid/o⟦蛾ˢ脂ᴸᴾ/o⟧"
+    },
+    {
+      "line": 56291,
+      "learner_rendered_head": "tonk/o⟦豆ᵀᴺ/o⟧",
+      "academic_rendered_head": "tonk/o⟦豆ᵀᴺ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "formiat": "ギ酸塩。PIVの化学用 formi は formiko（アリ）の略。蟻酸の蚁を formik と共用し、塩を表す盐ᴬを引き継ぐ。学習者版の form＋i＋at の i は残す。",
+    "formiil": "ホルミル基。formiat と同様に蟻酸から蚁を取り、化学の基を表す基ᴵを合わせる。7月に比較した蚁酸基より短く、マオラン属の formi とも区別できる。",
+    "tonk": "トンカ豆の木。果実の中の一粒はクマリンを多く含み、加工すると独特の香りを放つ。種子そのものに特徴があるため豆を採用。豆ᵀは trigonel が使い、tonk はᵀᴺで区別する。",
+    "elektrodinamism": "動電現象、電気力学。电は電気、力は運動や力に関わる要素。dinamism＝力ᴰᴵ主义 の識別子をそのまま使い、通常形の接続母音 o を保つ。",
+    "neologismem": "新語を好んで使う傾向。neolog と同じ新ᴺᴱ话ᴸに、ism＝主义 と em＝倾を重ねる。通常の分解で使っていた上付きを一語根にも引き継ぐ。",
+    "au^stralopitek": "アウストラロピテクス。国際名の「南の猿」を sud と simi に使う南と猿で表し、中国語の南方古猿にも結び付ける。語源を覚える手掛かりである。",
+    "neologism": "新語、新語法。新しさを新ᴺᴱ、言葉を话ᴸで表し、国際語の語尾 -ism を主义で示す。従来の新ᴺᴸは短いが、neolog から neologismem へのつながりを優先する。",
+    "heve": "パラゴムノキ属。乳液からゴムを得る代表種と中国語の橡胶树属を手掛かりに、kaŭĉuk などと胶を共用する。実用的なゴムが採れるのは属内の一部の種。",
+    "sfinglipid": "スフィンゴ脂質。sfing と lipid の綴りから既存の蛾ˢと脂ᴸᴾを組み合わせ、通常表記にそろえる。化学用の sfing と昆虫は別義。中国語の鞘脂にある鞘を追加せず、天を省く。"
+  },
+  "references": {
+    "tonk・PROSEA": "https://prosea.prota4u.org/view.aspx?id=517",
+    "heve・キュー王立植物園": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1/general-information",
+    "aŭstralopitek・スミソニアン": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-africanus",
+    "neologism・ReVo": "https://www.reta-vortaro.de/revo/art/neolog.html",
+    "formi・UCLA": "https://www.chem.ucla.edu/~harding/IGOC/F/formic_acid.html",
+    "sfing・11月29日の記録": "_instinkt_sfing_and_nine_followup_20261129.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_seed_twelve_20261221.json": "73caa952455e86219f0efb50eb4c3217c5b64100f2c2e6ec7dec6169e485e1a1"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {
+    "蚁盐ᴬo": "formikato",
+    "蚁基ᴵo": "formikilo",
+    "南猿o": "sudsimio",
+    "电力ᴰᴵ主义o": "elektrdinamismo"
+  },
+  "restored_identifiers": {}
+}

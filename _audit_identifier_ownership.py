@@ -103,6 +103,10 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                 owners = disp2root.get(k)
                 if not owners or s in owners:
                     continue
+                # The split form+i spells the chemical formi in these two learner entries only.
+                if (ed == '学習者版' and (s, k) == ('form', '蚁') and owners == {'formik'}
+                        and (head, kanji) in {('form/i/at/o', '蚁/i/盐ᴬ/o'), ('form/i/il/o', '蚁/i/基ᴵ/o')}):
+                    continue
                 # Only the learner form of this idiom uses 习 and 语 across the retained split.
                 if (ed == '学習者版' and (head, kanji) == ('idiot/ism/o', '习/语/o')
                         and ((s, k) == ('idiot', '习') and owners == {'kutim'}

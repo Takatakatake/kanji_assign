@@ -337,7 +337,7 @@
   zigofil        草ᶻᴳ        F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 220件
+【木】 218件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -446,7 +446,6 @@
   guta           木ᴳᵀ        F=1     piv     
   gau^lteri      木ᴳᵁ̆       F=1     piv     
   gvaran         木ᴳⱽ        F=1     piv     
-  heve           木ᴴ         F=1     piv     
   hikori         木ᴴᴷ        F=1     piv     
   hamamelid      木ᴴᴸ        F=1     piv     
   hipoman        木ᴴᴺ        F=1     piv     
@@ -551,7 +550,6 @@
   tipuan         木ᵀᴵ        F=1     piv     
   tujops         木ᵀᴶ        F=1     piv     
   terminali      木ᵀᴹ        F=1     piv     
-  tonk           木ᵀᴺ        F=1     piv     
   telope         木ᵀᴾ        F=1     piv     
   tibus^en       木ᵀˢ̂       F=1     piv     
   tetraklin      木ᵀᵀ        F=1     piv     
@@ -1023,7 +1021,7 @@
   tremel         茸ᵀᴹ        F=1     piv     
   volvariel      茸ⱽᴸ        F=1     piv     
 
-【豆】 47件
+【豆】 48件
   fab            豆          F=9     basic   
   fazeol         豆ᶠᶻ        F=3     basic   
   latir          豆ᴸᵀ        F=5     pejvo   
@@ -1069,6 +1067,7 @@
   sofor          豆ˢᶠ        F=1     piv     
   sarak          豆ˢᴿ        F=1     piv     
   trigonel       豆ᵀ         F=1     piv     
+  tonk           豆ᵀᴺ        F=1     piv     
   vign           豆ⱽᴳ        F=1     piv     
   voandze        豆ⱽᴺ        F=1     piv     
 
@@ -1292,7 +1291,7 @@
   sesleri        禾ˢ         F=1     piv     
   ze             禾ᶻ         F=1     piv     
 
-【猴】 30件
+【猴】 29件
   ceb            猴          F=1     piv     
   makak          猴ᴹᴷ        F=1     pejvo   
   pavian         猴ᴾⱽ        F=1     pejvo   
@@ -1300,7 +1299,6 @@
   aot            猴ᴬ         F=1     piv     
   atel           猴ᴬᴸ        F=1     piv     
   aluat          猴ᴬᵀ        F=1     piv     
-  au^stralopitek 猴ᴬᵁ̆       F=1     piv     
   cerkopitek     猴ᶜᴿ        F=1     piv     
   entel          猴ᴱ         F=1     piv     
   gibon          猴ᴳ         F=1     piv     
@@ -2118,6 +2116,16 @@
   antimon        矿ᴬᴺ        F=1     pejvo   
   telur          矿ᵀ         F=1     pejvo   
 
+【胶】 8件
+  glu            胶          F=32    basic   
+  gum            胶ᴳᴹ        F=19    basic   
+  kaŭĉuk         胶ᴷ         F=17    basic   
+  koloid         胶ᴷᴸ        F=5     pejvo   
+  aglutin        胶ᴬ         F=3     pejvo   
+  mastik         胶ᴹ         F=3     pejvo   
+  tragant        胶ᵀ         F=1     pejvo   
+  heve           胶ᴴ         F=1     piv     
+
 【节】 8件
   diet           节          F=10    basic   
   silab          节ˢ         F=23    basic   
@@ -2462,15 +2470,6 @@
   tuberkul       结ᵀ         F=7     pejvo   
   komisur        结ᴷᴹ        F=1     pejvo   
   ligatur        结ᴸᵀ        F=2     piv     【医】結紮(結紮糸)
-
-【胶】 7件
-  glu            胶          F=32    basic   
-  gum            胶ᴳᴹ        F=19    basic   
-  kaŭĉuk         胶ᴷ         F=17    basic   
-  koloid         胶ᴷᴸ        F=5     pejvo   
-  aglutin        胶ᴬ         F=3     pejvo   
-  mastik         胶ᴹ         F=3     pejvo   
-  tragant        胶ᵀ         F=1     pejvo   
 
 【蝇】 7件
   muŝ            蝇          F=20    basic   
@@ -5405,11 +5404,6 @@
   oscil          振ᴼ         F=17    pejvo   
   vibraci        振ⱽᶜ        F=1     piv     
 
-【新】 3件
-  nov            新          F=104   basic   
-  neologism      新ᴺᴸ        F=0     basic   
-  neo            新ᴺᴱ        F=7     pejvo   
-
 【疹】 3件
   tif            疹          F=4     pejvo   
   ekzantem       疹ᴱ         F=3     pejvo   
@@ -7376,6 +7370,10 @@
 【心医】 2件
   psikiatr       心医         F=1     pejvo   
   psikiatri      心医ᴾᴵ       F=3     pejvo   
+
+【新】 2件
+  nov            新          F=104   basic   
+  neo            新ᴺᴱ        F=7     pejvo   
 
 【神经】 2件
   nerv           神经         F=22    basic   
