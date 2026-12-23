@@ -1,0 +1,386 @@
+{
+  "release": "raflezi-five-20261224",
+  "approval": "花・果・猿・蟹を共用する5語根",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-24",
+  "changes": [
+    {
+      "root": "raflezi",
+      "old_k": "草",
+      "new_k": "花",
+      "old_disp": "草ᴿᶠ",
+      "new_disp": "花ᴿ",
+      "old_row": {
+        "root": "raflezi",
+        "kanji": "草",
+        "id": "rf",
+        "id_super": "ᴿᶠ",
+        "disp": "草ᴿᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "raflezi",
+        "kanji": "花",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "花ᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "花"
+      },
+      "new_id": "r",
+      "k_changed": true
+    },
+    {
+      "root": "kamemor",
+      "old_k": "草",
+      "new_k": "果",
+      "old_disp": "草ᴷᴬᴹ",
+      "new_disp": "果ᴷᴹ",
+      "old_row": {
+        "root": "kamemor",
+        "kanji": "草",
+        "id": "kam",
+        "id_super": "ᴷᴬᴹ",
+        "disp": "草ᴷᴬᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "kamemor",
+        "kanji": "果",
+        "id": "km",
+        "id_super": "ᴷᴹ",
+        "disp": "果ᴷᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "果"
+      },
+      "new_id": "km",
+      "k_changed": true
+    },
+    {
+      "root": "simfalang",
+      "old_k": "猴",
+      "new_k": "猿",
+      "old_disp": "猴ˢᴹ",
+      "new_disp": "猿ˢᶠ",
+      "old_row": {
+        "root": "simfalang",
+        "kanji": "猴",
+        "id": "sm",
+        "id_super": "ˢᴹ",
+        "disp": "猴ˢᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猴"
+      },
+      "new_row": {
+        "root": "simfalang",
+        "kanji": "猿",
+        "id": "sf",
+        "id_super": "ˢᶠ",
+        "disp": "猿ˢᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猿"
+      },
+      "new_id": "sf",
+      "k_changed": true
+    },
+    {
+      "root": "gibon",
+      "old_k": "猴",
+      "new_k": "猿",
+      "old_disp": "猴ᴳ",
+      "new_disp": "猿ᴳ",
+      "old_row": {
+        "root": "gibon",
+        "kanji": "猴",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "猴ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猴"
+      },
+      "new_row": {
+        "root": "gibon",
+        "kanji": "猿",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "猿ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猿"
+      },
+      "new_id": "g",
+      "k_changed": true
+    },
+    {
+      "root": "birg",
+      "old_k": "虾",
+      "new_k": "蟹",
+      "old_disp": "虾ᴮ",
+      "new_disp": "蟹ᴮ",
+      "old_row": {
+        "root": "birg",
+        "kanji": "虾",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "虾ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虾"
+      },
+      "new_row": {
+        "root": "birg",
+        "kanji": "蟹",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "蟹ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "蟹"
+      },
+      "new_id": "b",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "raflezi",
+    "kamemor",
+    "simfalang",
+    "gibon",
+    "birg"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "raflezi": {
+      "root": "raflezi",
+      "k": "花",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "7",
+      "lat": "7",
+      "E": "1",
+      "D": "7",
+      "P": "-0.293"
+    },
+    "kamemor": {
+      "root": "kamemor",
+      "k": "果",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "7",
+      "E": "0.875",
+      "D": "8",
+      "P": "-0.156"
+    },
+    "simfalang": {
+      "root": "simfalang",
+      "k": "猿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "9",
+      "E": "0.6923",
+      "D": "13",
+      "P": "0.399"
+    },
+    "gibon": {
+      "root": "gibon",
+      "k": "猿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "5",
+      "E": "0.3846",
+      "D": "13",
+      "P": "0.491"
+    },
+    "birg": {
+      "root": "birg",
+      "k": "蟹",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "19",
+      "lat": "4",
+      "E": "0.2105",
+      "D": "19",
+      "P": "1.144"
+    }
+  },
+  "expected_master_classification": {
+    "raflezi": "piv",
+    "kamemor": "piv",
+    "simfalang": "piv",
+    "gibon": "piv",
+    "birg": "piv"
+  },
+  "verification_controls": {
+    "flor": "花",
+    "frukt": "果",
+    "simi": "猿",
+    "krab": "蟹",
+    "pagur": "蟹ᴾ",
+    "rubus": "果ᴿᴮ",
+    "frag": "果ᶠᴳ",
+    "kankr": "虾",
+    "goril": "猩",
+    "makak": "猴ᴹᴷ",
+    "orangutan": "猩ᴼ",
+    "kondor": "秃鹰ᴷᴺ",
+    "katart": "秃鹰ᴷ",
+    "lentisk": "木ᴸˢ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [
+    "花",
+    "果",
+    "猿",
+    "蟹"
+  ],
+  "prior_edition_proofs": [
+    {
+      "line": 45849,
+      "learner_rendered_head": "birg/o⟦虾ᴮ/o⟧",
+      "academic_rendered_head": "birg/o⟦虾ᴮ/o⟧"
+    },
+    {
+      "line": 48333,
+      "learner_rendered_head": "gibon/o⟦猴ᴳ/o⟧",
+      "academic_rendered_head": "gibon/o⟦猴ᴳ/o⟧"
+    },
+    {
+      "line": 49913,
+      "learner_rendered_head": "kamemor/o⟦草ᴷᴬᴹ/o⟧",
+      "academic_rendered_head": "kamemor/o⟦草ᴷᴬᴹ/o⟧"
+    },
+    {
+      "line": 54152,
+      "learner_rendered_head": "raflezi/o⟦草ᴿᶠ/o⟧",
+      "academic_rendered_head": "raflezi/o⟦草ᴿᶠ/o⟧"
+    },
+    {
+      "line": 55001,
+      "learner_rendered_head": "simfalang/o⟦猴ˢᴹ/o⟧",
+      "academic_rendered_head": "simfalang/o⟦猴ˢᴹ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "花・果・猿・蟹の上付きなしの表記は、それぞれ flor・frukt・simi・krab が引き続き使う。ヤシガニはヤドカリの仲間で、蟹は呼び名に基づく目印として使う。",
+    "旧表記の草ᴿᶠ、草ᴷᴬᴹ、猴ˢᴹ、猴ᴳ、虾ᴮはそれぞれ従来の語根に戻せるように確保する。"
+  ],
+  "retired_identifiers": {
+    "raflezi": {
+      "k": "草",
+      "id": "rf",
+      "band": "piv",
+      "F": 1,
+      "P": -0.026
+    },
+    "kamemor": {
+      "k": "草",
+      "id": "kam",
+      "band": "piv",
+      "F": 1,
+      "P": -0.026
+    },
+    "simfalang": {
+      "k": "猴",
+      "id": "sm",
+      "band": "piv",
+      "F": 1,
+      "P": 0.282
+    },
+    "gibon": {
+      "k": "猴",
+      "id": "g",
+      "band": "piv",
+      "F": 1,
+      "P": 0.382
+    },
+    "birg": {
+      "k": "虾",
+      "id": "b",
+      "band": "piv",
+      "F": 1,
+      "P": 0.074
+    }
+  },
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "草ᴿᶠ": "raflezi",
+    "草ᴷᴬᴹ": "kamemor",
+    "猴ˢᴹ": "simfalang",
+    "猴ᴳ": "gibon",
+    "虾ᴮ": "birg"
+  },
+  "edition_proofs": [
+    {
+      "line": 45849,
+      "learner_rendered_head": "birg/o⟦蟹ᴮ/o⟧",
+      "academic_rendered_head": "birg/o⟦蟹ᴮ/o⟧"
+    },
+    {
+      "line": 48333,
+      "learner_rendered_head": "gibon/o⟦猿ᴳ/o⟧",
+      "academic_rendered_head": "gibon/o⟦猿ᴳ/o⟧"
+    },
+    {
+      "line": 49913,
+      "learner_rendered_head": "kamemor/o⟦果ᴷᴹ/o⟧",
+      "academic_rendered_head": "kamemor/o⟦果ᴷᴹ/o⟧"
+    },
+    {
+      "line": 54152,
+      "learner_rendered_head": "raflezi/o⟦花ᴿ/o⟧",
+      "academic_rendered_head": "raflezi/o⟦花ᴿ/o⟧"
+    },
+    {
+      "line": 55001,
+      "learner_rendered_head": "simfalang/o⟦猿ˢᶠ/o⟧",
+      "academic_rendered_head": "simfalang/o⟦猿ˢᶠ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "raflezi": "ラフレシア属。PIV が挙げる巨大な花を手掛かりに、花を意味する flor と花を共用する。頭文字のᴿで区別する。",
+    "kamemor": "ホロムイイチゴ。PIV では植物とその果実の両方を指す。食べられる橙黄色の実に着目し、frukt や同じキイチゴ属の rubus と果を共用する。k と m からᴷᴹを取る。",
+    "simfalang": "フクロテナガザル。PIV はテナガザルに近縁と説明する。gibon とともに simi の猿を共用し、s と f から取ったˢᶠで区別する。",
+    "gibon": "テナガザル。和名と、PIV が述べる長い腕をもつ類人猿という特徴から、simi や simfalang と猿を共用する。識別子ᴳは従来どおり。",
+    "birg": "ヤシガニ。和名の「ガニ」が記憶の手掛かりになり、ヤドカリを表す pagur の表記ともそろうため、蟹を共用する。識別子ᴮは従来どおり。"
+  },
+  "references": {
+    "PIV 2020・raflezio": "https://vortaro.net/#raflezio_kd",
+    "PIV 2020・kamemoro": "https://vortaro.net/#kamemoro_kd",
+    "PIV 2020・simfalango": "https://vortaro.net/#simfalango_kd",
+    "PIV 2020・gibono": "https://vortaro.net/#gibono_kd",
+    "PIV 2020・birgo": "https://vortaro.net/#birgo_kd",
+    "PIV 2020・paguro": "https://vortaro.net/#paguro_kd"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_condor_20261221.json": "9b9452c103c3bb7846af0fe3c5c7161592589c49953102afafca475aaad9d849"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {}
+}
