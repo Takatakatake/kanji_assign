@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 335件
+【草】 333件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -190,7 +190,6 @@
   kala           草ᴷᴬ        F=1     piv     
   kalamint       草ᴷᴬᴸ       F=1     piv     
   kalitrik       草ᴷᴬᴸᴵ      F=1     piv     
-  kamemor        草ᴷᴬᴹ       F=1     piv     
   katarant       草ᴷᴬᵀ       F=1     piv     
   kalceolari     草ᴷᶜ        F=1     piv     
   kaladi         草ᴷᴰ        F=1     piv     
@@ -278,7 +277,6 @@
   pozidoni       草ᴾᶻ        F=1     piv     
   rubi           草ᴿᴮ        F=1     piv     
   read           草ᴿᴰ        F=1     piv     
-  raflezi        草ᴿᶠ        F=1     piv     
   rumeks         草ᴿᴷ        F=1     piv     
   rami           草ᴿᴹ        F=1     piv     
   rapunkol       草ᴿᴾ        F=1     piv     
@@ -1289,7 +1287,7 @@
   sesleri        禾ˢ         F=1     piv     
   ze             禾ᶻ         F=1     piv     
 
-【猴】 29件
+【猴】 27件
   ceb            猴          F=1     piv     
   makak          猴ᴹᴷ        F=1     pejvo   
   pavian         猴ᴾⱽ        F=1     pejvo   
@@ -1299,7 +1297,6 @@
   aluat          猴ᴬᵀ        F=1     piv     
   cerkopitek     猴ᶜᴿ        F=1     piv     
   entel          猴ᴱ         F=1     piv     
-  gibon          猴ᴳ         F=1     piv     
   galag          猴ᴳᴸ        F=1     piv     
   hapal          猴ᴴ         F=1     piv     
   hulman         猴ᴴᴸ        F=1     piv     
@@ -1316,9 +1313,33 @@
   parantrop      猴ᴾᴺ        F=1     piv     
   presbit        猴ᴾᴿ        F=1     piv     
   sajmiri        猴ˢ         F=1     piv     
-  simfalang      猴ˢᴹ        F=1     piv     
   titi           猴ᵀ         F=1     piv     
   tarsi          猴ᵀᴿ        F=1     piv     
+
+【果】 23件
+  frukt          果          F=65    basic   
+  nuks           果ᴺ         F=14    basic   
+  rezult         果ᴿ         F=14    basic   
+  konsekvenc     果ᴷ         F=11    basic   
+  frag           果ᶠᴳ        F=9     basic   
+  framb          果ᶠᴹ        F=2     basic   
+  mirtel         果ᴹ         F=2     basic   
+  aniz           果ᴬ         F=6     pejvo   
+  mespil         果ᴹˢ        F=5     pejvo   
+  aliz           果ᴬᴸ        F=3     pejvo   
+  lici           果ᴸ         F=2     pejvo   
+  rubus          果ᴿᴮ        F=2     pejvo   
+  sorp           果ˢᴿ        F=2     pejvo   
+  eriobotri      果ᴱ         F=1     pejvo   
+  flakurti       果ᶠᴸ        F=1     pejvo   
+  gujav          果ᴳ         F=1     pejvo   
+  oksikok        果ᴼ         F=1     pejvo   
+  silikv         果ˢ         F=1     pejvo   
+  kurm           果ᴷᴿ        F=2     piv     【植】ナナカマドの実
+  c^erimoli      果ᶜ̂        F=1     piv     
+  graviol        果ᴳᴸ        F=1     piv     
+  kamemor        果ᴷᴹ        F=1     piv     
+  loganber       果ᴸᴳ        F=1     piv     
 
 【藻】 23件
   alg            藻          F=14    basic   
@@ -1345,29 +1366,28 @@
   vakame         藻ⱽ         F=1     piv     
   volvok         藻ⱽᴸ        F=1     piv     
 
-【果】 22件
-  frukt          果          F=65    basic   
-  nuks           果ᴺ         F=14    basic   
-  rezult         果ᴿ         F=14    basic   
-  konsekvenc     果ᴷ         F=11    basic   
-  frag           果ᶠᴳ        F=9     basic   
-  framb          果ᶠᴹ        F=2     basic   
-  mirtel         果ᴹ         F=2     basic   
-  aniz           果ᴬ         F=6     pejvo   
-  mespil         果ᴹˢ        F=5     pejvo   
-  aliz           果ᴬᴸ        F=3     pejvo   
-  lici           果ᴸ         F=2     pejvo   
-  rubus          果ᴿᴮ        F=2     pejvo   
-  sorp           果ˢᴿ        F=2     pejvo   
-  eriobotri      果ᴱ         F=1     pejvo   
-  flakurti       果ᶠᴸ        F=1     pejvo   
-  gujav          果ᴳ         F=1     pejvo   
-  oksikok        果ᴼ         F=1     pejvo   
-  silikv         果ˢ         F=1     pejvo   
-  kurm           果ᴷᴿ        F=2     piv     【植】ナナカマドの実
-  c^erimoli      果ᶜ̂        F=1     piv     
-  graviol        果ᴳᴸ        F=1     piv     
-  loganber       果ᴸᴳ        F=1     piv     
+【花】 21件
+  flor           花          F=87    basic   
+  gerani         花ᴳ         F=3     pejvo   
+  irid           花ᴵ         F=3     pejvo   
+  amarilid       花ᴬ         F=1     pejvo   
+  agapant        花ᴬᴳ        F=1     pejvo   
+  antirin        花ᴬᴺ        F=1     pejvo   
+  asfodel        花ᴬˢ        F=1     pejvo   
+  au^rikul       花ᴬᵁ̆       F=1     pejvo   
+  balzamin       花ᴮ         F=1     pejvo   
+  begoni         花ᴮᴳ        F=1     pejvo   
+  enoter         花ᴱ         F=1     pejvo   
+  epilobi        花ᴱᴾ        F=1     pejvo   
+  fuksi          花ᶠᴷ        F=1     pejvo   
+  gladiol        花ᴳᴸ        F=1     pejvo   
+  likorid        花ᴸ         F=1     pejvo   
+  primol         花ᴾ         F=1     pejvo   
+  pelargoni      花ᴾᴸ        F=1     pejvo   
+  tropeol        花ᵀ         F=1     pejvo   
+  ciklamen       花ᶜ         F=1     piv     
+  krokus         花ᴷ         F=1     piv     
+  raflezi        花ᴿ         F=1     piv     
 
 【龙】 21件
   drak           龙          F=9     pejvo   
@@ -1392,28 +1412,6 @@
   stegosau^r     龙ˢᴳ        F=1     piv     
   stelion        龙ˢᵀ        F=1     piv     
 
-【花】 20件
-  flor           花          F=87    basic   
-  gerani         花ᴳ         F=3     pejvo   
-  irid           花ᴵ         F=3     pejvo   
-  amarilid       花ᴬ         F=1     pejvo   
-  agapant        花ᴬᴳ        F=1     pejvo   
-  antirin        花ᴬᴺ        F=1     pejvo   
-  asfodel        花ᴬˢ        F=1     pejvo   
-  au^rikul       花ᴬᵁ̆       F=1     pejvo   
-  balzamin       花ᴮ         F=1     pejvo   
-  begoni         花ᴮᴳ        F=1     pejvo   
-  enoter         花ᴱ         F=1     pejvo   
-  epilobi        花ᴱᴾ        F=1     pejvo   
-  fuksi          花ᶠᴷ        F=1     pejvo   
-  gladiol        花ᴳᴸ        F=1     pejvo   
-  likorid        花ᴸ         F=1     pejvo   
-  primol         花ᴾ         F=1     pejvo   
-  pelargoni      花ᴾᴸ        F=1     pejvo   
-  tropeol        花ᵀ         F=1     pejvo   
-  ciklamen       花ᶜ         F=1     piv     
-  krokus         花ᴷ         F=1     piv     
-
 【羊齿】 18件
   filik          羊齿         F=9     pejvo   
   osmund         羊齿ᴼ        F=1     pejvo   
@@ -1433,26 +1431,6 @@
   platiceri      羊齿ᴾᵀ       F=1     piv     
   selaginel      羊齿ˢ        F=1     piv     
   skolopendri    羊齿ˢᴷ       F=1     piv     
-
-【虾】 18件
-  kankr          虾          F=4     basic   
-  astak          虾ᴬˢ        F=1     pejvo   
-  onisk          虾ᴼ         F=1     pejvo   
-  salikok        虾ˢ         F=1     pejvo   
-  Leandr         虾ᴸᴱ        F=2     piv     【動】テナガエビ
-  leandr         虾ᴸᴺ        F=2     piv     【動】テナガエビ
-  armadilidi     虾ᴬ         F=1     piv     
-  birg           虾ᴮ         F=1     piv     
-  dafni          虾ᴰ         F=1     piv     
-  gamar          虾ᴳ         F=1     piv     
-  krangon        虾ᴷᴺ        F=1     piv     
-  kril           虾ᴷᴿ        F=1     piv     
-  lepad          虾ᴸ         F=1     piv     
-  nau^pli        虾ᴺ         F=1     piv     
-  pene           虾ᴾ         F=1     piv     
-  pandal         虾ᴾᴰ        F=1     piv     
-  palemon        虾ᴾᴸ        F=1     piv     
-  talitr         虾ᵀ         F=1     piv     
 
 【贝】 18件
   konk           贝          F=16    basic   
@@ -1492,6 +1470,25 @@
   pepon          瓜ᴾ         F=1     piv     
   potiron        瓜ᴾᵀ        F=1     piv     
   seki           瓜ˢ         F=1     piv     
+
+【虾】 17件
+  kankr          虾          F=4     basic   
+  astak          虾ᴬˢ        F=1     pejvo   
+  onisk          虾ᴼ         F=1     pejvo   
+  salikok        虾ˢ         F=1     pejvo   
+  Leandr         虾ᴸᴱ        F=2     piv     【動】テナガエビ
+  leandr         虾ᴸᴺ        F=2     piv     【動】テナガエビ
+  armadilidi     虾ᴬ         F=1     piv     
+  dafni          虾ᴰ         F=1     piv     
+  gamar          虾ᴳ         F=1     piv     
+  krangon        虾ᴷᴺ        F=1     piv     
+  kril           虾ᴷᴿ        F=1     piv     
+  lepad          虾ᴸ         F=1     piv     
+  nau^pli        虾ᴺ         F=1     piv     
+  pene           虾ᴾ         F=1     piv     
+  pandal         虾ᴾᴰ        F=1     piv     
+  palemon        虾ᴾᴸ        F=1     piv     
+  talitr         虾ᵀ         F=1     piv     
 
 【茄】 16件
   tomat          茄          F=3     basic   
@@ -2522,6 +2519,14 @@
   meh^an         械ᴹᴺ        F=6     pejvo   
   mekan          械ᴹᴷ        F=1     pejvo   
 
+【蟹】 6件
+  krab           蟹          F=3     basic   
+  limul          蟹ᴸ         F=1     pejvo   
+  pagur          蟹ᴾ         F=1     pejvo   
+  birg           蟹ᴮ         F=1     piv     
+  dromi          蟹ᴰ         F=1     piv     
+  karcin         蟹ᴷᶜ        F=1     piv     
+
 【外】 6件
   krom           外          F=41    prep    
   ekster         外ᴱ         F=78    prep    
@@ -2990,13 +2995,6 @@
   pro            因ᴾ         F=17    prep    
   faktor         因ᶠ         F=8     basic   
   eti            因ᴱ         F=3     pejvo   
-
-【蟹】 5件
-  krab           蟹          F=3     basic   
-  limul          蟹ᴸ         F=1     pejvo   
-  pagur          蟹ᴾ         F=1     pejvo   
-  dromi          蟹ᴰ         F=1     piv     
-  karcin         蟹ᴷᶜ        F=1     piv     
 
 【角】 5件
   angul          角          F=85    basic   
@@ -4926,6 +4924,11 @@
   plaĉ           悦          F=13    basic   
   delekt         悦ᴰᴷ        F=3     piv     楽しませる・喜ばせる
   delic          悦ᴰ         F=2     piv     美味・快楽
+
+【猿】 3件
+  simi           猿          F=12    basic   
+  gibon          猿ᴳ         F=1     piv     
+  simfalang      猿ˢᶠ        F=1     piv     
 
 【温】 3件
   temperatur     温          F=12    basic   
