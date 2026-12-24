@@ -23,9 +23,11 @@ $cinozurGloss = @(Import-Csv (Join-Path $dir '_html_reviewed_glosses.tsv') -Deli
 if($cinozurGloss.Count -ne 1){throw 'Missing reviewed Cynosurus gloss'}
 # Whole headings have narrower meanings than the glosses of individual roots.
 $headGloss = [System.Collections.Generic.Dictionary[string,string]]::new([System.StringComparer]::Ordinal)
-$review = Get-Content (Join-Path $dir '_kokolit_four_20261220.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-foreach ($entry in $review.reviewed_word_glosses.PSObject.Properties) {
-  $headGloss.Add($entry.Name, $entry.Value)
+foreach ($file in @('_kokolit_four_20261220.json', '_naft_20261224.json')) {
+  $review = Get-Content (Join-Path $dir $file) -Raw -Encoding UTF8 | ConvertFrom-Json
+  foreach ($entry in $review.reviewed_word_glosses.PSObject.Properties) {
+    $headGloss.Add($entry.Name, $entry.Value)
+  }
 }
 $corvidGloss=@{}
 $sugarGloss=@{}
