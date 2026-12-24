@@ -30,3 +30,4 @@ token	segment	rule	note
 醇馏	alkoholat	$rest -match 'Distilaj^o de alkoholaturo'	2026-08-01 続62 ユーザー裁定: 学術版whole-root alkoholat/o【薬】(アルコラトゥーラの蒸留物)。化学義【化】(Metala salo)は 醇盐 を維持=語釈scopedで弁別。学習者版側は 醇/馏(馏=distil はsidecar既登録ゆえ本表には不要)。逆引きは 醇馏 → alkoholat で一意
 碱ᴵ	in	$ephedrineIn	efedr/in の薬名に限る。pseŭdo を付けても同じ。女性接尾辞の女、他の化学名の in は変更しない。
 压ᴹᴺ	man	$hsep	圧力計 man/o/metr/o と血圧計 sfigm/o/man/o/metr/o に限定。手を意味する man は手のまま。
+原油ol	naftol	naftol/o	学術版のナフトール。naft は原油、化学の ol はそのまま。学習者版の naft/ol/o と同じ字面にする。

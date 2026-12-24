@@ -1,0 +1,141 @@
+{
+  "release": "naft-20261224",
+  "approval": "化学語にも原油を用い、ナフチル基の基にᴵを引き継ぐ",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-24",
+  "changes": [
+    {
+      "root": "naftil",
+      "old_k": "原油基",
+      "new_k": "原油基ᴵ",
+      "old_disp": "原油基",
+      "new_disp": "原油基ᴵ",
+      "old_row": {
+        "root": "naftil",
+        "kanji": "原油基",
+        "id": "",
+        "id_super": "",
+        "disp": "原油基",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "原油基"
+      },
+      "new_row": {
+        "root": "naftil",
+        "kanji": "原油基ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "原油基ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "原油基ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "naftil"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "naftil": {
+      "root": "naftil",
+      "k": "原油基ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "29",
+      "lat": "6",
+      "E": "0.2069",
+      "D": "29",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "naftil": "piv"
+  },
+  "verification_controls": {
+    "naft": "原油",
+    "petrol": "岩ᴾ油",
+    "il": "具",
+    "ol": "比",
+    "baz": "基",
+    "formiil": "蚁基ᴵ",
+    "benzoil": "安息香基ᴵ",
+    "jodil": "碘基ᴵ",
+    "karbonil": "碳基ᴵ",
+    "fosforil": "磷ᶠᴿ基ᴵ",
+    "kromiil": "金ᴷᴿ基ᴵ"
+  },
+  "explicit_keep": {
+    "naft": "原油"
+  },
+  "retained_reasons": {
+    "naft": "化学の複合語でも原油の字を共用し、異なる意味は日本語の注釈で示す。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 26623,
+      "learner_rendered_head": "naft/ol/o⟦原油/ol/o⟧",
+      "academic_rendered_head": "naftol/o"
+    },
+    {
+      "line": 52300,
+      "learner_rendered_head": "naft/il/o⟦原油/基/o⟧",
+      "academic_rendered_head": "naftil/o⟦原油基/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "PIV 2020 の naft ①は原油、②は複合語でナフタレンを表す短縮形。ナフタレンという名前には naphtha と共通の語源があり、石油にも石炭にも含まれる。原油は語形を覚える手掛かりであり、物質の由来を原油に限定しない。新しい専用字「萘」は採用しない。",
+    "2026年8月2日には学習者版の無印の基を優先して原油基とした。今回は化学の il に対応する識別子を踏襲し、旧表記の原油基も naftil に復元できるよう残す。",
+    "naftolo は原油olo とし、化学の ol をラテン文字で残す。比較の ol＝比と区別する。学習者版の naft＋ol と学術版の naftol の区切りは保つ。naftaleno、naftalino、nafteno、Naftalio は別の独立語根で、先頭が一致しても naft として切り出さない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "原油基": "naftil"
+  },
+  "reverse_compatibility": {
+    "原油基": "naftil"
+  },
+  "edition_proofs": [
+    {
+      "line": 26623,
+      "learner_rendered_head": "naft/ol/o⟦原油/ol/o⟧",
+      "academic_rendered_head": "naftol/o⟦原油ol/o⟧"
+    },
+    {
+      "line": 52300,
+      "learner_rendered_head": "naft/il/o⟦原油/基ᴵ/o⟧",
+      "academic_rendered_head": "naftil/o⟦原油基ᴵ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "naftil": "ナフチル基。naft はナフタレンの短縮形にも原油を使う。化学の il は formiil＝蚁基ᴵ と同じ基ᴵを引き継ぐ。ᴵは基に属し、語根全体への追加識別子はない。"
+  },
+  "references": {
+    "PIV 2020・nafto": "https://vortaro.net/#nafto_kd",
+    "PIV 2020・naftaleno": "https://vortaro.net/#naftaleno_kd",
+    "語源": "https://www.etymonline.com/word/naphthalene",
+    "ナフタレンの存在": "https://www.ncbi.nlm.nih.gov/sites/books/NBK615482/"
+  },
+  "reviewed_ja_glosses": {
+    "naft": "原油・ナフタレンの略"
+  },
+  "reviewed_word_glosses": {
+    "naft/o": "原油,=kruda petrolo"
+  },
+  "preserved_ledger_sha256": {
+    "_raflezi_five_20261224.json": "b175edbe8179cfce25c882386058edb45c6048ad649a2647b84d72fdf525bfe2"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {}
+}

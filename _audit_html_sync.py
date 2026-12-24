@@ -41,6 +41,9 @@ def tsv(path: Path) -> list[dict]:
 
 def injected_rows(path: Path) -> list[dict]:
     reviewed_heads = json.loads(text(path.parent / '_kokolit_four_20261220.json'))['reviewed_word_glosses']
+    naft_heads = json.loads(text(path.parent / '_naft_20261224.json'))['reviewed_word_glosses']
+    assert not reviewed_heads.keys() & naft_heads.keys()
+    reviewed_heads.update(naft_heads)
     sugar = {r['root']:r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root'] in ('sakar','sakarid')}
     corvid = {r['root']+'/o':r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root'] in ('perisore','krakt')}
     cinozur, = (r['gloss'] for r in tsv(path.parent / '_html_reviewed_glosses.tsv') if r['root']=='cinozur')
@@ -95,7 +98,7 @@ def fingerprint(source: Path):
     names = [
         '_gen_html_view_id.ps1', '_gen_words_view.ps1', '_identifier_sidecar.tsv',
         '_kanji_map_master.tsv', '_gloss_override.tsv', '_html_academic_gloss_roots.txt',
-        '_html_reviewed_glosses.tsv', '_kokolit_four_20261220.json',
+        '_html_reviewed_glosses.tsv', '_kokolit_four_20261220.json', '_naft_20261224.json',
         '漢字注入_学習者版_20260620.txt', '漢字注入_学術版_20260620.txt',
         '通用规范汉字表_一级3500字_画数.tsv', '通用规范汉字表_二级3000字_画数.tsv',
         'kanji.html', 'words.html',
