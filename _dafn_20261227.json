@@ -1,0 +1,137 @@
+{
+  "release": "dafn-20261227",
+  "approval": "ジンチョウゲ属の木の共用と der の旧識別子の保護",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-27",
+  "changes": [
+    {
+      "root": "dafn",
+      "old_k": "瑞香",
+      "new_k": "木",
+      "old_disp": "瑞香",
+      "new_disp": "木ᴰᶠ",
+      "old_row": {
+        "root": "dafn",
+        "kanji": "瑞香",
+        "id": "",
+        "id_super": "",
+        "disp": "瑞香",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "瑞香"
+      },
+      "new_row": {
+        "root": "dafn",
+        "kanji": "木",
+        "id": "df",
+        "id_super": "ᴰᶠ",
+        "disp": "木ᴰᶠ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "木"
+      },
+      "new_id": "df",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "dafn"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "dafn": {
+      "root": "dafn",
+      "k": "木",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "dafn": "content"
+  },
+  "verification_controls": {
+    "fenik": "棕ᶠ",
+    "pau^s": "复ᴾ",
+    "mezere": "木ᴹᶻ",
+    "gnidi": "木ᴳᴵ",
+    "der": "豆ᴰᴿ",
+    "strig": "枭",
+    "otus": "枭ᴼ",
+    "noktu": "枭ᴺ",
+    "nikte": "枭ᴺᴷ",
+    "guf": "枭ᴳ",
+    "flog": "棕ᶠᴸ",
+    "biceps": "二ᴮ头肌",
+    "diod": "二ᴰᴵ极管",
+    "mikoz": "菌ᴹ症ᴼ",
+    "konioz": "尘症ᴼ",
+    "pneu^monokonioz": "肺ᴾᴺ尘症ᴼ",
+    "plural": "复ᴾᴸ"
+  },
+  "explicit_keep": {
+    "der": "豆ᴰᴿ",
+    "gnidi": "木ᴳᴵ",
+    "mezere": "木ᴹᶻ"
+  },
+  "retained_reasons": {
+    "der": "現在は豆ᴰᴿ。旧表記の木ᴰも引き続き der を指す。",
+    "gnidi": "同属の低木に木を用いる。",
+    "mezere": "同属の木の既存表記を保護する。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "dafn": "瑞香"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 5782,
+      "learner_rendered_head": "dafn/o⟦瑞香/o⟧",
+      "academic_rendered_head": "dafn/o⟦瑞香/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "前回は瑞香を保留としていた。中国語の属名「瑞香属」と旧表記の読みを資料に残し、今回は同属の低木と木を共用する。",
+    "漢字本体は22画から4画に減る。瑞の使用は1語根から0に減り、香は他の語根で引き続き使う。",
+    "注釈と既存の語根分解を保つ。旧表記の瑞香o は新旧とも dafno に戻す。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "瑞香": "dafn"
+  },
+  "reverse_compatibility": {
+    "瑞香": "dafn"
+  },
+  "edition_proofs": [
+    {
+      "line": 5782,
+      "learner_rendered_head": "dafn/o⟦木ᴰᶠ/o⟧",
+      "academic_rendered_head": "dafn/o⟦木ᴰᶠ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "dafn": "ジンチョウゲ属。旧表記の瑞香には既成名の利点があるが、「瑞」はこの語根にしか使わず、植物の特徴を示しにくい。gnidi・mezere と同じ木を用い、18画と1字種を減らす。旧 der の木ᴰを保護するため木ᴰᶠとする。"
+  },
+  "references": {
+    "Daphne gnidium": "https://www.rhs.org.uk/plants/5323/daphne-gnidium/details",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_nine_20261226.json": "63739164d69d58757e6c5c81f824ff2f3e1220c228f267551f246c2e6e2e3ba5"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {}
+}
