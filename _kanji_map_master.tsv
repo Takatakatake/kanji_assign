@@ -2591,7 +2591,7 @@ content	pland	足底
 content	plastik	塑
 content	platan	悬铃木
 content	plonĝ	潜
-content	plural	复数
+content	plural	复
 content	porcelan	瓷
 content	preskrib	规
 content	profet	先知
@@ -4214,7 +4214,7 @@ content	tin	桶
 content	fau^lt	断层
 content	frond	叶
 content	strobo	闪
-content	biceps	二头肌
+content	biceps	二ᴮ头肌
 content	akustik	音
 content	peruk	假发
 content	katedr	座
@@ -4933,7 +4933,7 @@ content	vezir	相
 content	eu^roparlament	欧议
 content	glac	玻
 content	muskardin	僵病
-content	mikoz	菌症
+content	mikoz	菌ᴹ症ᴼ
 content	retor	辩
 content	vac^	值
 content	grenat	榴石
@@ -5606,7 +5606,7 @@ content	samuraj	武士
 content	ruf	赤褐
 content	stiv	装
 content	mimoz	含羞
-content	diod	二极管
+content	diod	二ᴰᴵ极管
 content	ovaci	赞
 content	imbecil	痴
 content	farmak	药
@@ -6944,7 +6944,7 @@ piv	fitolak	草
 piv	fizalid	茄
 piv	fle	禾
 piv	flebotom	虫
-piv	flog	木
+piv	flog	棕
 piv	floks	草
 piv	focen	海豚
 piv	foksen	鱼
@@ -6979,7 +6979,7 @@ piv	glorioz	草
 piv	glosin	蝇
 piv	glosopterid	草
 piv	gnafali	菊
-piv	gnidi	草
+piv	gnidi	木
 piv	gomb	草
 piv	gonidi	藻
 piv	gosipi	棉
@@ -8277,7 +8277,7 @@ piv	fenikopter	火烈鸟
 piv	albatros	鸟
 piv	kondor	秃鹰
 piv	ibis	鸟
-piv	guf	鸟
+piv	guf	枭
 piv	hipsipet	鸟
 piv	koturn	野鸡
 piv	ugvis	莺
@@ -10421,8 +10421,8 @@ content	tuberos	龙舌兰
 content	urogal	野鸡
 content	vakcini	石南
 content	zizel	松鼠
-piv	pneu^monokonioz	肺ᴾᴺ尘症
-piv	konioz	尘症
+piv	pneu^monokonioz	肺ᴾᴺ尘症ᴼ
+piv	konioz	尘症ᴼ
 piv	litograf	石ᴸᵀ记ᴳ
 piv	riboz	核ᴿ糖ᴼ
 piv	vulkaniz	硫ⱽ化

@@ -217,6 +217,7 @@ krimologi,罪ᴷᴿ学ᴸᴳ,0
 otologi,耳ᴼᵀ学ᴸᴳ,0
 otoskop,耳ᴼᵀ镜ˢᴷ,0
 pneŭmonologi,肺ᴾᴺ学ᴸᴳ,0
+pneŭmonokonioz,肺ᴾᴺ尘症ᴼ,0
 pneŭmonektomi,肺ᴾᴺ除ᴱᴷ,0
 gasteromicet,胃ᴳᴱ菌ᴹᶜ,0
 gastrenterit,胃ᴳ肠ᴱ炎ᵀ,0
@@ -276,6 +277,7 @@ divalent,二ᴰᴵ价ⱽ,0
 diploid,二ᴰᴵ倍ᴾ,0
 dikotiledon,二ᴰᴵ子叶,0
 dimorf,二ᴰᴵ形ᴹ,0
+diod,二ᴰᴵ极管,0
 dioksid,二ᴰᴵ氧化,0
 diazot,二ᴰᴵ氮ᴬ,0
 dipterokarp,二ᴰᴵ翅果,0
@@ -868,6 +870,7 @@ mamografi,乳ᴹ志ᴳ,0
 mamalgi,乳ᴹ痛ᴬ,0
 mastoidit,乳突炎ᵀ,0
 bikonveks,二ᴮ凸ᴷ,0
+biceps,二ᴮ头肌,0
 bigami,二ᴮ配ᴳ,0
 bimetal,二ᴮ金ᴹ,0
 dipter,二ᴰᴵ翅,0
@@ -1667,6 +1670,7 @@ baktericid,菌ᴮᴬ杀,0
 bakteriofaĝ,菌ᴮ吞ᶠ,0
 bakteriolog,菌ᴮ学家,0
 mikolog,菌ᴹ学家,0
+mikoz,菌ᴹ症ᴼ,0
 mikobakteri,菌ᴹ菌ᴮ,0
 pleŭrot,菌ᴾᵁ̆,0
 fungologi,菌学ᴸᴳ,0
@@ -2300,6 +2304,7 @@ procesor,处理器,0
 prepar,备ᴾᴾ,0
 kompleks,复ᴷˢ,0
 komplik,复ᴷᴹ,0
+plural,复ᴾᴸ,0
 restaŭr,复ᴿˢ,0
 reprograf,复ᴿᴿ,0
 recidiv,复ᴿᶜ,0
@@ -2383,6 +2388,7 @@ radioterapi,射ᴿ疗,0
 minor,小ᴹᴿ,0
 serenad,小夜曲,0
 vikun,小羊驼,0
+konioz,尘症ᴼ,0
 uro,尿ᵁᴼ,0
 karbamid,尿素ᴷ,0
 urinometr,尿计ᴹ,0
@@ -2682,6 +2688,7 @@ eŭkalipt,木ᴱᵀ,0
 efedr,木ᴱᶠ,0
 grosulari,木ᴳˢ,0
 gardeni,木ᴳᴱ,0
+gnidi,木ᴳᴵ,0
 gink,木ᴳᴷ,0
 glediĉi,木ᴳᴸ,0
 grumiŝam,木ᴳᴹ,0
@@ -2892,6 +2899,7 @@ meĥan,械ᴹᴺ,0
 inspekt,检ᴵᴺ,0
 lazaret,检疫院,0
 rafi,棕ᴿᶠ,0
+flog,棕ᶠᴸ,0
 ŝed,棚ˢ̂,0
 barak,棚ᴮᴿ,0
 fitoterapi,植ᶠ疗,0
@@ -6645,6 +6653,7 @@ jujub,枣ᴶ,0
 zizif,枣ᶻ,0
 pistol,枪ᴾ,0
 negund,枫ᴺ,0
+guf,枭ᴳ,0
 noktu,枭ᴺ,0
 otus,枭ᴼ,0
 stabl,架ˢ,0
@@ -11352,6 +11361,10 @@ butila,丁基a,0
 butilaj,丁基aj,0
 butilan,丁基an,0
 butilajn,丁基ajn,0
+akinezio,无ᴬ动ᴷᶻio,0
+akinezioj,无ᴬ动ᴷᶻioj,0
+akinezion,无ᴬ动ᴷᶻion,0
+akineziojn,无ᴬ动ᴷᶻiojn,0
 agorafobi,场ᴬ症,0
 hidrofobi,水ᴴ症,0
 ksenofobi,外ᴷˢ症,0
