@@ -1,0 +1,543 @@
+{
+  "release": "logi-20261227",
+  "approval": "学問名と病名の成分識別子、背の棘とウシ属の表記",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-27",
+  "changes": [
+    {
+      "root": "metodologi",
+      "old_k": "方法学",
+      "new_k": "法ᴹ学ᴸᴳ",
+      "old_disp": "方法学",
+      "new_disp": "法ᴹ学ᴸᴳ",
+      "old_row": {
+        "root": "metodologi",
+        "kanji": "方法学",
+        "id": "",
+        "id_super": "",
+        "disp": "方法学",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "方法学"
+      },
+      "new_row": {
+        "root": "metodologi",
+        "kanji": "法ᴹ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "法ᴹ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "法ᴹ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ontologi",
+      "old_k": "存在学",
+      "new_k": "在ᴼ学ᴸᴳ",
+      "old_disp": "存在学",
+      "new_disp": "在ᴼ学ᴸᴳ",
+      "old_row": {
+        "root": "ontologi",
+        "kanji": "存在学",
+        "id": "",
+        "id_super": "",
+        "disp": "存在学",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "存在学"
+      },
+      "new_row": {
+        "root": "ontologi",
+        "kanji": "在ᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "在ᴼ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "在ᴼ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "leu^kemi",
+      "old_k": "白血病",
+      "new_k": "白ᴸᴱ血ᴱ病",
+      "old_disp": "白血病",
+      "new_disp": "白ᴸᴱ血ᴱ病",
+      "old_row": {
+        "root": "leu^kemi",
+        "kanji": "白血病",
+        "id": "",
+        "id_super": "",
+        "disp": "白血病",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "白血病"
+      },
+      "new_row": {
+        "root": "leu^kemi",
+        "kanji": "白ᴸᴱ血ᴱ病",
+        "id": "",
+        "id_super": "",
+        "disp": "白ᴸᴱ血ᴱ病",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "白ᴸᴱ血ᴱ病"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "heteronomi",
+      "old_k": "他律",
+      "new_k": "他律ᴺ",
+      "old_disp": "他律",
+      "new_disp": "他律ᴺ",
+      "old_row": {
+        "root": "heteronomi",
+        "kanji": "他律",
+        "id": "",
+        "id_super": "",
+        "disp": "他律",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "他律"
+      },
+      "new_row": {
+        "root": "heteronomi",
+        "kanji": "他律ᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "他律ᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "他律ᴺ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "anemi",
+      "old_k": "贫血",
+      "new_k": "贫血ᴱ",
+      "old_disp": "贫血",
+      "new_disp": "贫血ᴱ",
+      "old_row": {
+        "root": "anemi",
+        "kanji": "贫血",
+        "id": "",
+        "id_super": "",
+        "disp": "贫血",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "贫血"
+      },
+      "new_row": {
+        "root": "anemi",
+        "kanji": "贫血ᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "贫血ᴱ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "贫血ᴱ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "notakant",
+      "old_k": "刺背",
+      "new_k": "背刺ᴬ",
+      "old_disp": "刺背",
+      "new_disp": "背刺ᴬ",
+      "old_row": {
+        "root": "notakant",
+        "kanji": "刺背",
+        "id": "",
+        "id_super": "",
+        "disp": "刺背",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "刺背"
+      },
+      "new_row": {
+        "root": "notakant",
+        "kanji": "背刺ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "背刺ᴬ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "背刺ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "gau^r",
+      "old_k": "兽",
+      "new_k": "牛",
+      "old_disp": "兽ᴳ",
+      "new_disp": "牛ᴳ",
+      "old_row": {
+        "root": "gau^r",
+        "kanji": "兽",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "兽ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "gau^r",
+        "kanji": "牛",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "牛ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "牛"
+      },
+      "new_id": "g",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "metodologi",
+    "ontologi",
+    "leu^kemi",
+    "heteronomi",
+    "anemi",
+    "notakant",
+    "gau^r"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "metodologi": {
+      "root": "metodologi",
+      "k": "法ᴹ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "5"
+    },
+    "ontologi": {
+      "root": "ontologi",
+      "k": "在ᴼ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "5"
+    },
+    "leu^kemi": {
+      "root": "leu^kemi",
+      "k": "白ᴸᴱ血ᴱ病",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "21",
+      "lat": "7",
+      "E": "0.3333",
+      "D": "21",
+      "P": "0.901"
+    },
+    "heteronomi": {
+      "root": "heteronomi",
+      "k": "他律ᴺ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "14",
+      "lat": "10",
+      "E": "0.7143",
+      "D": "14",
+      "P": "5"
+    },
+    "anemi": {
+      "root": "anemi",
+      "k": "贫血ᴱ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "14",
+      "lat": "5",
+      "E": "0.3571",
+      "D": "14",
+      "P": "-0.499"
+    },
+    "notakant": {
+      "root": "notakant",
+      "k": "背刺ᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "17",
+      "lat": "8",
+      "E": "0.4706",
+      "D": "17",
+      "P": "0.460"
+    },
+    "gau^r": {
+      "root": "gau^r",
+      "k": "牛",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-0.593"
+    }
+  },
+  "expected_master_classification": {
+    "metodologi": "piv",
+    "ontologi": "piv",
+    "leu^kemi": "content",
+    "heteronomi": "piv",
+    "anemi": "pejvo",
+    "notakant": "content",
+    "gau^r": "piv"
+  },
+  "verification_controls": {
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "metod": "法ᴹ",
+    "ont": "将",
+    "leu^ko": "白ᴸ",
+    "emi": "血ᴱ",
+    "nomi": "学ᴺ",
+    "hetero": "异ᴴ",
+    "an": "员",
+    "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
+    "paleontologi": "古ᴾ在ᴼ学ᴸᴳ",
+    "ontogenez": "在ᴼ源ᴳ",
+    "antinomi": "反ᴬᴺ律ᴺ",
+    "akant": "草ᴬᴷ",
+    "akantocefal": "刺ᴬ头ᶜ",
+    "dafn": "木ᴰᶠ"
+  },
+  "explicit_keep": {
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ"
+  },
+  "retained_reasons": {
+    "lagop": "ライチョウ属。日中の既成名「雷鳥」は悪天候のときに姿を現すという和名由来の一説を思い出す助けになる。一方、属名 Lagopus は羽毛に覆われた足指を「ウサギの足」に見立てたもの。雷はこの形態や語源を表さず、鸟一字なら13画を省ける。",
+    "lagopod": "lagop と同じ属を指す。鳥一字と既存の識別子を維持する。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 1717,
+      "learner_rendered_head": "an/emi/a⟦无ᴬ/血ᴱ/a⟧",
+      "academic_rendered_head": "anemi/a⟦贫血/a⟧"
+    },
+    {
+      "line": 1718,
+      "learner_rendered_head": "an/emi/em/o⟦无ᴬ/血ᴱ/倾/o⟧",
+      "academic_rendered_head": "anemi/em/o⟦贫血/倾/o⟧"
+    },
+    {
+      "line": 1719,
+      "learner_rendered_head": "an/emi/o⟦无ᴬ/血ᴱ/o⟧",
+      "academic_rendered_head": "anemi/o⟦贫血/o⟧"
+    },
+    {
+      "line": 21928,
+      "learner_rendered_head": "leu^k/emi/o⟦白ᴸᴱ/血ᴱ/o⟧",
+      "academic_rendered_head": "leu^kemi/o⟦白血病/o⟧"
+    },
+    {
+      "line": 25226,
+      "learner_rendered_head": "metod/o/logi/o⟦法ᴹ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "metodologi/o⟦方法学/o⟧"
+    },
+    {
+      "line": 28476,
+      "learner_rendered_head": "ont/o/logi/o⟦在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "ontologi/o⟦存在学/o⟧"
+    },
+    {
+      "line": 39998,
+      "learner_rendered_head": "T-c^el/a leu^k/emi/o⟦T-胞/a 白ᴸᴱ/血ᴱ/o⟧",
+      "academic_rendered_head": "T-c^el/a leu^kemi/o⟦T-胞/a 白血病/o⟧"
+    },
+    {
+      "line": 45018,
+      "learner_rendered_head": "an/emi/i⟦无ᴬ/血ᴱ/i⟧",
+      "academic_rendered_head": "anemi/i⟦贫血/i⟧"
+    },
+    {
+      "line": 45019,
+      "learner_rendered_head": "an/emi/ig^/i⟦无ᴬ/血ᴱ/成/i⟧",
+      "academic_rendered_head": "anemi/ig^/i⟦贫血/成/i⟧"
+    },
+    {
+      "line": 48251,
+      "learner_rendered_head": "gau^r/o⟦兽ᴳ/o⟧",
+      "academic_rendered_head": "gau^r/o⟦兽ᴳ/o⟧"
+    },
+    {
+      "line": 48916,
+      "learner_rendered_head": "hetero/nomi/o⟦异ᴴ/律ᴺ/o⟧",
+      "academic_rendered_head": "heteronomi/o⟦他律/o⟧"
+    },
+    {
+      "line": 52548,
+      "learner_rendered_head": "notakant/o⟦刺背/o⟧",
+      "academic_rendered_head": "notakant/o⟦刺背/o⟧"
+    },
+    {
+      "line": 52549,
+      "learner_rendered_head": "notakant/o/form/aj⟦刺背/o/形/aj⟧",
+      "academic_rendered_head": "notakant/o/form/aj⟦刺背/o/形/aj⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "7月19日の方法学・存在学は、法学・在学の別義との混同を避けるための補いだった。今回は構成要素をそのまま使うときに元の識別子を踏襲する。別の表現に変えた部分にまで元の印を移さない。方法ᴹ学ᴸᴳ・存在ᴼ学ᴸᴳは採用しない。",
+    "学習者版の接続母音 o と語根分解は維持する。通常は法ᴹo学ᴸᴳo・在ᴼo学ᴸᴳo。独立した語根を指定すると法ᴹ学ᴸᴳo・在ᴼ学ᴸᴳo。",
+    "7月19日の元記録を保ちながら今回の決定を優先し、旧原表と表示の異なった3語根は現行原表にも反映する。"
+  ],
+  "retired_identifiers": {
+    "gau^r": {
+      "k": "兽",
+      "id": "g",
+      "band": "piv",
+      "F": 1,
+      "P": 0.298
+    }
+  },
+  "retired_whole_displays": {
+    "方法学": "metodologi",
+    "存在学": "ontologi",
+    "白血病": "leu^kemi",
+    "他律": "heteronomi",
+    "贫血": "anemi",
+    "刺背": "notakant"
+  },
+  "reverse_compatibility": {
+    "方法学": "metodologi",
+    "存在学": "ontologi",
+    "白血病": "leu^kemi",
+    "他律": "heteronomi",
+    "贫血": "anemi",
+    "刺背": "notakant",
+    "兽ᴳ": "gau^r"
+  },
+  "edition_proofs": [
+    {
+      "line": 1717,
+      "learner_rendered_head": "an/emi/a⟦无ᴬ/血ᴱ/a⟧",
+      "academic_rendered_head": "anemi/a⟦贫血ᴱ/a⟧"
+    },
+    {
+      "line": 1718,
+      "learner_rendered_head": "an/emi/em/o⟦无ᴬ/血ᴱ/倾/o⟧",
+      "academic_rendered_head": "anemi/em/o⟦贫血ᴱ/倾/o⟧"
+    },
+    {
+      "line": 1719,
+      "learner_rendered_head": "an/emi/o⟦无ᴬ/血ᴱ/o⟧",
+      "academic_rendered_head": "anemi/o⟦贫血ᴱ/o⟧"
+    },
+    {
+      "line": 21928,
+      "learner_rendered_head": "leu^k/emi/o⟦白ᴸᴱ/血ᴱ/o⟧",
+      "academic_rendered_head": "leu^kemi/o⟦白ᴸᴱ血ᴱ病/o⟧"
+    },
+    {
+      "line": 25226,
+      "learner_rendered_head": "metod/o/logi/o⟦法ᴹ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "metodologi/o⟦法ᴹ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 28476,
+      "learner_rendered_head": "ont/o/logi/o⟦在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "ontologi/o⟦在ᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 39998,
+      "learner_rendered_head": "T-c^el/a leu^k/emi/o⟦T-胞/a 白ᴸᴱ/血ᴱ/o⟧",
+      "academic_rendered_head": "T-c^el/a leu^kemi/o⟦T-胞/a 白ᴸᴱ血ᴱ病/o⟧"
+    },
+    {
+      "line": 45018,
+      "learner_rendered_head": "an/emi/i⟦无ᴬ/血ᴱ/i⟧",
+      "academic_rendered_head": "anemi/i⟦贫血ᴱ/i⟧"
+    },
+    {
+      "line": 45019,
+      "learner_rendered_head": "an/emi/ig^/i⟦无ᴬ/血ᴱ/成/i⟧",
+      "academic_rendered_head": "anemi/ig^/i⟦贫血ᴱ/成/i⟧"
+    },
+    {
+      "line": 48251,
+      "learner_rendered_head": "gau^r/o⟦牛ᴳ/o⟧",
+      "academic_rendered_head": "gau^r/o⟦牛ᴳ/o⟧"
+    },
+    {
+      "line": 48916,
+      "learner_rendered_head": "hetero/nomi/o⟦异ᴴ/律ᴺ/o⟧",
+      "academic_rendered_head": "heteronomi/o⟦他律ᴺ/o⟧"
+    },
+    {
+      "line": 52548,
+      "learner_rendered_head": "notakant/o⟦背刺ᴬ/o⟧",
+      "academic_rendered_head": "notakant/o⟦背刺ᴬ/o⟧"
+    },
+    {
+      "line": 52549,
+      "learner_rendered_head": "notakant/o/form/aj⟦背刺ᴬ/o/形/aj⟧",
+      "academic_rendered_head": "notakant/o/form/aj⟦背刺ᴬ/o/形/aj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "metodologi": "方法論。metod＝法ᴹ と logi＝学ᴸᴳ をそのままつなぐ。7月19日には法律の学問との混同を避けて方を補ったが、今回は法ᴹで jur＝法 と区別する。",
+    "ontologi": "存在論。存在義の ont＝在ᴼ と logi＝学ᴸᴳ をそのままつなぐ。7月19日に在学中との混同を避けて補った存を外す。未来分詞の ont は従来どおり将。",
+    "leu^kemi": "白血病。leŭk＝白ᴸᴱ と emi＝血ᴱ を踏襲。leŭko＝白ᴸ とは区別する。病は既成名を完成するためにこの語だけに添えるので無印。",
+    "heteronomi": "他律。7月19日に採った訳語を残し、規範義の nomi に antinomi と同じ律ᴺを使う。異なる字に意訳した他には异ᴴの印を移さない。",
+    "anemi": "貧血。日中の既成名を保ち、emi の血ᴱを共用。欠乏を示す贫に无ᴬの印を移さない。",
+    "notakant": "ソコギス属。背びれに並ぶ棘を学名の背＋棘の順に置く。棘は akantocefal と同じ刺ᴬを用い、書き留める not＝记ᴺ とは区別する。",
+    "gau^r": "ガウルはウシ属。獣一般よりも牛に特徴がよく表れ、11画から4画になる。bov＝牛 との区別にはᴳを使う。"
+  },
+  "references": {
+    "和名の由来の一説": "https://www.biodic.go.jp/center/news/pdf/news38.pdf#page=11",
+    "語源（ソコギス属）": "https://etyfish.org/notacanthidae/",
+    "ガウル": "https://www.mammaldiversity.org/taxon/1006260/",
+    "ライチョウ": "https://www.env.go.jp/nature/kisho/hogozoushoku/raicho.html",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_dafn_20261227.json": "bec184f05fa866565cedbcbc00ddae2f2d60fe3dc7669c00d122920758e443e1"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "superseded_master_values": {
+    "metodologi": "法学",
+    "ontologi": "在学",
+    "heteronomi": "异学"
+  }
+}

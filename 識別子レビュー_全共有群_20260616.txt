@@ -1185,41 +1185,6 @@
   sezel          伞ˢᶻ        F=1     piv     
   tapsi          伞ᵀ         F=1     piv     
 
-【兽】 33件
-  best           兽          F=49    basic   
-  zo             兽ᶻ         F=16    basic   
-  animal         兽ᴬ         F=8     basic   
-  civet          兽ᶜᴵ        F=1     pejvo   
-  galeopitek     兽ᴳᴸ        F=1     pejvo   
-  genot          兽ᴳᴺ        F=1     pejvo   
-  hien           兽ᴴᴱ        F=1     pejvo   
-  lutr           兽ᴸ         F=1     pejvo   
-  mungot         兽ᴹᵁ        F=1     pejvo   
-  teri           兽ᵀ         F=3     piv     【動】獣亜綱
-  besti          兽ᴮᴵ        F=2     piv     野獣
-  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
-  agvara         兽ᴬᴳ        F=1     piv     
-  armadel        兽ᴬᴿ        F=1     piv     
-  civetikt       兽ᶜ         F=1     piv     
-  dazip          兽ᴰᴬ        F=1     piv     
-  dazipod        兽ᴰᶻ        F=1     piv     
-  ekidn          兽ᴱᴰ        F=1     piv     
-  eh^idn         兽ᴱᴴ̂       F=1     piv     
-  gau^r          兽ᴳ         F=1     piv     
-  hin            兽ᴴ         F=1     piv     
-  herpest        兽ᴴᴿ        F=1     piv     
-  koendu         兽ᴷᴰ        F=1     piv     
-  kaguang        兽ᴷᴳ        F=1     piv     
-  lutreol        兽ᴸᴸ        F=1     piv     
-  monodelf       兽ᴹᴺ        F=1     piv     
-  marmoz         兽ᴹᴿ        F=1     piv     
-  martes         兽ᴹᵀ        F=1     piv     
-  nazu           兽ᴺ         F=1     piv     
-  okapi          兽ᴼᴷ        F=1     piv     
-  tamandu        兽ᵀᴹ        F=1     piv     
-  viver          兽ⱽ         F=1     piv     
-  zibet          兽ᶻᴮ        F=1     piv     
-
 【甲】 32件
   kiras          甲          F=15    pejvo   
   skarab         甲ˢ         F=13    pejvo   
@@ -1253,6 +1218,40 @@
   melo           甲ᴹᴼ        F=1     piv     
   nekrofor       甲ᴺ         F=1     piv     
   tenebri        甲ᵀ         F=1     piv     
+
+【兽】 32件
+  best           兽          F=49    basic   
+  zo             兽ᶻ         F=16    basic   
+  animal         兽ᴬ         F=8     basic   
+  civet          兽ᶜᴵ        F=1     pejvo   
+  galeopitek     兽ᴳᴸ        F=1     pejvo   
+  genot          兽ᴳᴺ        F=1     pejvo   
+  hien           兽ᴴᴱ        F=1     pejvo   
+  lutr           兽ᴸ         F=1     pejvo   
+  mungot         兽ᴹᵁ        F=1     pejvo   
+  teri           兽ᵀ         F=3     piv     【動】獣亜綱
+  besti          兽ᴮᴵ        F=2     piv     野獣
+  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
+  agvara         兽ᴬᴳ        F=1     piv     
+  armadel        兽ᴬᴿ        F=1     piv     
+  civetikt       兽ᶜ         F=1     piv     
+  dazip          兽ᴰᴬ        F=1     piv     
+  dazipod        兽ᴰᶻ        F=1     piv     
+  ekidn          兽ᴱᴰ        F=1     piv     
+  eh^idn         兽ᴱᴴ̂       F=1     piv     
+  hin            兽ᴴ         F=1     piv     
+  herpest        兽ᴴᴿ        F=1     piv     
+  koendu         兽ᴷᴰ        F=1     piv     
+  kaguang        兽ᴷᴳ        F=1     piv     
+  lutreol        兽ᴸᴸ        F=1     piv     
+  monodelf       兽ᴹᴺ        F=1     piv     
+  marmoz         兽ᴹᴿ        F=1     piv     
+  martes         兽ᴹᵀ        F=1     piv     
+  nazu           兽ᴺ         F=1     piv     
+  okapi          兽ᴼᴷ        F=1     piv     
+  tamandu        兽ᵀᴹ        F=1     piv     
+  viver          兽ⱽ         F=1     piv     
+  zibet          兽ᶻᴮ        F=1     piv     
 
 【禾】 30件
   gramine        禾          F=1     pejvo   
@@ -3046,6 +3045,13 @@
   inhal          吸ᴵ         F=5     pejvo   
   s^mac          吸ˢ̂        F=3     pejvo   
 
+【牛】 5件
+  bov            牛          F=37    basic   
+  zebu           牛ᶻ         F=1     pejvo   
+  oks            牛ᴼ         F=2     piv     去勢牛
+  gau^r          牛ᴳ         F=1     piv     
+  poefag         牛ᴾ         F=1     piv     
+
 【虚】 5件
   vant           虚          F=11    basic   
   fikci          虚ᶠ         F=10    basic   
@@ -3819,12 +3825,6 @@
   pasaĝer        客ᴾ         F=9     basic   
   klient         客ᴷ         F=3     basic   
   objektiv       客ᴼ         F=0     basic   
-
-【牛】 4件
-  bov            牛          F=37    basic   
-  zebu           牛ᶻ         F=1     pejvo   
-  oks            牛ᴼ         F=2     piv     去勢牛
-  poefag         牛ᴾ         F=1     piv     
 
 【胸】 4件
   brust          胸          F=30    basic   
