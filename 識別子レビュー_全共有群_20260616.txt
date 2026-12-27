@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 333件
+【草】 332件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -158,7 +158,6 @@
   gage           草ᴳ         F=1     piv     
   galeops        草ᴳᴸ        F=1     piv     
   gomb           草ᴳᴹ        F=1     piv     
-  gnidi          草ᴳᴺ        F=1     piv     
   glosopterid    草ᴳᴾ        F=1     piv     
   gesneri        草ᴳᴿ        F=1     piv     
   gratiol        草ᴳᵀ        F=1     piv     
@@ -433,11 +432,11 @@
   eskul          木ᴱˢ        F=1     piv     
   eŭkalipt       木ᴱᵀ        F=1     piv     
   eu^geni        木ᴱᵁ̆       F=1     piv     
-  flog           木ᶠ         F=1     piv     
   foradendr      木ᶠᴰ        F=1     piv     
   forsiti        木ᶠᴼ        F=1     piv     
   garcini        木ᴳᶜ        F=1     piv     
   gardeni        木ᴳᴱ        F=1     piv     
+  gnidi          木ᴳᴵ        F=1     piv     
   gink           木ᴳᴷ        F=1     piv     
   gledic^i       木ᴳᴸ        F=1     piv     
   gari           木ᴳᴿ        F=1     piv     
@@ -661,7 +660,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【鸟】 104件
+【鸟】 103件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -720,7 +719,6 @@
   fulmar         鸟ᶠᴸ        F=1     piv     
   fenikur        鸟ᶠᴺ        F=1     piv     
   falaropod      鸟ᶠᴿ        F=1     piv     
-  guf            鸟ᴳᶠ        F=1     piv     
   galinag        鸟ᴳᴺ        F=1     piv     
   hipola         鸟ᴴ         F=1     piv     
   h^aradri       鸟ᴴ̂        F=1     piv     
@@ -1623,6 +1621,20 @@
   ding           犬ᴰᴺ        F=1     piv     
   kanis          犬ᴷ         F=1     piv     
 
+【复】 12件
+  ripet          复          F=13    basic   
+  kopi           复ᴷ         F=31    basic   
+  kompleks       复ᴷˢ        F=12    basic   
+  komplik        复ᴷᴹ        F=9     basic   
+  plural         复ᴾᴸ        F=2     basic   
+  restau^r       复ᴿˢ        F=5     pejvo   
+  pau^s          复ᴾ         F=4     pejvo   
+  iteraci        复ᴵ         F=3     pejvo   
+  faksimil       复ᶠ         F=2     pejvo   
+  recidiv        复ᴿᶜ        F=3     piv     【医】再発
+  anafor         复ᴬ         F=2     piv     【修辞】首句反復
+  reprograf      复ᴿᴿ        F=2     piv     複写する
+
 【带】 12件
   zon            带          F=43    basic   
   bend           带ᴮ         F=35    basic   
@@ -1689,19 +1701,6 @@
   bolus          团ᴮˢ        F=2     pejvo   
   kohort         团ᴷᴴ        F=1     pejvo   
   konglomer      团ᴷ         F=3     piv     凝集させる
-
-【复】 11件
-  ripet          复          F=13    basic   
-  kopi           复ᴷ         F=31    basic   
-  kompleks       复ᴷˢ        F=12    basic   
-  komplik        复ᴷᴹ        F=9     basic   
-  restau^r       复ᴿˢ        F=5     pejvo   
-  pau^s          复ᴾ         F=4     pejvo   
-  iteraci        复ᴵ         F=3     pejvo   
-  faksimil       复ᶠ         F=2     pejvo   
-  recidiv        复ᴿᶜ        F=3     piv     【医】再発
-  anafor         复ᴬ         F=2     piv     【修辞】首句反復
-  reprograf      复ᴿᴿ        F=2     piv     複写する
 
 【车】 11件
   aŭt            车          F=61    basic   
@@ -2071,6 +2070,16 @@
   tegument       皮ᵀ         F=1     pejvo   
   kortik         皮ᴷ         F=4     piv     【解】皮質
 
+【棕】 8件
+  palm           棕          F=22    basic   
+  rotang         棕ᴿ         F=1     pejvo   
+  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
+  fenik          棕ᶠ         F=1     piv     
+  flog           棕ᶠᴸ        F=1     piv     
+  kamerops       棕ᴷ         F=1     piv     
+  metroksil      棕ᴹ         F=1     piv     
+  rafi           棕ᴿᶠ        F=1     piv     
+
 【脉】 8件
   vejn           脉          F=14    basic   
   arteri         脉ᴬ         F=6     basic   
@@ -2411,15 +2420,6 @@
   fornel         炉ᶠᴸ        F=4     pejvo   
   mufl           炉ᴹ         F=2     pejvo   
   etuv           炉ᴱ         F=2     piv     【医】恒温器・乾燥滅菌炉
-
-【棕】 7件
-  palm           棕          F=22    basic   
-  rotang         棕ᴿ         F=1     pejvo   
-  arek           棕ᴬ         F=3     piv     【植】ビンロウジュ属
-  fenik          棕ᶠ         F=1     piv     
-  kamerops       棕ᴷ         F=1     piv     
-  metroksil      棕ᴹ         F=1     piv     
-  rafi           棕ᴿᶠ        F=1     piv     
 
 【羚】 7件
   c^am           羚          F=3     pejvo   
@@ -3577,6 +3577,13 @@
   areol          晕ᴬ         F=2     piv     【解】乳輪・暈
   haloo          晕ᴴᴼ        F=1     piv     
 
+【枭】 5件
+  strig          枭          F=6     basic   
+  noktu          枭ᴺ         F=1     pejvo   
+  otus           枭ᴼ         F=1     pejvo   
+  guf            枭ᴳ         F=1     piv     
+  nikte          枭ᴺᴷ        F=1     piv     
+
 【栏】 5件
   kolumn         栏          F=2     basic   
   rubrik         栏ᴿ         F=1     basic   
@@ -4592,12 +4599,6 @@
   suveren        权ˢ         F=5     pejvo   
   prerogativ     权ᴾ         F=1     pejvo   
 
-【枭】 4件
-  strig          枭          F=6     basic   
-  noktu          枭ᴺ         F=1     pejvo   
-  otus           枭ᴼ         F=1     pejvo   
-  nikte          枭ᴺᴷ        F=1     piv     
-
 【标】 4件
   cel            标          F=45    basic   
   mark           标ᴹ         F=37    basic   
@@ -4663,12 +4664,6 @@
   adz            砍ᴬ         F=1     pejvo   
   topor          砍ᵀ         F=1     pejvo   
   tomahok        砍ᵀᴹ        F=1     pejvo   
-
-【视】 4件
-  televid        视          F=20    basic   
-  vide           视ⱽ         F=13    pejvo   
-  televizi       视ᵀᶻ        F=2     pejvo   
-  opt            视ᴼ         F=4     piv     【医】視力
 
 【签】 4件
   lot            签          F=13    basic   
@@ -4741,6 +4736,12 @@
   cirkel         规ᶜ         F=7     basic   
   preskrib       规ᴾ         F=2     basic   
   reglament      规ᴿᴹ        F=2     pejvo   
+
+【视】 4件
+  televid        视          F=20    basic   
+  vide           视ⱽ         F=13    pejvo   
+  televizi       视ᵀᶻ        F=2     pejvo   
+  opt            视ᴼ         F=4     piv     【医】視力
 
 【觉】 4件
   konsci         觉          F=27    basic   
@@ -6065,6 +6066,11 @@
   ebri           醉ᴱ         F=11    basic   
   ekstaz         醉ᴱᴷ        F=5     pejvo   
 
+【黑】 3件
+  nigr           黑          F=60    basic   
+  negr           黑ᴺᴱ        F=7     pejvo   
+  melan          黑ᴹ         F=4     piv     黒・メラニン
+
 【专制】 3件
   despot         专制         F=4     pejvo   
   au^tokrat      专制ᴬ        F=1     piv     
@@ -6549,11 +6555,6 @@
   kok            鸡          F=28    basic   
   galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
   bantam         鸡ᴮ         F=1     piv     
-
-【黑】 3件
-  nigr           黑          F=60    basic   
-  negr           黑ᴺᴱ        F=7     pejvo   
-  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -8533,6 +8534,14 @@
   medolpati      髓ᴹᴰ病ᴾ      F=1     piv     
   medolopati     髓ᴹᴰ病ᴾᴹᴼ    F=1     piv     
 
+【德】 2件
+  virt           德          F=11    basic   
+  moral          德ᴹ         F=22    basic   
+
+【炫】 2件
+  parad          炫          F=8     pejvo   
+  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
+
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
@@ -8541,13 +8550,13 @@
   mitoz          丝分         F=2     piv     【生】有糸分裂
   kariokinez     丝分ᴷ        F=1     piv     
 
-【义】 2件
-  justic         义          F=9     pejvo   
-  deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
-
 【举】 2件
   lev            举          F=44    basic   
   kondut         举ᴷ         F=9     basic   
+
+【义】 2件
+  justic         义          F=9     pejvo   
+  deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
 
 【书】 2件
   libr           书          F=93    basic   
@@ -8725,10 +8734,6 @@
   atribu         归          F=3     pejvo   
   atribut        归ᴬᵀ        F=1     pejvo   
 
-【德】 2件
-  virt           德          F=11    basic   
-  moral          德ᴹ         F=22    basic   
-
 【忧】 2件
   angor          忧          F=5     pejvo   
   anksi          忧ᴬᴷ        F=2     piv     【医】不安
@@ -8884,10 +8889,6 @@
 【灵】 2件
   spirit         灵          F=23    basic   
   spiritual      灵ˢᴸ        F=2     pejvo   
-
-【炫】 2件
-  parad          炫          F=8     pejvo   
-  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
 
 【炼】 2件
   kupel          炼          F=3     piv     【化】灰吹きする
