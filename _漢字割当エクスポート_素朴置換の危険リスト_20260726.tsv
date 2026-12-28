@@ -723,7 +723,7 @@
 学習者版	9999	別の字になる	estr/ar/an/o	长ᴱ/群/员/o	长ᴱ/群/an/o	役員,理事
 学習者版	10008	取りこぼし(注入は漢字だが素朴置換は引けない)	-et-	小	-et-	{Ｂ}［接尾辞］（弱小を示す）,>>lageto,>>varmeta
 学習者版	10016	別の字になる	et/an/ol/o	乙ᴱᵀ/an/ol/o	小/an/比/o	【化】エタノール（エチルアルコール）##偽分解(PIV正式分解)##過細分解 e/t/a/n/o/l/o
-学習者版	10053	別の字になる	et/il/o	乙ᴱᵀ/基/o	小/具/o	【化】エチル基##偽分解(PIV正式分解)##過細分解 e/t/il/o
+学習者版	10053	別の字になる	et/il/o	乙ᴱᵀ/基ᴵ/o	小/具/o	【化】エチル基##偽分解(PIV正式分解)##過細分解 e/t/il/o
 学習者版	10070	別の字になる	etn/an/o	族ᴱ/员/o	族ᴱ/an/o	民族の一員
 学習者版	10115	取りこぼし(注入は漢字だが素朴置換は引けない)	eu^rop/an/o	eu^rop/员/o	eu^rop/an/o	ヨーロッパ人
 学習者版	10117	別の字になる	eu^roparlament/an/o	欧议/员/o	欧议/an/o	欧州議会議員
@@ -1189,11 +1189,11 @@
 学習者版	25201	別の字になる	meteor/o/logi/o	气ᴹᴿ/o/学ᴸᴳ/o	陨/o/学ᴸᴳ/o	{Ｏ}気象学,=meteologio##偽分解
 学習者版	25202	別の字になる	meteor/o/log/o	气ᴹᴿ/o/学家/o	陨/o/学家/o	{Ｏ}気象学者,=meteologo##偽分解
 学習者版	25206	別の字になる	met/i en prez/konkur/ad/o	置/i 内 价/竞/行/o	置/i en 价/竞/行/o	［他］競争入札にかける
-学習者版	25209	別の字になる	met/il/alkohol/o	甲ᴹᴱ/基/醇/o	置/具/醇/o	【化】メチルアルコール,=metanolo##偽分解(PIV正式分解)##過細分解 m/e/t/il/alkohol/o
-学習者版	25214	別の字になる	met/il/hidrarg/o	甲ᴹᴱ/基/汞/o	置/具/汞/o	【化】メチル水銀##偽分解(PIV正式分解)##過細分解 m/e/t/il/hidrarg/o
-学習者版	25215	別の字になる	met/il/klor/id/o	甲ᴹᴱ/基/氯/化ᴵᴰ/o	置/具/氯/子/o	【化】塩化メチル##偽分解(PIV正式分解)##過細分解 m/e/t/il/klor/id/o
-学習者版	25216	別の字になる	met/il/o	甲ᴹᴱ/基/o	置/具/o	【化】メチル基##偽分解(PIV正式分解)##過細分解 m/e/t/il/o
-学習者版	25217	別の字になる	met/il/viol/o	甲ᴹᴱ/基/紫花/o	置/具/紫花/o	【化】メチルバイオレット（染料）##偽分解(PIV正式分解)##過細分解 m/e/t/il/viol/o
+学習者版	25209	別の字になる	met/il/alkohol/o	甲ᴹᴱ/基ᴵ/醇/o	置/具/醇/o	【化】メチルアルコール,=metanolo##偽分解(PIV正式分解)##過細分解 m/e/t/il/alkohol/o
+学習者版	25214	別の字になる	met/il/hidrarg/o	甲ᴹᴱ/基ᴵ/汞/o	置/具/汞/o	【化】メチル水銀##偽分解(PIV正式分解)##過細分解 m/e/t/il/hidrarg/o
+学習者版	25215	別の字になる	met/il/klor/id/o	甲ᴹᴱ/基ᴵ/氯/化ᴵᴰ/o	置/具/氯/子/o	【化】塩化メチル##偽分解(PIV正式分解)##過細分解 m/e/t/il/klor/id/o
+学習者版	25216	別の字になる	met/il/o	甲ᴹᴱ/基ᴵ/o	置/具/o	【化】メチル基##偽分解(PIV正式分解)##過細分解 m/e/t/il/o
+学習者版	25217	別の字になる	met/il/viol/o	甲ᴹᴱ/基ᴵ/紫花/o	置/具/紫花/o	【化】メチルバイオレット（染料）##偽分解(PIV正式分解)##過細分解 m/e/t/il/viol/o
 学習者版	25228	取りこぼし(注入は漢字だが素朴置換は引けない)	-metr-	计ᴹ	-metr-	［学術接尾辞］（計測器を示す）,>>ampermetro
 学習者版	25232	取りこぼし(注入は漢字だが素朴置換は引けない)	-metri-	计ᴹᵀ	-metri-	［学術接尾辞］（測定法を示す）
 学習者版	25236	別の字になる	metr/o en sekund/o	米/o 内 秒/o	米/o en 秒/o	【理】メートル毎秒（速度の単位，m/s）
@@ -1815,7 +1815,7 @@
 学習者版	44783	別の字になる	alk/an/ol/at/o	alk/an/ol/盐ᴬ/o	驼鹿/an/比/被/o	【PIV】Metala kombinaj^o de alkanolo (ankau^: alkoksido).##偽分解
 学習者版	44784	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	alk/an/on/o	alk/an/on/o	驼鹿/an/on/o	【PIV】Ketono derivita de alko.##偽分解(PIV正式分解)##過細分解 a/l/k/a/n/
 学習者版	44785	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	alk/en/o	alk/en/o	驼鹿/en/o	【化】【PIV】Nesaturita, necikla hidrokarbono kun unu duobla ligo
-学習者版	44786	別の字になる	alk/il/o	alk/基/o	驼鹿/具/o	【化】【PIV】Radiko de alkano, C n H 2n+1 -; simb. (simbolo) en f
+学習者版	44786	別の字になる	alk/il/o	alk/基ᴵ/o	驼鹿/具/o	【化】【PIV】Radiko de alkano, C n H 2n+1 -; simb. (simbolo) en f
 学習者版	44787	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	alk/in/o	alk/in/o	驼鹿/女/o	【化】【PIV】Nesaturita necikla hidrokarbono kun unu triobla ligo
 学習者版	44793	別の字になる	alkal/oz/o	碱ᴬ/症ᴼ/o	碱ᴬ/富ᴼ/o	【医】【PIV】Troeco de la sanga alkaleco Vd acidozo.
 学習者版	44802	別の字になる	alkohol/at/o	醇/盐ᴬ/o	醇/被/o	【化】【PIV】Metala salo de alkoholo 1.##偽分解(PIV正式分解)
@@ -1912,7 +1912,7 @@
 学習者版	45810	別の字になる	bi/dent/o	二ᴮ/齿/o	生ᴮᴵ/齿/o	【植】【PIV】G. (Genro) (Bidens el asteracoj) de unu-k plur-jaraj
 学習者版	45816	別の字になる	bi/fac/o	二ᴮ/面/o	生ᴮᴵ/面/o	【PIV】S^tona ilo migdalforme tajlita k ambau^flanke retus^ita
 学習者版	45817	別の字になる	bi/faden/a	二ᴮ/丝ᶠ/a	生ᴮᴵ/丝ᶠ/a	【PIV】= dudrata.
-学習者版	45818	別の字になる	bi/fen/il/o	二ᴮ/fen/基/o	生ᴮᴵ/焚风/具/o	【PIV】Vd (vidu) feno ②.##偽分解(PIV正式分解)##過細分解 bi/f/e/n/il/o
+学習者版	45818	別の字になる	bi/fen/il/o	二ᴮ/fen/基ᴵ/o	生ᴮᴵ/焚风/具/o	【PIV】Vd (vidu) feno ②.##偽分解(PIV正式分解)##過細分解 bi/f/e/n/il/o
 学習者版	45830	別の字になる	bi/labial/o	二ᴮ/唇ᴸᴸ/o	生ᴮᴵ/唇ᴸᴸ/o	【語】【PIV】Labialo, produktata per la alproksimigo de la du lip
 学習者版	45836	別の字になる	bilharzi/oz/o	血虫/症ᴼ/o	血虫/富ᴼ/o	【PIV】(ark. (arkaismo, arkaisme)) = skistosomozo.
 学習者版	45837	別の字になる	bi/metal/a	二ᴮ/金ᴹ/a	生ᴮᴵ/金ᴹ/a	【PIV】= dumetala.##偽分解(PIV正式分解)
@@ -2026,17 +2026,17 @@
 学習者版	47441	別の字になる	estez/o/metr/o	感ᴱ/o/计ᴹ/o	感ᴱ/o/米/o	【PIV】Aparato por mezuri la hau^tan sensivecon.##偽分解(PIV正式分解)
 学習者版	47450	別の字になる	et/an/o	乙ᴱᵀ/an/o	小/an/o	【化】【PIV】C 2 H 6, brulebla gaso, uzata en la kunpremiloj de t
 学習者版	47451	別の字になる	et/an/al/o	乙ᴱᵀ/an/al/o	小/an/向/o	【化】【PIV】CH 3-CHO, aldehido, incita likvo kun, kiam tre dilui
-学習者版	47452	別の字になる	1,2-et/an/di/ol/o	1,2-乙ᴱᵀ/an/二/ol/o	1,2-et/an/神/比/o	【PIV】Glikolo 1.##偽分解(PIV正式分解)##過細分解 1,2-e/t/a/n/d/i/o/l/o
+学習者版	47452	別の字になる	1,2-et/an/di/ol/o	1,2-乙ᴱᵀ/an/二ᴰᴵ/ol/o	1,2-et/an/神/比/o	【PIV】Glikolo 1.##偽分解(PIV正式分解)##過細分解 1,2-e/t/a/n/d/i/o/l/o
 学習者版	47453	別の字になる	et/an/ol/at/o	乙ᴱᵀ/an/ol/盐ᴬ/o	小/an/比/被/o	【化】【PIV】Metalkombinaj^o de etanolo.##偽分解(PIV正式分解)##過細分解 e/t/
 学習者版	47454	別の字になる	et/en/o	乙ᴱᵀ/en/o	小/en/o	【化】【PIV】CH 2 =CH 2, senkolora, nesaturita, facile polimerige
 学習者版	47455	別の字になる	et/oksi/o	乙ᴱᵀ/氧/o	小/氧/o	【化】【PIV】Unuvalenta radiko C 2 H 5 O-k la responda anjono C 2
-学習者版	47456	別の字になる	et/il/ism/o	乙ᴱᵀ/基/主义/o	小/具/主义/o	【PIV】= alkoholismo.##偽分解(PIV正式分解)##過細分解 e/t/il/ism/o
+学習者版	47456	別の字になる	et/il/ism/o	乙ᴱᵀ/基ᴵ/主义/o	小/具/主义/o	【PIV】= alkoholismo.##偽分解(PIV正式分解)##過細分解 e/t/il/ism/o
 学習者版	47457	別の字になる	et/in/o	乙ᴱᵀ/in/o	小/女/o	【化】【PIV】HC≡CH, brulema, eksplodema gaso, pasintece uzata por
 学習者版	47480	別の字になる	eu^/fon/i/o	良ᴱ/声ᶠᴼ/i/o	良ᴱ/底ᶠᴼ/i/o	【PIV】Belsoneco de la parolo.##偽分解(PIV正式分解)
 学習者版	47487	取りこぼし(注入は漢字だが素朴置換は引けない)	pitang-eu^geni/o	木ᴾᵀ-木ᴱᵁ̆/o	pitang-eu^geni/o	【PIV】Pitango 1.
 学習者版	47511	取りこぼし(注入は漢字だが素朴置換は引けない)	tut-Eu^rop/a	整-Eu^rop/a	tut-Eu^rop/a	【PIV】Rilata al la tuta Eu^ropo: Konstanta tut Eu^ropa Tribun
 学習者版	47601	別の字になる	famili/an/ar/o	家ᶠ/员/群/o	家ᶠ/an/群/o	【PIV】Tuto de la parencaro: grandnombra familianaro, kies c^i
-学習者版	47678	別の字になる	fen/il/o	fen/基/o	焚风/具/o	【化】【PIV】Radiko unuvalenta de benzeno, C 6 H 5 -.##偽分解(PIV正式分
+学習者版	47678	別の字になる	fen/il/o	fen/基ᴵ/o	焚风/具/o	【化】【PIV】Radiko unuvalenta de benzeno, C 6 H 5 -.##偽分解(PIV正式分
 学習者版	47680	別の字になる	fen/ol/at/o	fen/ol/盐ᴬ/o	焚风/比/被/o	【PIV】Metalkombinaj^o de feno.##偽分解(PIV正式分解)##過細分解 f/e/n/o/l/
 学習者版	47694	別の字になる	fen/o/tip/o	现ᶠᴱ/o/型/o	焚风/o/型/o	【生】【PIV】Tuto au^ parto de la videblaj au^ konstateblaj karak
 学習者版	47698	別の字になる	fer/at/o	铁/盐ᴬ/o	铁/被/o	【化】【PIV】Salo de imaga ferata acido, H 2 FeO 4.##偽分解(PIV正式分解)
@@ -2361,7 +2361,7 @@
 学習者版	52453	別の字になる	neu^r/o/pati/o	神经ᴺᵁ̆/o/病ᴾ/o	神经ᴺᵁ̆/o/情/o	【医】【心】【PIV】1 (kn (kolektiva nomo)) Nerva afekcio: neu^ropati
 学習者版	52454	別の字になる	neu^r/o/trop/a	神经ᴺᵁ̆/o/向ᵀ/a	神经ᴺᵁ̆/o/喻/a	【PIV】(pp (se paroli pri) kemia substanco, mikrobo, viruso kt
 学習者版	52483	別の字になる	niob/at/o	金ᴺᴮ/盐ᴬ/o	金ᴺᴮ/被/o	【化】【PIV】Salo de niobata acido H 3 NbO 4.##偽分解(PIV正式分解)
-学習者版	52494	別の字になる	nitrozo/il/o	nitrozo/基/o	nitrozo/具/o	【化】【PIV】La grupo-NO en neorganika kemio: nitrozoila sulfata 
+学習者版	52494	別の字になる	nitrozo/il/o	nitrozo/基ᴵ/o	nitrozo/具/o	【化】【PIV】La grupo-NO en neorganika kemio: nitrozoila sulfata 
 学習者版	52516	取りこぼし(注入は漢字だが素朴置換は引けない)	n-nombr/aj	n-数/aj	n-nombr/aj	【植】【PIV】(pp (se paroli pri) floroj) Kun 2, 3, 4… n sepaloj, 
 学習者版	52520	取りこぼし(注入は漢字だが素朴置換は引けない)	non/	壬/	non/	【化】【PIV】Pref. (Prefikso), montranta nau^karbonan c^enon en l
 学習者版	52521	取りこぼし(注入は漢字だが素朴置換は引けない)	non/an/o	壬/an/o	non/an/o	【化】【PIV】Likva hidrokarbono, konsistaj^o de benzino, C 9 H 20
@@ -2371,7 +2371,7 @@
 学習者版	52677	別の字になる	oksiur/oz/o	虫ᴼᴷ/症ᴼ/o	虫ᴼᴷ/富ᴼ/o	【医】【PIV】Malsano pro oksiuroj.
 学習者版	52679	別の字になる	oks/oni/o	氧ᴼᴷ/oni/o	牛ᴼ/人ᴼ/o	【PIV】= oksionio (Vd (vidu) onio).
 学習者版	52681	別の字になる	okt/	辛/	八度ᴼᴷ/	【化】【PIV】Pref. (Prefikso), montranta okkarbonan c^enon en la 
-学習者版	52689	別の字になる	okzal/il/o	酸模/基/o	酸模/具/o	【化】【PIV】La grupo-CO-CO-: okzalila klorido, (COCl) 2.##偽分解(PI
+学習者版	52689	別の字になる	okzal/il/o	酸模/基ᴵ/o	酸模/具/o	【化】【PIV】La grupo-CO-CO-: okzalila klorido, (COCl) 2.##偽分解(PI
 学習者版	52690	別の字になる	ol/at/o	ol/盐ᴬ/o	比/被/o	【化】【PIV】(en kunmetaj^oj) Metala salo de alkoholo; alkoholato
 学習者版	52695	別の字になる	ole/in/o	油/in/o	油/女/o	【化】【PIV】Likva graso, triglicerido de oleata acido.##偽分解(PIV正
 学習者版	52698	別の字になる	ole/o/metr/o	油/o/计ᴹ/o	油/o/米/o	【PIV】En veturilo, indikilo pri la nivelo de oleo.##偽分解
@@ -2444,7 +2444,7 @@
 学習者版	53444	別の字になる	piretr/in/o	菊ᴾ/in/o	菊ᴾ/女/o	【化】【PIV】(kn (kolektiva nomo)) Vermicida k insekticida substa
 学習者版	53445	別の字になる	pir/geo/metr/o	火ᴾ/地ᴳ/计ᴹ/o	梨/地ᴳ/米/o	【PIV】Instrumento por mezuri la teran disradiadon.##偽分解##過細分解
 学習者版	53447	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	pirid/in/o	pirid/in/o	pirid/女/o	【化】【PIV】Organika, hetero-unucikla substanco, C 5 H 5 N, likv
-学習者版	53448	別の字になる	pirid/il/o	pirid/基/o	pirid/具/o	【化】【PIV】La grupo C 5 H 4 N, derivebla el piridino.##偽分解(PIV正
+学習者版	53448	別の字になる	pirid/il/o	pirid/基ᴵ/o	pirid/具/o	【化】【PIV】La grupo C 5 H 4 N, derivebla el piridino.##偽分解(PIV正
 学習者版	53450	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	piridoks/in/o	piridoks/in/o	piridoks/女/o	【化】【PIV】Organika, hetero-unucikla substanco, C 8 H 11 NO 3, 
 学習者版	53451	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	piridoks/al/o	piridoks/al/o	piridoks/向/o	【PIV】Aldehida derivaj^o de piridoksino.##偽分解(PIV正式分解)##過細分解 
 学習者版	53452	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	piridoks/ol/o	piridoks/ol/o	piridoks/比/o	【PIV】Piridoksino.##偽分解(PIV正式分解)##過細分解 piridoks/o/l/o
@@ -2480,10 +2480,10 @@
 学習者版	53910	別の字になる	prop/en/al/o	丙ᴾᴿ/en/al/o	prop/en/向/o	【化】【PIV】Senkolora, pikodora likvo, CH 2 =CH-CHO. Sin. (sinon
 学習者版	53911	別の字になる	prop/en/at/o	丙ᴾᴿ/en/盐ᴬ/o	prop/en/被/o	【化】【PIV】Salo de propata acido.##偽分解(PIV正式分解)##過細分解 prop/e/n/
 学習者版	53912	取りこぼし(注入は漢字だが素朴置換は引けない)	prop/en/aldehid/o	丙ᴾᴿ/en/aldehid/o	prop/en/aldehid/o	【PIV】Propenalo.##偽分解(PIV正式分解)##過細分解 prop/e/n/aldehid/o
-学習者版	53913	別の字になる	prop/il/o	丙ᴾᴿ/基/o	prop/具/o	【化】【PIV】La radiko CH 3-CH 2-CH 2 -.##偽分解(PIV正式分解)
-学習者版	53914	別の字になる	2-prop/en/il/o	2-丙ᴾᴿ/en/基/o	2-prop/en/具/o	【化】【PIV】La radiko CH 2 =CH-CH 2 -, tre ofta en naturaj subst
+学習者版	53913	別の字になる	prop/il/o	丙ᴾᴿ/基ᴵ/o	prop/具/o	【化】【PIV】La radiko CH 3-CH 2-CH 2 -.##偽分解(PIV正式分解)
+学習者版	53914	別の字になる	2-prop/en/il/o	2-丙ᴾᴿ/en/基ᴵ/o	2-prop/en/具/o	【化】【PIV】La radiko CH 2 =CH-CH 2 -, tre ofta en naturaj subst
 学習者版	53915	別の字になる	2-prop/an/ol/o	2-丙ᴾᴿ/an/ol/o	2-prop/an/比/o	【PIV】Alkoholo, uzata kiel purigilo, antisepsaj^o, solvanto; 
-学習者版	53916	別の字になる	1,2-prop/an/di/ol/o	1,2-丙ᴾᴿ/an/二/ol/o	1,2-prop/an/神/比/o	【化】【PIV】CH 3-CH(OH)-CH 2-OH, netoksa analogo de glikolo, uza
+学習者版	53916	別の字になる	1,2-prop/an/di/ol/o	1,2-丙ᴾᴿ/an/二ᴰᴵ/ol/o	1,2-prop/an/神/比/o	【化】【PIV】CH 3-CH(OH)-CH 2-OH, netoksa analogo de glikolo, uza
 学習者版	53917	別の字になる	1,2,3-prop/an/tri/ol/o	1,2,3-prop/an/三/ol/o	1,2,3-prop/an/三/比/o	【PIV】Glicerolo.##偽分解(PIV正式分解)##過細分解 1,2,3-prop/a/n/tri/o/l/o
 学習者版	53938	別の字になる	prostat/it/o	前列腺/炎ᵀ/o	前列腺/受/o	【医】【PIV】Inflamo de la prostato.##偽分解
 学習者版	53945	別の字になる	prot/o	匠ᴾ/o	质子/o	【PIV】Laborestro en pasintecaj presejoj.
@@ -2545,7 +2545,7 @@
 学習者版	54621	別の字になる	salik/in/o	柳/in/o	柳/女/o	【化】【PIV】Glukozido, C 6 H 4 (O.C 6 H 11 O 5)CH 2 OH, kun send
 学習者版	54622	別の字になる	salik/oz/id/o	柳/糖ᴼ/子/o	柳/富ᴼ/子/o	【PIV】Salikino.##偽分解(PIV正式分解)
 学習者版	54623	別の字になる	salik/at/o	柳/盐ᴬ/o	柳/被/o	【化】【PIV】Salo de salik(il)ata acido, uzata kontrau^ febro, do
-学習者版	54624	別の字になる	salik/il/at/o	柳/基/盐ᴬ/o	柳/具/被/o	【化】【PIV】Salo de salik(il)ata acido, uzata kontrau^ febro, do
+学習者版	54624	別の字になる	salik/il/at/o	柳/基ᴵ/盐ᴬ/o	柳/具/被/o	【化】【PIV】Salo de salik(il)ata acido, uzata kontrau^ febro, do
 学習者版	54634	別の字になる	salmonel/oz/o	salmonel/症ᴼ/o	salmonel/富ᴼ/o	【医】【PIV】(kn (kolektiva nomo)) Afekcio, kau^zata de salmonelo
 学習者版	54639	別の字になる	salping/it/o	卵管/炎ᵀ/o	卵管/受/o	【医】【PIV】Inflamo de salpingo(j).##偽分解
 学習者版	54673	別の字になる	santal/in/o	木ˢᴬᴺ/in/o	木ˢᴬᴺ/女/o	【化】【PIV】Koloraj^o, ekstraktata el santalligno.##偽分解(PIV正式分解)
@@ -2623,8 +2623,8 @@
 学習者版	55616	別の字になる	sulfam/at/o	氨硫/盐ᴬ/o	氨硫/被/o	【化】【PIV】Salo de sulfamata acido H 2 NSO 3 H: amonia sulfamat
 学習者版	55619	別の字になる	sulfin/at/o	硫ˢᴺ/盐ᴬ/o	硫ˢᴺ/被/o	【化】【PIV】Salo de sulfinata acido, kun g^enerala formulo R-S(O
 学習者版	55622	別の字になる	sulfon/at/o	sulfon/盐ᴬ/o	sulfon/被/o	【化】【PIV】Salo au^ estero de sulfonata acido kun g^enerala for
-学習者版	55624	別の字になる	sulfon/il/o	sulfon/基/o	sulfon/具/o	【化】【PIV】La radiko ≻SO 2 en organikaj molekuloj: p -toluensul
-学習者版	55627	別の字になる	sulfur/il/o	硫ˢᴿ/基/o	硫ˢᴿ/具/o	【化】【PIV】1 La radiko ≻SO 2 en neorganikaj substancnomoj: sulf
+学習者版	55624	別の字になる	sulfon/il/o	sulfon/基ᴵ/o	sulfon/具/o	【化】【PIV】La radiko ≻SO 2 en organikaj molekuloj: p -toluensul
+学習者版	55627	別の字になる	sulfur/il/o	硫ˢᴿ/基ᴵ/o	硫ˢᴿ/具/o	【化】【PIV】1 La radiko ≻SO 2 en neorganikaj substancnomoj: sulf
 学習者版	55732	別の字になる	s^into/an/o	神道/员/o	神道/an/o	【PIV】Ano de tiu religio.
 学習者版	55845	別の字になる	tabak/oz/o	烟ᵀ/症ᴼ/o	烟ᵀ/富ᴼ/o	【医】【PIV】Pneu^monokoniozo de la laboristoj, kiuj kribras la t
 学習者版	55871	別の字になる	tak/o	币ᵀ/o	倾ᵀᴷ/o	【PIV】Banglades^a monunuo.
@@ -2750,7 +2750,7 @@
 学習者版	57452	別の字になる	mono/al/o	单/al/o	单/向/o	【PIV】Aldehido kun unu, du grupoj-CH=O. Vd -ol/.##偽分解(PIV正式分解
 学習者版	57453	別の字になる	di/al/o	二ᴰᴵ/al/o	神/向/o	【PIV】Aldehido kun unu, du grupoj-CH=O. Vd -ol/.##偽分解(PIV正式分解
 学習者版	57454	別の字になる	c^irkau^/al/a	围/翼ᴬ/a	围/向/a	【植】【PIV】(pp (se paroli pri) ronda au^ ovala semo au^ frukto)
-学習者版	57455	別の字になる	fen/il/alanin/o	fen/基/alanin/o	焚风/具/alanin/o	【化】【PIV】Aromata aminacido, C 6 H 5-CH 2-CH(NH 2)-COOH, unu e
+学習者版	57455	別の字になる	fen/il/alanin/o	fen/基ᴵ/alanin/o	焚风/具/alanin/o	【化】【PIV】Aromata aminacido, C 6 H 5-CH 2-CH(NH 2)-COOH, unu e
 学習者版	57461	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	tio/aldehid/o	tio/aldehid/o	那o/aldehid/o	【PIV】= tialo.##偽分解(PIV正式分解)##過細分解 t/i/o/aldehid/o
 学習者版	57469	別の字になる	cikl/o/alk/an/o	环ᶜ/o/alk/an/o	环ᶜ/o/驼鹿/an/o	【PIV】Molekulo simila al alkano, sed kun unu ciklo en la karb
 学習者版	57470	別の字になる	cikl/o/alk/adien/o	环ᶜ/o/alk/adien/o	环ᶜ/o/驼鹿/adien/o	【PIV】Molekulo simila al alkadieno (resp. (respektive) alkeno
@@ -2759,11 +2759,11 @@
 学習者版	57475	別の字になる	tio/alkohol/o	tio/醇/o	那o/醇/o	【化】【PIV】Tiolo.##偽分解(PIV正式分解)##過細分解 t/i/o/alkohol/o
 学習者版	57501	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	tio/amid/o	tio/amid/o	那o/amid/o	【PIV】= tiokarboksiamido.##偽分解(PIV正式分解)##過細分解 t/i/o/amid/o
 学習者版	57502	別の字になる	tio/karb/oksi/amid/o	tio/炭/氧/amid/o	那o/炭/氧/amid/o	【化】【PIV】C(S)NH 2.##偽分解(PIV正式分解)##過細分解 t/i/o/karb/oksi/amid/o
-学習者版	57506	別の字になる	met/il/amin/o	甲ᴹᴱ/基/amin/o	置/具/amin/o	【化】【PIV】CH 3-NH 3, incita alkala gaso uzata en sintezoj.##偽分
+学習者版	57506	別の字になる	met/il/amin/o	甲ᴹᴱ/基ᴵ/amin/o	置/具/amin/o	【化】【PIV】CH 3-NH 3, incita alkala gaso uzata en sintezoj.##偽分
 学習者版	57519	別の字になる	frid/an/estez/o	冷ᶠ/无ᴬ/感ᴱ/o	冷ᶠ/an/感ᴱ/o	【PIV】Anestezo per malvarmo.##偽分解##過細分解 frid/a/n/estez/o
 学習者版	57521	別の字になる	kole/angi/it/o	胆ᴷ/脉ᴬᴺ/炎ᵀ/o	胆ᴷ/脉ᴬᴺ/受/o	【医】【PIV】Inflamo de la galaj kanaloj.##偽分解(PIV正式分解)
 学習者版	57522	別の字になる	limf/angi/it/o	淋ᴸ/脉ᴬᴺ/炎ᵀ/o	淋ᴸ/脉ᴬᴺ/受/o	【PIV】Limfangito.##偽分解
-学習者版	57544	別の字になる	but/il/hidr/oksi/aniz/ol/o	丁/基/水ᴴ/氧/果ᴬ/ol/o	培/具/水ᴴ/氧/果ᴬ/比/o	【化】【PIV】C 11 H 16 O 2 (BHA), antioksidanto uzata por malhelp
+学習者版	57544	別の字になる	but/il/hidr/oksi/aniz/ol/o	丁/基ᴵ/水ᴴ/氧/果ᴬ/ol/o	培/具/水ᴴ/氧/果ᴬ/比/o	【化】【PIV】C 11 H 16 O 2 (BHA), antioksidanto uzata por malhelp
 学習者版	57658	別の字になる	di/azot/o	二ᴰᴵ/氮ᴬ/o	神/氮ᴬ/o	【化】【PIV】La funkcio N=N ^+ k la tre reakciema radikalo-N=N·: 
 学習者版	57659	別の字になる	di/azot/i	二ᴰᴵ/氮ᴬ/i	神/氮ᴬ/i	【化】【PIV】(tr (transitiva)) Enkonduki diazotan grupon en molek
 学習者版	57660	別の字になる	di/azot/at/o	二ᴰᴵ/氮ᴬ/盐ᴬ/o	神/氮ᴬ/被/o	【化】【PIV】Salo de la nestabila diazotata acido Ar-N=N-OH.##偽分解
@@ -2771,8 +2771,8 @@
 学習者版	57664	別の字になる	tio/bacil/o	tio/菌ᴮᶜ/o	那o/菌ᴮᶜ/o	【PIV】G. (Genro) (Thiobacillus) de acidtoleraj eu^bakterioj, 
 学習者版	57681	別の字になる	met/an/bakteri/oj	甲ᴹᴱ/an/菌ᴮ/oj	置/an/菌ᴮ/oj	【PIV】Grupo de prabakterioj, kiuj produktas metanon el hidrog
 学習者版	57685	別の字になる	tio/bakteri/o	tio/菌ᴮ/o	那o/菌ᴮ/o	【PIV】G. (Genro) (Thiobacterium) de acidtoleraj eu^bakterioj,
-学習者版	57761	別の字になる	fen/il/benzen/o	fen/基/benzen/o	焚风/具/benzen/o	【化】【PIV】C 6 H 5-C 6 H 5. Sin. (sinonimo) bifenilo.##偽分解(PIV正
-学習者版	57762	別の字になる	izo/prop/il/benzen/o	等ᴵ/丙ᴾᴿ/基/benzen/o	等ᴵ/prop/具/benzen/o	【化】【PIV】C 6 H 5-CH(CH 3) 2, industria antau^anto de fenolo, 
+学習者版	57761	別の字になる	fen/il/benzen/o	fen/基ᴵ/benzen/o	焚风/具/benzen/o	【化】【PIV】C 6 H 5-C 6 H 5. Sin. (sinonimo) bifenilo.##偽分解(PIV正
+学習者版	57762	別の字になる	izo/prop/il/benzen/o	等ᴵ/丙ᴾᴿ/基ᴵ/benzen/o	等ᴵ/prop/具/benzen/o	【化】【PIV】C 6 H 5-CH(CH 3) 2, industria antau^anto de fenolo, 
 学習者版	57787	別の字になる	du/on/bind/aj^/o	二/分/装ᴮ/物/o	二/on/装ᴮ/物/o	【PIV】Bindaj^o, en kiu nur la dorso estas leda.
 学習者版	57837	別の字になる	tetra/bor/at/o	四ᵀᴬ/矿ᴮ/盐ᴬ/o	野鸡ᵀ/钻/被/o	【化】【PIV】Salo de tetra borata acido, H 2 B 4 O 7.##偽分解(PIV正式分
 学習者版	57838	別の字になる	fluor/bor/at/o	气ᶠ/矿ᴮ/盐ᴬ/o	气ᶠ/钻/被/o	【化】【PIV】Salo de fluor borata acido, HBF 4.##偽分解(PIV正式分解)
@@ -2818,8 +2818,8 @@
 学習者版	58258	別の字になる	c^iel/fajr/o	天ᶜ̂/火/o	全样/火/o	【PIV】Fulmo.
 学習者版	58298	別の字になる	sam/famili/an/o	同/家ᶠ/员/o	同/家ᶠ/an/o	【PIV】Membro de la sama familio.
 学習者版	58310	別の字になる	c^ar/far/ist/o	车ᶜ̂/做/家/o	因/做/家/o	【PIV】Metiisto, kiu faradas c^arojn.
-学習者版	58337	別の字になる	di/met/oksi/fen/ol/o	二/甲ᴹᴱ/氧/fen/ol/o	神/置/氧/焚风/比/o	【PIV】Gvajakolo.##偽分解(PIV正式分解)##過細分解 d/i/m/e/t/oksi/f/e/n/o/l
-学習者版	58338	別の字になる	poli/klor/bi/fen/il/o	多ᴾ/氯/二ᴮ/fen/基/o	多ᴾ/氯/生ᴮᴵ/焚风/具/o	【化】【生態】【PIV】Sintezita substanco, uzata i.a. (interalie, inte
+学習者版	58337	別の字になる	di/met/oksi/fen/ol/o	二ᴰᴵ/甲ᴹᴱ/氧/fen/ol/o	神/置/氧/焚风/比/o	【PIV】Gvajakolo.##偽分解(PIV正式分解)##過細分解 d/i/m/e/t/oksi/f/e/n/o/l
+学習者版	58338	別の字になる	poli/klor/bi/fen/il/o	多ᴾ/氯/二ᴮ/fen/基ᴵ/o	多ᴾ/氯/生ᴮᴵ/焚风/具/o	【化】【生態】【PIV】Sintezita substanco, uzata i.a. (interalie, inte
 学習者版	58339	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	tio/fen/ol/o	tio/fen/ol/o	那o/焚风/比/o	【化】【PIV】C 6 H 5-SH.##偽分解(PIV正式分解)##過細分解 t/i/o/f/e/n/o/l/o
 学習者版	58351	別の字になる	en/fer/ig/i	内/铁/使/i	en/铁/使/i	【PIV】Kateni.
 学習者版	58353	別の字になる	heksa/cian/o/fer/at/o	六ᴴᴬ/青/o/铁/盐ᴬ/o	六ᴴᴬ/青/o/铁/被/o	【化】【PIV】Salo de heksacianofer(III)ata acido H 3 au^ de heksa
@@ -2851,7 +2851,7 @@
 学習者版	58750	別の字になる	ali/gent/an/o	别/族ᴳ/员/o	别/族ᴳ/an/o	【PIV】Homo de alia gento.
 学習者版	58752	別の字になる	sam/gent/an/o	同/族ᴳ/员/o	同/族ᴳ/an/o	【PIV】Homo apartenanta al la sama gento, kiel alia: ili tiel 
 学習者版	58762	別の字になる	en/glaci/ig/i	内/冰/使/i	en/冰/使/i	【PIV】Enfermi en glacion: englaciigitaj s^ipoj .
-学習者版	58771	別の字になる	met/il/glik/ol/o	甲ᴹᴱ/基/糖ᴳᴵ/ol/o	置/具/糖ᴳᴵ/比/o	【PIV】1,2−propandiolo.##偽分解(PIV正式分解)##過細分解 m/e/t/il/glik/o/l/
+学習者版	58771	別の字になる	met/il/glik/ol/o	甲ᴹᴱ/基ᴵ/糖ᴳᴵ/ol/o	置/具/糖ᴳᴵ/比/o	【PIV】1,2−propandiolo.##偽分解(PIV正式分解)##過細分解 m/e/t/il/glik/o/l/
 学習者版	58772	別の字になる	penta/metilen/glik/ol/o	五ᴾ/亚甲/糖ᴳᴵ/ol/o	五ᴾ/亚甲/糖ᴳᴵ/比/o	【化】【PIV】HO-(CH 2) 5-OH, viskeca, oleeca likvo uzata en brems
 学習者版	58776	別の字になる	en/glit/ig^/i	内/滑/成/i	en/滑/成/i	【PIV】Enig^i facile, kvazau^ nerimarkite: via palato (estas) 
 学習者版	58781	別の字になる	hetero/glob/in/o	异ᴴ/球ᴳ/in/o	异ᴴ/球ᴳ/女/o	【化】【生】【PIV】Heteroproteino, konsistanta el hemo k globino, ki
@@ -2947,7 +2947,7 @@
 学習者版	59892	別の字になる	en/miks/ig^/o	内/混/成/o	en/混/成/o	【PIV】Ago de tiu, kiu enmiksas sin: kovri la malsag^aj^on (de
 学習者版	59923	別の字になる	du/on/mond/um/o	二/分/界ᴹ/um/o	二/on/界ᴹ/um/o	【PIV】Kategorio de libermoraj virinoj, kiuj imitis la elegant
 学習者版	59925	別の字になる	trans/mont/an/o	越/山/员/o	越/山/an/o	【PIV】Log^anto trans la montoj.
-学習者版	59939	別の字になる	di/et/il/morfin/o	二/乙ᴱᵀ/基/morfin/o	神/小/具/morfin/o	【PIV】Heroino.##偽分解(PIV正式分解)##過細分解 d/i/e/t/il/morfin/o
+学習者版	59939	別の字になる	di/et/il/morfin/o	二ᴰᴵ/乙ᴱᵀ/基ᴵ/morfin/o	神/小/具/morfin/o	【PIV】Heroino.##偽分解(PIV正式分解)##過細分解 d/i/e/t/il/morfin/o
 学習者版	59984	別の字になる	en/murmur/i	内/咕/i	en/咕/i	【PIV】Enmiksi kiel murmuron: l a tenorulo levis sian voc^on d
 学習者版	60018	別の字になる	glomerul/o/nefr/it/o	球ᴳᴹ/o/肾ᴺ/炎ᵀ/o	球ᴳᴹ/o/肾ᴺ/受/o	【医】【PIV】Inflamo de reno(j), en kiu c^efe la glomeruloj estas
 学習者版	60019	別の字になる	pio/nefr/oz/o	脓ᴾᴵ/肾ᴺ/症ᴼ/o	脓ᴾᴵ/肾ᴺ/富ᴼ/o	【PIV】(evi (evitinda)) = pionefrito.
@@ -2988,7 +2988,7 @@
 学習者版	60261	別の字になる	sem/pat/o/logi/o	种/病ᴾᴬ/o/学ᴸᴳ/o	种/锅/o/学ᴸᴳ/o	【植】【PIV】Patologio de la semoj.##偽分解##過細分解 sem/p/a/t/o/logi/o
 学習者版	60268	別の字になる	sam/patr/i/an/o	同/父/i/员/o	同/父/i/an/o	【PIV】Ano de la sama patrujo.##偽分解
 学習者版	60303	別の字になる	en/pens/a	内/思/a	en/思/a	【PIV】Absorbita en ia penso: s^i estis c^iam silenta k enpens
-学習者版	60306	別の字になる	2,2,4-tri/met/il/pent/an/o	2,2,4-三/甲ᴹᴱ/基/戊/an/o	2,2,4-tri/置/具/悔/an/o	【化】【PIV】(CH 3) 3 C-CH 2-CH(CH 3) 2, izooktano. -> oktannombr
+学習者版	60306	別の字になる	2,2,4-tri/met/il/pent/an/o	2,2,4-三/甲ᴹᴱ/基ᴵ/戊/an/o	2,2,4-tri/置/具/悔/an/o	【化】【PIV】(CH 3) 3 C-CH 2-CH(CH 3) 2, izooktano. -> oktannombr
 学習者版	60320	別の字になる	du/on/permeabl/a	二/分/穿ᴾᴿ/a	二/on/穿ᴾᴿ/a	【PIV】Duontralasa.
 学習者版	60321	別の字になる	en/person/ig/i	内/人ᴾ/使/i	en/人ᴾ/使/i	【PIV】1 Ludi la rolon de teatra persono: s^i enpersonigis Des
 学習者版	60408	別の字になる	tal/plant/oj	tal/植/oj	距ᵀ/植/oj	【植】【PIV】Talofitoj.
@@ -3000,7 +3000,7 @@
 学習者版	60527	別の字になる	en/pren/i	内/拿/i	en/拿/i	【化】【PIV】Preni en sin: la kales^o venigis dekdu personojn, pl
 学習者版	60546	別の字になる	ripar/pro/cent/o	修/pro/百/o	修/因ᴾ/百/o	【PIV】Procento de materialo provizore neuzebla pro difekto.##
 学習者版	60554	別の字になる	du/on/profil/e	二/分/廓/e	二/on/廓/e	【PIV】Tiel, ke la desegno prezentas iom malpli el la malantau
-学習者版	60565	別の字になる	izo/prop/il/o	等ᴵ/丙ᴾᴿ/基/o	等ᴵ/prop/具/o	【化】【PIV】La radiko (CH 3) 2 CH-: izopropilbenzeno, C 6 H 5-CH
+学習者版	60565	別の字になる	izo/prop/il/o	等ᴵ/丙ᴾᴿ/基ᴵ/o	等ᴵ/prop/具/o	【化】【PIV】La radiko (CH 3) 2 CH-: izopropilbenzeno, C 6 H 5-CH
 学習者版	60566	別の字になる	izo/prop/ol/o	等ᴵ/丙ᴾᴿ/ol/o	等ᴵ/prop/比/o	【PIV】2-propanolo.##偽分解(PIV正式分解)##過細分解 izo/prop/o/l/o
 学習者版	60648	別の字になる	el/radi/o/metr/o	出/射ᴿ/o/计ᴹ/o	出/射ᴿ/o/米/o	【理】【PIV】Aparato, kiun oni uzas, por mezuri la kvanton de rad
 学習者版	60655	別の字になる	klab/radik/oz/o	棍/根/症ᴼ/o	棍/根/富ᴼ/o	【PIV】Plantmalsano de brasikacoj, kau^zata de parazita «fungo
@@ -3061,7 +3061,7 @@
 学習者版	61462	別の字になる	kuri/terapi/o	kuri/疗/o	廷/疗/o	【PIV】(ark. (arkaismo, arkaisme)) Terapio per radiumo k artef
 学習者版	61484	別の字になる	di/tion/at/o	二ᴰᴵ/tion/盐ᴬ/o	神/tion/被/o	【化】【PIV】Salo de ditionata acido, H 2 O 6 S 2, unu el la poli
 学習者版	61485	別の字になる	tetra/tion/at/o	四ᵀᴬ/tion/盐ᴬ/o	野鸡ᵀ/tion/被/o	【化】【PIV】Salo de tetrationata acido, H 2 O 6 S 4.##偽分解(PIV正式分
-学習者版	61514	別の字になる	but/il/hidr/oksi/toluen/o	丁/基/水ᴴ/氧/toluen/o	培/具/水ᴴ/氧/toluen/o	【化】【PIV】C 15 H 24 O, (BHT) antioksidanto, uzata por malhelpi
+学習者版	61514	別の字になる	but/il/hidr/oksi/toluen/o	丁/基ᴵ/水ᴴ/氧/toluen/o	培/具/水ᴴ/氧/toluen/o	【化】【PIV】C 15 H 24 O, (BHT) antioksidanto, uzata por malhelpi
 学習者版	61518	別の字になる	du/ton/al/ec/o	二/调/al/性/o	二/调/向/性/o	【PIV】Kunekzisto de du tonaloj.##偽分解
 学習者版	61519	別の字になる	mult/ton/al/ec/o	多/调/al/性/o	多/调/向/性/o	【PIV】Kunekzisto de diversaj tonaloj.##偽分解
 学習者版	61520	別の字になる	ne/ton/al/a	不/调/al/a	不/调/向/a	【楽】【PIV】Komponita lau^ sistemo, kiu ne obeas la tonalajn reg

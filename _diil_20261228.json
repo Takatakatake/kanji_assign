@@ -1,0 +1,363 @@
+{
+  "release": "diil-20261228",
+  "approved": true,
+  "scope": "学習者版の化学用 di・il に限り、32見出しの33か所で共用先の識別子を引き継ぐ。",
+  "reason": "数を表す di- は二ᴰᴵ、化学基を表す -il は基ᴵ。いずれも同じ意味の既存成分を組み合わせるので、元の識別子も含めて使う。化学用語かどうかの既存の判定と語根の境界を保つ。",
+  "preserved": "神を表す di、器具の il、数詞 du、独立語根 dimetoksi＝二甲氧・dietil＝二乙基と学術版は変更しない。旧表記の復元は語形ごとに扱い、無印の二や基を一律に読み替えない。",
+  "changes": [],
+  "learner_only": [
+    {
+      "line": 10053,
+      "word": "etilo",
+      "head": "et/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "乙ᴱᵀ/基/o",
+      "after": "乙ᴱᵀ/基ᴵ/o",
+      "old_reading": "etilo"
+    },
+    {
+      "line": 25209,
+      "word": "metilalkoholo",
+      "head": "met/il/alkohol/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/醇/o",
+      "after": "甲ᴹᴱ/基ᴵ/醇/o",
+      "old_reading": "metilalkoholo"
+    },
+    {
+      "line": 25214,
+      "word": "metilhidrargo",
+      "head": "met/il/hidrarg/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/汞/o",
+      "after": "甲ᴹᴱ/基ᴵ/汞/o",
+      "old_reading": "metilhidrargo"
+    },
+    {
+      "line": 25215,
+      "word": "metilklorido",
+      "head": "met/il/klor/id/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/氯/化ᴵᴰ/o",
+      "after": "甲ᴹᴱ/基ᴵ/氯/化ᴵᴰ/o",
+      "old_reading": "metilklorido"
+    },
+    {
+      "line": 25216,
+      "word": "metilo",
+      "head": "met/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/o",
+      "after": "甲ᴹᴱ/基ᴵ/o",
+      "old_reading": "metilo"
+    },
+    {
+      "line": 25217,
+      "word": "metilviolo",
+      "head": "met/il/viol/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/紫花/o",
+      "after": "甲ᴹᴱ/基ᴵ/紫花/o",
+      "old_reading": "metilviolo"
+    },
+    {
+      "line": 44786,
+      "word": "alkilo",
+      "head": "alk/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "alk/基/o",
+      "after": "alk/基ᴵ/o",
+      "old_reading": "alkilo"
+    },
+    {
+      "line": 45818,
+      "word": "bifenilo",
+      "head": "bi/fen/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "二ᴮ/fen/基/o",
+      "after": "二ᴮ/fen/基ᴵ/o",
+      "old_reading": "bifenilo"
+    },
+    {
+      "line": 47452,
+      "word": "1,2-etandiolo",
+      "head": "1,2-et/an/di/ol/o",
+      "segments": [
+        "di"
+      ],
+      "before": "1,2-乙ᴱᵀ/an/二/ol/o",
+      "after": "1,2-乙ᴱᵀ/an/二ᴰᴵ/ol/o",
+      "old_reading": "1,2-etandiolo"
+    },
+    {
+      "line": 47456,
+      "word": "etilismo",
+      "head": "et/il/ism/o",
+      "segments": [
+        "il"
+      ],
+      "before": "乙ᴱᵀ/基/主义/o",
+      "after": "乙ᴱᵀ/基ᴵ/主义/o",
+      "old_reading": "etilismo"
+    },
+    {
+      "line": 47678,
+      "word": "fenilo",
+      "head": "fen/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "fen/基/o",
+      "after": "fen/基ᴵ/o",
+      "old_reading": "fenilo"
+    },
+    {
+      "line": 52494,
+      "word": "nitrozoilo",
+      "head": "nitrozo/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "nitrozo/基/o",
+      "after": "nitrozo/基ᴵ/o",
+      "old_reading": "nitrozoilo"
+    },
+    {
+      "line": 52689,
+      "word": "okzalilo",
+      "head": "okzal/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "酸模/基/o",
+      "after": "酸模/基ᴵ/o",
+      "old_reading": "okzalilo"
+    },
+    {
+      "line": 53448,
+      "word": "piridilo",
+      "head": "pirid/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "pirid/基/o",
+      "after": "pirid/基ᴵ/o",
+      "old_reading": "piridilo"
+    },
+    {
+      "line": 53913,
+      "word": "propilo",
+      "head": "prop/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "丙ᴾᴿ/基/o",
+      "after": "丙ᴾᴿ/基ᴵ/o",
+      "old_reading": "propilo"
+    },
+    {
+      "line": 53914,
+      "word": "2-propenilo",
+      "head": "2-prop/en/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "2-丙ᴾᴿ/en/基/o",
+      "after": "2-丙ᴾᴿ/en/基ᴵ/o",
+      "old_reading": "2-propenilo"
+    },
+    {
+      "line": 53916,
+      "word": "1,2-propandiolo",
+      "head": "1,2-prop/an/di/ol/o",
+      "segments": [
+        "di"
+      ],
+      "before": "1,2-丙ᴾᴿ/an/二/ol/o",
+      "after": "1,2-丙ᴾᴿ/an/二ᴰᴵ/ol/o",
+      "old_reading": "1,2-propandiolo"
+    },
+    {
+      "line": 54624,
+      "word": "salikilato",
+      "head": "salik/il/at/o",
+      "segments": [
+        "il"
+      ],
+      "before": "柳/基/盐ᴬ/o",
+      "after": "柳/基ᴵ/盐ᴬ/o",
+      "old_reading": "salikilato"
+    },
+    {
+      "line": 55624,
+      "word": "sulfonilo",
+      "head": "sulfon/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "sulfon/基/o",
+      "after": "sulfon/基ᴵ/o",
+      "old_reading": "sulfonilo"
+    },
+    {
+      "line": 55627,
+      "word": "sulfurilo",
+      "head": "sulfur/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "硫ˢᴿ/基/o",
+      "after": "硫ˢᴿ/基ᴵ/o",
+      "old_reading": "sulfurilo"
+    },
+    {
+      "line": 57455,
+      "word": "fenilalanino",
+      "head": "fen/il/alanin/o",
+      "segments": [
+        "il"
+      ],
+      "before": "fen/基/alanin/o",
+      "after": "fen/基ᴵ/alanin/o",
+      "old_reading": "fenilalanino"
+    },
+    {
+      "line": 57506,
+      "word": "metilamino",
+      "head": "met/il/amin/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/amin/o",
+      "after": "甲ᴹᴱ/基ᴵ/amin/o",
+      "old_reading": "metilamino"
+    },
+    {
+      "line": 57544,
+      "word": "butilhidroksianizolo",
+      "head": "but/il/hidr/oksi/aniz/ol/o",
+      "segments": [
+        "il"
+      ],
+      "before": "丁/基/水ᴴ/氧/果ᴬ/ol/o",
+      "after": "丁/基ᴵ/水ᴴ/氧/果ᴬ/ol/o",
+      "old_reading": "butilhidroksianizolo"
+    },
+    {
+      "line": 57761,
+      "word": "fenilbenzeno",
+      "head": "fen/il/benzen/o",
+      "segments": [
+        "il"
+      ],
+      "before": "fen/基/benzen/o",
+      "after": "fen/基ᴵ/benzen/o",
+      "old_reading": "fenilbenzeno"
+    },
+    {
+      "line": 57762,
+      "word": "izopropilbenzeno",
+      "head": "izo/prop/il/benzen/o",
+      "segments": [
+        "il"
+      ],
+      "before": "等ᴵ/丙ᴾᴿ/基/benzen/o",
+      "after": "等ᴵ/丙ᴾᴿ/基ᴵ/benzen/o",
+      "old_reading": "izopropilbenzeno"
+    },
+    {
+      "line": 58337,
+      "word": "dimetoksifenolo",
+      "head": "di/met/oksi/fen/ol/o",
+      "segments": [
+        "di"
+      ],
+      "before": "二/甲ᴹᴱ/氧/fen/ol/o",
+      "after": "二ᴰᴵ/甲ᴹᴱ/氧/fen/ol/o",
+      "old_reading": "dimetoksifenolo"
+    },
+    {
+      "line": 58338,
+      "word": "poliklorbifenilo",
+      "head": "poli/klor/bi/fen/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "多ᴾ/氯/二ᴮ/fen/基/o",
+      "after": "多ᴾ/氯/二ᴮ/fen/基ᴵ/o",
+      "old_reading": "poliklorbifenilo"
+    },
+    {
+      "line": 58771,
+      "word": "metilglikolo",
+      "head": "met/il/glik/ol/o",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ/基/糖ᴳᴵ/ol/o",
+      "after": "甲ᴹᴱ/基ᴵ/糖ᴳᴵ/ol/o",
+      "old_reading": "metilglikolo"
+    },
+    {
+      "line": 59939,
+      "word": "dietilmorfino",
+      "head": "di/et/il/morfin/o",
+      "segments": [
+        "di",
+        "il"
+      ],
+      "before": "二/乙ᴱᵀ/基/morfin/o",
+      "after": "二ᴰᴵ/乙ᴱᵀ/基ᴵ/morfin/o",
+      "old_reading": "dietilmorfino"
+    },
+    {
+      "line": 60306,
+      "word": "2,2,4-trimetilpentano",
+      "head": "2,2,4-tri/met/il/pent/an/o",
+      "segments": [
+        "il"
+      ],
+      "before": "2,2,4-三/甲ᴹᴱ/基/戊/an/o",
+      "after": "2,2,4-三/甲ᴹᴱ/基ᴵ/戊/an/o",
+      "old_reading": "2,2,4-trimetilpentano"
+    },
+    {
+      "line": 60565,
+      "word": "izopropilo",
+      "head": "izo/prop/il/o",
+      "segments": [
+        "il"
+      ],
+      "before": "等ᴵ/丙ᴾᴿ/基/o",
+      "after": "等ᴵ/丙ᴾᴿ/基ᴵ/o",
+      "old_reading": "izopropilo"
+    },
+    {
+      "line": 61514,
+      "word": "butilhidroksitolueno",
+      "head": "but/il/hidr/oksi/toluen/o",
+      "segments": [
+        "il"
+      ],
+      "before": "丁/基/水ᴴ/氧/toluen/o",
+      "after": "丁/基ᴵ/水ᴴ/氧/toluen/o",
+      "old_reading": "butilhidroksitolueno"
+    }
+  ]
+}
