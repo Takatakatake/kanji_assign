@@ -96,9 +96,9 @@ kuri疗	kuriterapi	語根表
 丝虫	filari	語根表	
 丝虫ᴼ	onkocerk	語根表	
 丝虫ⱽ	vukeri	語根表	
-两	ambau^	語根表	
-两ᴴ	herm	同綴異義台帳(sep)	
-两ᴴ性ᴬᶠ	hermafrodit	語根表	
+两	ambau^	語根表	曖昧(候補複数)
+两	herm	同綴異義台帳(sep)	曖昧(候補複数)
+两性	hermafrodit	語根表	
 两栖	amfibi	語根表	
 严	sever	語根表	
 严ˢᴿ	serioz	語根表	
@@ -182,7 +182,7 @@ kuri疗	kuriterapi	語根表
 乘ᴹ	multiplik	語根表	
 乙	etil	語根表	
 乙ᴱᵀ	et	文脈トークン表	
-乙氧	etoksi	語根表	
+乙ᴱᵀ氧	etoksi	語根表	
 九	nau^	語根表	
 九月	septembr	語根表	
 也	ankau^	語根表	
@@ -3183,12 +3183,12 @@ kuri疗	kuriterapi	語根表
 思辨	spekulativ	語根表	
 急	urg^	語根表	
 急救	sukur	語根表	
-性	ec	語根表	
+性	afrodit	同綴異義台帳(sep)	曖昧(候補複数)
+性	ec	語根表	曖昧(候補複数)
 性ˢ	seks	語根表	
 性ˢ学ᴸᴳ	seksologi	語根表	
 性ˢ学家	seksolog	語根表	
 性ᴬ	amor	語根表	
-性ᴬᶠ	afrodit	同綴異義台帳(sep)	
 性无能	impotent	語根表	
 性病	vener	語根表	
 性病ⱽᴱ	venere	語根表	
@@ -5019,7 +5019,7 @@ kuri疗	kuriterapi	語根表
 泌	sekreci	語根表	
 法	jur	語根表	
 法ᴹ	metod	語根表	
-法ᴹᴷ	metodik	語根表	
+法ᴹ学ᴵ	metodik	語根表	
 法ᴹ学ᴸᴳ	metodologi	語根表	
 法ᴿ	rimed	語根表	
 法官	pretor	語根表	
@@ -5848,6 +5848,7 @@ kuri疗	kuriterapi	語根表
 甲ᴸᴾ	leptinotars	語根表	
 甲ᴹ	metil	語根表	
 甲ᴹᴱ	met	同綴異義台帳(sep)	
+甲ᴹᴱ氧	metoksi	語根表	
 甲ᴹᴸ	melolont	語根表	
 甲ᴹᴼ	melo	語根表	
 甲ᴺ	nekrofor	語根表	
@@ -5856,7 +5857,6 @@ kuri疗	kuriterapi	語根表
 甲ᶜᴿ	cerambik	語根表	
 甲ᶜᶜ	cicindel	語根表	
 甲板	ferdek	語根表	
-甲氧	metoksi	語根表	
 甲状	tiroid	語根表	
 甲状ᵀᴱ	tire	語根表	
 甲状ᵀᴱ切ᵀᴹ	tireotomi	語根表	
@@ -6252,13 +6252,13 @@ kuri疗	kuriterapi	語根表
 硅铝	sial	語根表	
 硕	magistr	語根表	
 硝	salpetr	語根表	
-硫	sulf	語根表	
+硫	sulf	語根表	曖昧(候補複数)
+硫	vulkan	同綴異義台帳(sep)	曖昧(候補複数)
 硫ˢᴺ	sulfin	語根表	
 硫ˢᴺ盐ᴬ	sulfinat	語根表	
 硫ˢᴿ	sulfur	語根表	
 硫ᵀ	tionat	語根表	
-硫ⱽ	vulkan	同綴異義台帳(sep)	
-硫ⱽ化	vulkaniz	語根表	
+硫化	vulkaniz	語根表	
 硫化ᴵᴰ	sulfid	語根表	
 硫盐ᴬ	sulfat	語根表	
 硫盐ᴵ	sulfit	語根表	
@@ -6775,6 +6775,7 @@ kuri疗	kuriterapi	語根表
 红ˢ	skarlat	語根表	
 红ᴱ	eritr	語根表	
 红ᴱ生ᴾ	eritropoez	語根表	
+红ᴱ生ᴾ素	eritropoezin	語根表	
 红ᴱ胚ᴮ	eritroblast	語根表	
 红ᴱ胞ᶜᴵ	eritrocit	語根表	
 红ᴱ胞ᶜᴵ血ᴱ	eritrocitemi	語根表	
@@ -6785,7 +6786,6 @@ kuri疗	kuriterapi	語根表
 红果	arbut	語根表	
 红树	mangl	語根表	
 红树ᴿ	rizofor	語根表	
-红生素	eritropoezin	語根表	
 红胞	hemati	語根表	
 红虫	koc^	語根表	
 纤	fibr	語根表	

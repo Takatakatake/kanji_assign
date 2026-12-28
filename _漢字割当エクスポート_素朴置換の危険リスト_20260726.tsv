@@ -844,9 +844,9 @@
 学習者版	14160	取りこぼし(注入は漢字だが素朴置換は引けない)	Help/on!	助/on!	Help/on!	［間］助けて！
 学習者版	14164	取りこぼし(注入は漢字だが素朴置換は引けない)	Help/u!	助/u!	Help/u!	［間］助けて！
 学習者版	14202	別の字になる	hepat/it/o	肝/炎ᵀ/o	肝/受/o	【病】肝炎,=hepatinflamo##偽分解
-学習者版	14258	別の字になる	herm/afrodit/a	两ᴴ/性ᴬᶠ/a	herm/虫ᴬᴰ/a	=ambau^seksa,両性具有の,半陰陽の;【動】雌雄同体の;【植】両性花の##偽分解##エス的分解
-学習者版	14259	別の字になる	herm/afrodit/ec/o	两ᴴ/性ᴬᶠ/性/o	herm/虫ᴬᴰ/性/o	両性具有,半陰陽;【動】雌雄同体現象##偽分解##エス的分解
-学習者版	14260	別の字になる	herm/afrodit/o	两ᴴ/性ᴬᶠ/o	herm/虫ᴬᴰ/o	{Ｏ}両性具有者;【動】雌雄同体;【植】両性花##偽分解##エス的分解
+学習者版	14258	別の字になる	herm/afrodit/a	两/性/a	herm/虫ᴬᴰ/a	=ambau^seksa,両性具有の,半陰陽の;【動】雌雄同体の;【植】両性花の##偽分解##エス的分解
+学習者版	14259	別の字になる	herm/afrodit/ec/o	两/性/性/o	herm/虫ᴬᴰ/性/o	両性具有,半陰陽;【動】雌雄同体現象##偽分解##エス的分解
+学習者版	14260	別の字になる	herm/afrodit/o	两/性/o	herm/虫ᴬᴰ/o	{Ｏ}両性具有者;【動】雌雄同体;【植】両性花##偽分解##エス的分解
 学習者版	14301	別の字になる	hidrarg/a bar/o/metr/o	汞/a 压ᴮ/o/计ᴹ/o	汞/a 障/o/米/o	【気】水銀気圧計##偽分解
 学習者版	14316	別の字になる	hidr/o/aer/o/plan/o	水ᴴ/o/气/o/翼/o	水ᴴ/o/气/o/划/o	【空】=hidroplano（水上飛行機）##偽分解##過細分解 h/i/d/r/o/aer/o/p/l/a/n/o
 学習者版	14324	別の字になる	hidr/o/gen/a klor/id/o	水ᴴ/o/生ᴳ/a 氯/化ᴵᴰ/o	水ᴴ/o/生ᴳ/a 氯/子/o	【化】塩化水素##偽分解(PIV正式分解)##過細分解 h/i/d/r/o/gen/a klor/id/o
@@ -1733,9 +1733,9 @@
 学習者版	43843	別の字になる	volt/o en metr/o	volt/o 内 米/o	volt/o en 米/o	【電】ボルト毎メートル（電界の強さの単位，V/m）
 学習者版	43846	別の字になる	volumen/o/metr/o	积/o/计ᴹ/o	积/o/米/o	【理】容積計##偽分解
 学習者版	43879	別の字になる	vom/ig/a tartr/at/o	吐/使/a 酒石/盐ᴬ/o	吐/使/a 酒石/被/o	【化】吐酒石（としゅせき）##偽分解(PIV正式分解)
-学習者版	43954	別の字になる	vulkan/iz/i	硫ⱽ/化/i	火山/化/i	［他］【化】（ゴムに）加硫する##偽分解
-学習者版	43955	別の字になる	vulkan/iz/il/o	硫ⱽ/化/具/o	火山/化/具/o	加硫装置##偽分解
-学習者版	43956	別の字になる	vulkan/iz/o	硫ⱽ/化/o	火山/化/o	【化】加硫##偽分解
+学習者版	43954	別の字になる	vulkan/iz/i	硫/化/i	火山/化/i	［他］【化】（ゴムに）加硫する##偽分解
+学習者版	43955	別の字になる	vulkan/iz/il/o	硫/化/具/o	火山/化/具/o	加硫装置##偽分解
+学習者版	43956	別の字になる	vulkan/iz/o	硫/化/o	火山/化/o	【化】加硫##偽分解
 学習者版	43995	取りこぼし(注入は漢字だが素朴置換は引けない)	zambi/an/o	zambi/员/o	zambi/an/o	ザンビア人
 学習者版	44034	別の字になる	zingibr/a el/o	姜/a 酒ᴱ/o	姜/a 出/o	【料】ジンジャーエール
 学習者版	44166	別の字になる	lesb/an/in/o	lesb/员/女/o	lesb/an/女/o	{Ｏ}《転》レズビアン（女性の同性愛者）,=samseksemulino
@@ -2135,7 +2135,7 @@
 学習者版	48845	別の字になる	hemi/celul/oz/o	半/胞ᶜ/糖ᴼ/o	半/胞ᶜ/富ᴼ/o	【化】【PIV】Polimero de glukozo, (C 6 H 10 O 5) n, en la vegetaj
 学習者版	48865	取りこぼし(注入は漢字だが素朴置換は引けない)	hept/	庚/	hept/	【化】【PIV】Pref. (Prefikso), montranta sepkarbonan c^enon en la
 学習者版	48866	取りこぼし(注入は漢字だが素朴置換は引けない)	hept/an/o	庚/an/o	hept/an/o	【化】【PIV】C 7 H 16, brulema likvo, ingredienco de benzino.##偽分
-学習者版	48887	別の字になる	herm/afrodit/flor/a	两ᴴ/性ᴬᶠ/花/a	herm/虫ᴬᴰ/花/a	【PIV】(pp (se paroli pri) planto) Havanta c^iujn florojn herm
+学習者版	48887	別の字になる	herm/afrodit/flor/a	两/性/花/a	herm/虫ᴬᴰ/花/a	【PIV】(pp (se paroli pri) planto) Havanta c^iujn florojn herm
 学習者版	48898	別の字になる	hero/a-komik/a	杰/a-笑ᴷ/a	杰/a-komik/a	【PIV】(pp (se paroli pri) verko) Tia, ke en g^i miksig^as kom
 学習者版	48901	別の字になる	hero/in/o	杰/in/o	杰/女/o	【化】【薬】【PIV】Diacetata estero de morfino; uzata kiel surogato 
 学習者版	48916	別の字になる	hetero/nomi/o	异ᴴ/律ᴺ/o	异ᴴ/学ᴺ/o	【政】【PIV】Situacio de persono au^ de kolektivo, kiu ricevas la
@@ -2875,7 +2875,7 @@
 学習者版	58933	別の字になる	sam/hejm/an/o	同/家ᴴ/员/o	同/家ᴴ/an/o	【PIV】Ano de la sama hejmo: patriotismo mi nomas la servadon 
 学習者版	58936	別の字になる	cikl/o/heks/an/on/o	环ᶜ/o/己ᴴ/an/on/o	环ᶜ/o/六ᴴ/an/on/o	【化】【PIV】C 6 H 10 O, grava bazmaterialo por la fabrikado de m
 学習者版	58942	別の字になる	hemo/liz/in/o	血ᴴ/解ᴸ/in/o	血ᴴ/解ᴸ/女/o	【生】【医】【PIV】(kn (kolektiva nomo)) Substanco, estiganta hemo l
-学習者版	58955	別の字になる	pseu^do/herm/afrodit/ec/o	伪ᴾ/两ᴴ/性ᴬᶠ/性/o	伪ᴾ/herm/虫ᴬᴰ/性/o	【医】【PIV】Misformo de la generaj organoj, karakterizata de la 
+学習者版	58955	別の字になる	pseu^do/herm/afrodit/ec/o	伪ᴾ/两/性/性/o	伪ᴾ/herm/虫ᴬᴰ/性/o	【医】【PIV】Misformo de la generaj organoj, karakterizata de la 
 学習者版	58957	別の字になる	karbon/hidr/id/o	碳/水ᴴ/化ᴵᴰ/o	碳/水ᴴ/子/o	【化】【PIV】= hidrokarbono.##偽分解(PIV正式分解)##過細分解 karbon/h/i/d/r/i
 学習者版	58964	別の字になる	pale/o/hist/o/logi/o	古ᴾᴬ/o/织ᴴ/o/学ᴸᴳ/o	内壳/o/织ᴴ/o/学ᴸᴳ/o	【PIV】Scienco pri la fosiliaj histoj.##偽分解
 学習者版	58971	別の字になる	bi/holo/morf/a	二ᴮ/全ᴴ/形ᴹ/a	生ᴮᴵ/全ᴴ/形ᴹ/a	【PIV】(pp (se paroli pri) bildigo) Estanta holomorfa k havant
