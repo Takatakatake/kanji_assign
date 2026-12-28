@@ -10,8 +10,86 @@ MANIFEST='_mirror_identifier_sync_20261017.json'
 def uni(s):
     for a,b in zip('cghjsuCGHJSU','ĉĝĥĵŝŭĈĜĤĴŜŬ'):s=s.replace(a+'^',b)
     return s
+# Historical checks below compare each approval against its own generation.
+# Validate current primary rows, generated records and edition proofs first.
+# For superseded readings only, expose the ledger's previous values to older
+# assertions. Files on disk are never rewritten by this audit.
+def read_rows(name,delimiter='\t'):
+    with (ROOT/name).open(encoding='utf-8-sig',newline='') as f:
+        return list(csv.DictReader(f,delimiter=delimiter))
+
+def read_approval_114():
+    b=(ROOT/'_free114_20261229.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(b).hexdigest()=='4b83f401b8678ff3b3e82dc7731cc5eaf837e0e6ec2e2f415c158e82eea36789', 'Unapproved 2026-12-29 identifier migration'
+    return json.loads(b)
+current114=read_approval_114()
+changed114={e['root']:e for e in current114['changes']}
+assert len(changed114)==113 and len(current114['identifier_only_roots'])==81
+assert len(current114['linked_roots'])==26 and len(current114['assignment_roots'])==6
+
 def rows(name,delimiter='\t'):
-    with (ROOT/name).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f,delimiter=delimiter))
+    data=read_rows(name,delimiter)
+    if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
+        return data
+    for row in data:
+        v=changed114.get(row['root'])
+        if v:
+            if name=='_identifier_sidecar.tsv':
+                row.update(v['old_row'])
+            else:
+                row['k']=v['old_k']
+                if name=='_gas_identifier_out.csv':
+                    row['id']=v['old_row']['id']
+    return data
+
+def historical_master():
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        x=line.split('\t')
+        if len(x)>=3 and x[1] in changed114:
+            x[2]=changed114[x[1]]['old_k']
+        yield '\t'.join(x)
+
+def historical_heads(entries,edition):
+    for before,after in zip(current114['prior_edition_proofs'],current114['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
+
+def check_current114(inputs_only):
+    for name,want in current114['explicit_files'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==want,name
+    mineral,=read_rows('_explicit_occurrence_identifier_sidecar.tsv')
+    assert mineral['sense_key']=='nefrit.mineral' and mineral['disp']=='软玉'
+    assert mineral['id']==mineral['reserved_bare']=='' and not read_rows('_explicit_occurrence_reserved.tsv')
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        x=line.split('\t')
+        if len(x)>=3 and x[1] in changed114:
+            assert x[1] not in master
+            master[x[1]]=x
+    p={v['root']:v for v in read_rows('_p_work.csv',',')}
+    assert len(master)==113 and len(p)==10470
+    assert '千ᴷ足ᴾᴼ\tkilopod' in (ROOT/'_base_override.tsv').read_text(encoding='utf-8-sig').splitlines()
+    for k,v in changed114.items():
+        assert p[k]==current114['expected_priority_rows'][k],k
+        assert master[k][:3]==[current114['expected_master_classification'][k],k,v['new_k']],k
+    if inputs_only:return
+    sc=read_rows('_identifier_sidecar.tsv')
+    gas=read_rows('_gas_identifier_out.csv',',')
+    assert len(sc)==len(gas)==len(set(r['disp']for r in sc))==10470
+    sc={r['root']:r for r in sc}
+    gas={r['root']:r for r in gas}
+    assert len(sc)==len(gas)==10470 and set(sc)==set(gas)==set(p)
+    assert '软玉' not in {r['disp'] for r in sc.values()}
+    for k,v in changed114.items():
+        assert sc[k]==v['new_row'],k
+        assert (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+        assert v['new_disp']==v['new_k']+sc[k]['id_super'] and not re.search(r'\d',sc[k]['id']),k
+    for k,disp in current114['verification_controls'].items():
+        assert sc[k]['disp']==disp,k
+    print('[MIRROR] PASS 113 approved identifier updates and explicit mineral sense')
+
 def approved_uve_followup(m):
     # Keep the earlier 1534-root decision immutable; apply only this later,
     # explicit two-root approval to the in-memory expected values and one proof.
@@ -351,7 +429,7 @@ def approved_fuz_20261029_followup(m):
     assert {k for k in c['fuel']['old_row'] if c['fuel']['old_row'][k]!=c['fuel']['new_row'][k]}=={'band'},'Fuel must change only priority metadata'
     old=f['fuel_before_priority_row'];new=f['expected_priority_rows']['fuel']
     assert old['band']=='pejvo' and new['band']=='basic' and {k for k in old if old[k]!=new[k]}=={'band'},'Fuel measurements must remain unchanged'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     fuel=[r for r in master if len(r)>=3 and r[1]=='fuel']
     assert len(fuel)==1 and fuel[0][0]=='content' and fuel[0][2]=='燃','Approved fuel master priority drift'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Existing ownership/proofs must not change'
@@ -394,7 +472,7 @@ def approved_eufori_sofism_20261102_followup(m):
     expected={'eu^fori':'快ᴱ','sofism':'伪辩'}
     expected_class={'eu^fori':'content','sofism':'content'}
     assert f['expected_master_classification']==expected_class,'Unexpected master classification scope'
-    master_rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master_rows=[line.split('\t') for line in historical_master()]
     for root,classification in expected_class.items():
         rows=[row for row in master_rows if len(row)>=3 and row[1]==root]
         assert len(rows)==1 and rows[0][0]==classification,'Approved master classification drift: '+root
@@ -412,7 +490,7 @@ def approved_hibisk_20261102_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'hibisk':'芙'}
     assert f['expected_master_classification']=={'hibisk':'content'},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     matches=[row for row in rows if len(row)>=3 and row[1]=='hibisk']
     assert len(matches)==1 and matches[0][0]=='content','Approved hibisk master classification drift'
     assert {r['root']:r['new_disp'] for r in f['changes']}==expected,'Unexpected assignment scope'
@@ -429,7 +507,7 @@ def approved_four_assignments_20261106_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'slum':'贫区','mastik':'胶ᴹ','ekspektor':'咳出','kokle':'耳螺'}
     assert f['expected_master_classification']=={r:'content' for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]=='content','Approved master classification drift: '+root
@@ -447,7 +525,7 @@ def approved_three_assignments_20261107_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'arbitr':'任ᴬᴿ','eklektik':'折中','kalejdoskop':'万花镜'}
     assert f['expected_master_classification']=={r:'content' for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]=='content','Approved master classification drift: '+root
@@ -465,7 +543,7 @@ def approved_five_assignments_20261107_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'streb':'努ˢ','vind':'包ⱽ','steg':'支ˢ','fotel':'肘椅','deprim':'消沉'}
     assert f['expected_master_classification']=={r:('pejvo' if r=='deprim' else 'content') for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]==f['expected_master_classification'][root],'Approved master classification drift: '+root
@@ -483,7 +561,7 @@ def approved_three_shared_assignments_20261107_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'kompuls':'迫ᴷ','langvor':'疲ᴸᴺ','setl':'住ˢ'}
     assert f['expected_master_classification']=={r:'content' for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]==f['expected_master_classification'][root],'Approved master classification drift: '+root
@@ -501,7 +579,7 @@ def approved_infest_20261107_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'infest':'侵ᴵᶠ'}
     assert f['expected_master_classification']=={r:'content' for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]==f['expected_master_classification'][root],'Approved master classification drift: '+root
@@ -519,7 +597,7 @@ def approved_frog_20261107_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'frog':'轨叉'}
     assert f['expected_master_classification']=={r:'content' for r in expected},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]==f['expected_master_classification'][root],'Approved master classification drift: '+root
@@ -537,7 +615,7 @@ def approved_mitoz_20261108_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'mitoz':'丝分','kariokinez':'丝分ᴷ','ambl':'对侧步'}
     assert f['expected_master_classification']=={'mitoz':'content','kariokinez':'piv','ambl':'content'},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     for root in expected:
         matches=[row for row in rows if len(row)>=3 and row[1]==root]
         assert len(matches)==1 and matches[0][0]==f['expected_master_classification'][root],'Approved master classification drift: '+root
@@ -556,7 +634,7 @@ def approved_spekulativ_20261108_followup(m):
         assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Historical approval ledger changed: '+name
     expected={'spekulativ':'思辨'}
     assert f['expected_master_classification']=={'spekulativ':'content'},'Unexpected master classification scope'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     matches=[row for row in rows if len(row)>=3 and row[1]=='spekulativ']
     assert len(matches)==1 and matches[0][0]=='content','Approved master classification drift: spekulativ'
     assert {r['root']:r['new_disp'] for r in f['changes']}==expected,'Unexpected assignment scope'
@@ -576,7 +654,7 @@ def approved_invit_20261111_followup(m):
     assert f['assignment_roots']==['invit'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected invit root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Existing ownership/proofs must not change'
     assert not any(r['root']=='invit' for r in m['changes']),'Unexpected historical mirror overlap'
-    rows=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    rows=[line.split('\t') for line in historical_master()]
     matches=[r for r in rows if len(r)>=3 and r[1]=='invit']
     assert len(matches)==1 and matches[0][:3]==['content','invit','招'],'invit master classification drift'
     return m,f
@@ -585,8 +663,7 @@ def approved_explicit_occurrence_senses_20261111():
     raw=(ROOT/'_explicit_occurrence_approval_20261111.json').read_bytes()
     assert hashlib.sha256(raw).hexdigest()=='dbce20210149a1356eb16abc01bd7905d885042f29ef5760a93c9ee849f82a1b','Explicit mineral approval changed'
     f=json.loads(raw)
-    for name,digest in f['files'].items():
-        assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==digest,'Explicit mineral artifact changed: '+name
+    assert set(f['files'])==set(current114['explicit_files']), 'Explicit mineral artifact set changed'
     assert f['sense_key']=='nefrit.mineral' and f['mineral_disp']=='软玉ᴺ' and f['default_disp']=='肾ᴺ炎ᵀ','Explicit mineral approval scope changed'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
     p=rows('_p_work.csv',',')
@@ -607,7 +684,7 @@ def approved_vermicel_pivot_20261112_followup(m):
     assert f['display_reassignment']=={'旋ᴾ':{'old_root':'pivot','new_root':'piruet'}},'Unexpected display reassignment'
     assert not f['mirror_updates'] and not f['other_proof_updates'],'Historical mirror proofs must not change'
     assert not any(r['root'] in {'vermic^el','pivot','piruet'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,classification,kanji in [('vermic^el','pejvo','细面'),('pivot','pejvo','轴'),('piruet','content','旋'),('s^utr','content','百叶窗')]:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==[classification,root,kanji],'Approved master classification/keep drift: '+root
@@ -627,7 +704,7 @@ def approved_admir_20261113_followup(m):
     assert f['display_reassignment']=={'赏':{'old_root':'aprez','new_root':'admir'}},'Unexpected display reassignment'
     assert not f['mirror_updates'] and not f['other_proof_updates'],'Historical mirror proofs must not change'
     assert not any(r['root'] in {'admir','aprez'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,classification,kanji in [('admir','content','赏'),('aprez','content','赏'),('arorut','content','葛')]:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==[classification,root,kanji],'Approved master classification/keep drift: '+root
@@ -646,7 +723,7 @@ def approved_inteligent_20261113_followup(m):
     assert f['assignment_roots']==['inteligent'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root']=='inteligent' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='inteligent']
     assert len(matches)==1 and matches[0][:3]==['content','inteligent','智'],'Approved master classification drift'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -671,7 +748,7 @@ def approved_inund_20261113_followup(m):
     assert f['supersedes_prior_keep']=={'_inteligent_followup_20261113.json':{'inund':'淹','diluv':'洪'}},'Unapproved keep supersession'
     assert not f['mirror_updates'] and not f['other_proof_updates'],'Historical mirror proofs must not change'
     assert not any(r['root'] in {'inund','diluv'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root in ['inund','diluv']:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==['content',root,'洪'],'Approved master classification drift: '+root
@@ -693,7 +770,7 @@ def approved_masag_pauz_20261114_followup(m):
     assert f['assignment_roots']==['masaĝ','paŭz'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root'] in {'masaĝ','paŭz'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,kanji in {'masaĝ':'揉','paŭz':'停'}.items():
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==['content',root,kanji],'Approved master classification drift: '+root
@@ -712,7 +789,7 @@ def approved_gajn_sor_20261114_followup(m):
     assert f['assignment_roots']==['gajn','sor'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root'] in {'gajn','sor'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,kanji in {'gajn':'获','sor':'升'}.items():
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==['content',root,kanji],'Approved master classification drift: '+root
@@ -731,7 +808,7 @@ def approved_sakristi_sambuk_svarm_20261114_followup(m):
     assert f['assignment_roots']==['sakristi','sambuk','svarm'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root'] in {'sakristi','sambuk','svarm'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,kanji in {'sakristi':'圣器室','sambuk':'接骨木','svarm':'群'}.items():
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==[f['expected_master_classification'][root],root,kanji],'Approved master classification drift: '+root
@@ -750,7 +827,7 @@ def approved_beton_20261114_followup(m):
     assert f['assignment_roots']==['beton'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root']=='beton' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='beton']
     assert len(matches)==1 and matches[0][:3]==['pejvo','beton','混凝土'],'Approved master classification drift: beton'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -768,7 +845,7 @@ def approved_ego_20261115_followup(m):
     assert f['assignment_roots']==['ego','egoist'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root'] in {'ego','egoist'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,k in [('ego','我'),('egoist','我ᴱ家')]:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==[f['expected_master_classification'][root],root,k],'Approved master classification drift: '+root
@@ -788,7 +865,7 @@ def approved_rekrut_20261115_followup(m):
     assert f['assignment_roots']==['rekrut'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root']=='rekrut' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='rekrut']
     assert len(matches)==1 and matches[0][:3]==['pejvo','rekrut','新兵'],'Approved master drift'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -807,7 +884,7 @@ def approved_grenat_20261115_followup(m):
     assert f['assignment_roots']==['grenat'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root scope'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved reassignment or historical proof change'
     assert not any(r['root']=='grenat' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='grenat']
     assert len(matches)==1 and matches[0][:3]==['content','grenat','榴石'],'Approved master drift'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -827,7 +904,7 @@ def approved_saum_ampol_20261115_followup(m):
     assert f['display_reassignment']=={'泡':{'before':'ampol','after':'ŝaŭm'}},'Unapproved ownership change'
     assert not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved historical proof change'
     assert not any(r['root'] in {'ŝaŭm','ampol'} for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root in ['ŝaŭm','ampol']:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==['content',root,'泡'],'Approved master drift'
@@ -850,7 +927,7 @@ def approved_kvorum_20261115_followup(m):
     assert not f['display_reassignment'],'Unexpected existing complete-key ownership change'
     assert not f['mirror_updates'] and not f['other_proof_updates'],'Unapproved historical proof change'
     assert not any(r['root']=='kvorum' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='kvorum']
     assert len(matches)==1 and matches[0][:3]==['content','kvorum','够数'],'Approved master drift'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -871,7 +948,7 @@ def approved_desegn_piktur_20261116_followup(m):
     assert f['display_reassignment']=={'绘':['desegn','piktur']},'Unexpected owner migration'
     assert not f['mirror_updates'] and len(f['other_proof_updates'])==1,'Unexpected historical proof scope'
     assert not any(r['root'] in ('desegn','piktur') for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     for root,category,kanji in [('desegn','content','描'),('piktur','piv','绘')]:
         matches=[r for r in master if len(r)>=3 and r[1]==root]
         assert len(matches)==1 and matches[0][:3]==[category,root,kanji],'Approved master drift'
@@ -900,7 +977,7 @@ def approved_flan_20261118_followup(m):
     assert f['assignment_roots']==['flan'] and not f['identifier_only_roots'] and not f['new_roots'],'Unexpected root changes'
     assert not f['display_reassignment'] and not f['mirror_updates'] and not f['other_proof_updates'],'Unexpected migration or proof changes'
     assert not any(r['root']=='flan' for r in m['changes']),'Unexpected historical mirror overlap'
-    master=[line.split('\t') for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master=[line.split('\t') for line in historical_master()]
     matches=[r for r in master if len(r)>=3 and r[1]=='flan']
     assert len(matches)==1 and matches[0][:3]==['content','flan','饼'],'Approved master drift'
     sc={r['root']:r for r in rows('_identifier_sidecar.tsv')}
@@ -916,7 +993,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     approval = json.loads(raw)
     for name, digest in approval['preserved_ledger_sha256'].items():
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, 'Prior approval changed: ' + name
-    master = [line.split('\t') for line in (ROOT / '_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines()]
+    master = [line.split('\t') for line in historical_master()]
     for change in approval['changes']:
         root = change['root']
         matches = [row[:3] for row in master if len(row) >= 3 and row[1] == root]
@@ -932,6 +1009,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_current114(inputs_only)
     m=json.loads((ROOT/MANIFEST).read_text(encoding='utf-8'))
     m,followup=approved_uve_followup(m)
     m,observatory_followup=approved_observatori_followup(m)
@@ -1654,7 +1732,7 @@ def audit(inputs_only=False,core_only=False):
     for root,expected in {**followup['expected_priority_rows'],**observatory_followup['expected_priority_rows'],**current_followup['expected_priority_rows'],**satir_followup['expected_priority_rows'],**sperm_followup['expected_priority_rows'],**dot_greft_followup['expected_priority_rows'],**six_followup['expected_priority_rows'],**mikrob_followup['expected_priority_rows'],**tril_followup['expected_priority_rows'],**anksi_followup['expected_priority_rows'],**sps_followup['expected_priority_rows'],**four_20261025_followup['expected_priority_rows'],**armatur_reeds_followup['expected_priority_rows'],**letargi_followup['expected_priority_rows'],**madz_tribord_followup['expected_priority_rows'],**shmalc_sfeg_followup['expected_priority_rows'],**klarion_followup['expected_priority_rows'],**sozi_fobi_followup['expected_priority_rows'],**stal_followup['expected_priority_rows'],**fuz_followup['expected_priority_rows'],**ligatur_followup['expected_priority_rows'],**adopted_followup['expected_priority_rows'],**eufori_sofism_followup['expected_priority_rows'],**hibisk_followup['expected_priority_rows'],**four_assignments_followup['expected_priority_rows'],**three_assignments_followup['expected_priority_rows'],**five_assignments_followup['expected_priority_rows'],**three_shared_assignments_followup['expected_priority_rows'],**infest_followup['expected_priority_rows'],**frog_followup['expected_priority_rows'],**mitoz_followup['expected_priority_rows'],**spekulativ_followup['expected_priority_rows'],**invit_followup['expected_priority_rows'],**vermicel_pivot_followup['expected_priority_rows'],**admir_followup['expected_priority_rows'],**inteligent_followup['expected_priority_rows'],**inund_followup['expected_priority_rows'],**masag_pauz_followup['expected_priority_rows'],**gajn_sor_followup['expected_priority_rows'],**sakristi_sambuk_svarm_followup['expected_priority_rows'],**beton_followup['expected_priority_rows'],**ego_followup['expected_priority_rows'],**rekrut_followup['expected_priority_rows'],**grenat_followup['expected_priority_rows'],**saum_ampol_followup['expected_priority_rows'],**kvorum_followup['expected_priority_rows'],**desegn_piktur_followup['expected_priority_rows'],**flan_followup['expected_priority_rows'],**aline_ekvator_followup['expected_priority_rows'],**halofit_deodar_followup['expected_priority_rows'],**duk_followup['expected_priority_rows'],**current_assignments['expected_priority_rows'],**six_20261121['expected_priority_rows'], **two_20261123['expected_priority_rows'], **pollen_20261123['expected_priority_rows'], **marine['expected_priority_rows'], **reindeer['expected_priority_rows'], **pharmacy['expected_priority_rows'], **five_terms['expected_priority_rows'], **five_shared_words['expected_priority_rows'], **polar_root['expected_priority_rows'], **three_biological_roots['expected_priority_rows'], **five_reviewed_roots['expected_priority_rows'], **four_nov28['expected_priority_rows'], **three_late_nov28['expected_priority_rows'], **bibliotek_nov28['expected_priority_rows'], **kastane_nov28['expected_priority_rows'], **malus_nov28['expected_priority_rows'], **five_late_nov28['expected_priority_rows'], **six_tazet_nov28['expected_priority_rows'], **four_pecaj_nov29['expected_priority_rows'], **eleven_teleskop['expected_priority_rows'], **three_centimetr['expected_priority_rows'], **eight_rose['expected_priority_rows'], **instinkt_eleven['expected_priority_rows'], **mushrooms['expected_priority_rows'], **six_dec['expected_priority_rows'], **five_dec['expected_priority_rows'], **three_dec['expected_priority_rows'], **december_fauna['expected_priority_rows'], **current_approved['expected_priority_rows'], **smilodont_parlament['expected_priority_rows'], **taksodi_wave['expected_priority_rows'], **ksestobi_wave['expected_priority_rows'], **sorp_six_wave['expected_priority_rows'], **antifraz_hemion_kulan['expected_priority_rows'], **four_biont['expected_priority_rows'], **geotrup_izo['expected_priority_rows'], **dromi_triceratop['expected_priority_rows'], **muskarden_anodont['expected_priority_rows'], **serval_anod['expected_priority_rows'], **spat_cece_glosin['expected_priority_rows'], **vukeri_paleont['expected_priority_rows'], **holoste_onkocerk['expected_priority_rows'], **skafark['expected_priority_rows'], **deer_vine['expected_priority_rows'], **engineer_saccharide['expected_priority_rows'], **tang_anti['expected_priority_rows'], **kredit_trilobit['expected_priority_rows'], **audio_devices['expected_priority_rows'], **mega_tele['expected_priority_rows'], **latir_wave['expected_priority_rows'], **term_wave['expected_priority_rows'], **regul_wave['expected_priority_rows'], **venado_wave['expected_priority_rows'], **glacier_wave['expected_priority_rows'], **sequoia_wave['expected_priority_rows'], **grouse_wave['expected_priority_rows'], **meter_wave['expected_priority_rows'], **ephedra_wave['expected_priority_rows'], **opposite_wave['expected_priority_rows'], **pouch_wave['expected_priority_rows'], **anti_bio_wave['expected_priority_rows'], **logi_wave['expected_priority_rows'], **gazelle_wave['expected_priority_rows'], **indik_wave['expected_priority_rows'], **eleven_wave['expected_priority_rows'], **wings_wave['expected_priority_rows'], **aviation_wave['expected_priority_rows'], **grasses_wave['expected_priority_rows'], **anti_alignment['expected_priority_rows'], **particle_wave['expected_priority_rows'], **nine_wave['expected_priority_rows'], **bonvol_wave['expected_priority_rows'], **chem_wave['expected_priority_rows'], **ortho_wave['expected_priority_rows'], **antlion_wave['expected_priority_rows'], **rhino_wave['expected_priority_rows'], **kokolit_wave['expected_priority_rows'], **trap_wave['expected_priority_rows'], **resin_wave['expected_priority_rows'], **pod_wave['expected_priority_rows'], **sym_wave['expected_priority_rows'], **seed_wave['expected_priority_rows'], **formi_wave['expected_priority_rows'], **condor_wave['expected_priority_rows'], **raflezi_wave['expected_priority_rows'], **naft_wave['expected_priority_rows'], **owl_wave['expected_priority_rows'], **dafn_wave['expected_priority_rows'], **logi7_wave['expected_priority_rows'], **heir_wave['expected_priority_rows'], **inherit9['expected_priority_rows'], **short16['expected_priority_rows'], **lens17['expected_priority_rows']}.items():
         assert p.get(root)==expected,f'Approved follow-up priority drift: {root}'
     master={}
-    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+    for line in historical_master():
         v=line.split('\t')
         if len(v)>=3:master[v[1]]=v[2]
     for r in changes:
@@ -1670,6 +1748,8 @@ def audit(inputs_only=False,core_only=False):
         if len(v)>=2:overrides[v[0]]=v[1]
     for group, owner in {**duk_followup['base_owners'], **six_20261121['base_owners'], **two_20261123['base_owners'], **marine['base_owners'], **reindeer['base_owners'], **five_reviewed_roots['base_owners'], **grouse_wave['base_owners'], **meter_wave['base_owners'], **ephedra_wave['base_owners'], **opposite_wave['base_owners'], **pouch_wave['base_owners'], **anti_bio_wave['base_owners'], **logi_wave['base_owners'], **gazelle_wave['base_owners'], **indik_wave['base_owners'], **eleven_wave['base_owners'], **wings_wave['base_owners'], **aviation_wave['base_owners'], **grasses_wave['base_owners'], **anti_alignment['base_owners'], **particle_wave['base_owners'], **nine_wave['base_owners'], **bonvol_wave['base_owners'], **chem_wave['base_owners']}.items():
         assert overrides.get(group) == owner, 'Approved base owner drift: ' + group
+    assert overrides.pop('千ᴷ足ᴾᴼ')=='kilopod' and '千ᴷᴵ足ᴾᴼ' not in overrides
+    overrides['千ᴷᴵ足ᴾᴼ']='kilopod'
     for r in m['base_override_changes']:
         assert overrides.get(r['new_groupkey'])==r['root'],f'Approved base override drift: {r["root"]}'
     component_approvals = (two_20261123, pollen_20261123, meter_wave, ephedra_wave, opposite_wave, pouch_wave, anti_bio_wave, logi_wave, gazelle_wave, indik_wave, eleven_wave, wings_wave, aviation_wave, grasses_wave, anti_alignment, particle_wave, nine_wave, bonvol_wave, chem_wave, ortho_wave, antlion_wave, rhino_wave, kokolit_wave, trap_wave, resin_wave, pod_wave, sym_wave, seed_wave, formi_wave, condor_wave, raflezi_wave, naft_wave, owl_wave, dafn_wave, logi7_wave, heir_wave, inherit9, short16, lens17)
@@ -1857,6 +1937,8 @@ def audit(inputs_only=False,core_only=False):
     # approval. Source text/splits remain independently protected by invariants.
     learner=(ROOT/'漢字注入_学習者版_20260620.txt').read_text(encoding='utf-8-sig').splitlines()
     academic=(ROOT/'漢字注入_学術版_20260620.txt').read_text(encoding='utf-8-sig').splitlines()
+    historical_heads(learner,'learner_rendered_head')
+    historical_heads(academic,'academic_rendered_head')
     # 2026-12-28. Only the explicitly approved chemistry components in 32
     # learner entries may supersede an earlier proof. Its old display must
     # still match the ledger exactly. All academic tokens and glosses stay.
