@@ -4848,7 +4848,7 @@ content	rastr	锄
 content	anzu	杏
 content	zizif	枣
 content	kvestor	财务官
-content	ekvizet	问荆
+content	ekvizet	马ᴱ尾
 content	teri	兽
 content	bigarel	脆樱
 content	rostr	鼻
@@ -6396,7 +6396,7 @@ piv	bikonkav	二ᴮ凹
 piv	bikonveks	二ᴮ凸ᴷ
 piv	biplan	二ᴮ翼
 piv	centiar	厘亩
-piv	endoskopi	内ᴱᴰ镜ˢᴷ
+piv	endoskopi	内ᴱᴰ镜ˢᴷi
 piv	graviol	果
 piv	c^erimoli	果
 pejvo	kola	木
@@ -6409,7 +6409,7 @@ piv	loganber	果
 pejvo	viburn	木
 pejvo	anagal	草
 piv	megalosau^r	巨ᴹ爬虫
-piv	mikroskopi	微镜ˢᴷ
+piv	mikroskopi	微镜ˢᴷi
 piv	piroz	火ᴾ症ᴼ
 piv	reformator	再形员ᴬᵀ
 piv	resonator	再声具ᴬ
@@ -8513,7 +8513,7 @@ piv	briofit	苔ᴮ植ᶠ
 piv	bromoform	卤ᴮ形
 piv	bronkit	支ᴮ炎ᵀ
 piv	bronkoskop	支ᴮ镜ˢᴷ
-piv	bronkoskopi	支ᴮ镜ˢᴷ
+piv	bronkoskopi	支ᴮ镜ˢᴷi
 piv	bursit	囊ᴮ炎ᵀ
 piv	buterat	黄油被
 piv	buterometr	黄油计ᴹ
@@ -8700,11 +8700,11 @@ piv	etoksi	乙ᴱᵀ氧
 piv	eu^ritm	良ᴱ律ᴿ
 piv	ezofagit	食管炎ᵀ
 piv	ezofagoskop	食管镜ˢᴷ
-piv	ezofagoskopi	食管镜ˢᴷ
+piv	ezofagoskopi	食管镜ˢᴷi
 piv	falc^ator	收割具ᴬ
 piv	faringit	咽炎ᵀ
 piv	faringoskop	咽镜ˢᴷ
-piv	faringoskopi	咽镜ˢᴷ
+piv	faringoskopi	咽镜ˢᴷi
 piv	farmakolog	药ᶠ学家
 piv	farmakologi	药ᶠ学ᴸᴳ
 piv	fekul	粪者
@@ -8790,7 +8790,7 @@ piv	gastrokamer	胃ᴳ室ᴷ
 piv	gastronom	胃ᴳ学ᴺᴼ
 piv	gastropod	胃ᴳ足ᴾᴼ
 piv	gastroskop	胃ᴳ镜ˢᴷ
-piv	gastroskopi	胃ᴳ镜ˢᴷ
+piv	gastroskopi	胃ᴳ镜ˢᴷi
 piv	gastrospasm	胃ᴳ抽筋
 piv	gastrostomi	胃ᴳ漏ˢ
 piv	gastrotomi	胃ᴳ切ᵀᴹ
@@ -8915,7 +8915,7 @@ piv	himenomicet	膜菌ᴹᶜ
 piv	himenopter	膜翅
 piv	hiperemi	超血ᴱ
 piv	hiperestez	超感ᴱ
-piv	hiperestezi	超感ᴱ
+piv	hiperestezi	超感ᴱi
 piv	hiperkrit	超临界
 piv	hiperonim	超名ᴼ
 piv	hipertensi	超压ᵀ
@@ -9318,7 +9318,7 @@ piv	oftalmolog	目ᴼᶠ学家
 piv	oftalmologi	目ᴼᶠ学ᴸᴳ
 piv	oftalmometr	目ᴼᶠ计ᴹ
 piv	oftalmoskop	目ᴼᶠ镜ˢᴷ
-piv	oftalmoskopi	目ᴼᶠ镜ˢᴷ
+piv	oftalmoskopi	目ᴼᶠ镜ˢᴷi
 piv	oksiuricid	虫ᴼᴷ杀
 piv	oktaedr	八ᴼᵀ面ᴱ
 piv	oleometr	油计ᴹ
@@ -9374,7 +9374,7 @@ piv	otit	耳ᴼᵀ炎ᵀ
 piv	otologi	耳ᴼᵀ学ᴸᴳ
 piv	otorinolaringologi	耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ
 piv	otoskop	耳ᴼᵀ镜ˢᴷ
-piv	otoskopi	耳ᴼᵀ镜ˢᴷ
+piv	otoskopi	耳ᴼᵀ镜ˢᴷi
 piv	ovariektomi	卵巢除ᴱᴷ
 piv	ovariit	卵巢炎ᵀ
 piv	ovocit	卵胞ᶜᴵ
@@ -9529,7 +9529,7 @@ piv	pulpit	瓤炎ᵀ
 piv	rabotator	刨具ᴬ
 piv	radiklit	根ᴿᴸ炎ᵀ
 piv	radiofon	射ᴿ声ᶠᴼ
-piv	radiofoni	射ᴿ声ᶠᴼ
+piv	radiofoni	射ᴿ声ᶠᴼi
 piv	radiofotografi	射ᴿ拍志ᴳ
 piv	radiografi	射ᴿ志ᴳ
 piv	radiogram	射ᴿ图ᴳᴹ
@@ -9545,7 +9545,7 @@ piv	refleksologi	反射ᴿˢ学ᴸᴳ
 piv	refraktometr	折ᴿᶠ计ᴹ
 piv	regulator	规具ᴬ
 piv	rektumoskop	直肠镜ˢᴷ
-piv	rektumoskopi	直肠镜ˢᴷ
+piv	rektumoskopi	直肠镜ˢᴷi
 piv	reniat	金ᴿᴺ盐ᴬ
 piv	reologi	流ᴿ学ᴸᴳ
 piv	reostat	流ᴿ态
@@ -9625,7 +9625,7 @@ piv	spektrogram	谱图ᴳᴹ
 piv	spektrometr	谱计ᴹ
 piv	spektrometri	谱计ᴹᵀ
 piv	spektroskop	谱镜ˢᴷ
-piv	spektroskopi	谱镜ˢᴷ
+piv	spektroskopi	谱镜ˢᴷi
 piv	speleolog	洞ˢᴾ学家
 piv	speleologi	洞ˢᴾ学ᴸᴳ
 piv	spermatocit	精子胞ᶜᴵ
@@ -9643,12 +9643,12 @@ piv	stanat	锡盐ᴬ
 piv	stanit	锡盐ᴵ
 piv	stekiometri	配比计ᴹᵀ
 piv	stereofon	立体声ᶠᴼ
-piv	stereofoni	立体声ᶠᴼ
+piv	stereofoni	立体声ᶠᴼi
 piv	stereografi	立体志ᴳ
 piv	stereometri	立体计ᴹᵀ
 piv	stereoplanigraf	立体划记ᴳ
 piv	stereoskop	立体镜ˢᴷ
-piv	stereoskopi	立体镜ˢᴷ
+piv	stereoskopi	立体镜ˢᴷi
 piv	stereotomi	立体切ᵀᴹ
 piv	sterilizator	不育化具ᴬ
 piv	stetoskop	胸ˢ镜ˢᴷ
@@ -9657,13 +9657,13 @@ piv	stomatit	口ˢ炎ᵀ
 piv	stomatolog	口ˢ学家
 piv	stomatologi	口ˢ学ᴸᴳ
 piv	stomatoskop	口ˢ镜ˢᴷ
-piv	stomatoskopi	口ˢ镜ˢᴷ
+piv	stomatoskopi	口ˢ镜ˢᴷi
 piv	strabometr	斜ˢ计ᴹ
 piv	strabotomi	斜ˢ切ᵀᴹ
 piv	stratigraf	层ˢᵀ记ᴳ
 piv	stratigrafi	层ˢᵀ志ᴳ
 piv	stroboskop	闪ˢ镜ˢᴷ
-piv	stroboskopi	闪ˢ镜ˢᴷ
+piv	stroboskopi	闪ˢ镜ˢᴷi
 piv	stuphar	填ˢ毛
 piv	sublimat	崇被
 piv	sukerat	糖盐ᴬ

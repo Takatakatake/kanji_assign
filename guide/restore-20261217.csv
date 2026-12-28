@@ -25,6 +25,7 @@ diklorid,二ᴰᴵ氯化ᴵᴰ,0
 dimetoksi,二ᴰᴵ甲ᴹᴱ氧,0
 disulfid,二ᴰᴵ硫化ᴵᴰ,0
 sinkronoskop,共ˢ时ᴷ镜ˢᴷ,0
+endoskopi,内ᴱᴰ镜ˢᴷi,0
 antibiotik,反ᴬᴺ生ᴮᴼ素,0
 antiproton,反ᴬᴺ质子子ᴼ,0
 antineŭtron,反ᴬ中ᴺᴱ子ᴼ,0
@@ -58,6 +59,7 @@ eĥinoderm,海胆ᴱᴴ̂皮ᴰ,0
 pirheliometr,火ᴾ日ᴴᴱ计ᴹ,0
 biogeografi,生ᴮᴼ地ᴳ志ᴳ,0
 tireotomi,甲状ᵀᴱ切ᵀᴹ,0
+oftalmoskopi,目ᴼᶠ镜ˢᴷi,0
 rektumoskopi,直肠镜ˢᴷᴿᴵ,0
 neŭrotrop,神经ᴺᵁ̆向ᵀ,0
 neŭrokirurgi,神经ᴺᵁ̆外科,0
@@ -72,6 +74,7 @@ stereofoni,立体声ᶠᴼˢᴵ,0
 stereoskopi,立体镜ˢᴷˢᴵ,0
 eritrocitemi,红ᴱ胞ᶜᴵ血ᴱ,0
 papirologi,纸草ᴾᴬ学ᴸᴳ,0
+otoskopi,耳ᴼᵀ镜ˢᴷi,0
 pubiotomi,耻骨ᴾᴵ切ᵀᴹ,0
 gastroskopi,胃ᴳ镜ˢᴷᴳᴵ,0
 aŭtobiografi,自ᴬ生ᴮᴼ志ᴳ,0
@@ -122,6 +125,7 @@ antistrof,反ᴬᴺ节ˢᵀ,0
 antipod,反ᴬᴺ足ᴾᴼ,0
 antitez,反ᴬᴺ题ᵀᶻ,0
 antiproton,反ᴬ质子子ᴼ,0
+stomatoskopi,口ˢ镜ˢᴷi,0
 arĥeolog,古ᴬᴴ̂学家,0
 arkeologi,古ᴬᴼ学ᴸᴳ,0
 arkeopterig,古ᴬᴼ翅ᴾᴳ,0
@@ -146,6 +150,7 @@ politeism,多ᴾ神ᵀ主义,0
 polipodi,多ᴾ足ᴾᴼi,0
 polipodi,多ᴾ足ᴾᴼᴾ,0
 kosmonaŭtik,宇航ᴺᴬ学ᴵ,0
+radiofoni,射ᴿ声ᶠᴼi,0
 urologi,尿ᵁᴼ学ᴸᴳ,0
 urogener,尿ᵁᴼ生ᴳᴿ,0
 urgener,尿ᵁᴿ生ᴳᴿ,0
@@ -169,6 +174,7 @@ tonsilektomi,扁桃ᵀ除ᴱᴷ,0
 antheli,抗ᴬᴺ日ᴴᴱ,0
 antiproton,抗ᴬ质子子ᴼ,0
 fotolitografi,拍石ᴸᵀ志ᴳ,0
+bronkoskopi,支ᴮ镜ˢᴷi,0
 politologi,政ᴾᴼ学ᴸᴳ,0
 neoplazi,新ᴺᴱ生ᴾᴸ,0
 anaerobi,无ᴬ气生ᴮᴵ,0
@@ -205,6 +211,7 @@ megavat,百万ᴹᴳ瓦ⱽ,0
 dermatologi,皮ᴰᵀ学ᴸᴳ,0
 oftalmologi,目ᴼᶠ学ᴸᴳ,0
 oftalmoskop,目ᴼᶠ镜ˢᴷ,0
+rektumoskopi,直肠镜ˢᴷi,0
 amfibraĥ,短长短ᴬᴴ̂,0
 litotomi,石ᴸᵀ切ᵀᴹ,0
 litologi,石ᴸᵀ学ᴸᴳ,0
@@ -213,6 +220,8 @@ mineralogi,矿ᴹᴵ学ᴸᴳ,0
 siliciid,硅ˢᴵ化ᴵᴰ,0
 neŭrom,神经ᴺᵁ̆瘤,0
 neŭropter,神经ᴺᵁ̆翅,0
+stereofoni,立体声ᶠᴼi,0
+stereoskopi,立体镜ˢᴷi,0
 pedofilio,童ᴾ爱ᶠio,0
 semiologi,符ˢᴱ学ᴸᴳ,0
 polenologi,粉ᴾᴺ学ᴸᴳ,0
@@ -226,6 +235,7 @@ pneŭmonokonioz,肺ᴾᴺ尘症ᴼ,0
 pneŭmonektomi,肺ᴾᴺ除ᴱᴷ,0
 gasteromicet,胃ᴳᴱ菌ᴹᶜ,0
 gastrenterit,胃ᴳ肠ᴱ炎ᵀ,0
+gastroskopi,胃ᴳ镜ˢᴷi,0
 kolecistit,胆ᴷ囊ᶜ炎ᵀ,0
 embriotomi,胚切ᵀᴹᴱᴼ,0
 citologi,胞ᶜᵀ学ᴸᴳ,0
@@ -254,8 +264,10 @@ metapsiki,超ᴹ心ᴾˢᴹ,0
 kondrit,软骨ᴷᴺ炎ᵀ,0
 peroksid,过ᴾᴱᴿ氧化,0
 scintilogram,闪ˢᶜ图ᴳᴹ,0
+stroboskopi,闪ˢ镜ˢᴷi,0
 seismogram,震ˢᴱ图ᴳᴹ,0
 seismologi,震ˢᴱ学ᴸᴳ,0
+ezofagoskopi,食管镜ˢᴷi,0
 medolektomi,髓ᴹᴰ除ᴱᴷ,0
 demonologi,魔ᴰᴹ学ᴸᴳ,0
 iĥtiolog,鱼ᴵᴴ̂学家,0
@@ -384,6 +396,7 @@ homomorfi,同ᴴ形ᴹᴵ,0
 homokromi,同ᴴ色ᴷᴵ,0
 monarĥ,君主ᴹᴴ̂,0
 pacifism,和ᴾᶠ主义,0
+faringoskopi,咽镜ˢᴷi,0
 laringotomi,喉ᴸ切ᵀᴹ,0
 laringologi,喉ᴸ学ᴸᴳ,0
 laringoskopi,喉ᴸ镜ˢᴷ,0
@@ -463,6 +476,7 @@ gravitometri,引ᴳ测ᴹᵀ,0
 gravitometri,引ᴳ计ᴹᵀ,0
 morfologi,形ᴹ学ᴸᴳ,0
 mikroorganism,微器ᴼ主义,0
+mikroskopi,微镜ˢᴷi,0
 kardioid,心ᴷᴰ似ᴼ,0
 kardiolog,心ᴷᴰ学家,0
 kardiopati,心ᴷᴰ病ᴾ,0
@@ -800,6 +814,7 @@ grafologi,记ᴳ学ᴸᴳ,0
 diplomologi,证ᴰ学ᴸᴳ,0
 terminologi,词ᵀ学ᴸᴳ,0
 leksikologi,词汇学ᴸᴳ,0
+spektroskopi,谱镜ˢᴷi,0
 metapsiki,超ᴹ心ᴾˢ,0
 metastaz,超ᴹ滞ˢᶻ,0
 hiperestezi,超感ᴱᴴᴵ,0
@@ -1769,6 +1784,7 @@ metamorf,超ᴹ形ᴹ,0
 metafizik,超ᴹ物理,0
 metafaz,超ᴹ相ᶠ,0
 metatars,超ᴹ足根,0
+hiperestezi,超感ᴱi,0
 transformator,越形具ᴬ,0
 tarsalgi,足根痛ᴬ,0
 kondr,软骨ᴷᴺ,0
@@ -4473,6 +4489,7 @@ origan,香草ᴼ,0
 paĉul,香草ᴾ,0
 rosmaren,香草ᴿ,0
 latir,香豌豆,0
+ekvizet,马ᴱ尾,0
 hipopotam,马河ᴾ,0
 hipogrif,马狮鹰,0
 hipodrom,马道ᴰ,0
