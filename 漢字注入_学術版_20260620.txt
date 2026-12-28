@@ -1685,8 +1685,8 @@ anas/aj^/o⟦鸭/物/o⟧:【料】アヒルの肉
 anas/ir/i⟦鸭/往/i⟧:［自］（アヒルのように）よちよち歩く
 anas/o⟦鸭/o⟧:{Ｂ}【鳥】アヒル（家鴨）
 Anastazi/o:（女子名）アナスタシア
-anastigmat/a⟦无散光/a⟧:【理】【写】非点収差のない
-anastigmat/o⟦无散光/o⟧:【写】アナスティグマート
+anastigmat/a⟦无ᴬ散光/a⟧:【理】【写】非点収差のない
+anastigmat/o⟦无ᴬ散光/o⟧:【写】アナスティグマート
 anatem/i⟦咒/i⟧:［他］【宗】（教会が公式に）のろう,破門する
 anatem/o⟦咒/o⟧:【宗】（教会による公式の）のろい,破門
 Anatoli/o:【地名】アナトリア高原（トルコ）
@@ -6098,7 +6098,7 @@ dekagram/o⟦十ᴰᴬ克/o⟧:{Ｏ}【単】デカグラム
 dek/a/jar/a⟦十/a/年/a⟧:十年目の
 dekalitr/o⟦十ᴰᴬ升/o⟧:{Ｏ}【単】デカリットル
 de/kalkul/i⟦从/算/i⟧:［他］差し引く,控除する
-dekalog/o⟦十ᴰᴬ戒ᴸ/o⟧:【聖】（モーセの）十戒
+dekalog/o⟦十ᴰᴬ戒/o⟧:【聖】（モーセの）十戒
 Dekameron/o:【文】『デカメロン』（ボッカチオ作）
 dekametr/o⟦十ᴰᴬ米/o⟧:{Ｏ}【単】デカメートル
 Dekan/a Alt/eben/ej/o:【地名】デカン高原（インド）
@@ -14919,7 +14919,7 @@ igvanodont/o:【古生】イグアノドン,禽竜（きんりゅう）
 -ig^-⟦成⟧:{Ｂ}［接尾辞］（自動詞を作る）,>>movig^i,>>s^tonig^i
 ig^/i⟦成/i⟧:［自］〜になる,>>farig^i
 ih^tiokol/o:{Ｏ}=iktiokolo,=fis^gluo（魚膠）
-ih^tiosau^r/o⟦鱼龙ᴵᴴ̂/o⟧:【古生】=iktiosau^ro
+ih^tiosau^r/o⟦鱼ᴵᴴ̂龙/o⟧:【古生】=iktiosau^ro
 IJK:【Ｅ】［略］=Internacia Junulara Kongreso de Esperanto
 IJS:【Ｅ】［略］=Internacia Junulara Semajno
 -ik-⟦学ᴵ⟧:［学術接尾辞］（〜論・〜学を示す）,>>metodiko
@@ -14935,7 +14935,7 @@ iks/radi/o/aparat/o⟦iks/射ᴿ/o/器ᴬ/o⟧:Ｘ線装置
 iks/radi/oj⟦iks/射ᴿ/oj⟧:【理】Ｘ線,エックス線
 ikter/o:【病】黄疸（おうだん）,>>flavmalsano
 iktiokol/o:【化】魚膠（ぎょこう）,=fis^gluo
-iktiosau^r/o⟦鱼龙/o⟧:【古生】イクチオサウルス,魚竜（ぎょりゅう）
+iktiosau^r/o⟦鱼ᴵᴷ龙/o⟧:【古生】イクチオサウルス,魚竜（ぎょりゅう）
 -il-⟦具⟧:{Ｂ}［接尾辞］（道具・機械・薬剤などを示す）,>>tajpilo,>>digestigilo
 il/ar/o⟦具/群/o⟧:道具一式,装備品,ツール
 ILEI:【Ｅ】［略］=Internacia Ligo de Esperantistaj Instruistoj
@@ -32573,9 +32573,9 @@ psik/analiz/o⟦心ᴾˢ/析/o⟧:【心】精神分析
 psik/asteni/o⟦心ᴾˢ/弱ᴬ/o⟧:【病】精神衰弱
 psik/a trau^mat/o⟦心ᴾˢ/a 创ᵀ/o⟧:【医】心的外傷,トラウマ
 psik/e⟦心ᴾˢ/e⟧:心理的に
-psikiatr/i/a hospital/o⟦心医/i/a 医院/o⟧:精神病院
-psikiatr/i/o⟦心医/i/o⟧:【医】精神科,精神医学
-psikiatr/o⟦心医/o⟧:精神科医
+psikiatr/i/a hospital/o⟦心ᴾˢ医/i/a 医院/o⟧:精神病院
+psikiatr/i/o⟦心ᴾˢ医/i/o⟧:【医】精神科,精神医学
+psikiatr/o⟦心ᴾˢ医/o⟧:精神科医
 psik/o⟦心ᴾˢ/o⟧:【心】精神,心理,>>menso
 psik/o/analiz/o⟦心ᴾˢ/o/析/o⟧:=psikanalizo（精神分析）
 psikologi/a⟦心ᴾˢ学ᴸᴳ/a⟧:心理学の;心理的な,=psika
@@ -40306,7 +40306,7 @@ teori/o⟦论ᵀ/o⟧:{Ｂ}理論,><praktiko;学説,〜論;空論,理屈
 teori/o de ek/kon/o⟦论ᵀ/o 从 始/认/o⟧:【哲】認識論
 teori/o de relativ/ec/o⟦论ᵀ/o 从 相/性/o⟧:【理】相対性理論
 teori/ul/o⟦论ᵀ/者/o⟧:理屈屋
-teozof/i/o⟦神智/i/o⟧:【宗】神智学
+teozof/i/o⟦神ᵀ智/i/o⟧:【宗】神智学
 te/pau^z/o⟦茶/停ᴾ/o⟧:ティータイム,お茶の時間,休憩時間
 tepid/a⟦温ᵀᴾ/a⟧:《詩》=varmeta（ぬるい）
 ter/a⟦地/a⟧:地球の;土の;地上の;【生】陸生の
@@ -46504,8 +46504,8 @@ dajmon/o⟦神灵/o⟧:【PIV】Malsupera dio, g^enio, kiu bone au^ malbone infl
 dajmon/ism/o⟦神灵/主义/o⟧:【PIV】Emo al liberigo de la plej instinktaj, mistikaj au^ pasiaj elementoj de la homa spirito.
 Dak/i/o:【PIV】Lando de la dakoj, koloniigita de Trajano k proks. (proksimume) koincidanta kun la nuna Rumanio.
 dakrioadenit/o:【医】【PIV】Inflamo de larmoglando(j).
-dakriocist/o⟦泪囊/o⟧:【解】【PIV】Larmosako.
-dakriocistit/o⟦泪囊炎ᵀ/o⟧:【医】【PIV】Inflamo de dakriocisto(j).
+dakriocist/o⟦泪囊ᶜ/o⟧:【解】【PIV】Larmosako.
+dakriocistit/o⟦泪囊ᶜ炎ᵀ/o⟧:【医】【PIV】Inflamo de dakriocisto(j).
 daktil/a⟦枣/a⟧:【PIV】Rilata al daktilo: daktila faruno, vino; daktila verso.
 daktilis/o⟦禾ᴰᴷ/o⟧:【植】【PIV】G. (Genro) (Dactylis el poacoj) de 1−5 sp-oj (specioj) de plurjaraj herboj el Eu^ropo, Azio k N Afriko.
 daktilograf/i⟦指ᴰ记ᴳ/i⟧:【PIV】(tr (transitiva)) Mas^inskribi, tajpi: koncerne la daktilografitan leteron, kiun mi sendis .
@@ -46742,9 +46742,9 @@ dikarion/o:【PIV】= nukleoparo.
 dikotiledon/oj⟦二ᴰᴵ子叶/oj⟧:【植】【PIV】Dukotiledonoj.
 dikotom/a⟦二ᴰᴷ切ᵀᴼ/a⟧:【植】【PIV】Forkece disbranc^ig^anta; disdue branc^a: dikotoma cumo.
 dikotom/ec/o⟦二ᴰᴷ切ᵀᴼ/性/o⟧:【動】【植】【PIV】Disduig^ado.
-dikro/a⟦二色/a⟧:【地質】【理】【PIV】(pp (se paroli pri) neizotropa kristalo) Alprenanta du kolorojn, depende de la direkto de observo (g^enerale per polarizata, neanalizata lumo). Vd pleokroa.
-dikro/ec/o⟦二色/性/o⟧:【PIV】Eco de kristalo dikroa.
-dikro/ism/o⟦二色/主义/o⟧:【PIV】La responda fenomeno.
+dikro/a⟦二ᴰᴵ色/a⟧:【地質】【理】【PIV】(pp (se paroli pri) neizotropa kristalo) Alprenanta du kolorojn, depende de la direkto de observo (g^enerale per polarizata, neanalizata lumo). Vd pleokroa.
+dikro/ec/o⟦二ᴰᴵ色/性/o⟧:【PIV】Eco de kristalo dikroa.
+dikro/ism/o⟦二ᴰᴵ色/主义/o⟧:【PIV】La responda fenomeno.
 diktamn/o⟦草ᴰᴷ/o⟧:【植】【PIV】1 G. (Genro) (Dictamnus el rutacoj) de nur unu sp. (D. albus). Vd fraksinelo. 2 Sp de origano (Origanum dictamnus), plurjara herbo el la montaroj de Grekio k Kreto, medicine uzata. Sin. (sinonimo) diktamn-origano, Kreta origano.
 diktat/o:【PIV】= diktaj^o.
 diktator/i⟦独裁/i⟧:【PIV】Konduti kiel diktatoro.
@@ -49310,7 +49310,7 @@ iktiofagi/o:【PIV】= fis^mang^ado.
 iktiolog/o⟦鱼ᴵᴷ学家/o⟧:【PIV】Sciencisto pri iktiologio.
 iktiologi/o⟦鱼ᴵᴷ学ᴸᴳ/o⟧:【PIV】Parto de la zoologio pri la fis^oj.
 iktiopterig/oj⟦鱼ᴵᴷ翅ᴾᴳ/oj⟧:【動】【PIV】Ordo (Ichthyopterygia) de mezozoikaj maraj reptilioj, al kiu apartenas la fis^osau^roj.
-iktiosau^r/ul/oj⟦鱼龙/者/oj⟧:【PIV】Fis^osau^roj.
+iktiosau^r/ul/oj⟦鱼ᴵᴷ龙/者/oj⟧:【PIV】Fis^osau^roj.
 iktioz/o:【医】【PIV】Sekeco de la hau^to kun senc^esa disskvamig^o, kio donas al g^i similecon kun la hau^to de fis^oj au^ reptilioj: iktiozo estas denaska misformig^o.
 il/aj^/o⟦具/物/o⟧:【情】【PIV】Ilprogramo.
 il/uj/o⟦具/器/o⟧:【PIV】Ujo, en kiu oni konservas ilo(j)n. Vd ilkesto.
@@ -52034,7 +52034,7 @@ mikologi/o⟦菌ᴹ学ᴸᴳ/o⟧:【PIV】Fungologio.
 mikoplasm/o⟦菌ᴹ浆/o⟧:【生】【PIV】G. (Genro) (Mycoplasma el mikoplasmaloj) de tre malgrandaj eu^bakterioj, el kiuj M. pneumoniae estigas iajn pneu^monitojn.
 mikoplasm/oj⟦菌ᴹ浆/oj⟧:【PIV】Mikoplasmaloj k du parencaj ordoj.
 mikoplasmal/oj:【PIV】Ordo (Mycoplasmatales) de tre malgrandaj, multformaj eu^bakterioj senmovaj, senmuraj, saprofitaj, kunvivaj au^ parazitaj, iuj patogenaj al homoj k bestoj.
-mikoriz/o⟦菌根/o⟧:【植】【PIV】Simbioza, nepatogena au^ neforte patogena asocio de fungo kun la radikoj de planto.
+mikoriz/o⟦菌ᴹ根ᴿᶻ/o⟧:【植】【PIV】Simbioza, nepatogena au^ neforte patogena asocio de fungo kun la radikoj de planto.
 mikroskopi/o⟦微镜ˢᴷᴹᴵ/o⟧:【PIV】Esploro pere de mikroskopo.
 mikrob/a⟦微生物/a⟧:【PIV】Rilata al mikroboj, kau^zata de ili: mikroba malsano, fermentado.
 mikrob/ism/o⟦微生物/主义/o⟧:【医】【PIV】Stato de la mikroba flau^ro en organismo au^ en organika medio.
@@ -52803,7 +52803,7 @@ organdi/o:【PIV】Unutona muslino, kun speciala apreturo.
 organigram/o:【PIV】Grafiko, prezentanta la tutan strukturon de kompleksa organismo, entrepreno ks (kaj simile, kaj similaj), k indikanta la diversajn elementojn de la grupo k iliajn respektivajn interrilatojn.
 organism/a⟦器ᴼ主义/a⟧:【PIV】Apartenanta, rilata al organismo: organisma malsano, strukturo.
 organ/iz/ig^/i⟦器ᴼ/化/成/i⟧:【PIV】Ig^i organizita: estas necese, ke la E-istoj antau^e unuig^u k organizig^u .
-organizaci/o⟦器化/o⟧:【PIV】1 Unuig^o de homoj, strebantaj organizite realigi certajn celojn: mi volis nur doni al nia afero […] fortikan organizacion . Sin. (sinonimo) organizaj^o. 2 Maniero administri homojn k agadperilojn por atingi difinitan celon: demokratia, diktatora organizacio. Sin. (sinonimo) organizado. 3 Sistemo de elementoj (agadmodeloj, kontrolperiloj, aroj de valoroj k.a. (kaj aliaj)), kiuj kreas en la grupo socian ligon: niaj leg^aj, ekonomiaj, politikaj institucioj estas kerno de nia formala organizacio; ritoj k tradicioj de tiu c^i gento kreas neformalan organizacion.
+organizaci/o⟦器ᴼ化/o⟧:【PIV】1 Unuig^o de homoj, strebantaj organizite realigi certajn celojn: mi volis nur doni al nia afero […] fortikan organizacion . Sin. (sinonimo) organizaj^o. 2 Maniero administri homojn k agadperilojn por atingi difinitan celon: demokratia, diktatora organizacio. Sin. (sinonimo) organizado. 3 Sistemo de elementoj (agadmodeloj, kontrolperiloj, aroj de valoroj k.a. (kaj aliaj)), kiuj kreas en la grupo socian ligon: niaj leg^aj, ekonomiaj, politikaj institucioj estas kerno de nia formala organizacio; ritoj k tradicioj de tiu c^i gento kreas neformalan organizacion.
 orgasm/a⟦高潮/a⟧:【PIV】Rilata al orgasmo: s^ia kri' orgasma .
 orgasm/i⟦高潮/i⟧:【PIV】(ntr (netransitiva)) Sperti orgasmon: trifoje sinsekve s^i orgasmis.
 Stalin-orgen/o:【軍】【PIV】Fuzej^etilo kun multaj tuboj, uzata de la Sovetia armeo dum la dua mondmilito.
@@ -53655,7 +53655,7 @@ polih^et/oj:【PIV】= poliketoj.
 poliket/oj:【動】【PIV】Klaso (Polychaeta) de vermoj el la filumo de anelidoj, kies sp-oj (specioj) havas multketajn piedetojn, k estas unuseksaj: nereido estas poliketo. Vd oligoketoj.
 Poliklit/o:【PIV】Helena skulptisto (5a jc (jarcento) a.K. (antau^ Kristo)).
 Polikrat/o:【PIV】Tirano de Samoso (6a jc (jarcento) a.K. (antau^ Kristo)).
-polikro/a⟦多色ᴾᴼ/a⟧:【PIV】= pleokroa.
+polikro/a⟦多ᴾ色/a⟧:【PIV】= pleokroa.
 Poliksen/o:【PIV】Filino de Priamo, oferita sur la tombo de Ah^ilo.
 Polimni/o:【PIV】Muzo de liriko.
 polimorf/a⟦多ᴾ形ᴹ/a⟧:【PIV】= plurforma.
@@ -53994,7 +53994,7 @@ psikopati/o⟦心ᴾˢ病ᴾ/o⟧:【PIV】Psika malordo, karakterizata precipe 
 psikopati/ul/o⟦心ᴾˢ病ᴾ/者/o⟧:【PIV】Homo en stato de psikopatio.
 psikedel/a⟦迷幻/a⟧:【医】【心】【PIV】Rilata al psikedelismo.
 psikedel/ism/o⟦迷幻/主义/o⟧:【PIV】Stato de maldorma song^o, kun impreso de ekspansio de la psiko, kau^zata de la uzo de halucinogenaj substancoj.
-psikiatr/i/a⟦心医/i/a⟧:【PIV】Rilata al psikiatrio: psikiatria hospitalo.
+psikiatr/i/a⟦心ᴾˢ医/i/a⟧:【PIV】Rilata al psikiatrio: psikiatria hospitalo.
 psikopat/o⟦心ᴾˢ病ᴾᴬ/o⟧:【PIV】= psikopatiulo.
 psil/o:【PIV】J^onglisto, kiu dresas serpentojn.
 psil/ed/oj⟦psil/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Psyllidae) de malgrandaj insektoj el la ordo de hemipteroj, subordo de sternorinkoj, kies inoj k virseksuloj havas 4 membranecajn flugilojn, la malantau^ajn pli malgrandajn; ili parazitas sur vaskulplantoj, i.a. (interalie, inter aliaj) fruktarboj, kiujn ili grave damag^as.
@@ -56073,7 +56073,7 @@ teogoni/o⟦神ᵀ源ᴳᴼ/o⟧:【宗】【PIV】Genealogio de la dioj de poli
 Teokrit/o:【PIV】Helena poeto, au^toro de pas^tistaj poemoj (c^. (c^irkau^) 300 a.K. (antau^ Kristo)).
 teorb/o:【楽】【PIV】Speco de granda liuto, ludata en la 16a k 17a jc (jarcento).
 teori/ad/i⟦论ᵀ/行/i⟧:【PIV】(ntr (netransitiva)) Fari teoriojn.
-teozof/o⟦神智/o⟧:【PIV】Adepto de teozofio.
+teozof/o⟦神ᵀ智/o⟧:【PIV】Adepto de teozofio.
 tepal/o:【植】【PIV】C^iu el la elementoj de perianto, kiuj similas inter si lau^ formo k koloro, egale c^u ili apartenas al kaliko au^ al korolo: tulipo havas 6 tepalojn.
 tepid/ej/o⟦温ᵀᴾ/所/o⟧:【史】【PIV】Meza c^ambro en la Romanaj banejoj, en kiu la temperaturo estis varmeta, k kie oni ripozis, antau^ ol eniri en la s^vitejon.
 ter/id/o⟦地/子/o⟧:【宗】【PIV】Homo, kiel mortema estaj^o.

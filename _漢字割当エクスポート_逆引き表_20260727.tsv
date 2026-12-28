@@ -249,6 +249,7 @@ kuri疗	kuriterapi	語根表
 二ᴰᴵ硫化ᴵᴰ	disulfid	語根表	
 二ᴰᴵ翅	dipter	語根表	
 二ᴰᴵ翅果	dipterokarp	語根表	
+二ᴰᴵ色	dikro	語根表	
 二ᴰᴵ蔗子	disakarid	語根表	
 二ᴰᴵ足ᴾᴼ	dipod	語根表	
 二ᴰᴵ金ᴷᴿ盐ᴬ	dikromiat	語根表	
@@ -257,7 +258,6 @@ kuri疗	kuriterapi	語根表
 二度	dut	語根表	
 二月	februar	語根表	
 二硫	ditionat	語根表	
-二色	dikro	語根表	
 二进	binar	語根表	
 二重	duet	語根表	
 二项	binom	語根表	
@@ -1254,14 +1254,14 @@ kuri疗	kuriterapi	語根表
 十ᴰᴬ	deka	語根表	
 十ᴰᴬ克	dekagram	語根表	
 十ᴰᴬ升	dekalitr	語根表	
-十ᴰᴬ戒ᴸ	dekalog	語根表	
+十ᴰᴬ戒	dekalog	語根表	
 十ᴰᴬ米	dekametr	語根表	
 十ᴰᴬ足ᴾᴼ	dekapod	語根表	
 十ᴰᶜ	decimal	語根表	
 十一月	novembr	語根表	
 十二	dodeka	語根表	
-十二声	dodekafoni	語根表	
 十二声ᶠᴼ	dodekafon	語根表	
+十二声ᶠᴼi	dodekafoni	語根表	
 十二指肠	duoden	語根表	
 十二指肠炎ᵀ	duodenit	語根表	
 十二月	decembr	語根表	
@@ -1892,8 +1892,8 @@ kuri疗	kuriterapi	語根表
 器ᴵ	instrument	語根表	
 器ᴼ	organ	語根表	
 器ᴼ主义	organism	語根表	
+器ᴼ化	organizaci	語根表	
 器ⱽ	vaz	語根表	
-器化	organizaci	語根表	
 噪	bru	語根表	
 嚎	hurl	語根表	
 嚎ᵁ	ulul	語根表	
@@ -2258,6 +2258,7 @@ kuri疗	kuriterapi	語根表
 多ᴾ神ᵀ主义	politeism	語根表	
 多ᴾ神ᵀ家	politeist	語根表	
 多ᴾ翅	polipter	語根表	
+多ᴾ色	polikro	語根表	
 多ᴾ色ᴷᴵ	polikromi	語根表	
 多ᴾ蔗子	polisakarid	語根表	
 多ᴾ诊	poliklinik	語根表	
@@ -2268,7 +2269,6 @@ kuri疗	kuriterapi	語根表
 多嘴	kibic	語根表	
 多尿	diurez	語根表	
 多色	pleokro	語根表	
-多色ᴾᴼ	polikro	語根表	
 多血	pletor	語根表	
 多角	poligon	語根表	
 多香果	piment	語根表	
@@ -3132,13 +3132,13 @@ kuri疗	kuriterapi	語根表
 心ᴷᴰ记ᴳ	kardiograf	語根表	
 心ᴹ	mens	語根表	
 心ᴾˢ	psik	語根表	
+心ᴾˢ医	psikiatr	語根表	
+心ᴾˢ医i	psikiatri	語根表	
 心ᴾˢ学ᴸᴳ	psikologi	語根表	
 心ᴾˢ学家	psikolog	語根表	
 心ᴾˢ病ᴾ	psikopati	語根表	
 心ᴾˢ病ᴾᴬ	psikopat	語根表	
 心ᴾˢ症ᴼ	psikoz	語根表	
-心医	psikiatr	語根表	
-心医ᴾᴵ	psikiatri	語根表	
 心皮	karpel	語根表	
 心记	kardiografi	語根表	
 必	neces	語根表	
@@ -3313,8 +3313,8 @@ kuri疗	kuriterapi	語根表
 我ᴱ	ego	語根表	
 我ᴱ家	egoist	語根表	
 我们	ni	語根表	
-戒	abstin	語根表	
-戒ᴸ	log	同綴異義台帳(sep)	
+戒	abstin	語根表	曖昧(候補複数)
+戒	log	同綴異義台帳(sep)	曖昧(候補複数)
 或	au^	語根表	
 或ᴰ	disjunkci	語根表	
 战	milit	語根表	
@@ -3815,6 +3815,7 @@ kuri疗	kuriterapi	語根表
 无ᴬ志ᴳ	agrafi	語根表	
 无ᴬ情	apati	語根表	
 无ᴬ感ᴱ	anestez	語根表	
+无ᴬ散光	anastigmat	語根表	
 无ᴬ气生ᴮᴵ	anaerobi	語根表	
 无ᴬ氧	anoksi	語根表	
 无ᴬ氧ᴼᴷ血ᴱ	anoksemi	語根表	
@@ -3846,7 +3847,6 @@ kuri疗	kuriterapi	語根表
 无政ᴬᴵ	anarki	語根表	
 无政主义	anarkism	語根表	
 无政家	anarkist	語根表	
-无散光	anastigmat	語根表	
 无时	neniam	語根表	
 无样	neniel	語根表	
 无液	aneroid	語根表	
@@ -5044,8 +5044,8 @@ kuri疗	kuriterapi	語根表
 注ᴵ	injekt	語根表	
 注ᴷ	komentari	語根表	
 泪	larm	語根表	
-泪囊	dakriocist	語根表	
-泪囊炎ᵀ	dakriocistit	語根表	
+泪囊ᶜ	dakriocist	語根表	
+泪囊ᶜ炎ᵀ	dakriocistit	語根表	
 泵	pump	語根表	
 泻	laks	語根表	
 泻ᴰ	diare	語根表	
@@ -6360,13 +6360,13 @@ kuri疗	kuriterapi	語根表
 神ᵀ学ᴸᴳ	teologi	語根表	
 神ᵀ学家	teolog	語根表	
 神ᵀ家	teist	語根表	
+神ᵀ智	teozof	語根表	
 神ᵀ治ᴷ	teokrat	語根表	
 神ᵀ治ᴷᴵ	teokrati	語根表	
 神ᵀ源ᴳᴼ	teogoni	語根表	
 神主义	deism	語根表	
 神化	apoteoz	語根表	
 神家	deist	語根表	
-神智	teozof	語根表	
 神灵	dajmon	語根表	
 神经	nerv	語根表	
 神经ᴺᵁ̆	neu^r	語根表	
@@ -6862,8 +6862,8 @@ kuri疗	kuriterapi	語根表
 经志ᴳ	bibliografi	語根表	
 经济	ekonomi	語根表	
 经济ᴱᴷ	ekonomik	語根表	
-经爱	bibliofili	語根表	
 经爱ᶠ	bibliofil	語根表	
+经爱ᶠi	bibliofili	語根表	
 经狂	bibliomani	語根表	
 经记ᴳ	bibliograf	語根表	
 经院	skolastik	語根表	
@@ -8193,6 +8193,7 @@ kuri疗	kuriterapi	語根表
 菌ᴹᶜ学ᴸᴳ	micetologi	語根表	
 菌ᴹ学ᴸᴳ	mikologi	語根表	
 菌ᴹ学家	mikolog	語根表	
+菌ᴹ根ᴿᶻ	mikoriz	語根表	
 菌ᴹ浆	mikoplasm	語根表	
 菌ᴹ症ᴼ	mikoz	語根表	
 菌ᴹ菌ᴮ	mikobakteri	語根表	
@@ -8218,7 +8219,6 @@ kuri疗	kuriterapi	語根表
 菌学ᴸᴳ	fungologi	語根表	
 菌学家	fungolog	語根表	
 菌杀	fungicid	語根表	
-菌根	mikoriz	語根表	
 菜	legom	語根表	
 菜ˢ	sabelik	語根表	
 菜ᴬ	artis^ok	語根表	
@@ -9302,8 +9302,8 @@ kuri疗	kuriterapi	語根表
 远ᴸ	lontan	語根表	
 远令ᴷ	telekomand	語根表	
 远动ᴷᶻ	telekinez	語根表	
-远声	telefoni	語根表	
 远声ᶠᴼ	telefon	語根表	
+远声ᶠᴼi	telefoni	語根表	
 远复ᴷ	telekopi	語根表	
 远影ᶠ	telefilm	語根表	
 远征	ekspedici	語根表	
@@ -10300,10 +10300,12 @@ kuri疗	kuriterapi	語根表
 鱼ᴵᴴ̂	ih^tio	語根表	
 鱼ᴵᴴ̂学家	ih^tiolog	語根表	
 鱼ᴵᴴ̂翅ᴾᴳ	ih^tiopterig	語根表	
+鱼ᴵᴴ̂龙	ih^tiosau^r	語根表	
 鱼ᴵᴷ	iktio	語根表	
 鱼ᴵᴷ学ᴸᴳ	iktiologi	語根表	
 鱼ᴵᴷ学家	iktiolog	語根表	
 鱼ᴵᴷ翅ᴾᴳ	iktiopterig	語根表	
+鱼ᴵᴷ龙	iktiosau^r	語根表	
 鱼ᴷ	klupe	語根表	
 鱼ᴷˢ	ksifi	語根表	
 鱼ᴷᴮ	kobitid	語根表	
@@ -10361,8 +10363,6 @@ kuri疗	kuriterapi	語根表
 鱼苗	alvus	語根表	
 鱼际	tenar	語根表	
 鱼雷	torped	語根表	
-鱼龙	iktiosau^r	語根表	
-鱼龙ᴵᴴ̂	ih^tiosau^r	語根表	
 鲜	fres^	語根表	
 鲤	karp	語根表	
 鲤ᴷˢ	karas	語根表	

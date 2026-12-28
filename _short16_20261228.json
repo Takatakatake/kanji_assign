@@ -1,0 +1,1069 @@
+{
+  "release": "short16-20261228",
+  "approval": "識別子の継承と語末の i を見直した16語根",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-28",
+  "changes": [
+    {
+      "root": "anastigmat",
+      "old_k": "无散光",
+      "new_k": "无ᴬ散光",
+      "old_disp": "无散光",
+      "new_disp": "无ᴬ散光",
+      "old_row": {
+        "root": "anastigmat",
+        "kanji": "无散光",
+        "id": "",
+        "id_super": "",
+        "disp": "无散光",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "无散光"
+      },
+      "new_row": {
+        "root": "anastigmat",
+        "kanji": "无ᴬ散光",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ散光",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "无ᴬ散光"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mikoriz",
+      "old_k": "菌根",
+      "new_k": "菌ᴹ根ᴿᶻ",
+      "old_disp": "菌根",
+      "new_disp": "菌ᴹ根ᴿᶻ",
+      "old_row": {
+        "root": "mikoriz",
+        "kanji": "菌根",
+        "id": "",
+        "id_super": "",
+        "disp": "菌根",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌根"
+      },
+      "new_row": {
+        "root": "mikoriz",
+        "kanji": "菌ᴹ根ᴿᶻ",
+        "id": "",
+        "id_super": "",
+        "disp": "菌ᴹ根ᴿᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌ᴹ根ᴿᶻ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikiatr",
+      "old_k": "心医",
+      "new_k": "心ᴾˢ医",
+      "old_disp": "心医",
+      "new_disp": "心ᴾˢ医",
+      "old_row": {
+        "root": "psikiatr",
+        "kanji": "心医",
+        "id": "",
+        "id_super": "",
+        "disp": "心医",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "心医"
+      },
+      "new_row": {
+        "root": "psikiatr",
+        "kanji": "心ᴾˢ医",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ医",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "心ᴾˢ医"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikiatri",
+      "old_k": "心医",
+      "new_k": "心ᴾˢ医i",
+      "old_disp": "心医ᴾᴵ",
+      "new_disp": "心ᴾˢ医i",
+      "old_row": {
+        "root": "psikiatri",
+        "kanji": "心医",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "心医ᴾᴵ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "心医"
+      },
+      "new_row": {
+        "root": "psikiatri",
+        "kanji": "心ᴾˢ医i",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ医i",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "心ᴾˢ医i"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "teozof",
+      "old_k": "神智",
+      "new_k": "神ᵀ智",
+      "old_disp": "神智",
+      "new_disp": "神ᵀ智",
+      "old_row": {
+        "root": "teozof",
+        "kanji": "神智",
+        "id": "",
+        "id_super": "",
+        "disp": "神智",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "神智"
+      },
+      "new_row": {
+        "root": "teozof",
+        "kanji": "神ᵀ智",
+        "id": "",
+        "id_super": "",
+        "disp": "神ᵀ智",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "神ᵀ智"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dakriocist",
+      "old_k": "泪囊",
+      "new_k": "泪囊ᶜ",
+      "old_disp": "泪囊",
+      "new_disp": "泪囊ᶜ",
+      "old_row": {
+        "root": "dakriocist",
+        "kanji": "泪囊",
+        "id": "",
+        "id_super": "",
+        "disp": "泪囊",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "泪囊"
+      },
+      "new_row": {
+        "root": "dakriocist",
+        "kanji": "泪囊ᶜ",
+        "id": "",
+        "id_super": "",
+        "disp": "泪囊ᶜ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "泪囊ᶜ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dakriocistit",
+      "old_k": "泪囊炎ᵀ",
+      "new_k": "泪囊ᶜ炎ᵀ",
+      "old_disp": "泪囊炎ᵀ",
+      "new_disp": "泪囊ᶜ炎ᵀ",
+      "old_row": {
+        "root": "dakriocistit",
+        "kanji": "泪囊炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "泪囊炎ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "泪囊炎ᵀ"
+      },
+      "new_row": {
+        "root": "dakriocistit",
+        "kanji": "泪囊ᶜ炎ᵀ",
+        "id": "",
+        "id_super": "",
+        "disp": "泪囊ᶜ炎ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "泪囊ᶜ炎ᵀ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "telefoni",
+      "old_k": "远声",
+      "new_k": "远声ᶠᴼi",
+      "old_disp": "远声",
+      "new_disp": "远声ᶠᴼi",
+      "old_row": {
+        "root": "telefoni",
+        "kanji": "远声",
+        "id": "",
+        "id_super": "",
+        "disp": "远声",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远声"
+      },
+      "new_row": {
+        "root": "telefoni",
+        "kanji": "远声ᶠᴼi",
+        "id": "",
+        "id_super": "",
+        "disp": "远声ᶠᴼi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "远声ᶠᴼi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dodekafoni",
+      "old_k": "十二声",
+      "new_k": "十二声ᶠᴼi",
+      "old_disp": "十二声",
+      "new_disp": "十二声ᶠᴼi",
+      "old_row": {
+        "root": "dodekafoni",
+        "kanji": "十二声",
+        "id": "",
+        "id_super": "",
+        "disp": "十二声",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十二声"
+      },
+      "new_row": {
+        "root": "dodekafoni",
+        "kanji": "十二声ᶠᴼi",
+        "id": "",
+        "id_super": "",
+        "disp": "十二声ᶠᴼi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十二声ᶠᴼi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "bibliofili",
+      "old_k": "经爱",
+      "new_k": "经爱ᶠi",
+      "old_disp": "经爱",
+      "new_disp": "经爱ᶠi",
+      "old_row": {
+        "root": "bibliofili",
+        "kanji": "经爱",
+        "id": "",
+        "id_super": "",
+        "disp": "经爱",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "经爱"
+      },
+      "new_row": {
+        "root": "bibliofili",
+        "kanji": "经爱ᶠi",
+        "id": "",
+        "id_super": "",
+        "disp": "经爱ᶠi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "经爱ᶠi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "organizaci",
+      "old_k": "器化",
+      "new_k": "器ᴼ化",
+      "old_disp": "器化",
+      "new_disp": "器ᴼ化",
+      "old_row": {
+        "root": "organizaci",
+        "kanji": "器化",
+        "id": "",
+        "id_super": "",
+        "disp": "器化",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "器化"
+      },
+      "new_row": {
+        "root": "organizaci",
+        "kanji": "器ᴼ化",
+        "id": "",
+        "id_super": "",
+        "disp": "器ᴼ化",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "器ᴼ化"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dikro",
+      "old_k": "二色",
+      "new_k": "二ᴰᴵ色",
+      "old_disp": "二色",
+      "new_disp": "二ᴰᴵ色",
+      "old_row": {
+        "root": "dikro",
+        "kanji": "二色",
+        "id": "",
+        "id_super": "",
+        "disp": "二色",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "二色"
+      },
+      "new_row": {
+        "root": "dikro",
+        "kanji": "二ᴰᴵ色",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴰᴵ色",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "二ᴰᴵ色"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "polikro",
+      "old_k": "多色",
+      "new_k": "多ᴾ色",
+      "old_disp": "多色ᴾᴼ",
+      "new_disp": "多ᴾ色",
+      "old_row": {
+        "root": "polikro",
+        "kanji": "多色",
+        "id": "po",
+        "id_super": "ᴾᴼ",
+        "disp": "多色ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多色"
+      },
+      "new_row": {
+        "root": "polikro",
+        "kanji": "多ᴾ色",
+        "id": "",
+        "id_super": "",
+        "disp": "多ᴾ色",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "多ᴾ色"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "iktiosau^r",
+      "old_k": "鱼龙",
+      "new_k": "鱼ᴵᴷ龙",
+      "old_disp": "鱼龙",
+      "new_disp": "鱼ᴵᴷ龙",
+      "old_row": {
+        "root": "iktiosau^r",
+        "kanji": "鱼龙",
+        "id": "",
+        "id_super": "",
+        "disp": "鱼龙",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "鱼龙"
+      },
+      "new_row": {
+        "root": "iktiosau^r",
+        "kanji": "鱼ᴵᴷ龙",
+        "id": "",
+        "id_super": "",
+        "disp": "鱼ᴵᴷ龙",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "鱼ᴵᴷ龙"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ih^tiosau^r",
+      "old_k": "鱼龙",
+      "new_k": "鱼ᴵᴴ̂龙",
+      "old_disp": "鱼龙ᴵᴴ̂",
+      "new_disp": "鱼ᴵᴴ̂龙",
+      "old_row": {
+        "root": "ih^tiosau^r",
+        "kanji": "鱼龙",
+        "id": "iĥ",
+        "id_super": "ᴵᴴ̂",
+        "disp": "鱼龙ᴵᴴ̂",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼龙"
+      },
+      "new_row": {
+        "root": "ih^tiosau^r",
+        "kanji": "鱼ᴵᴴ̂龙",
+        "id": "",
+        "id_super": "",
+        "disp": "鱼ᴵᴴ̂龙",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼ᴵᴴ̂龙"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dekalog",
+      "old_k": "十ᴰᴬ戒ᴸ",
+      "new_k": "十ᴰᴬ戒",
+      "old_disp": "十ᴰᴬ戒ᴸ",
+      "new_disp": "十ᴰᴬ戒",
+      "old_row": {
+        "root": "dekalog",
+        "kanji": "十ᴰᴬ戒ᴸ",
+        "id": "",
+        "id_super": "",
+        "disp": "十ᴰᴬ戒ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十ᴰᴬ戒ᴸ"
+      },
+      "new_row": {
+        "root": "dekalog",
+        "kanji": "十ᴰᴬ戒",
+        "id": "",
+        "id_super": "",
+        "disp": "十ᴰᴬ戒",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "十ᴰᴬ戒"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "anastigmat",
+    "mikoriz",
+    "psikiatr",
+    "psikiatri",
+    "teozof",
+    "dakriocist",
+    "dakriocistit",
+    "telefoni",
+    "dodekafoni",
+    "bibliofili",
+    "organizaci",
+    "dikro",
+    "polikro",
+    "iktiosau^r",
+    "ih^tiosau^r",
+    "dekalog"
+  ],
+  "identifier_only_roots": [
+    "anastigmat",
+    "mikoriz",
+    "psikiatr",
+    "teozof",
+    "dakriocist",
+    "dakriocistit",
+    "organizaci",
+    "dikro",
+    "polikro",
+    "iktiosau^r",
+    "ih^tiosau^r",
+    "dekalog"
+  ],
+  "literal_i_roots": [
+    "psikiatri",
+    "telefoni",
+    "dodekafoni",
+    "bibliofili"
+  ],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "anastigmat": {
+      "root": "anastigmat",
+      "k": "无ᴬ散光",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "22",
+      "lat": "10",
+      "E": "0.455",
+      "D": "22",
+      "P": "0.965"
+    },
+    "mikoriz": {
+      "root": "mikoriz",
+      "k": "菌ᴹ根ᴿᶻ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "21",
+      "lat": "7",
+      "E": "0.3333",
+      "D": "21",
+      "P": "1.307"
+    },
+    "psikiatr": {
+      "root": "psikiatr",
+      "k": "心ᴾˢ医",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.727",
+      "D": "11",
+      "P": "-0.2"
+    },
+    "psikiatri": {
+      "root": "psikiatri",
+      "k": "心ᴾˢ医i",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "11",
+      "lat": "9",
+      "E": "0.818",
+      "D": "11",
+      "P": "-0.532"
+    },
+    "teozof": {
+      "root": "teozof",
+      "k": "神ᵀ智",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "21",
+      "lat": "6",
+      "E": "0.286",
+      "D": "21",
+      "P": "-0.2"
+    },
+    "dakriocist": {
+      "root": "dakriocist",
+      "k": "泪囊ᶜ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "30",
+      "lat": "10",
+      "E": "0.333",
+      "D": "30",
+      "P": "1.801"
+    },
+    "dakriocistit": {
+      "root": "dakriocistit",
+      "k": "泪囊ᶜ炎ᵀ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "12",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "telefoni": {
+      "root": "telefoni",
+      "k": "远声ᶠᴼi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "dodekafoni": {
+      "root": "dodekafoni",
+      "k": "十二声ᶠᴼi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "10",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "bibliofili": {
+      "root": "bibliofili",
+      "k": "经爱ᶠi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "organizaci": {
+      "root": "organizaci",
+      "k": "器ᴼ化",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "20",
+      "lat": "10",
+      "E": "0.5",
+      "D": "20",
+      "P": "5"
+    },
+    "dikro": {
+      "root": "dikro",
+      "k": "二ᴰᴵ色",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "8",
+      "lat": "5",
+      "E": "0.625",
+      "D": "8",
+      "P": "-0.774"
+    },
+    "polikro": {
+      "root": "polikro",
+      "k": "多ᴾ色",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "12",
+      "lat": "7",
+      "E": "0.583",
+      "D": "12",
+      "P": "5"
+    },
+    "iktiosau^r": {
+      "root": "iktiosau^r",
+      "k": "鱼ᴵᴷ龙",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "13",
+      "lat": "9",
+      "E": "0.692",
+      "D": "13",
+      "P": "-0.006"
+    },
+    "ih^tiosau^r": {
+      "root": "ih^tiosau^r",
+      "k": "鱼ᴵᴴ̂龙",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "13",
+      "lat": "9",
+      "E": "0.692",
+      "D": "13",
+      "P": "5"
+    },
+    "dekalog": {
+      "root": "dekalog",
+      "k": "十ᴰᴬ戒",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "7",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "anastigmat": "content",
+    "mikoriz": "piv",
+    "psikiatr": "content",
+    "psikiatri": "content",
+    "teozof": "pejvo",
+    "dakriocist": "content",
+    "dakriocistit": "piv",
+    "telefoni": "piv",
+    "dodekafoni": "piv",
+    "bibliofili": "piv",
+    "organizaci": "piv",
+    "dikro": "content",
+    "polikro": "piv",
+    "iktiosau^r": "content",
+    "ih^tiosau^r": "pejvo",
+    "dekalog": "piv"
+  },
+  "verification_controls": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "metodik": "法ᴹ学ᴵ",
+    "metoksi": "甲ᴹᴱ氧",
+    "etoksi": "乙ᴱᵀ氧",
+    "eritropoezin": "红ᴱ生ᴾ素",
+    "hermafrodit": "两性",
+    "vulkaniz": "硫化",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "pleokro": "多色",
+    "nekr": "死ᴺ",
+    "nekrolog": "死ᴺ志ᴸ",
+    "trigon": "三角ᵀᴿ",
+    "trilobit": "三叶ᴸ虫",
+    "abstin": "戒",
+    "telefon": "远声ᶠᴼ",
+    "dodekafon": "十二声ᶠᴼ",
+    "bibliofil": "经爱ᶠ",
+    "psik": "心ᴾˢ",
+    "miko": "菌ᴹ",
+    "riz": "米ᴿ",
+    "radiofoni": "射ᴿ声ᶠᴼᴿᴵ",
+    "stereofoni": "立体声ᶠᴼˢᴵ"
+  },
+  "explicit_keep": {
+    "pleokro": "多色",
+    "nekrolog": "死ᴺ志ᴸ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "retained_reasons": {
+    "pleokro": "poli の識別子を pleo に持ち込まない。",
+    "nekrolog": "死亡記事や名簿を表す志は記録の意味を担い、十戒だけの戒とは別に扱う。",
+    "trilobit": "この語の虫は it の一般的な意味を表さないので無印を保つ。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "teozof": "神智"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 1688,
+      "learner_rendered_head": "anastigmat/a⟦无散光/a⟧",
+      "academic_rendered_head": "anastigmat/a⟦无散光/a⟧"
+    },
+    {
+      "line": 1689,
+      "learner_rendered_head": "anastigmat/o⟦无散光/o⟧",
+      "academic_rendered_head": "anastigmat/o⟦无散光/o⟧"
+    },
+    {
+      "line": 6101,
+      "learner_rendered_head": "deka/log/o⟦十ᴰᴬ/戒ᴸ/o⟧",
+      "academic_rendered_head": "dekalog/o⟦十ᴰᴬ戒ᴸ/o⟧"
+    },
+    {
+      "line": 14922,
+      "learner_rendered_head": "ih^tio/sau^r/o⟦鱼ᴵᴴ̂/爬虫/o⟧",
+      "academic_rendered_head": "ih^tiosau^r/o⟦鱼龙ᴵᴴ̂/o⟧"
+    },
+    {
+      "line": 14938,
+      "learner_rendered_head": "iktio/sau^r/o⟦鱼ᴵᴷ/爬虫/o⟧",
+      "academic_rendered_head": "iktiosau^r/o⟦鱼龙/o⟧"
+    },
+    {
+      "line": 32576,
+      "learner_rendered_head": "psikiatr/i/a hospital/o⟦心医/i/a 医院/o⟧",
+      "academic_rendered_head": "psikiatr/i/a hospital/o⟦心医/i/a 医院/o⟧"
+    },
+    {
+      "line": 32577,
+      "learner_rendered_head": "psikiatr/i/o⟦心医/i/o⟧",
+      "academic_rendered_head": "psikiatr/i/o⟦心医/i/o⟧"
+    },
+    {
+      "line": 32578,
+      "learner_rendered_head": "psikiatr/o⟦心医/o⟧",
+      "academic_rendered_head": "psikiatr/o⟦心医/o⟧"
+    },
+    {
+      "line": 40309,
+      "learner_rendered_head": "teozof/i/o⟦神智/i/o⟧",
+      "academic_rendered_head": "teozof/i/o⟦神智/i/o⟧"
+    },
+    {
+      "line": 46507,
+      "learner_rendered_head": "dakriocist/o⟦泪囊/o⟧",
+      "academic_rendered_head": "dakriocist/o⟦泪囊/o⟧"
+    },
+    {
+      "line": 46508,
+      "learner_rendered_head": "dakriocist/it/o⟦泪囊/炎ᵀ/o⟧",
+      "academic_rendered_head": "dakriocistit/o⟦泪囊炎ᵀ/o⟧"
+    },
+    {
+      "line": 46745,
+      "learner_rendered_head": "dikro/a⟦二色/a⟧",
+      "academic_rendered_head": "dikro/a⟦二色/a⟧"
+    },
+    {
+      "line": 46746,
+      "learner_rendered_head": "dikro/ec/o⟦二色/性/o⟧",
+      "academic_rendered_head": "dikro/ec/o⟦二色/性/o⟧"
+    },
+    {
+      "line": 46747,
+      "learner_rendered_head": "dikro/ism/o⟦二色/主义/o⟧",
+      "academic_rendered_head": "dikro/ism/o⟦二色/主义/o⟧"
+    },
+    {
+      "line": 49313,
+      "learner_rendered_head": "iktio/sau^r/ul/oj⟦鱼ᴵᴷ/爬虫/者/oj⟧",
+      "academic_rendered_head": "iktiosau^r/ul/oj⟦鱼龙/者/oj⟧"
+    },
+    {
+      "line": 52037,
+      "learner_rendered_head": "mikoriz/o⟦菌根/o⟧",
+      "academic_rendered_head": "mikoriz/o⟦菌根/o⟧"
+    },
+    {
+      "line": 52806,
+      "learner_rendered_head": "organ/iz/aci/o⟦器ᴼ/化/态ᴬ/o⟧",
+      "academic_rendered_head": "organizaci/o⟦器化/o⟧"
+    },
+    {
+      "line": 53658,
+      "learner_rendered_head": "polikro/a⟦多色ᴾᴼ/a⟧",
+      "academic_rendered_head": "polikro/a⟦多色ᴾᴼ/a⟧"
+    },
+    {
+      "line": 53997,
+      "learner_rendered_head": "psikiatr/i/a⟦心医/i/a⟧",
+      "academic_rendered_head": "psikiatr/i/a⟦心医/i/a⟧"
+    },
+    {
+      "line": 56076,
+      "learner_rendered_head": "teozof/o⟦神智/o⟧",
+      "academic_rendered_head": "teozof/o⟦神智/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "既存の構成要素を同じ意味で使うときは、識別子も含めて継承する。三葉虫の虫にあたる語固有の意味や、語全体を訳した場合の漢字には一律に識別子を足さない。逆変換の難しさを理由に表記を制限しない。",
+    "2026年7月26日に確認した fon と i の区切りを踏まえ、今回は両辞書で i を分ける4語に限り、独立登録にも小文字の i を残す。10月17日の一括同期で全体の印が外れた telefoni、dodekafoni、bibliofili と、psikiatri が対象。長い識別子を重ねず、分解時と同じ構成を読み取れるようにする。",
+    "11月の菌根や精神科医、12月の二色・多色、魚竜、十戒の検討で評価された漢字を保ち、上付きの位置と要否を再確認した。"
+  ],
+  "retired_identifiers": {
+    "psikiatri": {
+      "k": "心医",
+      "id": "pi",
+      "band": "pejvo",
+      "F": 3,
+      "P": -0.532
+    },
+    "polikro": {
+      "k": "多色",
+      "id": "po",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "ih^tiosau^r": {
+      "k": "鱼龙",
+      "id": "iĥ",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "无散光": "anastigmat",
+    "菌根": "mikoriz",
+    "心医": "psikiatr",
+    "神智": "teozof",
+    "泪囊": "dakriocist",
+    "泪囊炎ᵀ": "dakriocistit",
+    "远声": "telefoni",
+    "十二声": "dodekafoni",
+    "经爱": "bibliofili",
+    "器化": "organizaci",
+    "二色": "dikro",
+    "鱼龙": "iktiosau^r",
+    "十ᴰᴬ戒ᴸ": "dekalog"
+  },
+  "reverse_compatibility": {
+    "无散光": "anastigmat",
+    "菌根": "mikoriz",
+    "心医": "psikiatr",
+    "心医ᴾᴵ": "psikiatri",
+    "神智": "teozof",
+    "泪囊": "dakriocist",
+    "泪囊炎ᵀ": "dakriocistit",
+    "远声": "telefoni",
+    "十二声": "dodekafoni",
+    "经爱": "bibliofili",
+    "器化": "organizaci",
+    "二色": "dikro",
+    "多色ᴾᴼ": "polikro",
+    "鱼龙": "iktiosau^r",
+    "鱼龙ᴵᴴ̂": "ih^tiosau^r",
+    "十ᴰᴬ戒ᴸ": "dekalog"
+  },
+  "edition_proofs": [
+    {
+      "line": 1688,
+      "learner_rendered_head": "anastigmat/a⟦无ᴬ散光/a⟧",
+      "academic_rendered_head": "anastigmat/a⟦无ᴬ散光/a⟧"
+    },
+    {
+      "line": 1689,
+      "learner_rendered_head": "anastigmat/o⟦无ᴬ散光/o⟧",
+      "academic_rendered_head": "anastigmat/o⟦无ᴬ散光/o⟧"
+    },
+    {
+      "line": 6101,
+      "learner_rendered_head": "deka/log/o⟦十ᴰᴬ/戒/o⟧",
+      "academic_rendered_head": "dekalog/o⟦十ᴰᴬ戒/o⟧"
+    },
+    {
+      "line": 14922,
+      "learner_rendered_head": "ih^tio/sau^r/o⟦鱼ᴵᴴ̂/爬虫/o⟧",
+      "academic_rendered_head": "ih^tiosau^r/o⟦鱼ᴵᴴ̂龙/o⟧"
+    },
+    {
+      "line": 14938,
+      "learner_rendered_head": "iktio/sau^r/o⟦鱼ᴵᴷ/爬虫/o⟧",
+      "academic_rendered_head": "iktiosau^r/o⟦鱼ᴵᴷ龙/o⟧"
+    },
+    {
+      "line": 32576,
+      "learner_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾˢ医/i/a 医院/o⟧",
+      "academic_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾˢ医/i/a 医院/o⟧"
+    },
+    {
+      "line": 32577,
+      "learner_rendered_head": "psikiatr/i/o⟦心ᴾˢ医/i/o⟧",
+      "academic_rendered_head": "psikiatr/i/o⟦心ᴾˢ医/i/o⟧"
+    },
+    {
+      "line": 32578,
+      "learner_rendered_head": "psikiatr/o⟦心ᴾˢ医/o⟧",
+      "academic_rendered_head": "psikiatr/o⟦心ᴾˢ医/o⟧"
+    },
+    {
+      "line": 40309,
+      "learner_rendered_head": "teozof/i/o⟦神ᵀ智/i/o⟧",
+      "academic_rendered_head": "teozof/i/o⟦神ᵀ智/i/o⟧"
+    },
+    {
+      "line": 46507,
+      "learner_rendered_head": "dakriocist/o⟦泪囊ᶜ/o⟧",
+      "academic_rendered_head": "dakriocist/o⟦泪囊ᶜ/o⟧"
+    },
+    {
+      "line": 46508,
+      "learner_rendered_head": "dakriocist/it/o⟦泪囊ᶜ/炎ᵀ/o⟧",
+      "academic_rendered_head": "dakriocistit/o⟦泪囊ᶜ炎ᵀ/o⟧"
+    },
+    {
+      "line": 46745,
+      "learner_rendered_head": "dikro/a⟦二ᴰᴵ色/a⟧",
+      "academic_rendered_head": "dikro/a⟦二ᴰᴵ色/a⟧"
+    },
+    {
+      "line": 46746,
+      "learner_rendered_head": "dikro/ec/o⟦二ᴰᴵ色/性/o⟧",
+      "academic_rendered_head": "dikro/ec/o⟦二ᴰᴵ色/性/o⟧"
+    },
+    {
+      "line": 46747,
+      "learner_rendered_head": "dikro/ism/o⟦二ᴰᴵ色/主义/o⟧",
+      "academic_rendered_head": "dikro/ism/o⟦二ᴰᴵ色/主义/o⟧"
+    },
+    {
+      "line": 49313,
+      "learner_rendered_head": "iktio/sau^r/ul/oj⟦鱼ᴵᴷ/爬虫/者/oj⟧",
+      "academic_rendered_head": "iktiosau^r/ul/oj⟦鱼ᴵᴷ龙/者/oj⟧"
+    },
+    {
+      "line": 52037,
+      "learner_rendered_head": "mikoriz/o⟦菌ᴹ根ᴿᶻ/o⟧",
+      "academic_rendered_head": "mikoriz/o⟦菌ᴹ根ᴿᶻ/o⟧"
+    },
+    {
+      "line": 52806,
+      "learner_rendered_head": "organ/iz/aci/o⟦器ᴼ/化/态ᴬ/o⟧",
+      "academic_rendered_head": "organizaci/o⟦器ᴼ化/o⟧"
+    },
+    {
+      "line": 53658,
+      "learner_rendered_head": "polikro/a⟦多ᴾ色/a⟧",
+      "academic_rendered_head": "polikro/a⟦多ᴾ色/a⟧"
+    },
+    {
+      "line": 53997,
+      "learner_rendered_head": "psikiatr/i/a⟦心ᴾˢ医/i/a⟧",
+      "academic_rendered_head": "psikiatr/i/a⟦心ᴾˢ医/i/a⟧"
+    },
+    {
+      "line": 56076,
+      "learner_rendered_head": "teozof/o⟦神ᵀ智/o⟧",
+      "academic_rendered_head": "teozof/o⟦神ᵀ智/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "anastigmat": "非点収差を補正したレンズ。否定の an は anestez と同じ无ᴬ、astigmat は散光。所属を表す an の员とは区別する。",
+    "mikoriz": "菌根。菌類の miko は菌ᴹ、植物の根を意味する riz は rizomorf や rizopod と同じ根ᴿᶻ。米を意味する riz＝米ᴿとは区別する。",
+    "psikiatr": "精神科医。精神を示す psik は心理学の psikologi と同じ心ᴾˢを用いる。医は医師であることを示す語固有の字で、pediatr と同様に無印とする。",
+    "psikiatri": "精神医学。psikiatr の心ᴾˢ医に、両版で分けていた小文字の i を残す。医の後に語根全体の上付き文字を重ねる必要がなくなる。",
+    "teozof": "11月13日の神智の維持判断は二字とも保ち、神の印を戻す。神智学の信奉者。神を示す te は teolog・teokrat と同じ神ᵀ。知恵に当たる智には新たな印を付けない。",
+    "dakriocist": "涙嚢。泪は涙、医学用の cist は胆嚢炎の kolecistit と同じ囊ᶜ。植物名の cist とは区別する。",
+    "dakriocistit": "涙嚢炎。dakriocist の泪囊ᶜに、炎症を表す it の炎ᵀを添える。学習者版での分解と学術版の一語根の区別を保つ。",
+    "telefoni": "電話通信。telefon の远声ᶠᴼを継承し、小文字の i を残す。動詞の不定形 telefoni と同じ形で書ける。音声に当たる fon を無線電話の foni と混同しない。",
+    "dodekafoni": "十二音技法。dodekafon の十二声ᶠᴼと i を組み合わせる。音を表す fon の識別子を保って長い上付き文字の連続を避ける。",
+    "bibliofili": "愛書趣味。bibliofil の经爱ᶠに i を添える。学習者版で語中の連結母音 o を示す既存の分解も保つ。",
+    "organizaci": "組織。organ の器ᴼと iz の化だけを使い、二字にとどめる既存の判断を守る。学習者版の aci を含む分解はそのまま残す。",
+    "dikro": "二色性。数を表す di の二ᴰᴵに色を合わせる。kro は彩色の kromi とは異なるので色は無印とする。",
+    "polikro": "多色性。poli の多ᴾに色を合わせる。pleokro の多色と区別できるため、従来の語根全体の印は付けない。",
+    "iktiosau^r": "魚竜。魚を表す iktio は iktiolog と同じ鱼ᴵᴷ。龙は魚竜という既成名を生かした語固有の字なので無印とする。学習者版の爬虫も保つ。",
+    "ih^tiosau^r": "魚竜の異綴り。iĥtio は iĥtiolog と同じ鱼ᴵᴴ̂を引き継ぐ。魚の位置で異綴りを区別できるので、語根末尾の印は付けない。",
+    "dekalog": "十戒。deka の十ᴰᴬは数を表す。語源は「十の言葉」で、戒はこの語の既成名称に合わせた訳であるため無印にする。log の他の用法と abstin の戒を保つ。"
+  },
+  "references": {
+    "前回の識別子継承9語根": "_inherit9_20261228.json",
+    "メトキシ基など6語根の判断": "_heir_20261227.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_inherit9_20261228.json": "7ddcad1635a516a3d81eda19580b94a3873d3defd3b6799acbf074b3e8a4750a",
+    "_diil_20261228.json": "bc19f52494cb5594135848b9fbdbed4fd4a6409ecc1715b34fa757d02d2f5bf2"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "chemistry": {},
+  "previously_deferred": {}
+}

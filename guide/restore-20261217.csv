@@ -108,6 +108,7 @@ endokrinologi,内分泌学ᴸᴳ,0
 provirus,前ᴾᴼ毒ⱽᴿ,0
 prostatektomi,前列腺除ᴱᴷ,0
 dekapod,十ᴰᴬ足ᴾᴼ,0
+dodekafoni,十二声ᶠᴼi,0
 duodenit,十二指肠炎ᵀ,0
 kilopod,千ᴷᴵ足ᴾᴼ,0
 manometr,压ᴹᴺo计ᴹ,0
@@ -466,6 +467,7 @@ kardioid,心ᴷᴰ似ᴼ,0
 kardiolog,心ᴷᴰ学家,0
 kardiopati,心ᴷᴰ病ᴾ,0
 kardiograf,心ᴷᴰ记ᴳ,0
+psikiatri,心ᴾˢ医i,0
 psikolog,心ᴾˢ学家,0
 psikopati,心ᴾˢ病ᴾ,0
 psikoz,心ᴾˢ症ᴼ,0
@@ -560,6 +562,7 @@ hidrosulfit,水ᴴ硫盐ᴵ,0
 hidrometri,水ᴴ计ᴹᵀ,0
 sedimentologi,沉ˢ学ᴸᴳ,0
 metodologi,法ᴹ学ᴸᴳ,0
+dakriocistit,泪囊ᶜ炎ᵀ,0
 speleolog,洞ˢᴾ学家,0
 reologi,流ᴿ学ᴸᴳ,0
 eĥin,海胆ᴱᴴ̂,0
@@ -764,6 +767,7 @@ rutozid,草ᴿ糖ᴼ子,0
 farmakologi,药ᶠ学ᴸᴳ,0
 bakteriologi,菌ᴮ学ᴸᴳ,0
 mikologi,菌ᴹ学ᴸᴳ,0
+mikoriz,菌ᴹ根ᴿᶻ,0
 uveit,葡萄膜炎ᵀ,0
 indigozid,蓝ᴵ糖ᴼ子,0
 bangific,藻ᴮ藻ᶠᶜ,0
@@ -801,6 +805,7 @@ metastaz,超ᴹ滞ˢᶻ,0
 hiperestezi,超感ᴱᴴᴵ,0
 taksimetr,车ᵀᴷ计ᴹ,0
 kondrom,软骨ᴷᴺ瘤,0
+telefoni,远声ᶠᴼi,0
 teleaŭtograf,远自ᴬ记ᴳ,0
 diktafon,述ᴰ声ᶠᴼ,0
 adaptometri,适ᴬ测ᴹᵀ,0
@@ -850,6 +855,7 @@ hipsogram,高ᴴ图ᴳᴹ,0
 hipsometri,高ᴴ测ᴹᵀ,0
 hipsometri,高ᴴ计ᴹᵀ,0
 altimetr,高计ᴹᴬᴵ,0
+iĥtiosaŭr,鱼ᴵᴴ̂龙,0
 iktiolog,鱼ᴵᴷ学家,0
 iĥtiosaŭr,鱼龙ᴵᴴ̂,0
 ornitologi,鸟ᴼ学ᴸᴳ,0
@@ -885,6 +891,7 @@ biceps,二ᴮ头肌,0
 bigami,二ᴮ配ᴳ,0
 bimetal,二ᴮ金ᴹ,0
 dipter,二ᴰᴵ翅,0
+dikro,二ᴰᴵ色,0
 hiponim,亚名ᴺᴵ,0
 hipostaz,亚滞ˢᶻ,0
 meten,亚甲ᴹᴺ,0
@@ -948,6 +955,7 @@ mobiliz,动ᴹᴮ化,0
 ĥemi,化学ᴴ̂,0
 dekagram,十ᴰᴬ克,0
 dekalitr,十ᴰᴬ升,0
+dekalog,十ᴰᴬ戒,0
 dekametr,十ᴰᴬ米,0
 duoden,十二指肠,0
 dodekaedr,十二面ᴱ,0
@@ -1130,6 +1138,7 @@ mikrolit,微石ᴸᵀ,0
 mikrokok,微菌ᴷᴷ,0
 mikrobreĉi,微角砾岩,0
 mikroskop,微镜ˢᴷ,0
+psikiatr,心ᴾˢ医,0
 psikiatri,心医ᴾᴵ,0
 seksolog,性ˢ学家,0
 venere,性病ⱽᴱ,0
@@ -1189,6 +1198,7 @@ analfabet,无ᴬ字ᴬ,0
 amorf,无ᴬ形ᴹ,0
 agrafi,无ᴬ志ᴳ,0
 anestez,无ᴬ感ᴱ,0
+anastigmat,无ᴬ散光,0
 anhidr,无ᴬ水ᴴ,0
 apetal,无ᴬ瓣ᴾ,0
 aseps,无ᴬ腐ˢ,0
@@ -1492,6 +1502,7 @@ histolog,织ᴴ学家,0
 histogenez,织ᴴ源ᴳ,0
 finiŝ,终ᶠˢ̂,0
 ekonomik,经济ᴱᴷ,0
+bibliofili,经爱ᶠi,0
 tuberkuloz,结ᵀ症ᴼ,0
 ftizolog,结核学家,0
 kojlostomi,结肠漏ˢ,0
@@ -1835,6 +1846,7 @@ seriol,鱼ˢᴱᴿ,0
 arkiteŭt,鱼ᴬᴿᴷ,0
 anĉov,鱼ᴬᶜ̂,0
 iĥtio,鱼ᴵᴴ̂,0
+iktiosaŭr,鱼ᴵᴷ龙,0
 leŭcisk,鱼ᴸᵁ̆,0
 merluĉ,鱼ᴹᶜ̂,0
 perĉ,鱼ᴾᶜ̂,0
@@ -2260,6 +2272,7 @@ anhel,喘ᴬᴺ,0
 erupt,喷ᴱᵀ,0
 metonimi,喻ᴹᴺ,0
 ŝuŝ,嘶ˢ̂,0
+organizaci,器ᴼ化,0
 cisticerk,囊尾虫,0
 kvaternar,四ᴷᵀ,0
 aglomer,团ᴬᴸ,0
@@ -2330,6 +2343,7 @@ ksen,外ᴷˢ,0
 plur,多ᴾᴿ,0
 politeknik,多ᴾ技,0
 polipter,多ᴾ翅,0
+polikro,多ᴾ色,0
 poliklinik,多ᴾ诊,0
 piment,多香果,0
 violonĉel,大提琴,0
@@ -2994,6 +3008,7 @@ metodik,法ᴹᴷ,0
 blaz,泡ᴮᴸ,0
 ondometr,波计ᴹ,0
 ŝlim,泥ˢ̂,0
+dakriocist,泪囊ᶜ,0
 jalap,泻块根,0
 oceanolog,洋学家,0
 oceanografi,洋志ᴳ,0
@@ -3260,6 +3275,7 @@ societ,社ˢᵀ,0
 sociolog,社学家,0
 atavism,祖主义,0
 teist,神ᵀ家,0
+teozof,神ᵀ智,0
 deism,神主义,0
 deist,神家ᴰ,0
 mitomani,神话狂,0

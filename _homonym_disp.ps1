@@ -59,6 +59,7 @@ Get-Content "$dir\_homonym.tsv" -Encoding UTF8 | Select-Object -Skip 1 | ForEach
   # Keep previous seats allocated. Only these fixed lexical translations omit marks in their approved heads.
   if($seg -ceq 'herm' -and $type -ceq 'sep' -and $ov -ceq '两' -and $disc -ceq 'herm/afrodit/a,herm/afrodit/ec/o,herm/afrodit/o,herm/afrodit/flor/a,pseu^do/herm/afrodit/ec/o'){ $d=$ov }
   if($seg -ceq 'afrodit' -and $type -ceq 'sep' -and $ov -ceq '性' -and $disc -ceq 'herm/afrodit/a,herm/afrodit/ec/o,herm/afrodit/o,herm/afrodit/flor/a,pseu^do/herm/afrodit/ec/o'){ $d=$ov }
+  if($seg -ceq 'log' -and $type -ceq 'sep' -and $ov -ceq '戒' -and $disc -ceq 'deka/log/o'){ $d=$ov }
   if($seg -ceq 'vulkan' -and $type -ceq 'sep' -and $ov -ceq '硫' -and $disc -ceq 'vulkan/iz/i,vulkan/iz/o,vulkan/iz/il/o'){ $d=$ov }
   # 数字idガード(2026-07-16 監査是正): sep/comb は注入されるため数字禁止=throw。amb は注入非適用(記録のみ)ゆえ数字許容(po→草ᴾᴼ2 が実例)
   if($type -ne 'amb' -and $id -match '[0-9]'){ throw ("[識別子=数字禁止] 注入対象の homonym override に数字id: type="+$type+" seg="+$seg+" 漢字="+$ov+" id="+$id+" — sep/comb は注入されるため数字添字不可(エラー停止)。amb のみ許容") }
