@@ -4258,12 +4258,6 @@
   patron         保ᴾ         F=6     basic   
   kau^ci         保ᴷ         F=2     pejvo   
 
-【法】 4件
-  jur            法          F=19    basic   
-  metod          法ᴹ         F=17    basic   
-  rimed          法ᴿ         F=14    basic   
-  metodik        法ᴹᴷ        F=2     pejvo   
-
 【胞】 4件
   ĉel            胞          F=47    basic   
   celul          胞ᶜ         F=2     pejvo   
@@ -5821,6 +5815,11 @@
   tomb           墓          F=17    basic   
   katakomb       墓ᴷ         F=1     pejvo   
   nekropol       墓ᴺ         F=1     pejvo   
+
+【法】 3件
+  jur            法          F=19    basic   
+  metod          法ᴹ         F=17    basic   
+  rimed          法ᴿ         F=14    basic   
 
 【牧草】 3件
   gres           牧草         F=3     pejvo   

@@ -1,0 +1,521 @@
+{
+  "release": "heir-20261227",
+  "approval": "成分の印を引き継ぐ場合と語全体を訳す場合",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-27",
+  "changes": [
+    {
+      "root": "metodik",
+      "old_k": "法",
+      "new_k": "法ᴹ学ᴵ",
+      "old_disp": "法ᴹᴷ",
+      "new_disp": "法ᴹ学ᴵ",
+      "old_row": {
+        "root": "metodik",
+        "kanji": "法",
+        "id": "mk",
+        "id_super": "ᴹᴷ",
+        "disp": "法ᴹᴷ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "法"
+      },
+      "new_row": {
+        "root": "metodik",
+        "kanji": "法ᴹ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "法ᴹ学ᴵ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "法ᴹ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "metoksi",
+      "old_k": "甲氧",
+      "new_k": "甲ᴹᴱ氧",
+      "old_disp": "甲氧",
+      "new_disp": "甲ᴹᴱ氧",
+      "old_row": {
+        "root": "metoksi",
+        "kanji": "甲氧",
+        "id": "",
+        "id_super": "",
+        "disp": "甲氧",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "甲氧"
+      },
+      "new_row": {
+        "root": "metoksi",
+        "kanji": "甲ᴹᴱ氧",
+        "id": "",
+        "id_super": "",
+        "disp": "甲ᴹᴱ氧",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "甲ᴹᴱ氧"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "etoksi",
+      "old_k": "乙氧",
+      "new_k": "乙ᴱᵀ氧",
+      "old_disp": "乙氧",
+      "new_disp": "乙ᴱᵀ氧",
+      "old_row": {
+        "root": "etoksi",
+        "kanji": "乙氧",
+        "id": "",
+        "id_super": "",
+        "disp": "乙氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "乙氧"
+      },
+      "new_row": {
+        "root": "etoksi",
+        "kanji": "乙ᴱᵀ氧",
+        "id": "",
+        "id_super": "",
+        "disp": "乙ᴱᵀ氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "乙ᴱᵀ氧"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "eritropoezin",
+      "old_k": "红生素",
+      "new_k": "红ᴱ生ᴾ素",
+      "old_disp": "红生素",
+      "new_disp": "红ᴱ生ᴾ素",
+      "old_row": {
+        "root": "eritropoezin",
+        "kanji": "红生素",
+        "id": "",
+        "id_super": "",
+        "disp": "红生素",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "红生素"
+      },
+      "new_row": {
+        "root": "eritropoezin",
+        "kanji": "红ᴱ生ᴾ素",
+        "id": "",
+        "id_super": "",
+        "disp": "红ᴱ生ᴾ素",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "红ᴱ生ᴾ素"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hermafrodit",
+      "old_k": "两ᴴ性ᴬᶠ",
+      "new_k": "两性",
+      "old_disp": "两ᴴ性ᴬᶠ",
+      "new_disp": "两性",
+      "old_row": {
+        "root": "hermafrodit",
+        "kanji": "两ᴴ性ᴬᶠ",
+        "id": "",
+        "id_super": "",
+        "disp": "两ᴴ性ᴬᶠ",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "两ᴴ性ᴬᶠ"
+      },
+      "new_row": {
+        "root": "hermafrodit",
+        "kanji": "两性",
+        "id": "",
+        "id_super": "",
+        "disp": "两性",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "两性"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "vulkaniz",
+      "old_k": "硫ⱽ化",
+      "new_k": "硫化",
+      "old_disp": "硫ⱽ化",
+      "new_disp": "硫化",
+      "old_row": {
+        "root": "vulkaniz",
+        "kanji": "硫ⱽ化",
+        "id": "",
+        "id_super": "",
+        "disp": "硫ⱽ化",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "硫ⱽ化"
+      },
+      "new_row": {
+        "root": "vulkaniz",
+        "kanji": "硫化",
+        "id": "",
+        "id_super": "",
+        "disp": "硫化",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "硫化"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "metodik",
+    "metoksi",
+    "etoksi",
+    "eritropoezin",
+    "hermafrodit",
+    "vulkaniz"
+  ],
+  "identifier_only_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "metodik": {
+      "root": "metodik",
+      "k": "法ᴹ学ᴵ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "16",
+      "lat": "7",
+      "E": "0.4375",
+      "D": "16",
+      "P": "0.370"
+    },
+    "metoksi": {
+      "root": "metoksi",
+      "k": "甲ᴹᴱ氧",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "15",
+      "lat": "7",
+      "E": "0.467",
+      "D": "15",
+      "P": "0.261"
+    },
+    "etoksi": {
+      "root": "etoksi",
+      "k": "乙ᴱᵀ氧",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "eritropoezin": {
+      "root": "eritropoezin",
+      "k": "红ᴱ生ᴾ素",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "12",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "hermafrodit": {
+      "root": "hermafrodit",
+      "k": "两性",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "15",
+      "lat": "11",
+      "E": "0.733",
+      "D": "15",
+      "P": "-0.512"
+    },
+    "vulkaniz": {
+      "root": "vulkaniz",
+      "k": "硫化",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "metodik": "content",
+    "metoksi": "content",
+    "etoksi": "piv",
+    "eritropoezin": "piv",
+    "hermafrodit": "pejvo",
+    "vulkaniz": "piv"
+  },
+  "verification_controls": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "heteronomi": "他律ᴺ",
+    "notakant": "背刺ᴬ",
+    "gau^r": "牛ᴳ",
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "eritropoez": "红ᴱ生ᴾ",
+    "oksi": "氧",
+    "sulf": "硫",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "di": "神",
+    "il": "具",
+    "etil": "乙",
+    "propil": "丙",
+    "metil": "甲ᴹ",
+    "ambaŭ": "两",
+    "seks": "性ˢ"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 14258,
+      "learner_rendered_head": "herm/afrodit/a⟦两ᴴ/性ᴬᶠ/a⟧",
+      "academic_rendered_head": "hermafrodit/a⟦两ᴴ性ᴬᶠ/a⟧"
+    },
+    {
+      "line": 14259,
+      "learner_rendered_head": "herm/afrodit/ec/o⟦两ᴴ/性ᴬᶠ/性/o⟧",
+      "academic_rendered_head": "hermafrodit/ec/o⟦两ᴴ性ᴬᶠ/性/o⟧"
+    },
+    {
+      "line": 14260,
+      "learner_rendered_head": "herm/afrodit/o⟦两ᴴ/性ᴬᶠ/o⟧",
+      "academic_rendered_head": "hermafrodit/o⟦两ᴴ性ᴬᶠ/o⟧"
+    },
+    {
+      "line": 43954,
+      "learner_rendered_head": "vulkan/iz/i⟦硫ⱽ/化/i⟧",
+      "academic_rendered_head": "vulkaniz/i⟦硫ⱽ化/i⟧"
+    },
+    {
+      "line": 43955,
+      "learner_rendered_head": "vulkan/iz/il/o⟦硫ⱽ/化/具/o⟧",
+      "academic_rendered_head": "vulkaniz/il/o⟦硫ⱽ化/具/o⟧"
+    },
+    {
+      "line": 43956,
+      "learner_rendered_head": "vulkan/iz/o⟦硫ⱽ/化/o⟧",
+      "academic_rendered_head": "vulkaniz/o⟦硫ⱽ化/o⟧"
+    },
+    {
+      "line": 47379,
+      "learner_rendered_head": "eritr/o/poez/in/o⟦红ᴱ/o/生ᴾ/in/o⟧",
+      "academic_rendered_head": "eritropoezin/o⟦红生素/o⟧"
+    },
+    {
+      "line": 47455,
+      "learner_rendered_head": "et/oksi/o⟦乙ᴱᵀ/氧/o⟧",
+      "academic_rendered_head": "etoksi/o⟦乙氧/o⟧"
+    },
+    {
+      "line": 48887,
+      "learner_rendered_head": "herm/afrodit/flor/a⟦两ᴴ/性ᴬᶠ/花/a⟧",
+      "academic_rendered_head": "hermafrodit/flor/a⟦两ᴴ性ᴬᶠ/花/a⟧"
+    },
+    {
+      "line": 51944,
+      "learner_rendered_head": "met/oksi/o⟦甲ᴹᴱ/氧/o⟧",
+      "academic_rendered_head": "metoksi/o⟦甲氧/o⟧"
+    },
+    {
+      "line": 58955,
+      "learner_rendered_head": "pseu^do/herm/afrodit/ec/o⟦伪ᴾ/两ᴴ/性ᴬᶠ/性/o⟧",
+      "academic_rendered_head": "pseu^do/hermafrodit/ec/o⟦伪ᴾ/两ᴴ性ᴬᶠ/性/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "硫化o": {
+      "current": "vulkanizo",
+      "fixed": "sulfido"
+    }
+  },
+  "decision_history": [
+    "同じ漢字を同じ意味で引き継ぐ成分の識別子は保つ。語全体を訳すために便宜上対応させた字には、その語だけの印を足さない。",
+    "慣用的な訳語である两性と硫化では学習者版の分節を保ったまま、当該8見出しの印も取り除く。"
+  ],
+  "retired_identifiers": {
+    "metodik": {
+      "k": "法",
+      "id": "mk",
+      "band": "pejvo",
+      "F": 2,
+      "P": -0.561
+    }
+  },
+  "retired_whole_displays": {
+    "甲氧": "metoksi",
+    "乙氧": "etoksi",
+    "红生素": "eritropoezin",
+    "两ᴴ性ᴬᶠ": "hermafrodit",
+    "硫ⱽ化": "vulkaniz"
+  },
+  "reverse_compatibility": {
+    "法ᴹᴷ": "metodik",
+    "甲氧": "metoksi",
+    "乙氧": "etoksi",
+    "红生素": "eritropoezin",
+    "两ᴴ性ᴬᶠ": "hermafrodit",
+    "硫ⱽ化": "vulkaniz"
+  },
+  "edition_proofs": [
+    {
+      "line": 14258,
+      "learner_rendered_head": "herm/afrodit/a⟦两/性/a⟧",
+      "academic_rendered_head": "hermafrodit/a⟦两性/a⟧"
+    },
+    {
+      "line": 14259,
+      "learner_rendered_head": "herm/afrodit/ec/o⟦两/性/性/o⟧",
+      "academic_rendered_head": "hermafrodit/ec/o⟦两性/性/o⟧"
+    },
+    {
+      "line": 14260,
+      "learner_rendered_head": "herm/afrodit/o⟦两/性/o⟧",
+      "academic_rendered_head": "hermafrodit/o⟦两性/o⟧"
+    },
+    {
+      "line": 43954,
+      "learner_rendered_head": "vulkan/iz/i⟦硫/化/i⟧",
+      "academic_rendered_head": "vulkaniz/i⟦硫化/i⟧"
+    },
+    {
+      "line": 43955,
+      "learner_rendered_head": "vulkan/iz/il/o⟦硫/化/具/o⟧",
+      "academic_rendered_head": "vulkaniz/il/o⟦硫化/具/o⟧"
+    },
+    {
+      "line": 43956,
+      "learner_rendered_head": "vulkan/iz/o⟦硫/化/o⟧",
+      "academic_rendered_head": "vulkaniz/o⟦硫化/o⟧"
+    },
+    {
+      "line": 47379,
+      "learner_rendered_head": "eritr/o/poez/in/o⟦红ᴱ/o/生ᴾ/in/o⟧",
+      "academic_rendered_head": "eritropoezin/o⟦红ᴱ生ᴾ素/o⟧"
+    },
+    {
+      "line": 47455,
+      "learner_rendered_head": "et/oksi/o⟦乙ᴱᵀ/氧/o⟧",
+      "academic_rendered_head": "etoksi/o⟦乙ᴱᵀ氧/o⟧"
+    },
+    {
+      "line": 48887,
+      "learner_rendered_head": "herm/afrodit/flor/a⟦两/性/花/a⟧",
+      "academic_rendered_head": "hermafrodit/flor/a⟦两性/花/a⟧"
+    },
+    {
+      "line": 51944,
+      "learner_rendered_head": "met/oksi/o⟦甲ᴹᴱ/氧/o⟧",
+      "academic_rendered_head": "metoksi/o⟦甲ᴹᴱ氧/o⟧"
+    },
+    {
+      "line": 58955,
+      "learner_rendered_head": "pseu^do/herm/afrodit/ec/o⟦伪ᴾ/两/性/性/o⟧",
+      "academic_rendered_head": "pseu^do/hermafrodit/ec/o⟦伪ᴾ/两性/性/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "metodik": "方法論。metod の法ᴹと学問を表す ik の学ᴵをつなぐ。法ᴹ学ᴵo という従来の学習者版表示を踏襲し、metodologi＝法ᴹ学ᴸᴳと区別する。",
+    "metoksi": "メトキシ基。化学用 met＝甲ᴹᴱ と oksi＝氧を組み合わせ、met/oksi/o の表記に合わせる。グアヤコールという誤った日本語語釈も直す。",
+    "etoksi": "エトキシ基。化学用 et＝乙ᴱᵀ と oksi＝氧を組み合わせ、et/oksi/o の表記に合わせる。",
+    "eritropoezin": "エリスロポエチン。既存の eritropoez＝红ᴱ生ᴾに物質を示す素を添える。素はこの語での意訳で、in に新しい印を割り当てない。学習者版の eritr/o/poez/in/o は接続母音と分節を保つ。",
+    "hermafrodit": "両性を備えること。神名に由来する herm と afrodit がそれぞれ「両」と「性」を意味するわけではない。10月17日に付けた印を外し、語全体を两性と表す。ambaŭ/seks/a の两性ˢaと区別する。",
+    "vulkaniz": "ゴムを加硫する。硫は処理に使う硫黄に由来し、vulkan 自体に硫黄という意味はない。語ごとの意訳として硫化とする。火山の vulkan と硫化物の sulfid＝硫化ᴵᴰ は維持する。"
+  },
+  "references": {
+    "hermafrodit": "https://www.cnrtl.fr/etymologie/hermaphrodite",
+    "vulkaniz": "https://www.cnrtl.fr/etymologie/vulcaniser",
+    "PIV 2020": "https://vortaro.net/"
+  },
+  "reviewed_ja_glosses": {
+    "metoksi": "【化】メトキシ基"
+  },
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_logi_seven_20261227.json": "d096c895eeac90f5b4e478338b3bdfffcc2aebb5ddace4c197a827c2df9f8de2"
+  },
+  "reserved_component_identifiers": {
+    "两": [
+      "h"
+    ],
+    "性": [
+      "af"
+    ],
+    "硫": [
+      "v"
+    ]
+  },
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "chemistry": {},
+  "contextual_exceptions": {
+    "herm": {
+      "before": "两ᴴ",
+      "after": "两",
+      "heads": [
+        "herm/afrodit/a",
+        "herm/afrodit/ec/o",
+        "herm/afrodit/o",
+        "herm/afrodit/flor/a",
+        "pseu^do/herm/afrodit/ec/o"
+      ]
+    },
+    "afrodit": {
+      "before": "性ᴬᶠ",
+      "after": "性",
+      "heads": [
+        "herm/afrodit/a",
+        "herm/afrodit/ec/o",
+        "herm/afrodit/o",
+        "herm/afrodit/flor/a",
+        "pseu^do/herm/afrodit/ec/o"
+      ]
+    },
+    "vulkan": {
+      "before": "硫ⱽ",
+      "after": "硫",
+      "heads": [
+        "vulkan/iz/i",
+        "vulkan/iz/o",
+        "vulkan/iz/il/o"
+      ]
+    }
+  }
+}
