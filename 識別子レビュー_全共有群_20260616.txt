@@ -37,25 +37,25 @@
   drakunkol      草ᴰᴬ        F=1     pejvo   
   delfini        草ᴰᴸ        F=1     pejvo   
   erantid        草ᴱᴰ        F=1     pejvo   
-  eki            草ᴱᴷᴵ       F=1     pejvo   
+  eki            草ᴱᴵ        F=1     pejvo   
   erizim         草ᴱᴹ        F=1     pejvo   
   eriofor        草ᴱᴼ        F=1     pejvo   
   farbit         草ᶠᴮ        F=1     pejvo   
-  filant         草ᶠᴵᴸ       F=1     pejvo   
+  filant         草ᶠᴵ        F=1     pejvo   
   fumari         草ᶠᴹ        F=1     pejvo   
   globulari      草ᴳᴮ        F=1     pejvo   
   glekom         草ᴳᴷ        F=1     pejvo   
   geum           草ᴳᵁ        F=1     pejvo   
   glau^ci        草ᴳᵁ̆       F=1     pejvo   
-  heliantem      草ᴴᴱᴸ       F=1     pejvo   
+  heliantem      草ᴴᴬ        F=1     pejvo   
+  hiperik        草ᴴᴱ        F=1     pejvo   
   hemerokal      草ᴴᴱᴹ       F=1     pejvo   
   hemerokalid    草ᴴᴱᴹᴱ      F=1     pejvo   
-  hiperik        草ᴴᴵᴾ       F=1     pejvo   
   hotujni        草ᴴᴶ        F=1     pejvo   
   hormin         草ᴴᴼᴿ       F=1     pejvo   
   junk           草ᴶᴺ        F=1     pejvo   
   kres           草ᴷ         F=1     pejvo   
-  kampanul       草ᴷᴬᴹᴾ      F=1     pejvo   
+  kampanul       草ᴷᴬᴹ       F=1     pejvo   
   kardamin       草ᴷᴬᴿ       F=1     pejvo   
   keirant        草ᴷᴱᴵ       F=1     pejvo   
   kelidoni       草ᴷᴱᴸ       F=1     pejvo   
@@ -63,8 +63,8 @@
   klematid       草ᴷᴸᴱᴹᴬ     F=1     pejvo   
   kapsel         草ᴷᴾ        F=1     pejvo   
   kvino          草ᴷⱽ        F=1     pejvo   
-  lobeli         草ᴸᴼᴮ       F=1     pejvo   
-  miozot         草ᴹᴵᴼ       F=1     pejvo   
+  lobeli         草ᴸᴸ        F=1     pejvo   
+  miozot         草ᴹᴵ        F=1     pejvo   
   melampir       草ᴹᴹ        F=1     pejvo   
   merkurial      草ᴹᵁ        F=1     pejvo   
   nigel          草ᴺᴳ        F=1     pejvo   
@@ -88,7 +88,7 @@
   abutil         草ᴬᴮ        F=1     piv     
   armoraci       草ᴬᶜ        F=1     piv     
   androzac       草ᴬᴰ        F=1     piv     
-  armeri         草ᴬᴱ        F=1     piv     
+  arenari        草ᴬᴱ        F=1     piv     
   argemon        草ᴬᴳ        F=1     piv     
   anil           草ᴬᴵ        F=1     piv     
   ajug           草ᴬᴶ        F=1     piv     
@@ -96,14 +96,14 @@
   alis           草ᴬᴸ        F=1     piv     
   alokazi        草ᴬᴸᴼ       F=1     piv     
   alsin          草ᴬᴸˢ       F=1     piv     
-  arum           草ᴬᴹ        F=1     piv     
+  armeri         草ᴬᴹ        F=1     piv     
   anastatik      草ᴬᴺᴬ       F=1     piv     
   anturi         草ᴬᴺᵀ       F=1     piv     
   akor           草ᴬᴼ        F=1     piv     
   apocin         草ᴬᴾ        F=1     piv     
+  arum           草ᴬᴿ        F=1     piv     
   arabis         草ᴬᴿᴬ       F=1     piv     
   arabidops      草ᴬᴿᴬᴮ      F=1     piv     
-  arenari        草ᴬᴿᴱ       F=1     piv     
   aspidistr      草ᴬˢᴾ       F=1     piv     
   astilb         草ᴬˢᵀ       F=1     piv     
   akte           草ᴬᵀ        F=1     piv     
@@ -145,9 +145,9 @@
   erodi          草ᴱᴿ        F=1     piv     
   es^olzi        草ᴱˢ̂       F=1     piv     
   eu^frazi       草ᴱᶻ        F=1     piv     
+  floks          草ᶠ         F=1     piv     
   fragari        草ᶠᴳ        F=1     piv     
-  fikari         草ᶠᴵ        F=1     piv     
-  floks          草ᶠᴷ        F=1     piv     
+  fikari         草ᶠᴷ        F=1     piv     
   fitolak        草ᶠᴸ        F=1     piv     
   filodendr      草ᶠᴺ        F=1     piv     
   filipendul     草ᶠᴾ        F=1     piv     
@@ -162,16 +162,16 @@
   gesneri        草ᴳᴿ        F=1     piv     
   gratiol        草ᴳᵀ        F=1     piv     
   glorioz        草ᴳᶻ        F=1     piv     
-  hidrokarit     草ᴴᴬ        F=1     piv     
   hesperid       草ᴴᴰ        F=1     piv     
-  helikoni       草ᴴᴱ        F=1     piv     
-  helode         草ᴴᴱᴸᴼ      F=1     piv     
+  helode         草ᴴᴱᴸ       F=1     piv     
   harpagofit     草ᴴᴳ        F=1     piv     
   hidrastid      草ᴴᴵ        F=1     piv     
   hidrast        草ᴴᴵᴰ       F=1     piv     
   hidrokarid     草ᴴᴵᴰᴿ      F=1     piv     
+  helikoni       草ᴴᴷ        F=1     piv     
   humul          草ᴴᴹ        F=1     piv     
   hemant         草ᴴᴺ        F=1     piv     
+  hidrokarit     草ᴴᴼ        F=1     piv     
   hipurid        草ᴴᴾ        F=1     piv     
   herniari       草ᴴᴿ        F=1     piv     
   holost         草ᴴˢ        F=1     piv     
@@ -226,7 +226,7 @@
   marubi         草ᴹᴮ        F=1     piv     
   moldavik       草ᴹᴰ        F=1     piv     
   meniant        草ᴹᴱ        F=1     piv     
-  mirabil        草ᴹᴵ        F=1     piv     
+  mirabil        草ᴹᴸ        F=1     piv     
   monard         草ᴹᴺ        F=1     piv     
   monster        草ᴹᴼ        F=1     piv     
   menisperm      草ᴹᴾ        F=1     piv     
@@ -247,16 +247,17 @@
   oronti         草ᴼᴼ        F=1     piv     
   opunti         草ᴼᴾ        F=1     piv     
   oriz           草ᴼᴿ        F=1     piv     
-  patienc        草ᴾᴬ        F=1     piv     
+  paroniki       草ᴾᴬ        F=1     piv     
   pankraci       草ᴾᴬᴺ       F=1     piv     
   parietari      草ᴾᴬᴿ       F=1     piv     
+  patienc        草ᴾᶜ        F=1     piv     
   pedali         草ᴾᴰ        F=1     piv     
   potentil       草ᴾᴱ        F=1     piv     
   pedikular      草ᴾᴱᴰ       F=1     piv     
   persikari      草ᴾᴱᴿ       F=1     piv     
   pasiflor       草ᴾᶠ        F=1     piv     
   poligal        草ᴾᴳ        F=1     piv     
-  paroniki       草ᴾᴵ        F=1     piv     
+  pulsatil       草ᴾᴵ        F=1     piv     
   pingvikul      草ᴾᴵᴺ       F=1     piv     
   perilj         草ᴾᴶ        F=1     piv     
   pankrati       草ᴾᴷ        F=1     piv     
@@ -271,7 +272,6 @@
   psilofit       草ᴾˢ        F=1     piv     
   pejotl         草ᴾᵀ        F=1     piv     
   portulak       草ᴾᵁ        F=1     piv     
-  pulsatil       草ᴾᵁᴸ       F=1     piv     
   papaver        草ᴾⱽ        F=1     piv     
   pozidoni       草ᴾᶻ        F=1     piv     
   rubi           草ᴿᴮ        F=1     piv     
@@ -285,7 +285,6 @@
   rau^volfi      草ᴿᵁ̆       F=1     piv     
   stapeli        草ˢᴬ        F=1     piv     
   salikorni      草ˢᴬᴸ       F=1     piv     
-  sansevier      草ˢᴬᴺ       F=1     piv     
   sangvisorb     草ˢᴮ        F=1     piv     
   scirp          草ˢᶜ        F=1     piv     
   stelari        草ˢᴱ        F=1     piv     
@@ -305,12 +304,14 @@
   spergulari     草ˢᴾᴱ       F=1     piv     
   spekulari      草ˢᴾᴱᴷ      F=1     piv     
   sklare         草ˢᴿ        F=1     piv     
+  sansevier      草ˢˢ        F=1     piv     
   sature         草ˢᵀ        F=1     piv     
   stratiot       草ˢᵀᴿ       F=1     piv     
   strelici       草ˢᵀᴿᴱ      F=1     piv     
   skutelari      草ˢᵁ        F=1     piv     
   sensitiv       草ˢⱽ        F=1     piv     
   sizimbri       草ˢᶻ        F=1     piv     
+  tam            草ᵀ         F=1     piv     
   tradeskanti    草ᵀᴰ        F=1     piv     
   tormentil      草ᵀᴱ        F=1     piv     
   tife           草ᵀᶠ        F=1     piv     
@@ -318,7 +319,6 @@
   timele         草ᵀᴵ        F=1     piv     
   trakeli        草ᵀᴷ        F=1     piv     
   tlasp          草ᵀᴸ        F=1     piv     
-  tam            草ᵀᴹ        F=1     piv     
   tilandsi       草ᵀᴺ        F=1     piv     
   troli          草ᵀᴼ        F=1     piv     
   trili          草ᵀᴿ        F=1     piv     
@@ -331,7 +331,7 @@
   vincetoksik    草ⱽᶜ        F=1     piv     
   vakari         草ⱽᴷ        F=1     piv     
   valerianel     草ⱽᴸ        F=1     piv     
-  zigofil        草ᶻᴳ        F=1     piv     
+  zigofil        草ᶻ         F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
 【木】 219件
@@ -356,10 +356,10 @@
   hortensi       木ᴴᴼ        F=1     pejvo   
   ilici          木ᴵᴸ        F=1     pejvo   
   jasmen         木ᴶˢ        F=1     pejvo   
-  karpen         木ᴷᴬᴿᴾ      F=1     pejvo   
+  karpen         木ᴷᴬᴿ       F=1     pejvo   
   kola           木ᴷᴸ        F=1     pejvo   
   kratag         木ᴷᴿᴬ       F=1     pejvo   
-  meli           木ᴹᴱᴸ       F=1     pejvo   
+  meli           木ᴹᴱ        F=1     pejvo   
   magnoli        木ᴹᴳ        F=1     pejvo   
   neri           木ᴺᴿ        F=1     pejvo   
   oleandr        木ᴼᴸ        F=1     pejvo   
@@ -382,20 +382,20 @@
   argani         木ᴬᴬ        F=1     piv     
   aviceni        木ᴬᶜ        F=1     piv     
   amelanc^       木ᴬᶜ̂       F=1     piv     
-  alatern        木ᴬᴱ        F=1     piv     
+  aleu^rit       木ᴬᴱ        F=1     piv     
   akvifoli       木ᴬᶠ        F=1     piv     
   agatid         木ᴬᴳ        F=1     piv     
   azimen         木ᴬᴵ        F=1     piv     
   akebi          木ᴬᴷ        F=1     piv     
   albizi         木ᴬᴸ        F=1     piv     
-  aleu^rit       木ᴬᴸᴱ       F=1     piv     
   amirid         木ᴬᴹ        F=1     piv     
+  antiar         木ᴬᴺ        F=1     piv     
   anamirt        木ᴬᴺᴬ       F=1     piv     
   arktostafil    木ᴬᴼ        F=1     piv     
   artokarp       木ᴬᴾ        F=1     piv     
   arali          木ᴬᴿ        F=1     piv     
   astrakant      木ᴬˢᵀ       F=1     piv     
-  antiar         木ᴬᵀ        F=1     piv     
+  alatern        木ᴬᵀ        F=1     piv     
   au^kume        木ᴬᵁ        F=1     piv     
   au^kub         木ᴬᵁ̆       F=1     piv     
   avero          木ᴬⱽ        F=1     piv     
@@ -420,12 +420,12 @@
   cercid         木ᶜᴿ        F=1     piv     
   celastr        木ᶜᵀ        F=1     piv     
   cezalpini      木ᶜᶻ        F=1     piv     
+  duri           木ᴰ         F=1     piv     
   dalbergi       木ᴰᴮ        F=1     piv     
   dileni         木ᴰᴸ        F=1     piv     
   damar          木ᴰᴹ        F=1     piv     
   dipterik       木ᴰᴾ        F=1     piv     
   drimis         木ᴰᴿ        F=1     piv     
-  duri           木ᴰᵁ        F=1     piv     
   eritroksil     木ᴱᴷ        F=1     piv     
   empetr         木ᴱᴹ        F=1     piv     
   epakrid        木ᴱᴾ        F=1     piv     
@@ -433,7 +433,7 @@
   eskul          木ᴱˢ        F=1     piv     
   eŭkalipt       木ᴱᵀ        F=1     piv     
   eu^geni        木ᴱᵁ̆       F=1     piv     
-  foradendr      木ᶠᴰ        F=1     piv     
+  foradendr      木ᶠ         F=1     piv     
   forsiti        木ᶠᴼ        F=1     piv     
   garcini        木ᴳᶜ        F=1     piv     
   gardeni        木ᴳᴱ        F=1     piv     
@@ -444,7 +444,7 @@
   guta           木ᴳᵀ        F=1     piv     
   gau^lteri      木ᴳᵁ̆       F=1     piv     
   gvaran         木ᴳⱽ        F=1     piv     
-  hikori         木ᴴᴷ        F=1     piv     
+  hikori         木ᴴ         F=1     piv     
   hamamelid      木ᴴᴸ        F=1     piv     
   hipoman        木ᴴᴺ        F=1     piv     
   hipofe         木ᴴᴾ        F=1     piv     
@@ -456,29 +456,29 @@
   jaborand       木ᴶᴮ        F=1     piv     
   johimb         木ᴶᴴ        F=1     piv     
   jakarand       木ᴶᴷ        F=1     piv     
-  kvasi          木ᴷᴬ        F=1     piv     
+  kalam          木ᴷᴬ        F=1     piv     
   kalitris       木ᴷᴬᴸ       F=1     piv     
-  kalam          木ᴷᴬᴸᴬ      F=1     piv     
-  kaskaril       木ᴷᴬˢᴷ      F=1     piv     
-  katalp         木ᴷᴬᵀ       F=1     piv     
+  kaskaril       木ᴷᴬˢ       F=1     piv     
   kazuaren       木ᴷᴬᶻ       F=1     piv     
   kacur          木ᴷᶜ        F=1     piv     
   kebrac^        木ᴷᶜ̂       F=1     piv     
   kad            木ᴷᴰ        F=1     piv     
-  kenomel        木ᴷᴱᴺ       F=1     piv     
+  kenomel        木ᴷᴱ        F=1     piv     
   kofe           木ᴷᶠ        F=1     piv     
   kanang         木ᴷᴳ        F=1     piv     
   kinkon         木ᴷᴵᴺ       F=1     piv     
   kajeput        木ᴷᴶ        F=1     piv     
   kokl           木ᴷᴷ        F=1     piv     
-  klerodendr     木ᴷᴸᴱᴿ      F=1     piv     
+  klerodendr     木ᴷᴸᴱ       F=1     piv     
   kumar          木ᴷᴹ        F=1     piv     
   kalun          木ᴷᴺ        F=1     piv     
   kolute         木ᴷᴼ        F=1     piv     
   kokolob        木ᴷᴼᴷ       F=1     piv     
   kombret        木ᴷᴼᴹ       F=1     piv     
   komifor        木ᴷᴼᴹᴵ      F=1     piv     
+  katalp         木ᴷᴾ        F=1     piv     
   krescenti      木ᴷᴿᴱ       F=1     piv     
+  kvasi          木ᴷˢ        F=1     piv     
   ksiloste       木ᴷˢᴵ       F=1     piv     
   karite         木ᴷᵀ        F=1     piv     
   kus            木ᴷᵁ        F=1     piv     
@@ -495,31 +495,31 @@
   lorant         木ᴸᵀ        F=1     piv     
   lavsoni        木ᴸⱽ        F=1     piv     
   manilkar       木ᴹᴬ        F=1     piv     
+  mangostan      木ᴹᴬᴺ       F=1     piv     
   maduk          木ᴹᴰ        F=1     piv     
   mahagon        木ᴹᴴ        F=1     piv     
-  miristik       木ᴹᴵ        F=1     piv     
-  miroksil       木ᴹᴵᴿ       F=1     piv     
+  miroksil       木ᴹᴵ        F=1     piv     
   makeri         木ᴹᴷ        F=1     piv     
   moli           木ᴹᴸ        F=1     piv     
   musend         木ᴹᴺ        F=1     piv     
   monodor        木ᴹᴼ        F=1     piv     
   mirik          木ᴹᴿ        F=1     piv     
-  mangostan      木ᴹᵀ        F=1     piv     
+  miristik       木ᴹᵀ        F=1     piv     
   melaleu^k      木ᴹᵁ̆       F=1     piv     
   mangrov        木ᴹⱽ        F=1     piv     
   mezere         木ᴹᶻ        F=1     piv     
   nau^l          木ᴺ         F=1     piv     
   orn            木ᴼ         F=1     piv     
   opul           木ᴼᴾ        F=1     piv     
-  pirakant       木ᴾᴬ        F=1     piv     
-  palisandr      木ᴾᴬᴸ       F=1     piv     
+  palisandr      木ᴾᴬ        F=1     piv     
   pistaci        木ᴾᶜ        F=1     piv     
   podokarp       木ᴾᴰ        F=1     piv     
   pajen          木ᴾᴶ        F=1     piv     
-  pilokarp       木ᴾᴷ        F=1     piv     
+  pirakant       木ᴾᴷ        F=1     piv     
   palakvi        木ᴾᴸ        F=1     piv     
   pandan         木ᴾᴺ        F=1     piv     
   papau^         木ᴾᴾ        F=1     piv     
+  pilokarp       木ᴾᴿ        F=1     piv     
   psidi          木ᴾˢ        F=1     piv     
   pitang         木ᴾᵀ        F=1     piv     
   pau^lini       木ᴾᵁ̆       F=1     piv     
@@ -529,6 +529,7 @@
   rusk           木ᴿˢ        F=1     piv     
   rambutan       木ᴿᵀ        F=1     piv     
   ravenal        木ᴿⱽ        F=1     piv     
+  simarub        木ˢ         F=1     piv     
   sparti         木ˢᴬ        F=1     piv     
   santal         木ˢᴬᴺ       F=1     piv     
   sorbus         木ˢᴮ        F=1     piv     
@@ -536,7 +537,6 @@
   semekarp       木ˢᴱ        F=1     piv     
   skin           木ˢᴷ        F=1     piv     
   sterkuli       木ˢᴸ        F=1     piv     
-  simarub        木ˢᴹ        F=1     piv     
   strikn         木ˢᴺ        F=1     piv     
   strofant       木ˢᴼ        F=1     piv     
   spire          木ˢᴾ        F=1     piv     
@@ -594,8 +594,8 @@
   pilc^ard       鱼ᴾᴿ        F=1     pejvo   
   sardin         鱼ˢᴬᴿ       F=1     pejvo   
   sandr          鱼ˢᴰ        F=1     pejvo   
-  sterled        鱼ˢᴱ        F=1     pejvo   
   sevrug         鱼ˢᴳ        F=1     pejvo   
+  sterled        鱼ˢᴸ        F=1     pejvo   
   sprot          鱼ˢᴼ        F=1     pejvo   
   spar           鱼ˢᴾ        F=1     pejvo   
   tink           鱼ᵀᴵ        F=1     pejvo   
@@ -647,12 +647,12 @@
   remor          鱼ᴿᴹ        F=1     piv     
   rutel          鱼ᴿᵀ        F=1     piv     
   sebast         鱼ˢᴮ        F=1     piv     
-  seriol         鱼ˢᴱᴿ       F=1     piv     
-  salvelen       鱼ˢᴸ        F=1     piv     
+  seriol         鱼ˢᴱ        F=1     piv     
   seran          鱼ˢᴿ        F=1     piv     
   serasalm       鱼ˢˢ        F=1     piv     
   surmulet       鱼ˢᵀ        F=1     piv     
   sturg          鱼ˢᵁ        F=1     piv     
+  salvelen       鱼ˢⱽ        F=1     piv     
   trah^in        鱼ᵀᴴ̂       F=1     piv     
   trakin         鱼ᵀᴷ        F=1     piv     
   timal          鱼ᵀᴹ        F=1     piv     
@@ -715,7 +715,7 @@
   dromaj         鸟ᴰᴶ        F=1     piv     
   diomede        鸟ᴰᴹ        F=1     piv     
   dromice        鸟ᴰᴿ        F=1     piv     
-  emu            鸟ᴱᴹ        F=1     piv     
+  emu            鸟ᴱ         F=1     piv     
   fitis          鸟ᶠ         F=1     piv     
   fulmar         鸟ᶠᴸ        F=1     piv     
   fenikur        鸟ᶠᴺ        F=1     piv     
@@ -733,8 +733,8 @@
   koraci         鸟ᴷᶜ        F=1     piv     
   kalidr         鸟ᴷᴸ        F=1     piv     
   kormoran       鸟ᴷᴹ        F=1     piv     
-  kuruk          鸟ᴷᵁ        F=1     piv     
-  kurl           鸟ᴷᵁᴿ       F=1     piv     
+  kuruk          鸟ᴷᴿ        F=1     piv     
+  kurl           鸟ᴷᵁ        F=1     piv     
   kvecal         鸟ᴷⱽ        F=1     piv     
   lani           鸟ᴸ         F=1     piv     
   lagopod        鸟ᴸᴰ        F=1     piv     
@@ -749,10 +749,10 @@
   ploce          鸟ᴾᶜ        F=1     piv     
   pterokl        鸟ᴾᴱ        F=1     piv     
   pufin          鸟ᴾᶠ        F=1     piv     
-  pronel         鸟ᴾᴺ        F=1     piv     
+  ptilonorink    鸟ᴾᴺ        F=1     piv     
   pipi           鸟ᴾᴾ        F=1     piv     
+  pronel         鸟ᴾᴿ        F=1     piv     
   petrel         鸟ᴾᵀ        F=1     piv     
-  ptilonorink    鸟ᴾᵀᴵ       F=1     piv     
   rubetr         鸟ᴿ         F=1     piv     
   sterkorari     鸟ˢᴷ        F=1     piv     
   sul            鸟ˢᴸ        F=1     piv     
@@ -926,21 +926,21 @@
   komatul        虫ᴷᴹ        F=1     pejvo   
   lumbrik        虫ᴸᴮ        F=1     pejvo   
   lepism         虫ᴸᴹ        F=1     pejvo   
-  tipul          虫ᵀᴾ        F=1     pejvo   
+  tipul          虫ᵀ         F=1     pejvo   
   lau^s          虫ᴸ         F=7     piv     【動】シラミ
-  gordi          虫ᴳᴿ        F=4     piv     
+  gordi          虫ᴳ         F=4     piv     
   afrodit        虫ᴬᴰ        F=2     piv     
   alcioni        虫ᴬᴸ        F=2     piv     【動】ウミトサカ属
-  demodeks       虫ᴰᴹ        F=2     piv     【動】ニキビダニ
+  demodeks       虫ᴰ         F=2     piv     【動】ニキビダニ
   trombidi       虫ᵀᴹ        F=2     piv     【動】ツツガムシ属(トロンビジウム)
   arkti          虫ᴬᴷ        F=1     piv     
   antedon        虫ᴬᵀ        F=1     piv     
   aleu^rod       虫ᴬᵁ̆       F=1     piv     
   alveolin       虫ᴬⱽ        F=1     piv     
   bostrik        虫ᴮˢ        F=1     piv     
+  cerkari        虫ᶜ         F=1     piv     
   c^ik           虫ᶜ̂        F=1     piv     
   cecidomi       虫ᶜᴰ        F=1     piv     
-  cerkari        虫ᶜᴿ        F=1     piv     
   difilobotri    虫ᴰᶠ        F=1     piv     
   eh^inokok      虫ᴱᴴ̂       F=1     piv     
   ekinokok       虫ᴱᴷ        F=1     piv     
@@ -954,12 +954,12 @@
   lig^e          虫ᴸᴳ̂       F=1     piv     
   libel          虫ᴸᴸ        F=1     piv     
   lept           虫ᴸᴾ        F=1     piv     
-  mant           虫ᴹᴺ        F=1     piv     
+  mant           虫ᴹ         F=1     piv     
   nepa           虫ᴺ         F=1     piv     
   nere           虫ᴺᴱ        F=1     piv     
   nereid         虫ᴺᴿ        F=1     piv     
   notonekt       虫ᴺᵀ        F=1     piv     
-  oksiur         虫ᴼᴷ        F=1     piv     
+  oksiur         虫ᴼ         F=1     piv     
   simuli         虫ˢ         F=1     piv     
   sarkopt        虫ˢᴿ        F=1     piv     
   sarkopsil      虫ˢˢ        F=1     piv     
@@ -1075,7 +1075,7 @@
   kladoni        菌ᴷᴰ        F=1     pejvo   
   micet          菌ᴹᶜ        F=17    piv     【生】菌(放線菌)
   miko           菌ᴹ         F=6     piv     【生】菌類
-  kandid         菌ᴷᴺ        F=3     piv     【菌】カンジダ
+  kandid         菌ᴷ         F=3     piv     【菌】カンジダ
   bakter         菌ᴮᴬ        F=2     piv     
   mikot          菌ᴹᴵ        F=2     piv     【菌】担子菌門
   sporotrik      菌ˢᴾ        F=2     piv     【植】スポロトリックス菌
@@ -1086,21 +1086,21 @@
   ecidi          菌ᴱᴰ        F=1     piv     
   erizif         菌ᴱᴿ        F=1     piv     
   fitoftor       菌ᶠᶠ        F=1     piv     
+  lecide         菌ᴸ         F=1     piv     
   lobari         菌ᴸᴮ        F=1     piv     
-  lecide         菌ᴸᶜ        F=1     piv     
   lekanor        菌ᴸᴺ        F=1     piv     
   leptospir      菌ᴸᵀ        F=1     piv     
   monili         菌ᴹᴼ        F=1     piv     
   mukor          菌ᴹᴿ        F=1     piv     
   ojdi           菌ᴼ         F=1     piv     
+  parmeli        菌ᴾ         F=1     piv     
   pukcini        菌ᴾᶜ        F=1     piv     
   penicili       菌ᴾᴵ        F=1     piv     
   plasmopar      菌ᴾᴹ        F=1     piv     
   penicil        菌ᴾᴺ        F=1     piv     
-  parmeli        菌ᴾᴿ        F=1     piv     
   peronospor     菌ᴾˢ        F=1     piv     
+  rokcel         菌ᴿ         F=1     piv     
   rocel          菌ᴿᶜ        F=1     piv     
-  rokcel         菌ᴿᴷ        F=1     piv     
   rizokarp       菌ᴿᶻ        F=1     piv     
   serpul         菌ˢ         F=1     piv     
   sporotrikum    菌ˢᴹ        F=1     piv     
@@ -1224,31 +1224,31 @@
   zo             兽ᶻ         F=16    basic   
   animal         兽ᴬ         F=8     basic   
   civet          兽ᶜᴵ        F=1     pejvo   
+  genot          兽ᴳ         F=1     pejvo   
   galeopitek     兽ᴳᴸ        F=1     pejvo   
-  genot          兽ᴳᴺ        F=1     pejvo   
   hien           兽ᴴᴱ        F=1     pejvo   
   lutr           兽ᴸ         F=1     pejvo   
   mungot         兽ᴹᵁ        F=1     pejvo   
   teri           兽ᵀ         F=3     piv     【動】獣亜綱
   besti          兽ᴮᴵ        F=2     piv     野獣
-  procion        兽ᴾᴿ        F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
+  procion        兽ᴾ         F=2     piv     【動】アライグマ属（Procyon、アライグマ科の食肉獣）
   agvara         兽ᴬᴳ        F=1     piv     
   armadel        兽ᴬᴿ        F=1     piv     
   civetikt       兽ᶜ         F=1     piv     
+  dazipod        兽ᴰ         F=1     piv     
   dazip          兽ᴰᴬ        F=1     piv     
-  dazipod        兽ᴰᶻ        F=1     piv     
-  ekidn          兽ᴱᴰ        F=1     piv     
+  ekidn          兽ᴱ         F=1     piv     
   eh^idn         兽ᴱᴴ̂       F=1     piv     
   hin            兽ᴴ         F=1     piv     
   herpest        兽ᴴᴿ        F=1     piv     
-  koendu         兽ᴷᴰ        F=1     piv     
+  koendu         兽ᴷ         F=1     piv     
   kaguang        兽ᴷᴳ        F=1     piv     
   lutreol        兽ᴸᴸ        F=1     piv     
+  marmoz         兽ᴹ         F=1     piv     
   monodelf       兽ᴹᴺ        F=1     piv     
-  marmoz         兽ᴹᴿ        F=1     piv     
   martes         兽ᴹᵀ        F=1     piv     
   nazu           兽ᴺ         F=1     piv     
-  okapi          兽ᴼᴷ        F=1     piv     
+  okapi          兽ᴼ         F=1     piv     
   tamandu        兽ᵀᴹ        F=1     piv     
   viver          兽ⱽ         F=1     piv     
   zibet          兽ᶻᴮ        F=1     piv     
@@ -1295,7 +1295,7 @@
   aluat          猴ᴬᵀ        F=1     piv     
   cerkopitek     猴ᶜᴿ        F=1     piv     
   entel          猴ᴱ         F=1     piv     
-  galag          猴ᴳᴸ        F=1     piv     
+  galag          猴ᴳ         F=1     piv     
   hapal          猴ᴴ         F=1     piv     
   hulman         猴ᴴᴸ        F=1     piv     
   indri          猴ᴵ         F=1     piv     
@@ -1801,7 +1801,7 @@
   cerv           鹿          F=18    basic   
   dama           鹿ᴰ         F=3     pejvo   
   kapreol        鹿ᴷ         F=3     pejvo   
-  blastocer      鹿ᴮᴸ        F=1     piv     
+  blastocer      鹿ᴮ         F=1     piv     
   gvemul         鹿ᴳ         F=1     piv     
   mazam          鹿ᴹ         F=1     piv     
   pudu           鹿ᴾ         F=1     piv     
@@ -2015,7 +2015,7 @@
   okaz           生ᴼ         F=28    basic   
   gen            生ᴳ         F=65    sci     
   bio            生ᴮᴼ        F=44    sci     
-  bi             生ᴮᴵ        F=20    pejvo   
+  bi             生ᴮ         F=20    pejvo   
   gener          生ᴳᴿ        F=18    pejvo   
   poez           生ᴾ         F=6     piv     【生】造血
   plazi          生ᴾᴸ        F=5     piv     【医】形成・増殖
@@ -2434,7 +2434,7 @@
   gazet          报          F=30    basic   
   raport         报ᴿ         F=19    basic   
   bulten         报ᴮ         F=4     basic   
-  telegram       报ᵀᴹ        F=0     basic   
+  telegram       报ᵀ         F=0     basic   
   depes^         报ᴰ         F=3     pejvo   
   refer          报ᴿᶠ        F=3     pejvo   
   riport         报ᴿᴵ        F=2     piv     報道する
@@ -2708,7 +2708,7 @@
   agent          代ᴬᴳ        F=15    basic   
   generaci       代ᴳ         F=7     basic   
   surogat        代ˢ         F=4     pejvo   
-  prokur         代ᴾᴷ        F=3     pejvo   
+  prokur         代ᴾ         F=3     pejvo   
   era            代ᴱ         F=2     pejvo   
 
 【棚】 6件
@@ -3666,7 +3666,7 @@
   drog           药ᴰ         F=8     pejvo   
   oficin         药ᴼ         F=3     pejvo   
   farmak         药ᶠ         F=2     pejvo   
-  anter          药ᴬᴺ        F=1     pejvo   
+  anter          药ᴬ         F=1     pejvo   
 
 【营】 5件
   bivak          营          F=2     pejvo   
@@ -3990,7 +3990,7 @@
 
 【女】 4件
   in             女          F=359   suf     
-  femin          女ᶠᴱ        F=4     pejvo   
+  femin          女ᶠ         F=4     pejvo   
   ginek          女ᴳ         F=2     pejvo   
   nj             女ᴺ         F=2     pejvo   【接尾】女性名や親族名から女性の愛称を作る
 
@@ -4015,7 +4015,7 @@
 【心】 4件
   kor            心          F=62    basic   
   mens           心ᴹ         F=16    basic   
-  psik           心ᴾˢ        F=37    sci     
+  psik           心ᴾ         F=37    sci     
   kardi          心ᴷᴰ        F=18    sci     
 
 【人】 4件
@@ -4200,7 +4200,7 @@
 
 【悲】 4件
   aflikt         悲          F=4     basic   
-  tragik         悲ᵀᴷ        F=3     basic   
+  tragik         悲ᵀ         F=3     basic   
   pesim          悲ᴾ         F=3     pejvo   
   trist          悲ᵀˢ        F=3     pejvo   
 
@@ -4934,7 +4934,7 @@
 【音】 3件
   prononc        音          F=8     basic   
   akustik        音ᴬ         F=3     pejvo   
-  fonet          音ᶠᴼ        F=2     pejvo   
+  fonet          音ᶠ         F=2     pejvo   
 
 【下】 3件
   sub            下          F=230   prep    
@@ -5459,7 +5459,7 @@
 【声】 3件
   son            声          F=95    basic   
   voĉ            声ⱽ         F=55    basic   
-  foni           声ᶠᴵ        F=2     pejvo   
+  foni           声ᶠ         F=2     pejvo   
 
 【青】 3件
   cian           青          F=1     pejvo   
@@ -6688,7 +6688,7 @@
 
 【火烈鸟】 2件
   flameng        火烈鸟        F=2     piv     【動】フラミンゴ
-  fenikopter     火烈鸟ᶠᴱ      F=1     piv     
+  fenikopter     火烈鸟ᶠᴺ      F=1     piv     
 
 【火枪】 2件
   musked         火枪         F=3     pejvo   
@@ -7448,7 +7448,7 @@
 
 【千】 2件
   mil            千          F=32    num     
-  kilo           千ᴷᴵ        F=9     pejvo   
+  kilo           千ᴷ         F=9     pejvo   
 
 【潜】 2件
   plonĝ          潜          F=7     basic   

@@ -406,7 +406,7 @@ foreach($pair in $pairs){
         }
         (DispGet 'klimatiz') + '/' + ($parts[2..($parts.Count-1)] -join '/')
       } elseif($head -ceq 'a/n/aer/o/bi/a'){
-        if(($parts -join '/') -cne '无ᴬ/n/气/o/生ᴮᴵ/a' -or (DispGet 'anaerobi') -cne '无ᴬ气生ᴮᴵ'){
+        if(($parts -join '/') -cne '无ᴬ/n/气/o/生ᴮ/a' -or (DispGet 'anaerobi') -cne '无ᴬ气生ᴮ'){
           throw 'Check anaerobia reading and its learner segmentation'
         }
         (DispGet 'anaerobi') + '/a'

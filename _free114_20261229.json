@@ -1,0 +1,7188 @@
+{
+  "release": "free114-20261229",
+  "approval": "現役の識別子を優先する113語根と軟玉の明示選択",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-29",
+  "changes": [
+    {
+      "root": "anter",
+      "old_k": "药",
+      "new_k": "药",
+      "old_disp": "药ᴬᴺ",
+      "new_disp": "药ᴬ",
+      "old_row": {
+        "root": "anter",
+        "kanji": "药",
+        "id": "an",
+        "id_super": "ᴬᴺ",
+        "disp": "药ᴬᴺ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "药"
+      },
+      "new_row": {
+        "root": "anter",
+        "kanji": "药",
+        "id": "a",
+        "id_super": "ᴬ",
+        "disp": "药ᴬ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "药"
+      },
+      "new_id": "a",
+      "k_changed": false
+    },
+    {
+      "root": "prokur",
+      "old_k": "代",
+      "new_k": "代",
+      "old_disp": "代ᴾᴷ",
+      "new_disp": "代ᴾ",
+      "old_row": {
+        "root": "prokur",
+        "kanji": "代",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "代ᴾᴷ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "代"
+      },
+      "new_row": {
+        "root": "prokur",
+        "kanji": "代",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "代ᴾ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "代"
+      },
+      "new_id": "p",
+      "k_changed": false
+    },
+    {
+      "root": "telegram",
+      "old_k": "报",
+      "new_k": "报",
+      "old_disp": "报ᵀᴹ",
+      "new_disp": "报ᵀ",
+      "old_row": {
+        "root": "telegram",
+        "kanji": "报",
+        "id": "tm",
+        "id_super": "ᵀᴹ",
+        "disp": "报ᵀᴹ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "报"
+      },
+      "new_row": {
+        "root": "telegram",
+        "kanji": "报",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "报ᵀ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "报"
+      },
+      "new_id": "t",
+      "k_changed": false
+    },
+    {
+      "root": "tragik",
+      "old_k": "悲",
+      "new_k": "悲",
+      "old_disp": "悲ᵀᴷ",
+      "new_disp": "悲ᵀ",
+      "old_row": {
+        "root": "tragik",
+        "kanji": "悲",
+        "id": "tk",
+        "id_super": "ᵀᴷ",
+        "disp": "悲ᵀᴷ",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "悲"
+      },
+      "new_row": {
+        "root": "tragik",
+        "kanji": "悲",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "悲ᵀ",
+        "band": "basic",
+        "F": "3",
+        "groupkey": "悲"
+      },
+      "new_id": "t",
+      "k_changed": false
+    },
+    {
+      "root": "bi",
+      "old_k": "生",
+      "new_k": "生",
+      "old_disp": "生ᴮᴵ",
+      "new_disp": "生ᴮ",
+      "old_row": {
+        "root": "bi",
+        "kanji": "生",
+        "id": "bi",
+        "id_super": "ᴮᴵ",
+        "disp": "生ᴮᴵ",
+        "band": "pejvo",
+        "F": "20",
+        "groupkey": "生"
+      },
+      "new_row": {
+        "root": "bi",
+        "kanji": "生",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "生ᴮ",
+        "band": "pejvo",
+        "F": "20",
+        "groupkey": "生"
+      },
+      "new_id": "b",
+      "k_changed": false
+    },
+    {
+      "root": "psik",
+      "old_k": "心",
+      "new_k": "心",
+      "old_disp": "心ᴾˢ",
+      "new_disp": "心ᴾ",
+      "old_row": {
+        "root": "psik",
+        "kanji": "心",
+        "id": "ps",
+        "id_super": "ᴾˢ",
+        "disp": "心ᴾˢ",
+        "band": "sci",
+        "F": "37",
+        "groupkey": "心"
+      },
+      "new_row": {
+        "root": "psik",
+        "kanji": "心",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "心ᴾ",
+        "band": "sci",
+        "F": "37",
+        "groupkey": "心"
+      },
+      "new_id": "p",
+      "k_changed": false
+    },
+    {
+      "root": "kilo",
+      "old_k": "千",
+      "new_k": "千",
+      "old_disp": "千ᴷᴵ",
+      "new_disp": "千ᴷ",
+      "old_row": {
+        "root": "kilo",
+        "kanji": "千",
+        "id": "ki",
+        "id_super": "ᴷᴵ",
+        "disp": "千ᴷᴵ",
+        "band": "pejvo",
+        "F": "9",
+        "groupkey": "千"
+      },
+      "new_row": {
+        "root": "kilo",
+        "kanji": "千",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "千ᴷ",
+        "band": "pejvo",
+        "F": "9",
+        "groupkey": "千"
+      },
+      "new_id": "k",
+      "k_changed": false
+    },
+    {
+      "root": "femin",
+      "old_k": "女",
+      "new_k": "女",
+      "old_disp": "女ᶠᴱ",
+      "new_disp": "女ᶠ",
+      "old_row": {
+        "root": "femin",
+        "kanji": "女",
+        "id": "fe",
+        "id_super": "ᶠᴱ",
+        "disp": "女ᶠᴱ",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "女"
+      },
+      "new_row": {
+        "root": "femin",
+        "kanji": "女",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "女ᶠ",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "女"
+      },
+      "new_id": "f",
+      "k_changed": false
+    },
+    {
+      "root": "fonet",
+      "old_k": "音",
+      "new_k": "音",
+      "old_disp": "音ᶠᴼ",
+      "new_disp": "音ᶠ",
+      "old_row": {
+        "root": "fonet",
+        "kanji": "音",
+        "id": "fo",
+        "id_super": "ᶠᴼ",
+        "disp": "音ᶠᴼ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "音"
+      },
+      "new_row": {
+        "root": "fonet",
+        "kanji": "音",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "音ᶠ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "音"
+      },
+      "new_id": "f",
+      "k_changed": false
+    },
+    {
+      "root": "foni",
+      "old_k": "声",
+      "new_k": "声",
+      "old_disp": "声ᶠᴵ",
+      "new_disp": "声ᶠ",
+      "old_row": {
+        "root": "foni",
+        "kanji": "声",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "声ᶠᴵ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "声"
+      },
+      "new_row": {
+        "root": "foni",
+        "kanji": "声",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "声ᶠ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "声"
+      },
+      "new_id": "f",
+      "k_changed": false
+    },
+    {
+      "root": "blastocer",
+      "old_k": "鹿",
+      "new_k": "鹿",
+      "old_disp": "鹿ᴮᴸ",
+      "new_disp": "鹿ᴮ",
+      "old_row": {
+        "root": "blastocer",
+        "kanji": "鹿",
+        "id": "bl",
+        "id_super": "ᴮᴸ",
+        "disp": "鹿ᴮᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_row": {
+        "root": "blastocer",
+        "kanji": "鹿",
+        "id": "b",
+        "id_super": "ᴮ",
+        "disp": "鹿ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鹿"
+      },
+      "new_id": "b",
+      "k_changed": false
+    },
+    {
+      "root": "cerkari",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᶜᴿ",
+      "new_disp": "虫ᶜ",
+      "old_row": {
+        "root": "cerkari",
+        "kanji": "虫",
+        "id": "cr",
+        "id_super": "ᶜᴿ",
+        "disp": "虫ᶜᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "cerkari",
+        "kanji": "虫",
+        "id": "c",
+        "id_super": "ᶜ",
+        "disp": "虫ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_id": "c",
+      "k_changed": false
+    },
+    {
+      "root": "dazipod",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴰᶻ",
+      "new_disp": "兽ᴰ",
+      "old_row": {
+        "root": "dazipod",
+        "kanji": "兽",
+        "id": "dz",
+        "id_super": "ᴰᶻ",
+        "disp": "兽ᴰᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "dazipod",
+        "kanji": "兽",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "兽ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "d",
+      "k_changed": false
+    },
+    {
+      "root": "demodeks",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᴰᴹ",
+      "new_disp": "虫ᴰ",
+      "old_row": {
+        "root": "demodeks",
+        "kanji": "虫",
+        "id": "dm",
+        "id_super": "ᴰᴹ",
+        "disp": "虫ᴰᴹ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "demodeks",
+        "kanji": "虫",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "虫ᴰ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "虫"
+      },
+      "new_id": "d",
+      "k_changed": false
+    },
+    {
+      "root": "duri",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴰᵁ",
+      "new_disp": "木ᴰ",
+      "old_row": {
+        "root": "duri",
+        "kanji": "木",
+        "id": "du",
+        "id_super": "ᴰᵁ",
+        "disp": "木ᴰᵁ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "duri",
+        "kanji": "木",
+        "id": "d",
+        "id_super": "ᴰ",
+        "disp": "木ᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "d",
+      "k_changed": false
+    },
+    {
+      "root": "eki",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴱᴷᴵ",
+      "new_disp": "草ᴱᴵ",
+      "old_row": {
+        "root": "eki",
+        "kanji": "草",
+        "id": "eki",
+        "id_super": "ᴱᴷᴵ",
+        "disp": "草ᴱᴷᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "eki",
+        "kanji": "草",
+        "id": "ei",
+        "id_super": "ᴱᴵ",
+        "disp": "草ᴱᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ei",
+      "k_changed": false
+    },
+    {
+      "root": "ekidn",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴱᴰ",
+      "new_disp": "兽ᴱ",
+      "old_row": {
+        "root": "ekidn",
+        "kanji": "兽",
+        "id": "ed",
+        "id_super": "ᴱᴰ",
+        "disp": "兽ᴱᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "ekidn",
+        "kanji": "兽",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "兽ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "e",
+      "k_changed": false
+    },
+    {
+      "root": "emu",
+      "old_k": "鸟",
+      "new_k": "鸟",
+      "old_disp": "鸟ᴱᴹ",
+      "new_disp": "鸟ᴱ",
+      "old_row": {
+        "root": "emu",
+        "kanji": "鸟",
+        "id": "em",
+        "id_super": "ᴱᴹ",
+        "disp": "鸟ᴱᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "emu",
+        "kanji": "鸟",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "鸟ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_id": "e",
+      "k_changed": false
+    },
+    {
+      "root": "floks",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᶠᴷ",
+      "new_disp": "草ᶠ",
+      "old_row": {
+        "root": "floks",
+        "kanji": "草",
+        "id": "fk",
+        "id_super": "ᶠᴷ",
+        "disp": "草ᶠᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "floks",
+        "kanji": "草",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "草ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "f",
+      "k_changed": false
+    },
+    {
+      "root": "foradendr",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᶠᴰ",
+      "new_disp": "木ᶠ",
+      "old_row": {
+        "root": "foradendr",
+        "kanji": "木",
+        "id": "fd",
+        "id_super": "ᶠᴰ",
+        "disp": "木ᶠᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "foradendr",
+        "kanji": "木",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "木ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "f",
+      "k_changed": false
+    },
+    {
+      "root": "galag",
+      "old_k": "猴",
+      "new_k": "猴",
+      "old_disp": "猴ᴳᴸ",
+      "new_disp": "猴ᴳ",
+      "old_row": {
+        "root": "galag",
+        "kanji": "猴",
+        "id": "gl",
+        "id_super": "ᴳᴸ",
+        "disp": "猴ᴳᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猴"
+      },
+      "new_row": {
+        "root": "galag",
+        "kanji": "猴",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "猴ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "猴"
+      },
+      "new_id": "g",
+      "k_changed": false
+    },
+    {
+      "root": "genot",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴳᴺ",
+      "new_disp": "兽ᴳ",
+      "old_row": {
+        "root": "genot",
+        "kanji": "兽",
+        "id": "gn",
+        "id_super": "ᴳᴺ",
+        "disp": "兽ᴳᴺ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "genot",
+        "kanji": "兽",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "兽ᴳ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "g",
+      "k_changed": false
+    },
+    {
+      "root": "gordi",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᴳᴿ",
+      "new_disp": "虫ᴳ",
+      "old_row": {
+        "root": "gordi",
+        "kanji": "虫",
+        "id": "gr",
+        "id_super": "ᴳᴿ",
+        "disp": "虫ᴳᴿ",
+        "band": "piv",
+        "F": "4",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "gordi",
+        "kanji": "虫",
+        "id": "g",
+        "id_super": "ᴳ",
+        "disp": "虫ᴳ",
+        "band": "piv",
+        "F": "4",
+        "groupkey": "虫"
+      },
+      "new_id": "g",
+      "k_changed": false
+    },
+    {
+      "root": "hikori",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴴᴷ",
+      "new_disp": "木ᴴ",
+      "old_row": {
+        "root": "hikori",
+        "kanji": "木",
+        "id": "hk",
+        "id_super": "ᴴᴷ",
+        "disp": "木ᴴᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "hikori",
+        "kanji": "木",
+        "id": "h",
+        "id_super": "ᴴ",
+        "disp": "木ᴴ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "h",
+      "k_changed": false
+    },
+    {
+      "root": "kampanul",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴷᴬᴹᴾ",
+      "new_disp": "草ᴷᴬᴹ",
+      "old_row": {
+        "root": "kampanul",
+        "kanji": "草",
+        "id": "kamp",
+        "id_super": "ᴷᴬᴹᴾ",
+        "disp": "草ᴷᴬᴹᴾ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "kampanul",
+        "kanji": "草",
+        "id": "kam",
+        "id_super": "ᴷᴬᴹ",
+        "disp": "草ᴷᴬᴹ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "kam",
+      "k_changed": false
+    },
+    {
+      "root": "kandid",
+      "old_k": "菌",
+      "new_k": "菌",
+      "old_disp": "菌ᴷᴺ",
+      "new_disp": "菌ᴷ",
+      "old_row": {
+        "root": "kandid",
+        "kanji": "菌",
+        "id": "kn",
+        "id_super": "ᴷᴺ",
+        "disp": "菌ᴷᴺ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "kandid",
+        "kanji": "菌",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "菌ᴷ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "菌"
+      },
+      "new_id": "k",
+      "k_changed": false
+    },
+    {
+      "root": "karpen",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴬᴿᴾ",
+      "new_disp": "木ᴷᴬᴿ",
+      "old_row": {
+        "root": "karpen",
+        "kanji": "木",
+        "id": "karp",
+        "id_super": "ᴷᴬᴿᴾ",
+        "disp": "木ᴷᴬᴿᴾ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "karpen",
+        "kanji": "木",
+        "id": "kar",
+        "id_super": "ᴷᴬᴿ",
+        "disp": "木ᴷᴬᴿ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "kar",
+      "k_changed": false
+    },
+    {
+      "root": "kaskaril",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴬˢᴷ",
+      "new_disp": "木ᴷᴬˢ",
+      "old_row": {
+        "root": "kaskaril",
+        "kanji": "木",
+        "id": "kask",
+        "id_super": "ᴷᴬˢᴷ",
+        "disp": "木ᴷᴬˢᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kaskaril",
+        "kanji": "木",
+        "id": "kas",
+        "id_super": "ᴷᴬˢ",
+        "disp": "木ᴷᴬˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "kas",
+      "k_changed": false
+    },
+    {
+      "root": "katalp",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴬᵀ",
+      "new_disp": "木ᴷᴾ",
+      "old_row": {
+        "root": "katalp",
+        "kanji": "木",
+        "id": "kat",
+        "id_super": "ᴷᴬᵀ",
+        "disp": "木ᴷᴬᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "katalp",
+        "kanji": "木",
+        "id": "kp",
+        "id_super": "ᴷᴾ",
+        "disp": "木ᴷᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "kp",
+      "k_changed": false
+    },
+    {
+      "root": "kenomel",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴱᴺ",
+      "new_disp": "木ᴷᴱ",
+      "old_row": {
+        "root": "kenomel",
+        "kanji": "木",
+        "id": "ken",
+        "id_super": "ᴷᴱᴺ",
+        "disp": "木ᴷᴱᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kenomel",
+        "kanji": "木",
+        "id": "ke",
+        "id_super": "ᴷᴱ",
+        "disp": "木ᴷᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "ke",
+      "k_changed": false
+    },
+    {
+      "root": "klerodendr",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴸᴱᴿ",
+      "new_disp": "木ᴷᴸᴱ",
+      "old_row": {
+        "root": "klerodendr",
+        "kanji": "木",
+        "id": "kler",
+        "id_super": "ᴷᴸᴱᴿ",
+        "disp": "木ᴷᴸᴱᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "klerodendr",
+        "kanji": "木",
+        "id": "kle",
+        "id_super": "ᴷᴸᴱ",
+        "disp": "木ᴷᴸᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "kle",
+      "k_changed": false
+    },
+    {
+      "root": "koendu",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴷᴰ",
+      "new_disp": "兽ᴷ",
+      "old_row": {
+        "root": "koendu",
+        "kanji": "兽",
+        "id": "kd",
+        "id_super": "ᴷᴰ",
+        "disp": "兽ᴷᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "koendu",
+        "kanji": "兽",
+        "id": "k",
+        "id_super": "ᴷ",
+        "disp": "兽ᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "k",
+      "k_changed": false
+    },
+    {
+      "root": "lecide",
+      "old_k": "菌",
+      "new_k": "菌",
+      "old_disp": "菌ᴸᶜ",
+      "new_disp": "菌ᴸ",
+      "old_row": {
+        "root": "lecide",
+        "kanji": "菌",
+        "id": "lc",
+        "id_super": "ᴸᶜ",
+        "disp": "菌ᴸᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "lecide",
+        "kanji": "菌",
+        "id": "l",
+        "id_super": "ᴸ",
+        "disp": "菌ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_id": "l",
+      "k_changed": false
+    },
+    {
+      "root": "lobeli",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴸᴼᴮ",
+      "new_disp": "草ᴸᴸ",
+      "old_row": {
+        "root": "lobeli",
+        "kanji": "草",
+        "id": "lob",
+        "id_super": "ᴸᴼᴮ",
+        "disp": "草ᴸᴼᴮ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "lobeli",
+        "kanji": "草",
+        "id": "ll",
+        "id_super": "ᴸᴸ",
+        "disp": "草ᴸᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ll",
+      "k_changed": false
+    },
+    {
+      "root": "mant",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᴹᴺ",
+      "new_disp": "虫ᴹ",
+      "old_row": {
+        "root": "mant",
+        "kanji": "虫",
+        "id": "mn",
+        "id_super": "ᴹᴺ",
+        "disp": "虫ᴹᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "mant",
+        "kanji": "虫",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "虫ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_id": "m",
+      "k_changed": false
+    },
+    {
+      "root": "marmoz",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴹᴿ",
+      "new_disp": "兽ᴹ",
+      "old_row": {
+        "root": "marmoz",
+        "kanji": "兽",
+        "id": "mr",
+        "id_super": "ᴹᴿ",
+        "disp": "兽ᴹᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "marmoz",
+        "kanji": "兽",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "兽ᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "m",
+      "k_changed": false
+    },
+    {
+      "root": "meli",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴹᴱᴸ",
+      "new_disp": "木ᴹᴱ",
+      "old_row": {
+        "root": "meli",
+        "kanji": "木",
+        "id": "mel",
+        "id_super": "ᴹᴱᴸ",
+        "disp": "木ᴹᴱᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "meli",
+        "kanji": "木",
+        "id": "me",
+        "id_super": "ᴹᴱ",
+        "disp": "木ᴹᴱ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "me",
+      "k_changed": false
+    },
+    {
+      "root": "okapi",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴼᴷ",
+      "new_disp": "兽ᴼ",
+      "old_row": {
+        "root": "okapi",
+        "kanji": "兽",
+        "id": "ok",
+        "id_super": "ᴼᴷ",
+        "disp": "兽ᴼᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "okapi",
+        "kanji": "兽",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "兽ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "兽"
+      },
+      "new_id": "o",
+      "k_changed": false
+    },
+    {
+      "root": "oksiur",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᴼᴷ",
+      "new_disp": "虫ᴼ",
+      "old_row": {
+        "root": "oksiur",
+        "kanji": "虫",
+        "id": "ok",
+        "id_super": "ᴼᴷ",
+        "disp": "虫ᴼᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "oksiur",
+        "kanji": "虫",
+        "id": "o",
+        "id_super": "ᴼ",
+        "disp": "虫ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_id": "o",
+      "k_changed": false
+    },
+    {
+      "root": "parmeli",
+      "old_k": "菌",
+      "new_k": "菌",
+      "old_disp": "菌ᴾᴿ",
+      "new_disp": "菌ᴾ",
+      "old_row": {
+        "root": "parmeli",
+        "kanji": "菌",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "菌ᴾᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "parmeli",
+        "kanji": "菌",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "菌ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_id": "p",
+      "k_changed": false
+    },
+    {
+      "root": "procion",
+      "old_k": "兽",
+      "new_k": "兽",
+      "old_disp": "兽ᴾᴿ",
+      "new_disp": "兽ᴾ",
+      "old_row": {
+        "root": "procion",
+        "kanji": "兽",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "兽ᴾᴿ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "兽"
+      },
+      "new_row": {
+        "root": "procion",
+        "kanji": "兽",
+        "id": "p",
+        "id_super": "ᴾ",
+        "disp": "兽ᴾ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "兽"
+      },
+      "new_id": "p",
+      "k_changed": false
+    },
+    {
+      "root": "rokcel",
+      "old_k": "菌",
+      "new_k": "菌",
+      "old_disp": "菌ᴿᴷ",
+      "new_disp": "菌ᴿ",
+      "old_row": {
+        "root": "rokcel",
+        "kanji": "菌",
+        "id": "rk",
+        "id_super": "ᴿᴷ",
+        "disp": "菌ᴿᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_row": {
+        "root": "rokcel",
+        "kanji": "菌",
+        "id": "r",
+        "id_super": "ᴿ",
+        "disp": "菌ᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌"
+      },
+      "new_id": "r",
+      "k_changed": false
+    },
+    {
+      "root": "sansevier",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ˢᴬᴺ",
+      "new_disp": "草ˢˢ",
+      "old_row": {
+        "root": "sansevier",
+        "kanji": "草",
+        "id": "san",
+        "id_super": "ˢᴬᴺ",
+        "disp": "草ˢᴬᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "sansevier",
+        "kanji": "草",
+        "id": "ss",
+        "id_super": "ˢˢ",
+        "disp": "草ˢˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ss",
+      "k_changed": false
+    },
+    {
+      "root": "simarub",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ˢᴹ",
+      "new_disp": "木ˢ",
+      "old_row": {
+        "root": "simarub",
+        "kanji": "木",
+        "id": "sm",
+        "id_super": "ˢᴹ",
+        "disp": "木ˢᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "simarub",
+        "kanji": "木",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "木ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "s",
+      "k_changed": false
+    },
+    {
+      "root": "tam",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᵀᴹ",
+      "new_disp": "草ᵀ",
+      "old_row": {
+        "root": "tam",
+        "kanji": "草",
+        "id": "tm",
+        "id_super": "ᵀᴹ",
+        "disp": "草ᵀᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "tam",
+        "kanji": "草",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "草ᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "t",
+      "k_changed": false
+    },
+    {
+      "root": "tipul",
+      "old_k": "虫",
+      "new_k": "虫",
+      "old_disp": "虫ᵀᴾ",
+      "new_disp": "虫ᵀ",
+      "old_row": {
+        "root": "tipul",
+        "kanji": "虫",
+        "id": "tp",
+        "id_super": "ᵀᴾ",
+        "disp": "虫ᵀᴾ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_row": {
+        "root": "tipul",
+        "kanji": "虫",
+        "id": "t",
+        "id_super": "ᵀ",
+        "disp": "虫ᵀ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "虫"
+      },
+      "new_id": "t",
+      "k_changed": false
+    },
+    {
+      "root": "zigofil",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᶻᴳ",
+      "new_disp": "草ᶻ",
+      "old_row": {
+        "root": "zigofil",
+        "kanji": "草",
+        "id": "zg",
+        "id_super": "ᶻᴳ",
+        "disp": "草ᶻᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "zigofil",
+        "kanji": "草",
+        "id": "z",
+        "id_super": "ᶻ",
+        "disp": "草ᶻ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "z",
+      "k_changed": false
+    },
+    {
+      "root": "kalam",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴬᴸᴬ",
+      "new_disp": "木ᴷᴬ",
+      "old_row": {
+        "root": "kalam",
+        "kanji": "木",
+        "id": "kala",
+        "id_super": "ᴷᴬᴸᴬ",
+        "disp": "木ᴷᴬᴸᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kalam",
+        "kanji": "木",
+        "id": "ka",
+        "id_super": "ᴷᴬ",
+        "disp": "木ᴷᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "ka",
+      "k_changed": false
+    },
+    {
+      "root": "aleu^rit",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴬᴸᴱ",
+      "new_disp": "木ᴬᴱ",
+      "old_row": {
+        "root": "aleu^rit",
+        "kanji": "木",
+        "id": "ale",
+        "id_super": "ᴬᴸᴱ",
+        "disp": "木ᴬᴸᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "aleu^rit",
+        "kanji": "木",
+        "id": "ae",
+        "id_super": "ᴬᴱ",
+        "disp": "木ᴬᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "ae",
+      "k_changed": false
+    },
+    {
+      "root": "arenari",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴬᴿᴱ",
+      "new_disp": "草ᴬᴱ",
+      "old_row": {
+        "root": "arenari",
+        "kanji": "草",
+        "id": "are",
+        "id_super": "ᴬᴿᴱ",
+        "disp": "草ᴬᴿᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "arenari",
+        "kanji": "草",
+        "id": "ae",
+        "id_super": "ᴬᴱ",
+        "disp": "草ᴬᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ae",
+      "k_changed": false
+    },
+    {
+      "root": "filant",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᶠᴵᴸ",
+      "new_disp": "草ᶠᴵ",
+      "old_row": {
+        "root": "filant",
+        "kanji": "草",
+        "id": "fil",
+        "id_super": "ᶠᴵᴸ",
+        "disp": "草ᶠᴵᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "filant",
+        "kanji": "草",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "草ᶠᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "fi",
+      "k_changed": false
+    },
+    {
+      "root": "heliantem",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴱᴸ",
+      "new_disp": "草ᴴᴬ",
+      "old_row": {
+        "root": "heliantem",
+        "kanji": "草",
+        "id": "hel",
+        "id_super": "ᴴᴱᴸ",
+        "disp": "草ᴴᴱᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "heliantem",
+        "kanji": "草",
+        "id": "ha",
+        "id_super": "ᴴᴬ",
+        "disp": "草ᴴᴬ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ha",
+      "k_changed": false
+    },
+    {
+      "root": "helode",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴱᴸᴼ",
+      "new_disp": "草ᴴᴱᴸ",
+      "old_row": {
+        "root": "helode",
+        "kanji": "草",
+        "id": "helo",
+        "id_super": "ᴴᴱᴸᴼ",
+        "disp": "草ᴴᴱᴸᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "helode",
+        "kanji": "草",
+        "id": "hel",
+        "id_super": "ᴴᴱᴸ",
+        "disp": "草ᴴᴱᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "hel",
+      "k_changed": false
+    },
+    {
+      "root": "hiperik",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴵᴾ",
+      "new_disp": "草ᴴᴱ",
+      "old_row": {
+        "root": "hiperik",
+        "kanji": "草",
+        "id": "hip",
+        "id_super": "ᴴᴵᴾ",
+        "disp": "草ᴴᴵᴾ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hiperik",
+        "kanji": "草",
+        "id": "he",
+        "id_super": "ᴴᴱ",
+        "disp": "草ᴴᴱ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "he",
+      "k_changed": false
+    },
+    {
+      "root": "kurl",
+      "old_k": "鸟",
+      "new_k": "鸟",
+      "old_disp": "鸟ᴷᵁᴿ",
+      "new_disp": "鸟ᴷᵁ",
+      "old_row": {
+        "root": "kurl",
+        "kanji": "鸟",
+        "id": "kur",
+        "id_super": "ᴷᵁᴿ",
+        "disp": "鸟ᴷᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kurl",
+        "kanji": "鸟",
+        "id": "ku",
+        "id_super": "ᴷᵁ",
+        "disp": "鸟ᴷᵁ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_id": "ku",
+      "k_changed": false
+    },
+    {
+      "root": "miozot",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴹᴵᴼ",
+      "new_disp": "草ᴹᴵ",
+      "old_row": {
+        "root": "miozot",
+        "kanji": "草",
+        "id": "mio",
+        "id_super": "ᴹᴵᴼ",
+        "disp": "草ᴹᴵᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "miozot",
+        "kanji": "草",
+        "id": "mi",
+        "id_super": "ᴹᴵ",
+        "disp": "草ᴹᴵ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "mi",
+      "k_changed": false
+    },
+    {
+      "root": "miroksil",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴹᴵᴿ",
+      "new_disp": "木ᴹᴵ",
+      "old_row": {
+        "root": "miroksil",
+        "kanji": "木",
+        "id": "mir",
+        "id_super": "ᴹᴵᴿ",
+        "disp": "木ᴹᴵᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "miroksil",
+        "kanji": "木",
+        "id": "mi",
+        "id_super": "ᴹᴵ",
+        "disp": "木ᴹᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "mi",
+      "k_changed": false
+    },
+    {
+      "root": "palisandr",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴾᴬᴸ",
+      "new_disp": "木ᴾᴬ",
+      "old_row": {
+        "root": "palisandr",
+        "kanji": "木",
+        "id": "pal",
+        "id_super": "ᴾᴬᴸ",
+        "disp": "木ᴾᴬᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "palisandr",
+        "kanji": "木",
+        "id": "pa",
+        "id_super": "ᴾᴬ",
+        "disp": "木ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "pa",
+      "k_changed": false
+    },
+    {
+      "root": "ptilonorink",
+      "old_k": "鸟",
+      "new_k": "鸟",
+      "old_disp": "鸟ᴾᵀᴵ",
+      "new_disp": "鸟ᴾᴺ",
+      "old_row": {
+        "root": "ptilonorink",
+        "kanji": "鸟",
+        "id": "pti",
+        "id_super": "ᴾᵀᴵ",
+        "disp": "鸟ᴾᵀᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "ptilonorink",
+        "kanji": "鸟",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "鸟ᴾᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_id": "pn",
+      "k_changed": false
+    },
+    {
+      "root": "pulsatil",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾᵁᴸ",
+      "new_disp": "草ᴾᴵ",
+      "old_row": {
+        "root": "pulsatil",
+        "kanji": "草",
+        "id": "pul",
+        "id_super": "ᴾᵁᴸ",
+        "disp": "草ᴾᵁᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "pulsatil",
+        "kanji": "草",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "草ᴾᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "pi",
+      "k_changed": false
+    },
+    {
+      "root": "seriol",
+      "old_k": "鱼",
+      "new_k": "鱼",
+      "old_disp": "鱼ˢᴱᴿ",
+      "new_disp": "鱼ˢᴱ",
+      "old_row": {
+        "root": "seriol",
+        "kanji": "鱼",
+        "id": "ser",
+        "id_super": "ˢᴱᴿ",
+        "disp": "鱼ˢᴱᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "seriol",
+        "kanji": "鱼",
+        "id": "se",
+        "id_super": "ˢᴱ",
+        "disp": "鱼ˢᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "se",
+      "k_changed": false
+    },
+    {
+      "root": "kvasi",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴷᴬ",
+      "new_disp": "木ᴷˢ",
+      "old_row": {
+        "root": "kvasi",
+        "kanji": "木",
+        "id": "ka",
+        "id_super": "ᴷᴬ",
+        "disp": "木ᴷᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "kvasi",
+        "kanji": "木",
+        "id": "ks",
+        "id_super": "ᴷˢ",
+        "disp": "木ᴷˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "ks",
+      "k_changed": false
+    },
+    {
+      "root": "alatern",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴬᴱ",
+      "new_disp": "木ᴬᵀ",
+      "old_row": {
+        "root": "alatern",
+        "kanji": "木",
+        "id": "ae",
+        "id_super": "ᴬᴱ",
+        "disp": "木ᴬᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "alatern",
+        "kanji": "木",
+        "id": "at",
+        "id_super": "ᴬᵀ",
+        "disp": "木ᴬᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "at",
+      "k_changed": false
+    },
+    {
+      "root": "antiar",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴬᵀ",
+      "new_disp": "木ᴬᴺ",
+      "old_row": {
+        "root": "antiar",
+        "kanji": "木",
+        "id": "at",
+        "id_super": "ᴬᵀ",
+        "disp": "木ᴬᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "antiar",
+        "kanji": "木",
+        "id": "an",
+        "id_super": "ᴬᴺ",
+        "disp": "木ᴬᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "an",
+      "k_changed": false
+    },
+    {
+      "root": "armeri",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴬᴱ",
+      "new_disp": "草ᴬᴹ",
+      "old_row": {
+        "root": "armeri",
+        "kanji": "草",
+        "id": "ae",
+        "id_super": "ᴬᴱ",
+        "disp": "草ᴬᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "armeri",
+        "kanji": "草",
+        "id": "am",
+        "id_super": "ᴬᴹ",
+        "disp": "草ᴬᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "am",
+      "k_changed": false
+    },
+    {
+      "root": "arum",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴬᴹ",
+      "new_disp": "草ᴬᴿ",
+      "old_row": {
+        "root": "arum",
+        "kanji": "草",
+        "id": "am",
+        "id_super": "ᴬᴹ",
+        "disp": "草ᴬᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "arum",
+        "kanji": "草",
+        "id": "ar",
+        "id_super": "ᴬᴿ",
+        "disp": "草ᴬᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ar",
+      "k_changed": false
+    },
+    {
+      "root": "fikari",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᶠᴵ",
+      "new_disp": "草ᶠᴷ",
+      "old_row": {
+        "root": "fikari",
+        "kanji": "草",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "草ᶠᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "fikari",
+        "kanji": "草",
+        "id": "fk",
+        "id_super": "ᶠᴷ",
+        "disp": "草ᶠᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "fk",
+      "k_changed": false
+    },
+    {
+      "root": "hidrokarit",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴬ",
+      "new_disp": "草ᴴᴼ",
+      "old_row": {
+        "root": "hidrokarit",
+        "kanji": "草",
+        "id": "ha",
+        "id_super": "ᴴᴬ",
+        "disp": "草ᴴᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hidrokarit",
+        "kanji": "草",
+        "id": "ho",
+        "id_super": "ᴴᴼ",
+        "disp": "草ᴴᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ho",
+      "k_changed": false
+    },
+    {
+      "root": "helikoni",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴱ",
+      "new_disp": "草ᴴᴷ",
+      "old_row": {
+        "root": "helikoni",
+        "kanji": "草",
+        "id": "he",
+        "id_super": "ᴴᴱ",
+        "disp": "草ᴴᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "helikoni",
+        "kanji": "草",
+        "id": "hk",
+        "id_super": "ᴴᴷ",
+        "disp": "草ᴴᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "hk",
+      "k_changed": false
+    },
+    {
+      "root": "kuruk",
+      "old_k": "鸟",
+      "new_k": "鸟",
+      "old_disp": "鸟ᴷᵁ",
+      "new_disp": "鸟ᴷᴿ",
+      "old_row": {
+        "root": "kuruk",
+        "kanji": "鸟",
+        "id": "ku",
+        "id_super": "ᴷᵁ",
+        "disp": "鸟ᴷᵁ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "kuruk",
+        "kanji": "鸟",
+        "id": "kr",
+        "id_super": "ᴷᴿ",
+        "disp": "鸟ᴷᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_id": "kr",
+      "k_changed": false
+    },
+    {
+      "root": "mirabil",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴹᴵ",
+      "new_disp": "草ᴹᴸ",
+      "old_row": {
+        "root": "mirabil",
+        "kanji": "草",
+        "id": "mi",
+        "id_super": "ᴹᴵ",
+        "disp": "草ᴹᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "mirabil",
+        "kanji": "草",
+        "id": "ml",
+        "id_super": "ᴹᴸ",
+        "disp": "草ᴹᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ml",
+      "k_changed": false
+    },
+    {
+      "root": "miristik",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴹᴵ",
+      "new_disp": "木ᴹᵀ",
+      "old_row": {
+        "root": "miristik",
+        "kanji": "木",
+        "id": "mi",
+        "id_super": "ᴹᴵ",
+        "disp": "木ᴹᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "miristik",
+        "kanji": "木",
+        "id": "mt",
+        "id_super": "ᴹᵀ",
+        "disp": "木ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "mt",
+      "k_changed": false
+    },
+    {
+      "root": "mangostan",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴹᵀ",
+      "new_disp": "木ᴹᴬᴺ",
+      "old_row": {
+        "root": "mangostan",
+        "kanji": "木",
+        "id": "mt",
+        "id_super": "ᴹᵀ",
+        "disp": "木ᴹᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "mangostan",
+        "kanji": "木",
+        "id": "man",
+        "id_super": "ᴹᴬᴺ",
+        "disp": "木ᴹᴬᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "man",
+      "k_changed": false
+    },
+    {
+      "root": "pirakant",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴾᴬ",
+      "new_disp": "木ᴾᴷ",
+      "old_row": {
+        "root": "pirakant",
+        "kanji": "木",
+        "id": "pa",
+        "id_super": "ᴾᴬ",
+        "disp": "木ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "pirakant",
+        "kanji": "木",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "木ᴾᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "pk",
+      "k_changed": false
+    },
+    {
+      "root": "pilokarp",
+      "old_k": "木",
+      "new_k": "木",
+      "old_disp": "木ᴾᴷ",
+      "new_disp": "木ᴾᴿ",
+      "old_row": {
+        "root": "pilokarp",
+        "kanji": "木",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "木ᴾᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "pilokarp",
+        "kanji": "木",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "木ᴾᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_id": "pr",
+      "k_changed": false
+    },
+    {
+      "root": "pronel",
+      "old_k": "鸟",
+      "new_k": "鸟",
+      "old_disp": "鸟ᴾᴺ",
+      "new_disp": "鸟ᴾᴿ",
+      "old_row": {
+        "root": "pronel",
+        "kanji": "鸟",
+        "id": "pn",
+        "id_super": "ᴾᴺ",
+        "disp": "鸟ᴾᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_row": {
+        "root": "pronel",
+        "kanji": "鸟",
+        "id": "pr",
+        "id_super": "ᴾᴿ",
+        "disp": "鸟ᴾᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟"
+      },
+      "new_id": "pr",
+      "k_changed": false
+    },
+    {
+      "root": "paroniki",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾᴵ",
+      "new_disp": "草ᴾᴬ",
+      "old_row": {
+        "root": "paroniki",
+        "kanji": "草",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "草ᴾᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "paroniki",
+        "kanji": "草",
+        "id": "pa",
+        "id_super": "ᴾᴬ",
+        "disp": "草ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "pa",
+      "k_changed": false
+    },
+    {
+      "root": "patienc",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴾᴬ",
+      "new_disp": "草ᴾᶜ",
+      "old_row": {
+        "root": "patienc",
+        "kanji": "草",
+        "id": "pa",
+        "id_super": "ᴾᴬ",
+        "disp": "草ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "patienc",
+        "kanji": "草",
+        "id": "pc",
+        "id_super": "ᴾᶜ",
+        "disp": "草ᴾᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "pc",
+      "k_changed": false
+    },
+    {
+      "root": "sterled",
+      "old_k": "鱼",
+      "new_k": "鱼",
+      "old_disp": "鱼ˢᴱ",
+      "new_disp": "鱼ˢᴸ",
+      "old_row": {
+        "root": "sterled",
+        "kanji": "鱼",
+        "id": "se",
+        "id_super": "ˢᴱ",
+        "disp": "鱼ˢᴱ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "sterled",
+        "kanji": "鱼",
+        "id": "sl",
+        "id_super": "ˢᴸ",
+        "disp": "鱼ˢᴸ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "sl",
+      "k_changed": false
+    },
+    {
+      "root": "salvelen",
+      "old_k": "鱼",
+      "new_k": "鱼",
+      "old_disp": "鱼ˢᴸ",
+      "new_disp": "鱼ˢⱽ",
+      "old_row": {
+        "root": "salvelen",
+        "kanji": "鱼",
+        "id": "sl",
+        "id_super": "ˢᴸ",
+        "disp": "鱼ˢᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "salvelen",
+        "kanji": "鱼",
+        "id": "sv",
+        "id_super": "ˢⱽ",
+        "disp": "鱼ˢⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "sv",
+      "k_changed": false
+    },
+    {
+      "root": "anaerobi",
+      "old_k": "无ᴬ气生ᴮᴵ",
+      "new_k": "无ᴬ气生ᴮ",
+      "old_disp": "无ᴬ气生ᴮᴵ",
+      "new_disp": "无ᴬ气生ᴮ",
+      "old_row": {
+        "root": "anaerobi",
+        "kanji": "无ᴬ气生ᴮᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ气生ᴮᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无ᴬ气生ᴮᴵ"
+      },
+      "new_row": {
+        "root": "anaerobi",
+        "kanji": "无ᴬ气生ᴮ",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ气生ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无ᴬ气生ᴮ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "biont",
+      "old_k": "生ᴮᴵ在ᴼ",
+      "new_k": "生ᴮ在ᴼ",
+      "old_disp": "生ᴮᴵ在ᴼ",
+      "new_disp": "生ᴮ在ᴼ",
+      "old_row": {
+        "root": "biont",
+        "kanji": "生ᴮᴵ在ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴵ在ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴵ在ᴼ"
+      },
+      "new_row": {
+        "root": "biont",
+        "kanji": "生ᴮ在ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮ在ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮ在ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "biontologi",
+      "old_k": "生ᴮᴵ在ᴼ学ᴸᴳ",
+      "new_k": "生ᴮ在ᴼ学ᴸᴳ",
+      "old_disp": "生ᴮᴵ在ᴼ学ᴸᴳ",
+      "new_disp": "生ᴮ在ᴼ学ᴸᴳ",
+      "old_row": {
+        "root": "biontologi",
+        "kanji": "生ᴮᴵ在ᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮᴵ在ᴼ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮᴵ在ᴼ学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "biontologi",
+        "kanji": "生ᴮ在ᴼ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "生ᴮ在ᴼ学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "生ᴮ在ᴼ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "aerobi",
+      "old_k": "气生ᴮᴵ",
+      "new_k": "气生ᴮ",
+      "old_disp": "气生ᴮᴵ",
+      "new_disp": "气生ᴮ",
+      "old_row": {
+        "root": "aerobi",
+        "kanji": "气生ᴮᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "气生ᴮᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气生ᴮᴵ"
+      },
+      "new_row": {
+        "root": "aerobi",
+        "kanji": "气生ᴮ",
+        "id": "",
+        "id_super": "",
+        "disp": "气生ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "气生ᴮ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikologi",
+      "old_k": "心ᴾˢ学ᴸᴳ",
+      "new_k": "心ᴾ学ᴸᴳ",
+      "old_disp": "心ᴾˢ学ᴸᴳ",
+      "new_disp": "心ᴾ学ᴸᴳ",
+      "old_row": {
+        "root": "psikologi",
+        "kanji": "心ᴾˢ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "心ᴾˢ学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "psikologi",
+        "kanji": "心ᴾ学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ学ᴸᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "心ᴾ学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikiatr",
+      "old_k": "心ᴾˢ医",
+      "new_k": "心ᴾ医",
+      "old_disp": "心ᴾˢ医",
+      "new_disp": "心ᴾ医",
+      "old_row": {
+        "root": "psikiatr",
+        "kanji": "心ᴾˢ医",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ医",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "心ᴾˢ医"
+      },
+      "new_row": {
+        "root": "psikiatr",
+        "kanji": "心ᴾ医",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ医",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "心ᴾ医"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikiatri",
+      "old_k": "心ᴾˢ医i",
+      "new_k": "心ᴾ医i",
+      "old_disp": "心ᴾˢ医i",
+      "new_disp": "心ᴾ医i",
+      "old_row": {
+        "root": "psikiatri",
+        "kanji": "心ᴾˢ医i",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ医i",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "心ᴾˢ医i"
+      },
+      "new_row": {
+        "root": "psikiatri",
+        "kanji": "心ᴾ医i",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ医i",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "心ᴾ医i"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikolog",
+      "old_k": "心ᴾˢ学家",
+      "new_k": "心ᴾ学家",
+      "old_disp": "心ᴾˢ学家",
+      "new_disp": "心ᴾ学家",
+      "old_row": {
+        "root": "psikolog",
+        "kanji": "心ᴾˢ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾˢ学家"
+      },
+      "new_row": {
+        "root": "psikolog",
+        "kanji": "心ᴾ学家",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾ学家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikopat",
+      "old_k": "心ᴾˢ病ᴾᴬ",
+      "new_k": "心ᴾ病ᴾᴬ",
+      "old_disp": "心ᴾˢ病ᴾᴬ",
+      "new_disp": "心ᴾ病ᴾᴬ",
+      "old_row": {
+        "root": "psikopat",
+        "kanji": "心ᴾˢ病ᴾᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ病ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾˢ病ᴾᴬ"
+      },
+      "new_row": {
+        "root": "psikopat",
+        "kanji": "心ᴾ病ᴾᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ病ᴾᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾ病ᴾᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikopati",
+      "old_k": "心ᴾˢ病ᴾ",
+      "new_k": "心ᴾ病ᴾ",
+      "old_disp": "心ᴾˢ病ᴾ",
+      "new_disp": "心ᴾ病ᴾ",
+      "old_row": {
+        "root": "psikopati",
+        "kanji": "心ᴾˢ病ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ病ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾˢ病ᴾ"
+      },
+      "new_row": {
+        "root": "psikopati",
+        "kanji": "心ᴾ病ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ病ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾ病ᴾ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "metapsiki",
+      "old_k": "超ᴹ心ᴾˢ",
+      "new_k": "超ᴹ心ᴾ",
+      "old_disp": "超ᴹ心ᴾˢ",
+      "new_disp": "超ᴹ心ᴾ",
+      "old_row": {
+        "root": "metapsiki",
+        "kanji": "超ᴹ心ᴾˢ",
+        "id": "",
+        "id_super": "",
+        "disp": "超ᴹ心ᴾˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超ᴹ心ᴾˢ"
+      },
+      "new_row": {
+        "root": "metapsiki",
+        "kanji": "超ᴹ心ᴾ",
+        "id": "",
+        "id_super": "",
+        "disp": "超ᴹ心ᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超ᴹ心ᴾ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "psikoz",
+      "old_k": "心ᴾˢ症ᴼ",
+      "new_k": "心ᴾ症ᴼ",
+      "old_disp": "心ᴾˢ症ᴼ",
+      "new_disp": "心ᴾ症ᴼ",
+      "old_row": {
+        "root": "psikoz",
+        "kanji": "心ᴾˢ症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾˢ症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾˢ症ᴼ"
+      },
+      "new_row": {
+        "root": "psikoz",
+        "kanji": "心ᴾ症ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴾ症ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴾ症ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilometr",
+      "old_k": "千ᴷᴵ米",
+      "new_k": "千ᴷ米",
+      "old_disp": "千ᴷᴵ米",
+      "new_disp": "千ᴷ米",
+      "old_row": {
+        "root": "kilometr",
+        "kanji": "千ᴷᴵ米",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ米",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "千ᴷᴵ米"
+      },
+      "new_row": {
+        "root": "kilometr",
+        "kanji": "千ᴷ米",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ米",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "千ᴷ米"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilobajt",
+      "old_k": "千ᴷᴵ字节",
+      "new_k": "千ᴷ字节",
+      "old_disp": "千ᴷᴵ字节",
+      "new_disp": "千ᴷ字节",
+      "old_row": {
+        "root": "kilobajt",
+        "kanji": "千ᴷᴵ字节",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ字节",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ字节"
+      },
+      "new_row": {
+        "root": "kilobajt",
+        "kanji": "千ᴷ字节",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ字节",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ字节"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilobit",
+      "old_k": "千ᴷᴵ位ᴮ",
+      "new_k": "千ᴷ位ᴮ",
+      "old_disp": "千ᴷᴵ位ᴮ",
+      "new_disp": "千ᴷ位ᴮ",
+      "old_row": {
+        "root": "kilobit",
+        "kanji": "千ᴷᴵ位ᴮ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ位ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ位ᴮ"
+      },
+      "new_row": {
+        "root": "kilobit",
+        "kanji": "千ᴷ位ᴮ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ位ᴮ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ位ᴮ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilocikl",
+      "old_k": "千ᴷᴵ环ᶜ",
+      "new_k": "千ᴷ环ᶜ",
+      "old_disp": "千ᴷᴵ环ᶜ",
+      "new_disp": "千ᴷ环ᶜ",
+      "old_row": {
+        "root": "kilocikl",
+        "kanji": "千ᴷᴵ环ᶜ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ环ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ环ᶜ"
+      },
+      "new_row": {
+        "root": "kilocikl",
+        "kanji": "千ᴷ环ᶜ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ环ᶜ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ环ᶜ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilolitr",
+      "old_k": "千ᴷᴵ升",
+      "new_k": "千ᴷ升",
+      "old_disp": "千ᴷᴵ升",
+      "new_disp": "千ᴷ升",
+      "old_row": {
+        "root": "kilolitr",
+        "kanji": "千ᴷᴵ升",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ升",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ升"
+      },
+      "new_row": {
+        "root": "kilolitr",
+        "kanji": "千ᴷ升",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ升",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ升"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilopod",
+      "old_k": "千ᴷᴵ足ᴾᴼ",
+      "new_k": "千ᴷ足ᴾᴼ",
+      "old_disp": "千ᴷᴵ足ᴾᴼ",
+      "new_disp": "千ᴷ足ᴾᴼ",
+      "old_row": {
+        "root": "kilopod",
+        "kanji": "千ᴷᴵ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ足ᴾᴼ"
+      },
+      "new_row": {
+        "root": "kilopod",
+        "kanji": "千ᴷ足ᴾᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ足ᴾᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ足ᴾᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilogram",
+      "old_k": "千ᴷᴵ克",
+      "new_k": "千ᴷ克",
+      "old_disp": "千ᴷᴵ克",
+      "new_disp": "千ᴷ克",
+      "old_row": {
+        "root": "kilogram",
+        "kanji": "千ᴷᴵ克",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ克",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ克"
+      },
+      "new_row": {
+        "root": "kilogram",
+        "kanji": "千ᴷ克",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ克",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ克"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "kilovat",
+      "old_k": "千ᴷᴵ瓦ⱽ",
+      "new_k": "千ᴷ瓦ⱽ",
+      "old_disp": "千ᴷᴵ瓦ⱽ",
+      "new_disp": "千ᴷ瓦ⱽ",
+      "old_row": {
+        "root": "kilovat",
+        "kanji": "千ᴷᴵ瓦ⱽ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷᴵ瓦ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷᴵ瓦ⱽ"
+      },
+      "new_row": {
+        "root": "kilovat",
+        "kanji": "千ᴷ瓦ⱽ",
+        "id": "",
+        "id_super": "",
+        "disp": "千ᴷ瓦ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "千ᴷ瓦ⱽ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "feminism",
+      "old_k": "女ᶠᴱ主义",
+      "new_k": "女ᶠ主义",
+      "old_disp": "女ᶠᴱ主义",
+      "new_disp": "女ᶠ主义",
+      "old_row": {
+        "root": "feminism",
+        "kanji": "女ᶠᴱ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "女ᶠᴱ主义",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "女ᶠᴱ主义"
+      },
+      "new_row": {
+        "root": "feminism",
+        "kanji": "女ᶠ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "女ᶠ主义",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "女ᶠ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "feminist",
+      "old_k": "女ᶠᴱ家",
+      "new_k": "女ᶠ家",
+      "old_disp": "女ᶠᴱ家",
+      "new_disp": "女ᶠ家",
+      "old_row": {
+        "root": "feminist",
+        "kanji": "女ᶠᴱ家",
+        "id": "",
+        "id_super": "",
+        "disp": "女ᶠᴱ家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "女ᶠᴱ家"
+      },
+      "new_row": {
+        "root": "feminist",
+        "kanji": "女ᶠ家",
+        "id": "",
+        "id_super": "",
+        "disp": "女ᶠ家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "女ᶠ家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fonetik",
+      "old_k": "音ᶠᴼ学ᴵ",
+      "new_k": "音ᶠ学ᴵ",
+      "old_disp": "音ᶠᴼ学ᴵ",
+      "new_disp": "音ᶠ学ᴵ",
+      "old_row": {
+        "root": "fonetik",
+        "kanji": "音ᶠᴼ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠᴼ学ᴵ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "音ᶠᴼ学ᴵ"
+      },
+      "new_row": {
+        "root": "fonetik",
+        "kanji": "音ᶠ学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠ学ᴵ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "音ᶠ学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fonetism",
+      "old_k": "音ᶠᴼ主义",
+      "new_k": "音ᶠ主义",
+      "old_disp": "音ᶠᴼ主义",
+      "new_disp": "音ᶠ主义",
+      "old_row": {
+        "root": "fonetism",
+        "kanji": "音ᶠᴼ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠᴼ主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "音ᶠᴼ主义"
+      },
+      "new_row": {
+        "root": "fonetism",
+        "kanji": "音ᶠ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠ主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "音ᶠ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fonetist",
+      "old_k": "音ᶠᴼ家",
+      "new_k": "音ᶠ家",
+      "old_disp": "音ᶠᴼ家",
+      "new_disp": "音ᶠ家",
+      "old_row": {
+        "root": "fonetist",
+        "kanji": "音ᶠᴼ家",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠᴼ家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "音ᶠᴼ家"
+      },
+      "new_row": {
+        "root": "fonetist",
+        "kanji": "音ᶠ家",
+        "id": "",
+        "id_super": "",
+        "disp": "音ᶠ家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "音ᶠ家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "oksiuricid",
+      "old_k": "虫ᴼᴷ杀",
+      "new_k": "虫ᴼ杀",
+      "old_disp": "虫ᴼᴷ杀",
+      "new_disp": "虫ᴼ杀",
+      "old_row": {
+        "root": "oksiuricid",
+        "kanji": "虫ᴼᴷ杀",
+        "id": "",
+        "id_super": "",
+        "disp": "虫ᴼᴷ杀",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫ᴼᴷ杀"
+      },
+      "new_row": {
+        "root": "oksiuricid",
+        "kanji": "虫ᴼ杀",
+        "id": "",
+        "id_super": "",
+        "disp": "虫ᴼ杀",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "虫ᴼ杀"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fenikopter",
+      "old_k": "火烈鸟",
+      "new_k": "火烈鸟",
+      "old_disp": "火烈鸟ᶠᴱ",
+      "new_disp": "火烈鸟ᶠᴺ",
+      "old_row": {
+        "root": "fenikopter",
+        "kanji": "火烈鸟",
+        "id": "fe",
+        "id_super": "ᶠᴱ",
+        "disp": "火烈鸟ᶠᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "火烈鸟"
+      },
+      "new_row": {
+        "root": "fenikopter",
+        "kanji": "火烈鸟",
+        "id": "fn",
+        "id_super": "ᶠᴺ",
+        "disp": "火烈鸟ᶠᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "火烈鸟"
+      },
+      "new_id": "fn",
+      "k_changed": false
+    },
+    {
+      "root": "endokrin",
+      "old_k": "内分泌",
+      "new_k": "内ᴱᴰ分泌",
+      "old_disp": "内分泌",
+      "new_disp": "内ᴱᴰ分泌",
+      "old_row": {
+        "root": "endokrin",
+        "kanji": "内分泌",
+        "id": "",
+        "id_super": "",
+        "disp": "内分泌",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "内分泌"
+      },
+      "new_row": {
+        "root": "endokrin",
+        "kanji": "内ᴱᴰ分泌",
+        "id": "",
+        "id_super": "",
+        "disp": "内ᴱᴰ分泌",
+        "band": "pejvo",
+        "F": "5",
+        "groupkey": "内ᴱᴰ分泌"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "endokrinolog",
+      "old_k": "内分泌学家",
+      "new_k": "内ᴱᴰ分泌学家",
+      "old_disp": "内分泌学家",
+      "new_disp": "内ᴱᴰ分泌学家",
+      "old_row": {
+        "root": "endokrinolog",
+        "kanji": "内分泌学家",
+        "id": "",
+        "id_super": "",
+        "disp": "内分泌学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内分泌学家"
+      },
+      "new_row": {
+        "root": "endokrinolog",
+        "kanji": "内ᴱᴰ分泌学家",
+        "id": "",
+        "id_super": "",
+        "disp": "内ᴱᴰ分泌学家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内ᴱᴰ分泌学家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "endokrinologi",
+      "old_k": "内分泌学ᴸᴳ",
+      "new_k": "内ᴱᴰ分泌学ᴸᴳ",
+      "old_disp": "内分泌学ᴸᴳ",
+      "new_disp": "内ᴱᴰ分泌学ᴸᴳ",
+      "old_row": {
+        "root": "endokrinologi",
+        "kanji": "内分泌学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "内分泌学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内分泌学ᴸᴳ"
+      },
+      "new_row": {
+        "root": "endokrinologi",
+        "kanji": "内ᴱᴰ分泌学ᴸᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "内ᴱᴰ分泌学ᴸᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内ᴱᴰ分泌学ᴸᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "pakiderm",
+      "old_k": "厚皮",
+      "new_k": "厚皮ᴰ",
+      "old_disp": "厚皮",
+      "new_disp": "厚皮ᴰ",
+      "old_row": {
+        "root": "pakiderm",
+        "kanji": "厚皮",
+        "id": "",
+        "id_super": "",
+        "disp": "厚皮",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "厚皮"
+      },
+      "new_row": {
+        "root": "pakiderm",
+        "kanji": "厚皮ᴰ",
+        "id": "",
+        "id_super": "",
+        "disp": "厚皮ᴰ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "厚皮ᴰ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "celenter",
+      "old_k": "腔肠",
+      "new_k": "腔肠ᴱ",
+      "old_disp": "腔肠",
+      "new_disp": "腔肠ᴱ",
+      "old_row": {
+        "root": "celenter",
+        "kanji": "腔肠",
+        "id": "",
+        "id_super": "",
+        "disp": "腔肠",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "腔肠"
+      },
+      "new_row": {
+        "root": "celenter",
+        "kanji": "腔肠ᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "腔肠ᴱ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "腔肠ᴱ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "piore",
+      "old_k": "脓漏",
+      "new_k": "脓ᴾᴵ漏",
+      "old_disp": "脓漏",
+      "new_disp": "脓ᴾᴵ漏",
+      "old_row": {
+        "root": "piore",
+        "kanji": "脓漏",
+        "id": "",
+        "id_super": "",
+        "disp": "脓漏",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "脓漏"
+      },
+      "new_row": {
+        "root": "piore",
+        "kanji": "脓ᴾᴵ漏",
+        "id": "",
+        "id_super": "",
+        "disp": "脓ᴾᴵ漏",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "脓ᴾᴵ漏"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "endokrin",
+    "endokrinolog",
+    "endokrinologi",
+    "pakiderm",
+    "celenter",
+    "piore"
+  ],
+  "identifier_only_roots": [
+    "anter",
+    "prokur",
+    "telegram",
+    "tragik",
+    "bi",
+    "psik",
+    "kilo",
+    "femin",
+    "fonet",
+    "foni",
+    "blastocer",
+    "cerkari",
+    "dazipod",
+    "demodeks",
+    "duri",
+    "eki",
+    "ekidn",
+    "emu",
+    "floks",
+    "foradendr",
+    "galag",
+    "genot",
+    "gordi",
+    "hikori",
+    "kampanul",
+    "kandid",
+    "karpen",
+    "kaskaril",
+    "katalp",
+    "kenomel",
+    "klerodendr",
+    "koendu",
+    "lecide",
+    "lobeli",
+    "mant",
+    "marmoz",
+    "meli",
+    "okapi",
+    "oksiur",
+    "parmeli",
+    "procion",
+    "rokcel",
+    "sansevier",
+    "simarub",
+    "tam",
+    "tipul",
+    "zigofil",
+    "kalam",
+    "aleu^rit",
+    "arenari",
+    "filant",
+    "heliantem",
+    "helode",
+    "hiperik",
+    "kurl",
+    "miozot",
+    "miroksil",
+    "palisandr",
+    "ptilonorink",
+    "pulsatil",
+    "seriol",
+    "kvasi",
+    "alatern",
+    "antiar",
+    "armeri",
+    "arum",
+    "fikari",
+    "hidrokarit",
+    "helikoni",
+    "kuruk",
+    "mirabil",
+    "miristik",
+    "mangostan",
+    "pirakant",
+    "pilokarp",
+    "pronel",
+    "paroniki",
+    "patienc",
+    "sterled",
+    "salvelen",
+    "fenikopter"
+  ],
+  "literal_i_roots": [
+    "psikiatri"
+  ],
+  "linked_roots": [
+    "anaerobi",
+    "biont",
+    "biontologi",
+    "aerobi",
+    "psikologi",
+    "psikiatr",
+    "psikiatri",
+    "psikolog",
+    "psikopat",
+    "psikopati",
+    "metapsiki",
+    "psikoz",
+    "kilometr",
+    "kilobajt",
+    "kilobit",
+    "kilocikl",
+    "kilolitr",
+    "kilopod",
+    "kilogram",
+    "kilovat",
+    "feminism",
+    "feminist",
+    "fonetik",
+    "fonetism",
+    "fonetist",
+    "oksiuricid"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "anter": {
+      "root": "anter",
+      "k": "药",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "5"
+    },
+    "prokur": {
+      "root": "prokur",
+      "k": "代",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "5",
+      "lat": "6",
+      "E": "1.2",
+      "D": "5",
+      "P": "-1.246"
+    },
+    "telegram": {
+      "root": "telegram",
+      "k": "报",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "7",
+      "lat": "8",
+      "E": "1.143",
+      "D": "7",
+      "P": "0.357"
+    },
+    "tragik": {
+      "root": "tragik",
+      "k": "悲",
+      "band": "basic",
+      "br": "0",
+      "F": "3",
+      "st": "22",
+      "lat": "6",
+      "E": "0.273",
+      "D": "22",
+      "P": "0.732"
+    },
+    "bi": {
+      "root": "bi",
+      "k": "生",
+      "band": "pejvo",
+      "br": "1",
+      "F": "20",
+      "st": "5",
+      "lat": "2",
+      "E": "0.4",
+      "D": "5",
+      "P": "-2.665"
+    },
+    "psik": {
+      "root": "psik",
+      "k": "心",
+      "band": "sci",
+      "br": "1",
+      "F": "37",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-3.538"
+    },
+    "kilo": {
+      "root": "kilo",
+      "k": "千",
+      "band": "pejvo",
+      "br": "1",
+      "F": "9",
+      "st": "3",
+      "lat": "4",
+      "E": "1.333",
+      "D": "3",
+      "P": "-2.402"
+    },
+    "femin": {
+      "root": "femin",
+      "k": "女",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "3",
+      "lat": "5",
+      "E": "1.667",
+      "D": "3",
+      "P": "-1.81"
+    },
+    "fonet": {
+      "root": "fonet",
+      "k": "音",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "9",
+      "lat": "5",
+      "E": "0.556",
+      "D": "9",
+      "P": "-0.365"
+    },
+    "foni": {
+      "root": "foni",
+      "k": "声",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "7",
+      "lat": "4",
+      "E": "0.571",
+      "D": "7",
+      "P": "-0.57"
+    },
+    "blastocer": {
+      "root": "blastocer",
+      "k": "鹿",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "9",
+      "E": "0.8182",
+      "D": "11",
+      "P": "5"
+    },
+    "cerkari": {
+      "root": "cerkari",
+      "k": "虫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "6",
+      "lat": "7",
+      "E": "1.1667",
+      "D": "6",
+      "P": "-0.443"
+    },
+    "dazipod": {
+      "root": "dazipod",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "0.216"
+    },
+    "demodeks": {
+      "root": "demodeks",
+      "k": "虫",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "6",
+      "lat": "8",
+      "E": "1.333",
+      "D": "6",
+      "P": "-0.899"
+    },
+    "duri": {
+      "root": "duri",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "-0.593"
+    },
+    "eki": {
+      "root": "eki",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "3",
+      "E": "0.3333",
+      "D": "9",
+      "P": "5"
+    },
+    "ekidn": {
+      "root": "ekidn",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.271"
+    },
+    "emu": {
+      "root": "emu",
+      "k": "鸟",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "3",
+      "E": "0.6",
+      "D": "5",
+      "P": "5"
+    },
+    "floks": {
+      "root": "floks",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "0.04"
+    },
+    "foradendr": {
+      "root": "foradendr",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "9",
+      "E": "2.25",
+      "D": "4",
+      "P": "-0.968"
+    },
+    "galag": {
+      "root": "galag",
+      "k": "猴",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "5",
+      "E": "0.4167",
+      "D": "12",
+      "P": "0.382"
+    },
+    "genot": {
+      "root": "genot",
+      "k": "兽",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "5"
+    },
+    "gordi": {
+      "root": "gordi",
+      "k": "虫",
+      "band": "piv",
+      "br": "2",
+      "F": "4",
+      "st": "6",
+      "lat": "5",
+      "E": "0.8333",
+      "D": "6",
+      "P": "-1.259"
+    },
+    "hikori": {
+      "root": "hikori",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "kampanul": {
+      "root": "kampanul",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "5"
+    },
+    "kandid": {
+      "root": "kandid",
+      "k": "菌",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "11",
+      "lat": "6",
+      "E": "0.545",
+      "D": "11",
+      "P": "-0.45"
+    },
+    "karpen": {
+      "root": "karpen",
+      "k": "木",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "5"
+    },
+    "kaskaril": {
+      "root": "kaskaril",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "8",
+      "E": "2",
+      "D": "4",
+      "P": "-0.893"
+    },
+    "katalp": {
+      "root": "katalp",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "kenomel": {
+      "root": "kenomel",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "7",
+      "E": "1.75",
+      "D": "4",
+      "P": "-0.818"
+    },
+    "klerodendr": {
+      "root": "klerodendr",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "10",
+      "E": "2.5",
+      "D": "4",
+      "P": "-1.043"
+    },
+    "koendu": {
+      "root": "koendu",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "lecide": {
+      "root": "lecide",
+      "k": "菌",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "lobeli": {
+      "root": "lobeli",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "5"
+    },
+    "mant": {
+      "root": "mant",
+      "k": "虫",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "6",
+      "lat": "4",
+      "E": "0.667",
+      "D": "6",
+      "P": "5"
+    },
+    "marmoz": {
+      "root": "marmoz",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "meli": {
+      "root": "meli",
+      "k": "木",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "4",
+      "lat": "4",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "okapi": {
+      "root": "okapi",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.271"
+    },
+    "oksiur": {
+      "root": "oksiur",
+      "k": "虫",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "6",
+      "lat": "6",
+      "E": "1",
+      "D": "6",
+      "P": "-0.393"
+    },
+    "parmeli": {
+      "root": "parmeli",
+      "k": "菌",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "0.216"
+    },
+    "procion": {
+      "root": "procion",
+      "k": "兽",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "11",
+      "lat": "7",
+      "E": "0.6364",
+      "D": "11",
+      "P": "-0.19"
+    },
+    "rokcel": {
+      "root": "rokcel",
+      "k": "菌",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "6",
+      "E": "0.5455",
+      "D": "11",
+      "P": "0.243"
+    },
+    "sansevier": {
+      "root": "sansevier",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "-0.093"
+    },
+    "simarub": {
+      "root": "simarub",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "7",
+      "E": "1.75",
+      "D": "4",
+      "P": "-0.818"
+    },
+    "tam": {
+      "root": "tam",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "3",
+      "E": "0.3333",
+      "D": "9",
+      "P": "0.107"
+    },
+    "tipul": {
+      "root": "tipul",
+      "k": "虫",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "6",
+      "lat": "5",
+      "E": "0.8333",
+      "D": "6",
+      "P": "-0.343"
+    },
+    "zigofil": {
+      "root": "zigofil",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    },
+    "kalam": {
+      "root": "kalam",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "5",
+      "E": "1.25",
+      "D": "4",
+      "P": "-0.668"
+    },
+    "aleu^rit": {
+      "root": "aleu^rit",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "7",
+      "E": "1.75",
+      "D": "4",
+      "P": "-0.818"
+    },
+    "arenari": {
+      "root": "arenari",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    },
+    "filant": {
+      "root": "filant",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "5"
+    },
+    "heliantem": {
+      "root": "heliantem",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "5"
+    },
+    "helode": {
+      "root": "helode",
+      "k": "草",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.667",
+      "D": "9",
+      "P": "5"
+    },
+    "hiperik": {
+      "root": "hiperik",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "5"
+    },
+    "kurl": {
+      "root": "kurl",
+      "k": "鸟",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "5",
+      "lat": "4",
+      "E": "0.8",
+      "D": "5",
+      "P": "5"
+    },
+    "miozot": {
+      "root": "miozot",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "5"
+    },
+    "miroksil": {
+      "root": "miroksil",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "8",
+      "E": "2",
+      "D": "4",
+      "P": "-0.893"
+    },
+    "palisandr": {
+      "root": "palisandr",
+      "k": "木",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "4",
+      "lat": "9",
+      "E": "2.25",
+      "D": "4",
+      "P": "5"
+    },
+    "ptilonorink": {
+      "root": "ptilonorink",
+      "k": "鸟",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "11",
+      "E": "2.2",
+      "D": "5",
+      "P": "-0.853"
+    },
+    "pulsatil": {
+      "root": "pulsatil",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "seriol": {
+      "root": "seriol",
+      "k": "鱼",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "6",
+      "E": "0.75",
+      "D": "8",
+      "P": "5"
+    },
+    "kvasi": {
+      "root": "kvasi",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "5",
+      "E": "1.25",
+      "D": "4",
+      "P": "-0.668"
+    },
+    "alatern": {
+      "root": "alatern",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "7",
+      "E": "1.75",
+      "D": "4",
+      "P": "-0.818"
+    },
+    "antiar": {
+      "root": "antiar",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "6",
+      "E": "1.5",
+      "D": "4",
+      "P": "-0.743"
+    },
+    "armeri": {
+      "root": "armeri",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "0.007"
+    },
+    "arum": {
+      "root": "arum",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "4",
+      "E": "0.4444",
+      "D": "9",
+      "P": "0.074"
+    },
+    "fikari": {
+      "root": "fikari",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "0.007"
+    },
+    "hidrokarit": {
+      "root": "hidrokarit",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "10",
+      "E": "1.1111",
+      "D": "9",
+      "P": "-0.126"
+    },
+    "helikoni": {
+      "root": "helikoni",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "kuruk": {
+      "root": "kuruk",
+      "k": "鸟",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "5",
+      "E": "1",
+      "D": "5",
+      "P": "-0.493"
+    },
+    "mirabil": {
+      "root": "mirabil",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    },
+    "miristik": {
+      "root": "miristik",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "8",
+      "E": "2",
+      "D": "4",
+      "P": "-0.893"
+    },
+    "mangostan": {
+      "root": "mangostan",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "9",
+      "E": "2.25",
+      "D": "4",
+      "P": "-0.968"
+    },
+    "pirakant": {
+      "root": "pirakant",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "8",
+      "E": "2",
+      "D": "4",
+      "P": "-0.893"
+    },
+    "pilokarp": {
+      "root": "pilokarp",
+      "k": "木",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "8",
+      "E": "2",
+      "D": "4",
+      "P": "-0.893"
+    },
+    "pronel": {
+      "root": "pronel",
+      "k": "鸟",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "6",
+      "E": "1.2",
+      "D": "5",
+      "P": "-0.553"
+    },
+    "paroniki": {
+      "root": "paroniki",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "patienc": {
+      "root": "patienc",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    },
+    "sterled": {
+      "root": "sterled",
+      "k": "鱼",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "8",
+      "lat": "7",
+      "E": "0.875",
+      "D": "8",
+      "P": "5"
+    },
+    "salvelen": {
+      "root": "salvelen",
+      "k": "鱼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "8",
+      "E": "1",
+      "D": "8",
+      "P": "-0.193"
+    },
+    "anaerobi": {
+      "root": "anaerobi",
+      "k": "无ᴬ气生ᴮ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "13",
+      "lat": "8",
+      "E": "0.6154",
+      "D": "13",
+      "P": "5"
+    },
+    "biont": {
+      "root": "biont",
+      "k": "生ᴮ在ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "5"
+    },
+    "biontologi": {
+      "root": "biontologi",
+      "k": "生ᴮ在ᴼ学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "10",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "aerobi": {
+      "root": "aerobi",
+      "k": "气生ᴮ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "psikologi": {
+      "root": "psikologi",
+      "k": "心ᴾ学ᴸᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "12",
+      "lat": "9",
+      "E": "0.75",
+      "D": "12",
+      "P": "0.975"
+    },
+    "psikiatr": {
+      "root": "psikiatr",
+      "k": "心ᴾ医",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "11",
+      "lat": "8",
+      "E": "0.727",
+      "D": "11",
+      "P": "-0.2"
+    },
+    "psikiatri": {
+      "root": "psikiatri",
+      "k": "心ᴾ医i",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "11",
+      "lat": "9",
+      "E": "0.818",
+      "D": "11",
+      "P": "-0.532"
+    },
+    "psikolog": {
+      "root": "psikolog",
+      "k": "心ᴾ学家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "8",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "psikopat": {
+      "root": "psikopat",
+      "k": "心ᴾ病ᴾᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "psikopati": {
+      "root": "psikopati",
+      "k": "心ᴾ病ᴾ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "metapsiki": {
+      "root": "metapsiki",
+      "k": "超ᴹ心ᴾ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "psikoz": {
+      "root": "psikoz",
+      "k": "心ᴾ症ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilometr": {
+      "root": "kilometr",
+      "k": "千ᴷ米",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "0.633"
+    },
+    "kilobajt": {
+      "root": "kilobajt",
+      "k": "千ᴷ字节",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "8",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "kilobit": {
+      "root": "kilobit",
+      "k": "千ᴷ位ᴮ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilocikl": {
+      "root": "kilocikl",
+      "k": "千ᴷ环ᶜ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilolitr": {
+      "root": "kilolitr",
+      "k": "千ᴷ升",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilopod": {
+      "root": "kilopod",
+      "k": "千ᴷ足ᴾᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilogram": {
+      "root": "kilogram",
+      "k": "千ᴷ克",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kilovat": {
+      "root": "kilovat",
+      "k": "千ᴷ瓦ⱽ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "feminism": {
+      "root": "feminism",
+      "k": "女ᶠ主义",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "11",
+      "lat": "8",
+      "E": "0.7273",
+      "D": "11",
+      "P": "0.882"
+    },
+    "feminist": {
+      "root": "feminist",
+      "k": "女ᶠ家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "fonetik": {
+      "root": "fonetik",
+      "k": "音ᶠ学ᴵ",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "17",
+      "lat": "7",
+      "E": "0.4118",
+      "D": "17",
+      "P": "-0.033"
+    },
+    "fonetism": {
+      "root": "fonetism",
+      "k": "音ᶠ主义",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "8",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "fonetist": {
+      "root": "fonetist",
+      "k": "音ᶠ家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "oksiuricid": {
+      "root": "oksiuricid",
+      "k": "虫ᴼ杀",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "fenikopter": {
+      "root": "fenikopter",
+      "k": "火烈鸟",
+      "band": "piv",
+      "br": "1",
+      "F": "1",
+      "st": "19",
+      "lat": "10",
+      "E": "0.5263",
+      "D": "19",
+      "P": "5"
+    },
+    "endokrin": {
+      "root": "endokrin",
+      "k": "内ᴱᴰ分泌",
+      "band": "pejvo",
+      "br": "1",
+      "F": "5",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "-0.342"
+    },
+    "endokrinolog": {
+      "root": "endokrinolog",
+      "k": "内ᴱᴰ分泌学家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "5",
+      "lat": "12",
+      "E": "1",
+      "D": "5",
+      "P": "5"
+    },
+    "endokrinologi": {
+      "root": "endokrinologi",
+      "k": "内ᴱᴰ分泌学ᴸᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "13",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "pakiderm": {
+      "root": "pakiderm",
+      "k": "厚皮ᴰ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "14",
+      "lat": "8",
+      "E": "0.5714",
+      "D": "14",
+      "P": "5"
+    },
+    "celenter": {
+      "root": "celenter",
+      "k": "腔肠ᴱ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "19",
+      "lat": "8",
+      "E": "0.421",
+      "D": "19",
+      "P": "0.675"
+    },
+    "piore": {
+      "root": "piore",
+      "k": "脓ᴾᴵ漏",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "24",
+      "lat": "5",
+      "E": "0.208",
+      "D": "24",
+      "P": "1.239"
+    }
+  },
+  "expected_master_classification": {
+    "anter": "content",
+    "prokur": "content",
+    "telegram": "content",
+    "tragik": "content",
+    "bi": "pejvo",
+    "psik": "sci",
+    "kilo": "pejvo",
+    "femin": "pejvo",
+    "fonet": "content",
+    "foni": "content",
+    "blastocer": "piv",
+    "cerkari": "piv",
+    "dazipod": "piv",
+    "demodeks": "content",
+    "duri": "piv",
+    "eki": "content",
+    "ekidn": "piv",
+    "emu": "piv",
+    "floks": "piv",
+    "foradendr": "piv",
+    "galag": "piv",
+    "genot": "content",
+    "gordi": "piv",
+    "hikori": "piv",
+    "kampanul": "content",
+    "kandid": "content",
+    "karpen": "content",
+    "kaskaril": "piv",
+    "katalp": "piv",
+    "kenomel": "piv",
+    "klerodendr": "piv",
+    "koendu": "piv",
+    "lecide": "piv",
+    "lobeli": "content",
+    "mant": "piv",
+    "marmoz": "piv",
+    "meli": "content",
+    "okapi": "piv",
+    "oksiur": "piv",
+    "parmeli": "piv",
+    "procion": "piv",
+    "rokcel": "piv",
+    "sansevier": "piv",
+    "simarub": "piv",
+    "tam": "piv",
+    "tipul": "pejvo",
+    "zigofil": "piv",
+    "kalam": "piv",
+    "aleu^rit": "piv",
+    "arenari": "piv",
+    "filant": "content",
+    "heliantem": "content",
+    "helode": "piv",
+    "hiperik": "content",
+    "kurl": "piv",
+    "miozot": "content",
+    "miroksil": "piv",
+    "palisandr": "piv",
+    "ptilonorink": "piv",
+    "pulsatil": "piv",
+    "seriol": "piv",
+    "kvasi": "piv",
+    "alatern": "piv",
+    "antiar": "piv",
+    "armeri": "piv",
+    "arum": "piv",
+    "fikari": "piv",
+    "hidrokarit": "piv",
+    "helikoni": "piv",
+    "kuruk": "piv",
+    "mirabil": "piv",
+    "miristik": "piv",
+    "mangostan": "piv",
+    "pirakant": "piv",
+    "pilokarp": "piv",
+    "pronel": "piv",
+    "paroniki": "piv",
+    "patienc": "piv",
+    "sterled": "content",
+    "salvelen": "piv",
+    "anaerobi": "piv",
+    "biont": "piv",
+    "biontologi": "piv",
+    "aerobi": "piv",
+    "psikologi": "content",
+    "psikiatr": "content",
+    "psikiatri": "content",
+    "psikolog": "piv",
+    "psikopat": "piv",
+    "psikopati": "piv",
+    "metapsiki": "piv",
+    "psikoz": "piv",
+    "kilometr": "content",
+    "kilobajt": "piv",
+    "kilobit": "piv",
+    "kilocikl": "piv",
+    "kilolitr": "piv",
+    "kilopod": "piv",
+    "kilogram": "piv",
+    "kilovat": "piv",
+    "feminism": "content",
+    "feminist": "piv",
+    "fonetik": "content",
+    "fonetism": "piv",
+    "fonetist": "piv",
+    "oksiuricid": "piv",
+    "fenikopter": "piv",
+    "endokrin": "pejvo",
+    "endokrinolog": "piv",
+    "endokrinologi": "piv",
+    "pakiderm": "content",
+    "celenter": "content",
+    "piore": "content"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "bio": "生ᴮᴼ",
+    "nask": "生",
+    "kor": "心",
+    "mil": "千",
+    "flameng": "火烈鸟",
+    "nefrit": "肾ᴺ炎ᵀ",
+    "mol": "软",
+    "gem": "玉",
+    "prujn": "霜ᴾ",
+    "frost": "霜",
+    "gel": "霜ᴳ",
+    "krio": "冻",
+    "fon": "底ᶠᴼ",
+    "son": "声",
+    "anstataŭ": "代",
+    "medikament": "药",
+    "en": "内",
+    "haŭt": "皮",
+    "kolbas": "肠",
+    "pus": "脓"
+  },
+  "explicit_keep": {
+    "nefrit": "肾ᴺ炎ᵀ"
+  },
+  "retained_reasons": {
+    "nefrit": "腎炎を既定とし、軟玉は明示選択時だけ使う。"
+  },
+  "base_owners": {
+    "千ᴷ足ᴾᴼ": "kilopod"
+  },
+  "superseded_keeps": {
+    "bi": "生ᴮᴵ",
+    "psik": "心ᴾˢ",
+    "kilo": "千ᴷᴵ",
+    "kilometr": "千ᴷᴵ米",
+    "psikologi": "心ᴾˢ学ᴸᴳ",
+    "psikiatri": "心ᴾˢ医i"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 414,
+      "learner_rendered_head": "aer/o/bi/a⟦气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "aerobi/a⟦气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 1421,
+      "learner_rendered_head": "alveol/a piore/o⟦槽ᴬ/a 脓漏/o⟧",
+      "academic_rendered_head": "alveol/a piore/o⟦槽ᴬ/a 脓漏/o⟧"
+    },
+    {
+      "line": 1475,
+      "learner_rendered_head": "amas/psik/o/logi/o⟦堆/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "amas/psikologi/o⟦堆/心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 1997,
+      "learner_rendered_head": "anter/o⟦药ᴬᴺ/o⟧",
+      "academic_rendered_head": "anter/o⟦药ᴬᴺ/o⟧"
+    },
+    {
+      "line": 3758,
+      "learner_rendered_head": "bi/ont/o/logi/o⟦生ᴮᴵ/在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "biontologi/o⟦生ᴮᴵ在ᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 4751,
+      "learner_rendered_head": "celenter/ul/oj⟦腔肠/者/oj⟧",
+      "academic_rendered_head": "celenter/ul/oj⟦腔肠/者/oj⟧"
+    },
+    {
+      "line": 5548,
+      "learner_rendered_head": "c^ifr/a tele/gram/o⟦密ᶜ̂/a 远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "c^ifr/a telegram/o⟦密ᶜ̂/a 报ᵀᴹ/o⟧"
+    },
+    {
+      "line": 8223,
+      "learner_rendered_head": "eki/o⟦草ᴱᴷᴵ/o⟧",
+      "academic_rendered_head": "eki/o⟦草ᴱᴷᴵ/o⟧"
+    },
+    {
+      "line": 9418,
+      "learner_rendered_head": "endokrin/a⟦内分泌/a⟧",
+      "academic_rendered_head": "endokrin/a⟦内分泌/a⟧"
+    },
+    {
+      "line": 9419,
+      "learner_rendered_head": "endokrin/a gland/o⟦内分泌/a 腺/o⟧",
+      "academic_rendered_head": "endokrin/a gland/o⟦内分泌/a 腺/o⟧"
+    },
+    {
+      "line": 9420,
+      "learner_rendered_head": "endokrin/romp/a kemi/aj^/o⟦内分泌/破/a 化学/物/o⟧",
+      "academic_rendered_head": "endokrin/romp/a kemi/aj^/o⟦内分泌/破/a 化学/物/o⟧"
+    },
+    {
+      "line": 10713,
+      "learner_rendered_head": "femin/ism/o⟦女ᶠᴱ/主义/o⟧",
+      "academic_rendered_head": "feminism/o⟦女ᶠᴱ主义/o⟧"
+    },
+    {
+      "line": 10714,
+      "learner_rendered_head": "femin/ist/o⟦女ᶠᴱ/家/o⟧",
+      "academic_rendered_head": "feminist/o⟦女ᶠᴱ家/o⟧"
+    },
+    {
+      "line": 10746,
+      "learner_rendered_head": "fenikopter/o⟦火烈鸟ᶠᴱ/o⟧",
+      "academic_rendered_head": "fenikopter/o⟦火烈鸟ᶠᴱ/o⟧"
+    },
+    {
+      "line": 10993,
+      "learner_rendered_head": "filant/o⟦草ᶠᴵᴸ/o⟧",
+      "academic_rendered_head": "filant/o⟦草ᶠᴵᴸ/o⟧"
+    },
+    {
+      "line": 11568,
+      "learner_rendered_head": "fonetik/a⟦音ᶠᴼ学ᴵ/a⟧",
+      "academic_rendered_head": "fonetik/a⟦音ᶠᴼ学ᴵ/a⟧"
+    },
+    {
+      "line": 11569,
+      "learner_rendered_head": "fonetik/a sign/o⟦音ᶠᴼ学ᴵ/a 符/o⟧",
+      "academic_rendered_head": "fonetik/a sign/o⟦音ᶠᴼ学ᴵ/a 符/o⟧"
+    },
+    {
+      "line": 11570,
+      "learner_rendered_head": "fonetik/ist/o⟦音ᶠᴼ学ᴵ/家/o⟧",
+      "academic_rendered_head": "fonetik/ist/o⟦音ᶠᴼ学ᴵ/家/o⟧"
+    },
+    {
+      "line": 11571,
+      "learner_rendered_head": "fonetik/o⟦音ᶠᴼ学ᴵ/o⟧",
+      "academic_rendered_head": "fonetik/o⟦音ᶠᴼ学ᴵ/o⟧"
+    },
+    {
+      "line": 11572,
+      "learner_rendered_head": "fonet/ism/o⟦音ᶠᴼ/主义/o⟧",
+      "academic_rendered_head": "fonetism/o⟦音ᶠᴼ主义/o⟧"
+    },
+    {
+      "line": 12798,
+      "learner_rendered_head": "genot/o⟦兽ᴳᴺ/o⟧",
+      "academic_rendered_head": "genot/o⟦兽ᴳᴺ/o⟧"
+    },
+    {
+      "line": 14119,
+      "learner_rendered_head": "heliantem/o⟦草ᴴᴱᴸ/o⟧",
+      "academic_rendered_head": "heliantem/o⟦草ᴴᴱᴸ/o⟧"
+    },
+    {
+      "line": 14398,
+      "learner_rendered_head": "hiperik/o⟦草ᴴᴵᴾ/o⟧",
+      "academic_rendered_head": "hiperik/o⟦草ᴴᴵᴾ/o⟧"
+    },
+    {
+      "line": 15311,
+      "learner_rendered_head": "infan/psik/o/logi/o⟦童/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "infan/psikologi/o⟦童/心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 16883,
+      "learner_rendered_head": "kampanul/o⟦草ᴷᴬᴹᴾ/o⟧",
+      "academic_rendered_head": "kampanul/o⟦草ᴷᴬᴹᴾ/o⟧"
+    },
+    {
+      "line": 17372,
+      "learner_rendered_head": "karpen/o⟦木ᴷᴬᴿᴾ/o⟧",
+      "academic_rendered_head": "karpen/o⟦木ᴷᴬᴿᴾ/o⟧"
+    },
+    {
+      "line": 17807,
+      "learner_rendered_head": "kilo-⟦千ᴷᴵ⟧",
+      "academic_rendered_head": "kilo-⟦千ᴷᴵ⟧"
+    },
+    {
+      "line": 17808,
+      "learner_rendered_head": "kilo/bajt/o⟦千ᴷᴵ/字节/o⟧",
+      "academic_rendered_head": "kilobajt/o⟦千ᴷᴵ字节/o⟧"
+    },
+    {
+      "line": 17809,
+      "learner_rendered_head": "kilo/bit/o⟦千ᴷᴵ/位ᴮ/o⟧",
+      "academic_rendered_head": "kilobit/o⟦千ᴷᴵ位ᴮ/o⟧"
+    },
+    {
+      "line": 17810,
+      "learner_rendered_head": "kilo/cikl/o⟦千ᴷᴵ/环ᶜ/o⟧",
+      "academic_rendered_head": "kilocikl/o⟦千ᴷᴵ环ᶜ/o⟧"
+    },
+    {
+      "line": 17811,
+      "learner_rendered_head": "kilo/gram/fort/o⟦千ᴷᴵ/克/强/o⟧",
+      "academic_rendered_head": "kilogram/fort/o⟦千ᴷᴵ克/强/o⟧"
+    },
+    {
+      "line": 17812,
+      "learner_rendered_head": "kilo/gram/metr/o⟦千ᴷᴵ/克/米/o⟧",
+      "academic_rendered_head": "kilogram/metr/o⟦千ᴷᴵ克/米/o⟧"
+    },
+    {
+      "line": 17813,
+      "learner_rendered_head": "kilo/gram/o⟦千ᴷᴵ/克/o⟧",
+      "academic_rendered_head": "kilogram/o⟦千ᴷᴵ克/o⟧"
+    },
+    {
+      "line": 17814,
+      "learner_rendered_head": "kilo/gram/pez/o⟦千ᴷᴵ/克/重/o⟧",
+      "academic_rendered_head": "kilogram/pez/o⟦千ᴷᴵ克/重/o⟧"
+    },
+    {
+      "line": 17815,
+      "learner_rendered_head": "kilo/herc/o⟦千ᴷᴵ/herc/o⟧",
+      "academic_rendered_head": "kiloherc/o"
+    },
+    {
+      "line": 17816,
+      "learner_rendered_head": "kilo/kalori/o⟦千ᴷᴵ/kalori/o⟧",
+      "academic_rendered_head": "kilokalori/o"
+    },
+    {
+      "line": 17817,
+      "learner_rendered_head": "kilo/litr/o⟦千ᴷᴵ/升/o⟧",
+      "academic_rendered_head": "kilolitr/o⟦千ᴷᴵ升/o⟧"
+    },
+    {
+      "line": 17818,
+      "learner_rendered_head": "kilo/metr/o⟦千ᴷᴵ/米/o⟧",
+      "academic_rendered_head": "kilometr/o⟦千ᴷᴵ米/o⟧"
+    },
+    {
+      "line": 17819,
+      "learner_rendered_head": "kilo/om/o⟦千ᴷᴵ/om/o⟧",
+      "academic_rendered_head": "kiloom/o"
+    },
+    {
+      "line": 17820,
+      "learner_rendered_head": "kilo/vat/hor/o⟦千ᴷᴵ/瓦ⱽ/钟/o⟧",
+      "academic_rendered_head": "kilovat/hor/o⟦千ᴷᴵ瓦ⱽ/钟/o⟧"
+    },
+    {
+      "line": 17821,
+      "learner_rendered_head": "kilo/vat/o⟦千ᴷᴵ/瓦ⱽ/o⟧",
+      "academic_rendered_head": "kilovat/o⟦千ᴷᴵ瓦ⱽ/o⟧"
+    },
+    {
+      "line": 17822,
+      "learner_rendered_head": "kilo/volt/o⟦千ᴷᴵ/volt/o⟧",
+      "academic_rendered_head": "kilovolt/o"
+    },
+    {
+      "line": 18058,
+      "learner_rendered_head": "klinik/a psik/o/logi/o⟦诊/a 心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "klinik/a psikologi/o⟦诊/a 心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 18059,
+      "learner_rendered_head": "klinik/a psik/o/log/o⟦诊/a 心ᴾˢ/o/学家/o⟧",
+      "academic_rendered_head": "klinik/a psikolog/o⟦诊/a 心ᴾˢ学家/o⟧"
+    },
+    {
+      "line": 20983,
+      "learner_rendered_head": "kvadrat/a kilo/metr/o⟦方ᴷⱽ/a 千ᴷᴵ/米/o⟧",
+      "academic_rendered_head": "kvadrat/a kilometr/o⟦方ᴷⱽ/a 千ᴷᴵ米/o⟧"
+    },
+    {
+      "line": 22418,
+      "learner_rendered_head": "lobeli/o⟦草ᴸᴼᴮ/o⟧",
+      "academic_rendered_head": "lobeli/o⟦草ᴸᴼᴮ/o⟧"
+    },
+    {
+      "line": 23019,
+      "learner_rendered_head": "mal/aer/o/bi/a⟦反/气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "mal/aerobi/a⟦反/气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 24316,
+      "learner_rendered_head": "mant/o⟦虫ᴹᴺ/o⟧",
+      "academic_rendered_head": "mant/o⟦虫ᴹᴺ/o⟧"
+    },
+    {
+      "line": 24853,
+      "learner_rendered_head": "meli/o⟦木ᴹᴱᴸ/o⟧",
+      "academic_rendered_head": "meli/o⟦木ᴹᴱᴸ/o⟧"
+    },
+    {
+      "line": 25183,
+      "learner_rendered_head": "meta/psik/i/o⟦超ᴹ/心ᴾˢ/i/o⟧",
+      "academic_rendered_head": "metapsiki/o⟦超ᴹ心ᴾˢ/o⟧"
+    },
+    {
+      "line": 25634,
+      "learner_rendered_head": "miozot/o⟦草ᴹᴵᴼ/o⟧",
+      "academic_rendered_head": "miozot/o⟦草ᴹᴵᴼ/o⟧"
+    },
+    {
+      "line": 29039,
+      "learner_rendered_head": "pakiderm/oj⟦厚皮/oj⟧",
+      "academic_rendered_head": "pakiderm/oj⟦厚皮/oj⟧"
+    },
+    {
+      "line": 29089,
+      "learner_rendered_head": "palisandr/o⟦木ᴾᴬᴸ/o⟧",
+      "academic_rendered_head": "palisandr/o⟦木ᴾᴬᴸ/o⟧"
+    },
+    {
+      "line": 31650,
+      "learner_rendered_head": "pra/tip/o de kilo/gram/o⟦原/型/o 从 千ᴷᴵ/克/o⟧",
+      "academic_rendered_head": "pra/tip/o de kilogram/o⟦原/型/o 从 千ᴷᴵ克/o⟧"
+    },
+    {
+      "line": 32273,
+      "learner_rendered_head": "prokur/akt/o⟦代ᴾᴷ/幕/o⟧",
+      "academic_rendered_head": "prokur/akt/o⟦代ᴾᴷ/幕/o⟧"
+    },
+    {
+      "line": 32274,
+      "learner_rendered_head": "prokur/ist/o⟦代ᴾᴷ/家/o⟧",
+      "academic_rendered_head": "prokur/ist/o⟦代ᴾᴷ/家/o⟧"
+    },
+    {
+      "line": 32275,
+      "learner_rendered_head": "prokur/o⟦代ᴾᴷ/o⟧",
+      "academic_rendered_head": "prokur/o⟦代ᴾᴷ/o⟧"
+    },
+    {
+      "line": 32570,
+      "learner_rendered_head": "psik/a⟦心ᴾˢ/a⟧",
+      "academic_rendered_head": "psik/a⟦心ᴾˢ/a⟧"
+    },
+    {
+      "line": 32571,
+      "learner_rendered_head": "psik/a fenomen/o⟦心ᴾˢ/a 现ᶠ/o⟧",
+      "academic_rendered_head": "psik/a fenomen/o⟦心ᴾˢ/a 现ᶠ/o⟧"
+    },
+    {
+      "line": 32572,
+      "learner_rendered_head": "psik/analiz/o⟦心ᴾˢ/析/o⟧",
+      "academic_rendered_head": "psik/analiz/o⟦心ᴾˢ/析/o⟧"
+    },
+    {
+      "line": 32573,
+      "learner_rendered_head": "psik/asteni/o⟦心ᴾˢ/弱ᴬ/o⟧",
+      "academic_rendered_head": "psik/asteni/o⟦心ᴾˢ/弱ᴬ/o⟧"
+    },
+    {
+      "line": 32574,
+      "learner_rendered_head": "psik/a trau^mat/o⟦心ᴾˢ/a 创ᵀ/o⟧",
+      "academic_rendered_head": "psik/a trau^mat/o⟦心ᴾˢ/a 创ᵀ/o⟧"
+    },
+    {
+      "line": 32575,
+      "learner_rendered_head": "psik/e⟦心ᴾˢ/e⟧",
+      "academic_rendered_head": "psik/e⟦心ᴾˢ/e⟧"
+    },
+    {
+      "line": 32576,
+      "learner_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾˢ医/i/a 医院/o⟧",
+      "academic_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾˢ医/i/a 医院/o⟧"
+    },
+    {
+      "line": 32577,
+      "learner_rendered_head": "psikiatr/i/o⟦心ᴾˢ医/i/o⟧",
+      "academic_rendered_head": "psikiatr/i/o⟦心ᴾˢ医/i/o⟧"
+    },
+    {
+      "line": 32578,
+      "learner_rendered_head": "psikiatr/o⟦心ᴾˢ医/o⟧",
+      "academic_rendered_head": "psikiatr/o⟦心ᴾˢ医/o⟧"
+    },
+    {
+      "line": 32579,
+      "learner_rendered_head": "psik/o⟦心ᴾˢ/o⟧",
+      "academic_rendered_head": "psik/o⟦心ᴾˢ/o⟧"
+    },
+    {
+      "line": 32580,
+      "learner_rendered_head": "psik/o/analiz/o⟦心ᴾˢ/o/析/o⟧",
+      "academic_rendered_head": "psik/o/analiz/o⟦心ᴾˢ/o/析/o⟧"
+    },
+    {
+      "line": 32581,
+      "learner_rendered_head": "psik/o/logi/a⟦心ᴾˢ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "psikologi/a⟦心ᴾˢ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 32582,
+      "learner_rendered_head": "psik/o/logi/a milit/o⟦心ᴾˢ/o/学ᴸᴳ/a 战/o⟧",
+      "academic_rendered_head": "psikologi/a milit/o⟦心ᴾˢ学ᴸᴳ/a 战/o⟧"
+    },
+    {
+      "line": 32583,
+      "learner_rendered_head": "psik/o/logi/a pri/skrib/o⟦心ᴾˢ/o/学ᴸᴳ/a 于/书ˢ/o⟧",
+      "academic_rendered_head": "psikologi/a pri/skrib/o⟦心ᴾˢ学ᴸᴳ/a 于/书ˢ/o⟧"
+    },
+    {
+      "line": 32584,
+      "learner_rendered_head": "psik/o/logi/a roman/o⟦心ᴾˢ/o/学ᴸᴳ/a 小说/o⟧",
+      "academic_rendered_head": "psikologi/a roman/o⟦心ᴾˢ学ᴸᴳ/a 小说/o⟧"
+    },
+    {
+      "line": 32585,
+      "learner_rendered_head": "psik/o/logi/o⟦心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psikologi/o⟦心ᴾˢ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 32586,
+      "learner_rendered_head": "psik/o/log/o⟦心ᴾˢ/o/学家/o⟧",
+      "academic_rendered_head": "psikolog/o⟦心ᴾˢ学家/o⟧"
+    },
+    {
+      "line": 32587,
+      "learner_rendered_head": "psik/o/neu^r/oz/o⟦心ᴾˢ/o/神经ᴺᵁ̆/症ᴼ/o⟧",
+      "academic_rendered_head": "psik/o/neu^roz/o⟦心ᴾˢ/o/神经ᴺᵁ̆症ᴼ/o⟧"
+    },
+    {
+      "line": 32588,
+      "learner_rendered_head": "psik/o/terapi/ist/o⟦心ᴾˢ/o/疗/家/o⟧",
+      "academic_rendered_head": "psik/o/terapi/ist/o⟦心ᴾˢ/o/疗/家/o⟧"
+    },
+    {
+      "line": 32589,
+      "learner_rendered_head": "psik/o/terapi/o⟦心ᴾˢ/o/疗/o⟧",
+      "academic_rendered_head": "psik/o/terapi/o⟦心ᴾˢ/o/疗/o⟧"
+    },
+    {
+      "line": 32590,
+      "learner_rendered_head": "psik/oz/o⟦心ᴾˢ/症ᴼ/o⟧",
+      "academic_rendered_head": "psikoz/o⟦心ᴾˢ症ᴼ/o⟧"
+    },
+    {
+      "line": 32953,
+      "learner_rendered_head": "radi/o/tele/gram/o⟦射ᴿ/o/远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "radi/o/telegram/o⟦射ᴿ/o/报ᵀᴹ/o⟧"
+    },
+    {
+      "line": 36321,
+      "learner_rendered_head": "seriol/o⟦鱼ˢᴱᴿ/o⟧",
+      "academic_rendered_head": "seriol/o⟦鱼ˢᴱᴿ/o⟧"
+    },
+    {
+      "line": 37948,
+      "learner_rendered_head": "sterled/o⟦鱼ˢᴱ/o⟧",
+      "academic_rendered_head": "sterled/o⟦鱼ˢᴱ/o⟧"
+    },
+    {
+      "line": 40132,
+      "learner_rendered_head": "tele/gram/kod/o⟦远/图ᴳᴹ/码/o⟧",
+      "academic_rendered_head": "telegram/kod/o⟦报ᵀᴹ/码/o⟧"
+    },
+    {
+      "line": 40133,
+      "learner_rendered_head": "tele/gram/o⟦远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "telegram/o⟦报ᵀᴹ/o⟧"
+    },
+    {
+      "line": 40134,
+      "learner_rendered_head": "tele/gram/port/ist/o⟦远/图ᴳᴹ/运/家/o⟧",
+      "academic_rendered_head": "telegram/port/ist/o⟦报ᵀᴹ/运/家/o⟧"
+    },
+    {
+      "line": 40642,
+      "learner_rendered_head": "tipul/o⟦虫ᵀᴾ/o⟧",
+      "academic_rendered_head": "tipul/o⟦虫ᵀᴾ/o⟧"
+    },
+    {
+      "line": 40972,
+      "learner_rendered_head": "tragik/a⟦悲ᵀᴷ/a⟧",
+      "academic_rendered_head": "tragik/a⟦悲ᵀᴷ/a⟧"
+    },
+    {
+      "line": 40973,
+      "learner_rendered_head": "tragik/a ironi/o⟦悲ᵀᴷ/a 反ᴵ/o⟧",
+      "academic_rendered_head": "tragik/a ironi/o⟦悲ᵀᴷ/a 反ᴵ/o⟧"
+    },
+    {
+      "line": 44621,
+      "learner_rendered_head": "kalam-akor/o⟦木ᴷᴬᴸᴬ-草ᴬᴼ/o⟧",
+      "academic_rendered_head": "kalam-akor/o⟦木ᴷᴬᴸᴬ-草ᴬᴼ/o⟧"
+    },
+    {
+      "line": 44694,
+      "learner_rendered_head": "alatern/o⟦木ᴬᴱ/o⟧",
+      "academic_rendered_head": "alatern/o⟦木ᴬᴱ/o⟧"
+    },
+    {
+      "line": 44732,
+      "learner_rendered_head": "aleu^rit/o⟦木ᴬᴸᴱ/o⟧",
+      "academic_rendered_head": "aleu^rit/o⟦木ᴬᴸᴱ/o⟧"
+    },
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ气生ᴮᴵ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无ᴬ气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 45106,
+      "learner_rendered_head": "antiar/o⟦木ᴬᵀ/o⟧",
+      "academic_rendered_head": "antiar/o⟦木ᴬᵀ/o⟧"
+    },
+    {
+      "line": 45242,
+      "learner_rendered_head": "arenari/o⟦草ᴬᴿᴱ/o⟧",
+      "academic_rendered_head": "arenari/o⟦草ᴬᴿᴱ/o⟧"
+    },
+    {
+      "line": 45315,
+      "learner_rendered_head": "armeri/o⟦草ᴬᴱ/o⟧",
+      "academic_rendered_head": "armeri/o⟦草ᴬᴱ/o⟧"
+    },
+    {
+      "line": 45353,
+      "learner_rendered_head": "arum/o⟦草ᴬᴹ/o⟧",
+      "academic_rendered_head": "arum/o⟦草ᴬᴹ/o⟧"
+    },
+    {
+      "line": 45354,
+      "learner_rendered_head": "arum/ac/oj⟦草ᴬᴹ/科ᴬ/oj⟧",
+      "academic_rendered_head": "arum/ac/oj⟦草ᴬᴹ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 45841,
+      "learner_rendered_head": "bi/ont/o⟦生ᴮᴵ/在ᴼ/o⟧",
+      "academic_rendered_head": "biont/o⟦生ᴮᴵ在ᴼ/o⟧"
+    },
+    {
+      "line": 45884,
+      "learner_rendered_head": "blastocer/o⟦鹿ᴮᴸ/o⟧",
+      "academic_rendered_head": "blastocer/o⟦鹿ᴮᴸ/o⟧"
+    },
+    {
+      "line": 46213,
+      "learner_rendered_head": "celenter/o⟦腔肠/o⟧",
+      "academic_rendered_head": "celenter/o⟦腔肠/o⟧"
+    },
+    {
+      "line": 46264,
+      "learner_rendered_head": "cerkari/o⟦虫ᶜᴿ/o⟧",
+      "academic_rendered_head": "cerkari/o⟦虫ᶜᴿ/o⟧"
+    },
+    {
+      "line": 46546,
+      "learner_rendered_head": "dazipod/ed/oj⟦兽ᴰᶻ/科ᴱ/oj⟧",
+      "academic_rendered_head": "dazipod/ed/oj⟦兽ᴰᶻ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 46600,
+      "learner_rendered_head": "demodeks/o⟦虫ᴰᴹ/o⟧",
+      "academic_rendered_head": "demodeks/o⟦虫ᴰᴹ/o⟧"
+    },
+    {
+      "line": 46601,
+      "learner_rendered_head": "demodeks/oz/o⟦虫ᴰᴹ/症ᴼ/o⟧",
+      "academic_rendered_head": "demodeks/oz/o⟦虫ᴰᴹ/症ᴼ/o⟧"
+    },
+    {
+      "line": 46966,
+      "learner_rendered_head": "duri/o⟦木ᴰᵁ/o⟧",
+      "academic_rendered_head": "duri/o⟦木ᴰᵁ/o⟧"
+    },
+    {
+      "line": 47033,
+      "learner_rendered_head": "ekidn/o⟦兽ᴱᴰ/o⟧",
+      "academic_rendered_head": "ekidn/o⟦兽ᴱᴰ/o⟧"
+    },
+    {
+      "line": 47207,
+      "learner_rendered_head": "emu/o⟦鸟ᴱᴹ/o⟧",
+      "academic_rendered_head": "emu/o⟦鸟ᴱᴹ/o⟧"
+    },
+    {
+      "line": 47240,
+      "learner_rendered_head": "endokrin/o/log/o⟦内分泌/o/学家/o⟧",
+      "academic_rendered_head": "endokrinolog/o⟦内分泌学家/o⟧"
+    },
+    {
+      "line": 47241,
+      "learner_rendered_head": "endokrin/o/logi/o⟦内分泌/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "endokrinologi/o⟦内分泌学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 47672,
+      "learner_rendered_head": "femin/o⟦女ᶠᴱ/o⟧",
+      "academic_rendered_head": "femin/o⟦女ᶠᴱ/o⟧"
+    },
+    {
+      "line": 47673,
+      "learner_rendered_head": "femin/a⟦女ᶠᴱ/a⟧",
+      "academic_rendered_head": "femin/a⟦女ᶠᴱ/a⟧"
+    },
+    {
+      "line": 47749,
+      "learner_rendered_head": "fikari/o⟦草ᶠᴵ/o⟧",
+      "academic_rendered_head": "fikari/o⟦草ᶠᴵ/o⟧"
+    },
+    {
+      "line": 47877,
+      "learner_rendered_head": "floks/o⟦草ᶠᴷ/o⟧",
+      "academic_rendered_head": "floks/o⟦草ᶠᴷ/o⟧"
+    },
+    {
+      "line": 47932,
+      "learner_rendered_head": "fonet/ist/o⟦音ᶠᴼ/家/o⟧",
+      "academic_rendered_head": "fonetist/o⟦音ᶠᴼ家/o⟧"
+    },
+    {
+      "line": 47933,
+      "learner_rendered_head": "foni/o⟦声ᶠᴵ/o⟧",
+      "academic_rendered_head": "foni/o⟦声ᶠᴵ/o⟧"
+    },
+    {
+      "line": 47940,
+      "learner_rendered_head": "foradendr/o⟦木ᶠᴰ/o⟧",
+      "academic_rendered_head": "foradendr/o⟦木ᶠᴰ/o⟧"
+    },
+    {
+      "line": 48171,
+      "learner_rendered_head": "galag/o⟦猴ᴳᴸ/o⟧",
+      "academic_rendered_head": "galag/o⟦猴ᴳᴸ/o⟧"
+    },
+    {
+      "line": 48478,
+      "learner_rendered_head": "gordi/ul/oj⟦虫ᴳᴿ/者/oj⟧",
+      "academic_rendered_head": "gordi/ul/oj⟦虫ᴳᴿ/者/oj⟧"
+    },
+    {
+      "line": 48814,
+      "learner_rendered_head": "helikoni/o⟦草ᴴᴱ/o⟧",
+      "academic_rendered_head": "helikoni/o⟦草ᴴᴱ/o⟧"
+    },
+    {
+      "line": 48828,
+      "learner_rendered_head": "helode/o⟦草ᴴᴱᴸᴼ/o⟧",
+      "academic_rendered_head": "helode/o⟦草ᴴᴱᴸᴼ/o⟧"
+    },
+    {
+      "line": 48957,
+      "learner_rendered_head": "hidrokarit/o⟦草ᴴᴬ/o⟧",
+      "academic_rendered_head": "hidrokarit/o⟦草ᴴᴬ/o⟧"
+    },
+    {
+      "line": 48991,
+      "learner_rendered_head": "hikori/o⟦木ᴴᴷ/o⟧",
+      "academic_rendered_head": "hikori/o⟦木ᴴᴷ/o⟧"
+    },
+    {
+      "line": 49827,
+      "learner_rendered_head": "kalam/o⟦木ᴷᴬᴸᴬ/o⟧",
+      "academic_rendered_head": "kalam/o⟦木ᴷᴬᴸᴬ/o⟧"
+    },
+    {
+      "line": 49945,
+      "learner_rendered_head": "kandid/o⟦菌ᴷᴺ/o⟧",
+      "academic_rendered_head": "kandid/o⟦菌ᴷᴺ/o⟧"
+    },
+    {
+      "line": 49946,
+      "learner_rendered_head": "kandid/oz/o⟦菌ᴷᴺ/症ᴼ/o⟧",
+      "academic_rendered_head": "kandid/oz/o⟦菌ᴷᴺ/症ᴼ/o⟧"
+    },
+    {
+      "line": 50140,
+      "learner_rendered_head": "kaskaril/o⟦木ᴷᴬˢᴷ/o⟧",
+      "academic_rendered_head": "kaskaril/o⟦木ᴷᴬˢᴷ/o⟧"
+    },
+    {
+      "line": 50181,
+      "learner_rendered_head": "katalp/o⟦木ᴷᴬᵀ/o⟧",
+      "academic_rendered_head": "katalp/o⟦木ᴷᴬᵀ/o⟧"
+    },
+    {
+      "line": 50261,
+      "learner_rendered_head": "kenomel/o⟦木ᴷᴱᴺ/o⟧",
+      "academic_rendered_head": "kenomel/o⟦木ᴷᴱᴺ/o⟧"
+    },
+    {
+      "line": 50288,
+      "learner_rendered_head": "kilo/pod/oj⟦千ᴷᴵ/足ᴾᴼ/oj⟧",
+      "academic_rendered_head": "kilopod/oj⟦千ᴷᴵ足ᴾᴼ/oj⟧"
+    },
+    {
+      "line": 50388,
+      "learner_rendered_head": "klerodendr/o⟦木ᴷᴸᴱᴿ/o⟧",
+      "academic_rendered_head": "klerodendr/o⟦木ᴷᴸᴱᴿ/o⟧"
+    },
+    {
+      "line": 50471,
+      "learner_rendered_head": "koendu/o⟦兽ᴷᴰ/o⟧",
+      "academic_rendered_head": "koendu/o⟦兽ᴷᴰ/o⟧"
+    },
+    {
+      "line": 51121,
+      "learner_rendered_head": "kurl/o⟦鸟ᴷᵁᴿ/o⟧",
+      "academic_rendered_head": "kurl/o⟦鸟ᴷᵁᴿ/o⟧"
+    },
+    {
+      "line": 51128,
+      "learner_rendered_head": "kuruk/o⟦鸟ᴷᵁ/o⟧",
+      "academic_rendered_head": "kuruk/o⟦鸟ᴷᵁ/o⟧"
+    },
+    {
+      "line": 51157,
+      "learner_rendered_head": "kvasi/o⟦木ᴷᴬ/o⟧",
+      "academic_rendered_head": "kvasi/o⟦木ᴷᴬ/o⟧"
+    },
+    {
+      "line": 51158,
+      "learner_rendered_head": "kvasi/in/o⟦木ᴷᴬ/in/o⟧",
+      "academic_rendered_head": "kvasiin/o"
+    },
+    {
+      "line": 51340,
+      "learner_rendered_head": "lecide/o⟦菌ᴸᶜ/o⟧",
+      "academic_rendered_head": "lecide/o⟦菌ᴸᶜ/o⟧"
+    },
+    {
+      "line": 51729,
+      "learner_rendered_head": "mangostan/o⟦木ᴹᵀ/o⟧",
+      "academic_rendered_head": "mangostan/o⟦木ᴹᵀ/o⟧"
+    },
+    {
+      "line": 51778,
+      "learner_rendered_head": "marmoz/o⟦兽ᴹᴿ/o⟧",
+      "academic_rendered_head": "marmoz/o⟦兽ᴹᴿ/o⟧"
+    },
+    {
+      "line": 52092,
+      "learner_rendered_head": "mirabil/o⟦草ᴹᴵ/o⟧",
+      "academic_rendered_head": "mirabil/o⟦草ᴹᴵ/o⟧"
+    },
+    {
+      "line": 52099,
+      "learner_rendered_head": "miristik/o⟦木ᴹᴵ/o⟧",
+      "academic_rendered_head": "miristik/o⟦木ᴹᴵ/o⟧"
+    },
+    {
+      "line": 52104,
+      "learner_rendered_head": "miroksil/o⟦木ᴹᴵᴿ/o⟧",
+      "academic_rendered_head": "miroksil/o⟦木ᴹᴵᴿ/o⟧"
+    },
+    {
+      "line": 52661,
+      "learner_rendered_head": "okapi/o⟦兽ᴼᴷ/o⟧",
+      "academic_rendered_head": "okapi/o⟦兽ᴼᴷ/o⟧"
+    },
+    {
+      "line": 52676,
+      "learner_rendered_head": "oksiur/o⟦虫ᴼᴷ/o⟧",
+      "academic_rendered_head": "oksiur/o⟦虫ᴼᴷ/o⟧"
+    },
+    {
+      "line": 52677,
+      "learner_rendered_head": "oksiur/oz/o⟦虫ᴼᴷ/症ᴼ/o⟧",
+      "academic_rendered_head": "oksiur/oz/o⟦虫ᴼᴷ/症ᴼ/o⟧"
+    },
+    {
+      "line": 52678,
+      "learner_rendered_head": "oksiur/icid/o⟦虫ᴼᴷ/杀/o⟧",
+      "academic_rendered_head": "oksiuricid/o⟦虫ᴼᴷ杀/o⟧"
+    },
+    {
+      "line": 53053,
+      "learner_rendered_head": "para/psik/o/logi/o⟦para/心ᴾˢ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "parapsikologi/o"
+    },
+    {
+      "line": 53078,
+      "learner_rendered_head": "parmeli/o⟦菌ᴾᴿ/o⟧",
+      "academic_rendered_head": "parmeli/o⟦菌ᴾᴿ/o⟧"
+    },
+    {
+      "line": 53093,
+      "learner_rendered_head": "paroniki/o⟦草ᴾᴵ/o⟧",
+      "academic_rendered_head": "paroniki/o⟦草ᴾᴵ/o⟧"
+    },
+    {
+      "line": 53140,
+      "learner_rendered_head": "patienc/o⟦草ᴾᴬ/o⟧",
+      "academic_rendered_head": "patienc/o⟦草ᴾᴬ/o⟧"
+    },
+    {
+      "line": 53384,
+      "learner_rendered_head": "pilokarp/o⟦木ᴾᴷ/o⟧",
+      "academic_rendered_head": "pilokarp/o⟦木ᴾᴷ/o⟧"
+    },
+    {
+      "line": 53385,
+      "learner_rendered_head": "pilokarp/in/o⟦木ᴾᴷ/in/o⟧",
+      "academic_rendered_head": "pilokarpin/o"
+    },
+    {
+      "line": 53423,
+      "learner_rendered_head": "piore/o⟦脓漏/o⟧",
+      "academic_rendered_head": "piore/o⟦脓漏/o⟧"
+    },
+    {
+      "line": 53432,
+      "learner_rendered_head": "pirakant/o⟦木ᴾᴬ/o⟧",
+      "academic_rendered_head": "pirakant/o⟦木ᴾᴬ/o⟧"
+    },
+    {
+      "line": 53838,
+      "learner_rendered_head": "procion/ed/oj⟦兽ᴾᴿ/科ᴱ/oj⟧",
+      "academic_rendered_head": "procion/ed/oj⟦兽ᴾᴿ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 53904,
+      "learner_rendered_head": "pronel/o⟦鸟ᴾᴺ/o⟧",
+      "academic_rendered_head": "pronel/o⟦鸟ᴾᴺ/o⟧"
+    },
+    {
+      "line": 53992,
+      "learner_rendered_head": "psik/ism/o⟦心ᴾˢ/主义/o⟧",
+      "academic_rendered_head": "psik/ism/o⟦心ᴾˢ/主义/o⟧"
+    },
+    {
+      "line": 53993,
+      "learner_rendered_head": "psik/o/pati/o⟦心ᴾˢ/o/病ᴾ/o⟧",
+      "academic_rendered_head": "psikopati/o⟦心ᴾˢ病ᴾ/o⟧"
+    },
+    {
+      "line": 53994,
+      "learner_rendered_head": "psik/o/pati/ul/o⟦心ᴾˢ/o/病ᴾ/者/o⟧",
+      "academic_rendered_head": "psikopati/ul/o⟦心ᴾˢ病ᴾ/者/o⟧"
+    },
+    {
+      "line": 53997,
+      "learner_rendered_head": "psikiatr/i/a⟦心ᴾˢ医/i/a⟧",
+      "academic_rendered_head": "psikiatr/i/a⟦心ᴾˢ医/i/a⟧"
+    },
+    {
+      "line": 53998,
+      "learner_rendered_head": "psik/o/pat/o⟦心ᴾˢ/o/病ᴾᴬ/o⟧",
+      "academic_rendered_head": "psikopat/o⟦心ᴾˢ病ᴾᴬ/o⟧"
+    },
+    {
+      "line": 54033,
+      "learner_rendered_head": "ptilonorink/o⟦鸟ᴾᵀᴵ/o⟧",
+      "academic_rendered_head": "ptilonorink/o⟦鸟ᴾᵀᴵ/o⟧"
+    },
+    {
+      "line": 54034,
+      "learner_rendered_head": "ptilonorink/ed/oj⟦鸟ᴾᵀᴵ/科ᴱ/oj⟧",
+      "academic_rendered_head": "ptilonorink/ed/oj⟦鸟ᴾᵀᴵ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 54069,
+      "learner_rendered_head": "pulsatil/o⟦草ᴾᵁᴸ/o⟧",
+      "academic_rendered_head": "pulsatil/o⟦草ᴾᵁᴸ/o⟧"
+    },
+    {
+      "line": 54491,
+      "learner_rendered_head": "rokcel/o⟦菌ᴿᴷ/o⟧",
+      "academic_rendered_head": "rokcel/o⟦菌ᴿᴷ/o⟧"
+    },
+    {
+      "line": 54649,
+      "learner_rendered_head": "salvelen/o⟦鱼ˢᴸ/o⟧",
+      "academic_rendered_head": "salvelen/o⟦鱼ˢᴸ/o⟧"
+    },
+    {
+      "line": 54671,
+      "learner_rendered_head": "sansevier/o⟦草ˢᴬᴺ/o⟧",
+      "academic_rendered_head": "sansevier/o⟦草ˢᴬᴺ/o⟧"
+    },
+    {
+      "line": 54987,
+      "learner_rendered_head": "simarub/o⟦木ˢᴹ/o⟧",
+      "academic_rendered_head": "simarub/o⟦木ˢᴹ/o⟧"
+    },
+    {
+      "line": 54988,
+      "learner_rendered_head": "simarub/ac/oj⟦木ˢᴹ/科ᴬ/oj⟧",
+      "academic_rendered_head": "simarub/ac/oj⟦木ˢᴹ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 55898,
+      "learner_rendered_head": "tam/o⟦草ᵀᴹ/o⟧",
+      "academic_rendered_head": "tam/o⟦草ᵀᴹ/o⟧"
+    },
+    {
+      "line": 56213,
+      "learner_rendered_head": "tipul/ed/oj⟦虫ᵀᴾ/科ᴱ/oj⟧",
+      "academic_rendered_head": "tipul/ed/oj⟦虫ᵀᴾ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 56344,
+      "learner_rendered_head": "tragik/o⟦悲ᵀᴷ/o⟧",
+      "academic_rendered_head": "tragik/o⟦悲ᵀᴷ/o⟧"
+    },
+    {
+      "line": 57024,
+      "learner_rendered_head": "zigofil/o⟦草ᶻᴳ/o⟧",
+      "academic_rendered_head": "zigofil/o⟦草ᶻᴳ/o⟧"
+    },
+    {
+      "line": 57084,
+      "learner_rendered_head": "dazipod/o⟦兽ᴰᶻ/o⟧",
+      "academic_rendered_head": "dazipod/o⟦兽ᴰᶻ/o⟧"
+    },
+    {
+      "line": 57408,
+      "learner_rendered_head": "ne/aer/o/bi/a⟦不/气/o/生ᴮᴵ/a⟧",
+      "academic_rendered_head": "ne/aerobi/a⟦不/气生ᴮᴵ/a⟧"
+    },
+    {
+      "line": 58105,
+      "learner_rendered_head": "psik/o/dram/o⟦心ᴾˢ/o/剧ᴰ/o⟧",
+      "academic_rendered_head": "psik/o/dram/o⟦心ᴾˢ/o/剧ᴰ/o⟧"
+    },
+    {
+      "line": 58444,
+      "learner_rendered_head": "psik/o/fizi/o/logi/o⟦心ᴾˢ/o/生理/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psik/o/fiziologi/o⟦心ᴾˢ/o/生理学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 59272,
+      "learner_rendered_head": "psik/o/kirurg/i/o⟦心ᴾˢ/o/外科/i/o⟧",
+      "academic_rendered_head": "psik/o/kirurg/i/o⟦心ᴾˢ/o/外科/i/o⟧"
+    },
+    {
+      "line": 59681,
+      "learner_rendered_head": "psik/o/lingvistik/o⟦心ᴾˢ/o/学ᴸᴺ/o⟧",
+      "academic_rendered_head": "psik/o/lingvistik/o⟦心ᴾˢ/o/学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 59862,
+      "learner_rendered_head": "kilo/metr/il/o⟦千ᴷᴵ/计ᴹ/具/o⟧",
+      "academic_rendered_head": "kilometr/il/o⟦千ᴷᴵ米/具/o⟧"
+    },
+    {
+      "line": 59960,
+      "learner_rendered_head": "psik/o/mov/o⟦心ᴾˢ/o/动/o⟧",
+      "academic_rendered_head": "psik/o/mov/o⟦心ᴾˢ/o/动/o⟧"
+    },
+    {
+      "line": 60260,
+      "learner_rendered_head": "psik/o/pat/o/logi/o⟦心ᴾˢ/o/病ᴾᴬ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psik/o/patologi/o⟦心ᴾˢ/o/病ᴾᴬ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 60585,
+      "learner_rendered_head": "meta/psik/a⟦超ᴹ/心ᴾˢ/a⟧",
+      "academic_rendered_head": "meta/psik/a⟦超ᴹ/心ᴾˢ/a⟧"
+    },
+    {
+      "line": 61029,
+      "learner_rendered_head": "psik/o/somat/a⟦心ᴾˢ/o/体ˢᵀ/a⟧",
+      "academic_rendered_head": "psik/o/somat/a⟦心ᴾˢ/o/体ˢᵀ/a⟧"
+    },
+    {
+      "line": 61396,
+      "learner_rendered_head": "psik/o/teknik/o⟦心ᴾˢ/o/技/o⟧",
+      "academic_rendered_head": "psik/o/teknik/o⟦心ᴾˢ/o/技/o⟧"
+    },
+    {
+      "line": 62003,
+      "learner_rendered_head": "gordi/o⟦虫ᴳᴿ/o⟧",
+      "academic_rendered_head": "gordi/o⟦虫ᴳᴿ/o⟧"
+    },
+    {
+      "line": 62187,
+      "learner_rendered_head": "procion/o⟦兽ᴾᴿ/o⟧",
+      "academic_rendered_head": "procion/o⟦兽ᴾᴿ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "草ᶠᴷ": {
+      "previous": "floks",
+      "current": "fikari"
+    },
+    "草ᴴᴱᴸ": {
+      "previous": "heliantem",
+      "current": "helode"
+    },
+    "木ᴷᴬ": {
+      "previous": "kvasi",
+      "current": "kalam"
+    },
+    "木ᴬᴱ": {
+      "previous": "alatern",
+      "current": "aleu^rit"
+    },
+    "木ᴬᵀ": {
+      "previous": "antiar",
+      "current": "alatern"
+    },
+    "草ᴬᴱ": {
+      "previous": "armeri",
+      "current": "arenari"
+    },
+    "草ᴬᴹ": {
+      "previous": "arum",
+      "current": "armeri"
+    },
+    "草ᶠᴵ": {
+      "previous": "fikari",
+      "current": "filant"
+    },
+    "草ᴴᴬ": {
+      "previous": "hidrokarit",
+      "current": "heliantem"
+    },
+    "草ᴴᴱ": {
+      "previous": "helikoni",
+      "current": "hiperik"
+    },
+    "鸟ᴷᵁ": {
+      "previous": "kuruk",
+      "current": "kurl"
+    },
+    "草ᴹᴵ": {
+      "previous": "mirabil",
+      "current": "miozot"
+    },
+    "木ᴹᴵ": {
+      "previous": "miristik",
+      "current": "miroksil"
+    },
+    "木ᴹᵀ": {
+      "previous": "mangostan",
+      "current": "miristik"
+    },
+    "木ᴾᴬ": {
+      "previous": "pirakant",
+      "current": "palisandr"
+    },
+    "木ᴾᴷ": {
+      "previous": "pilokarp",
+      "current": "pirakant"
+    },
+    "鸟ᴾᴺ": {
+      "previous": "pronel",
+      "current": "ptilonorink"
+    },
+    "草ᴾᴵ": {
+      "previous": "paroniki",
+      "current": "pulsatil"
+    },
+    "草ᴾᴬ": {
+      "previous": "patienc",
+      "current": "paroniki"
+    },
+    "鱼ˢᴱ": {
+      "previous": "sterled",
+      "current": "seriol"
+    },
+    "鱼ˢᴸ": {
+      "previous": "salvelen",
+      "current": "sterled"
+    }
+  },
+  "decision_history": [
+    "既存の語根を組み合わせる場合、その要素の識別子も引き継ぐ。独立語根と組み合わせが重なること自体を理由に、全体の識別子を足さない。今回の承認対象に限り、旧表記の予約を現行の割り当てより優先した従来の扱いを更新する。",
+    "11月29日の kilometr 改訂や12月17日の biologi・psikologi 改訂では、旧表記を保護するため短い識別子を他に渡さなかった。今回、bi・psik・kilo はそれぞれ 生ᴮ・心ᴾ・千ᴷ に短縮する。数詞の bi＝二ᴮ、生命の bio＝生ᴮᴼ はそのまま。",
+    "nefrit の鉱物義は、明示して選んだ箇所に限って软玉とする。mol と gem を並べた字面のための予約は解除し、既定の腎炎は肾ᴺ炎ᵀのまま。固定旧版と現行版の語根分解・語釈は変えない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "无ᴬ气生ᴮᴵ": "anaerobi",
+    "生ᴮᴵ在ᴼ": "biont",
+    "生ᴮᴵ在ᴼ学ᴸᴳ": "biontologi",
+    "气生ᴮᴵ": "aerobi",
+    "心ᴾˢ学ᴸᴳ": "psikologi",
+    "心ᴾˢ医": "psikiatr",
+    "心ᴾˢ医i": "psikiatri",
+    "心ᴾˢ学家": "psikolog",
+    "心ᴾˢ病ᴾᴬ": "psikopat",
+    "心ᴾˢ病ᴾ": "psikopati",
+    "超ᴹ心ᴾˢ": "metapsiki",
+    "心ᴾˢ症ᴼ": "psikoz",
+    "千ᴷᴵ米": "kilometr",
+    "千ᴷᴵ字节": "kilobajt",
+    "千ᴷᴵ位ᴮ": "kilobit",
+    "千ᴷᴵ环ᶜ": "kilocikl",
+    "千ᴷᴵ升": "kilolitr",
+    "千ᴷᴵ足ᴾᴼ": "kilopod",
+    "千ᴷᴵ克": "kilogram",
+    "千ᴷᴵ瓦ⱽ": "kilovat",
+    "女ᶠᴱ主义": "feminism",
+    "女ᶠᴱ家": "feminist",
+    "音ᶠᴼ学ᴵ": "fonetik",
+    "音ᶠᴼ主义": "fonetism",
+    "音ᶠᴼ家": "fonetist",
+    "虫ᴼᴷ杀": "oksiuricid",
+    "内分泌": "endokrin",
+    "内分泌学家": "endokrinolog",
+    "内分泌学ᴸᴳ": "endokrinologi",
+    "厚皮": "pakiderm",
+    "腔肠": "celenter",
+    "脓漏": "piore"
+  },
+  "reverse_compatibility": {
+    "药ᴬᴺ": "anter",
+    "代ᴾᴷ": "prokur",
+    "报ᵀᴹ": "telegram",
+    "悲ᵀᴷ": "tragik",
+    "生ᴮᴵ": "bi",
+    "心ᴾˢ": "psik",
+    "千ᴷᴵ": "kilo",
+    "女ᶠᴱ": "femin",
+    "音ᶠᴼ": "fonet",
+    "声ᶠᴵ": "foni",
+    "鹿ᴮᴸ": "blastocer",
+    "虫ᶜᴿ": "cerkari",
+    "兽ᴰᶻ": "dazipod",
+    "虫ᴰᴹ": "demodeks",
+    "木ᴰᵁ": "duri",
+    "草ᴱᴷᴵ": "eki",
+    "兽ᴱᴰ": "ekidn",
+    "鸟ᴱᴹ": "emu",
+    "木ᶠᴰ": "foradendr",
+    "猴ᴳᴸ": "galag",
+    "兽ᴳᴺ": "genot",
+    "虫ᴳᴿ": "gordi",
+    "木ᴴᴷ": "hikori",
+    "草ᴷᴬᴹᴾ": "kampanul",
+    "菌ᴷᴺ": "kandid",
+    "木ᴷᴬᴿᴾ": "karpen",
+    "木ᴷᴬˢᴷ": "kaskaril",
+    "木ᴷᴬᵀ": "katalp",
+    "木ᴷᴱᴺ": "kenomel",
+    "木ᴷᴸᴱᴿ": "klerodendr",
+    "兽ᴷᴰ": "koendu",
+    "菌ᴸᶜ": "lecide",
+    "草ᴸᴼᴮ": "lobeli",
+    "虫ᴹᴺ": "mant",
+    "兽ᴹᴿ": "marmoz",
+    "木ᴹᴱᴸ": "meli",
+    "兽ᴼᴷ": "okapi",
+    "虫ᴼᴷ": "oksiur",
+    "菌ᴾᴿ": "parmeli",
+    "兽ᴾᴿ": "procion",
+    "菌ᴿᴷ": "rokcel",
+    "草ˢᴬᴺ": "sansevier",
+    "木ˢᴹ": "simarub",
+    "草ᵀᴹ": "tam",
+    "虫ᵀᴾ": "tipul",
+    "草ᶻᴳ": "zigofil",
+    "木ᴷᴬᴸᴬ": "kalam",
+    "木ᴬᴸᴱ": "aleu^rit",
+    "草ᴬᴿᴱ": "arenari",
+    "草ᶠᴵᴸ": "filant",
+    "草ᴴᴱᴸᴼ": "helode",
+    "草ᴴᴵᴾ": "hiperik",
+    "鸟ᴷᵁᴿ": "kurl",
+    "草ᴹᴵᴼ": "miozot",
+    "木ᴹᴵᴿ": "miroksil",
+    "木ᴾᴬᴸ": "palisandr",
+    "鸟ᴾᵀᴵ": "ptilonorink",
+    "草ᴾᵁᴸ": "pulsatil",
+    "鱼ˢᴱᴿ": "seriol",
+    "无ᴬ气生ᴮᴵ": "anaerobi",
+    "生ᴮᴵ在ᴼ": "biont",
+    "生ᴮᴵ在ᴼ学ᴸᴳ": "biontologi",
+    "气生ᴮᴵ": "aerobi",
+    "心ᴾˢ学ᴸᴳ": "psikologi",
+    "心ᴾˢ医": "psikiatr",
+    "心ᴾˢ医i": "psikiatri",
+    "心ᴾˢ学家": "psikolog",
+    "心ᴾˢ病ᴾᴬ": "psikopat",
+    "心ᴾˢ病ᴾ": "psikopati",
+    "超ᴹ心ᴾˢ": "metapsiki",
+    "心ᴾˢ症ᴼ": "psikoz",
+    "千ᴷᴵ米": "kilometr",
+    "千ᴷᴵ字节": "kilobajt",
+    "千ᴷᴵ位ᴮ": "kilobit",
+    "千ᴷᴵ环ᶜ": "kilocikl",
+    "千ᴷᴵ升": "kilolitr",
+    "千ᴷᴵ足ᴾᴼ": "kilopod",
+    "千ᴷᴵ克": "kilogram",
+    "千ᴷᴵ瓦ⱽ": "kilovat",
+    "女ᶠᴱ主义": "feminism",
+    "女ᶠᴱ家": "feminist",
+    "音ᶠᴼ学ᴵ": "fonetik",
+    "音ᶠᴼ主义": "fonetism",
+    "音ᶠᴼ家": "fonetist",
+    "虫ᴼᴷ杀": "oksiuricid",
+    "火烈鸟ᶠᴱ": "fenikopter",
+    "内分泌": "endokrin",
+    "内分泌学家": "endokrinolog",
+    "内分泌学ᴸᴳ": "endokrinologi",
+    "厚皮": "pakiderm",
+    "腔肠": "celenter",
+    "脓漏": "piore",
+    "软玉ᴺ": "nefrit"
+  },
+  "edition_proofs": [
+    {
+      "line": 414,
+      "learner_rendered_head": "aer/o/bi/a⟦气/o/生ᴮ/a⟧",
+      "academic_rendered_head": "aerobi/a⟦气生ᴮ/a⟧"
+    },
+    {
+      "line": 1421,
+      "learner_rendered_head": "alveol/a piore/o⟦槽ᴬ/a 脓ᴾᴵ漏/o⟧",
+      "academic_rendered_head": "alveol/a piore/o⟦槽ᴬ/a 脓ᴾᴵ漏/o⟧"
+    },
+    {
+      "line": 1475,
+      "learner_rendered_head": "amas/psik/o/logi/o⟦堆/心ᴾ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "amas/psikologi/o⟦堆/心ᴾ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 1997,
+      "learner_rendered_head": "anter/o⟦药ᴬ/o⟧",
+      "academic_rendered_head": "anter/o⟦药ᴬ/o⟧"
+    },
+    {
+      "line": 3758,
+      "learner_rendered_head": "bi/ont/o/logi/o⟦生ᴮ/在ᴼ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "biontologi/o⟦生ᴮ在ᴼ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 4751,
+      "learner_rendered_head": "celenter/ul/oj⟦腔肠ᴱ/者/oj⟧",
+      "academic_rendered_head": "celenter/ul/oj⟦腔肠ᴱ/者/oj⟧"
+    },
+    {
+      "line": 5548,
+      "learner_rendered_head": "c^ifr/a tele/gram/o⟦密ᶜ̂/a 远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "c^ifr/a telegram/o⟦密ᶜ̂/a 报ᵀ/o⟧"
+    },
+    {
+      "line": 8223,
+      "learner_rendered_head": "eki/o⟦草ᴱᴵ/o⟧",
+      "academic_rendered_head": "eki/o⟦草ᴱᴵ/o⟧"
+    },
+    {
+      "line": 9418,
+      "learner_rendered_head": "endokrin/a⟦内ᴱᴰ分泌/a⟧",
+      "academic_rendered_head": "endokrin/a⟦内ᴱᴰ分泌/a⟧"
+    },
+    {
+      "line": 9419,
+      "learner_rendered_head": "endokrin/a gland/o⟦内ᴱᴰ分泌/a 腺/o⟧",
+      "academic_rendered_head": "endokrin/a gland/o⟦内ᴱᴰ分泌/a 腺/o⟧"
+    },
+    {
+      "line": 9420,
+      "learner_rendered_head": "endokrin/romp/a kemi/aj^/o⟦内ᴱᴰ分泌/破/a 化学/物/o⟧",
+      "academic_rendered_head": "endokrin/romp/a kemi/aj^/o⟦内ᴱᴰ分泌/破/a 化学/物/o⟧"
+    },
+    {
+      "line": 10713,
+      "learner_rendered_head": "femin/ism/o⟦女ᶠ/主义/o⟧",
+      "academic_rendered_head": "feminism/o⟦女ᶠ主义/o⟧"
+    },
+    {
+      "line": 10714,
+      "learner_rendered_head": "femin/ist/o⟦女ᶠ/家/o⟧",
+      "academic_rendered_head": "feminist/o⟦女ᶠ家/o⟧"
+    },
+    {
+      "line": 10746,
+      "learner_rendered_head": "fenikopter/o⟦火烈鸟ᶠᴺ/o⟧",
+      "academic_rendered_head": "fenikopter/o⟦火烈鸟ᶠᴺ/o⟧"
+    },
+    {
+      "line": 10993,
+      "learner_rendered_head": "filant/o⟦草ᶠᴵ/o⟧",
+      "academic_rendered_head": "filant/o⟦草ᶠᴵ/o⟧"
+    },
+    {
+      "line": 11568,
+      "learner_rendered_head": "fonetik/a⟦音ᶠ学ᴵ/a⟧",
+      "academic_rendered_head": "fonetik/a⟦音ᶠ学ᴵ/a⟧"
+    },
+    {
+      "line": 11569,
+      "learner_rendered_head": "fonetik/a sign/o⟦音ᶠ学ᴵ/a 符/o⟧",
+      "academic_rendered_head": "fonetik/a sign/o⟦音ᶠ学ᴵ/a 符/o⟧"
+    },
+    {
+      "line": 11570,
+      "learner_rendered_head": "fonetik/ist/o⟦音ᶠ学ᴵ/家/o⟧",
+      "academic_rendered_head": "fonetik/ist/o⟦音ᶠ学ᴵ/家/o⟧"
+    },
+    {
+      "line": 11571,
+      "learner_rendered_head": "fonetik/o⟦音ᶠ学ᴵ/o⟧",
+      "academic_rendered_head": "fonetik/o⟦音ᶠ学ᴵ/o⟧"
+    },
+    {
+      "line": 11572,
+      "learner_rendered_head": "fonet/ism/o⟦音ᶠ/主义/o⟧",
+      "academic_rendered_head": "fonetism/o⟦音ᶠ主义/o⟧"
+    },
+    {
+      "line": 12798,
+      "learner_rendered_head": "genot/o⟦兽ᴳ/o⟧",
+      "academic_rendered_head": "genot/o⟦兽ᴳ/o⟧"
+    },
+    {
+      "line": 14119,
+      "learner_rendered_head": "heliantem/o⟦草ᴴᴬ/o⟧",
+      "academic_rendered_head": "heliantem/o⟦草ᴴᴬ/o⟧"
+    },
+    {
+      "line": 14398,
+      "learner_rendered_head": "hiperik/o⟦草ᴴᴱ/o⟧",
+      "academic_rendered_head": "hiperik/o⟦草ᴴᴱ/o⟧"
+    },
+    {
+      "line": 15311,
+      "learner_rendered_head": "infan/psik/o/logi/o⟦童/心ᴾ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "infan/psikologi/o⟦童/心ᴾ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 16883,
+      "learner_rendered_head": "kampanul/o⟦草ᴷᴬᴹ/o⟧",
+      "academic_rendered_head": "kampanul/o⟦草ᴷᴬᴹ/o⟧"
+    },
+    {
+      "line": 17372,
+      "learner_rendered_head": "karpen/o⟦木ᴷᴬᴿ/o⟧",
+      "academic_rendered_head": "karpen/o⟦木ᴷᴬᴿ/o⟧"
+    },
+    {
+      "line": 17807,
+      "learner_rendered_head": "kilo-⟦千ᴷ⟧",
+      "academic_rendered_head": "kilo-⟦千ᴷ⟧"
+    },
+    {
+      "line": 17808,
+      "learner_rendered_head": "kilo/bajt/o⟦千ᴷ/字节/o⟧",
+      "academic_rendered_head": "kilobajt/o⟦千ᴷ字节/o⟧"
+    },
+    {
+      "line": 17809,
+      "learner_rendered_head": "kilo/bit/o⟦千ᴷ/位ᴮ/o⟧",
+      "academic_rendered_head": "kilobit/o⟦千ᴷ位ᴮ/o⟧"
+    },
+    {
+      "line": 17810,
+      "learner_rendered_head": "kilo/cikl/o⟦千ᴷ/环ᶜ/o⟧",
+      "academic_rendered_head": "kilocikl/o⟦千ᴷ环ᶜ/o⟧"
+    },
+    {
+      "line": 17811,
+      "learner_rendered_head": "kilo/gram/fort/o⟦千ᴷ/克/强/o⟧",
+      "academic_rendered_head": "kilogram/fort/o⟦千ᴷ克/强/o⟧"
+    },
+    {
+      "line": 17812,
+      "learner_rendered_head": "kilo/gram/metr/o⟦千ᴷ/克/米/o⟧",
+      "academic_rendered_head": "kilogram/metr/o⟦千ᴷ克/米/o⟧"
+    },
+    {
+      "line": 17813,
+      "learner_rendered_head": "kilo/gram/o⟦千ᴷ/克/o⟧",
+      "academic_rendered_head": "kilogram/o⟦千ᴷ克/o⟧"
+    },
+    {
+      "line": 17814,
+      "learner_rendered_head": "kilo/gram/pez/o⟦千ᴷ/克/重/o⟧",
+      "academic_rendered_head": "kilogram/pez/o⟦千ᴷ克/重/o⟧"
+    },
+    {
+      "line": 17815,
+      "learner_rendered_head": "kilo/herc/o⟦千ᴷ/herc/o⟧",
+      "academic_rendered_head": "kiloherc/o"
+    },
+    {
+      "line": 17816,
+      "learner_rendered_head": "kilo/kalori/o⟦千ᴷ/kalori/o⟧",
+      "academic_rendered_head": "kilokalori/o"
+    },
+    {
+      "line": 17817,
+      "learner_rendered_head": "kilo/litr/o⟦千ᴷ/升/o⟧",
+      "academic_rendered_head": "kilolitr/o⟦千ᴷ升/o⟧"
+    },
+    {
+      "line": 17818,
+      "learner_rendered_head": "kilo/metr/o⟦千ᴷ/米/o⟧",
+      "academic_rendered_head": "kilometr/o⟦千ᴷ米/o⟧"
+    },
+    {
+      "line": 17819,
+      "learner_rendered_head": "kilo/om/o⟦千ᴷ/om/o⟧",
+      "academic_rendered_head": "kiloom/o"
+    },
+    {
+      "line": 17820,
+      "learner_rendered_head": "kilo/vat/hor/o⟦千ᴷ/瓦ⱽ/钟/o⟧",
+      "academic_rendered_head": "kilovat/hor/o⟦千ᴷ瓦ⱽ/钟/o⟧"
+    },
+    {
+      "line": 17821,
+      "learner_rendered_head": "kilo/vat/o⟦千ᴷ/瓦ⱽ/o⟧",
+      "academic_rendered_head": "kilovat/o⟦千ᴷ瓦ⱽ/o⟧"
+    },
+    {
+      "line": 17822,
+      "learner_rendered_head": "kilo/volt/o⟦千ᴷ/volt/o⟧",
+      "academic_rendered_head": "kilovolt/o"
+    },
+    {
+      "line": 18058,
+      "learner_rendered_head": "klinik/a psik/o/logi/o⟦诊/a 心ᴾ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "klinik/a psikologi/o⟦诊/a 心ᴾ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 18059,
+      "learner_rendered_head": "klinik/a psik/o/log/o⟦诊/a 心ᴾ/o/学家/o⟧",
+      "academic_rendered_head": "klinik/a psikolog/o⟦诊/a 心ᴾ学家/o⟧"
+    },
+    {
+      "line": 20983,
+      "learner_rendered_head": "kvadrat/a kilo/metr/o⟦方ᴷⱽ/a 千ᴷ/米/o⟧",
+      "academic_rendered_head": "kvadrat/a kilometr/o⟦方ᴷⱽ/a 千ᴷ米/o⟧"
+    },
+    {
+      "line": 22418,
+      "learner_rendered_head": "lobeli/o⟦草ᴸᴸ/o⟧",
+      "academic_rendered_head": "lobeli/o⟦草ᴸᴸ/o⟧"
+    },
+    {
+      "line": 23019,
+      "learner_rendered_head": "mal/aer/o/bi/a⟦反/气/o/生ᴮ/a⟧",
+      "academic_rendered_head": "mal/aerobi/a⟦反/气生ᴮ/a⟧"
+    },
+    {
+      "line": 24316,
+      "learner_rendered_head": "mant/o⟦虫ᴹ/o⟧",
+      "academic_rendered_head": "mant/o⟦虫ᴹ/o⟧"
+    },
+    {
+      "line": 24853,
+      "learner_rendered_head": "meli/o⟦木ᴹᴱ/o⟧",
+      "academic_rendered_head": "meli/o⟦木ᴹᴱ/o⟧"
+    },
+    {
+      "line": 25183,
+      "learner_rendered_head": "meta/psik/i/o⟦超ᴹ/心ᴾ/i/o⟧",
+      "academic_rendered_head": "metapsiki/o⟦超ᴹ心ᴾ/o⟧"
+    },
+    {
+      "line": 25634,
+      "learner_rendered_head": "miozot/o⟦草ᴹᴵ/o⟧",
+      "academic_rendered_head": "miozot/o⟦草ᴹᴵ/o⟧"
+    },
+    {
+      "line": 29039,
+      "learner_rendered_head": "pakiderm/oj⟦厚皮ᴰ/oj⟧",
+      "academic_rendered_head": "pakiderm/oj⟦厚皮ᴰ/oj⟧"
+    },
+    {
+      "line": 29089,
+      "learner_rendered_head": "palisandr/o⟦木ᴾᴬ/o⟧",
+      "academic_rendered_head": "palisandr/o⟦木ᴾᴬ/o⟧"
+    },
+    {
+      "line": 31650,
+      "learner_rendered_head": "pra/tip/o de kilo/gram/o⟦原/型/o 从 千ᴷ/克/o⟧",
+      "academic_rendered_head": "pra/tip/o de kilogram/o⟦原/型/o 从 千ᴷ克/o⟧"
+    },
+    {
+      "line": 32273,
+      "learner_rendered_head": "prokur/akt/o⟦代ᴾ/幕/o⟧",
+      "academic_rendered_head": "prokur/akt/o⟦代ᴾ/幕/o⟧"
+    },
+    {
+      "line": 32274,
+      "learner_rendered_head": "prokur/ist/o⟦代ᴾ/家/o⟧",
+      "academic_rendered_head": "prokur/ist/o⟦代ᴾ/家/o⟧"
+    },
+    {
+      "line": 32275,
+      "learner_rendered_head": "prokur/o⟦代ᴾ/o⟧",
+      "academic_rendered_head": "prokur/o⟦代ᴾ/o⟧"
+    },
+    {
+      "line": 32570,
+      "learner_rendered_head": "psik/a⟦心ᴾ/a⟧",
+      "academic_rendered_head": "psik/a⟦心ᴾ/a⟧"
+    },
+    {
+      "line": 32571,
+      "learner_rendered_head": "psik/a fenomen/o⟦心ᴾ/a 现ᶠ/o⟧",
+      "academic_rendered_head": "psik/a fenomen/o⟦心ᴾ/a 现ᶠ/o⟧"
+    },
+    {
+      "line": 32572,
+      "learner_rendered_head": "psik/analiz/o⟦心ᴾ/析/o⟧",
+      "academic_rendered_head": "psik/analiz/o⟦心ᴾ/析/o⟧"
+    },
+    {
+      "line": 32573,
+      "learner_rendered_head": "psik/asteni/o⟦心ᴾ/弱ᴬ/o⟧",
+      "academic_rendered_head": "psik/asteni/o⟦心ᴾ/弱ᴬ/o⟧"
+    },
+    {
+      "line": 32574,
+      "learner_rendered_head": "psik/a trau^mat/o⟦心ᴾ/a 创ᵀ/o⟧",
+      "academic_rendered_head": "psik/a trau^mat/o⟦心ᴾ/a 创ᵀ/o⟧"
+    },
+    {
+      "line": 32575,
+      "learner_rendered_head": "psik/e⟦心ᴾ/e⟧",
+      "academic_rendered_head": "psik/e⟦心ᴾ/e⟧"
+    },
+    {
+      "line": 32576,
+      "learner_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾ医/i/a 医院/o⟧",
+      "academic_rendered_head": "psikiatr/i/a hospital/o⟦心ᴾ医/i/a 医院/o⟧"
+    },
+    {
+      "line": 32577,
+      "learner_rendered_head": "psikiatr/i/o⟦心ᴾ医/i/o⟧",
+      "academic_rendered_head": "psikiatr/i/o⟦心ᴾ医/i/o⟧"
+    },
+    {
+      "line": 32578,
+      "learner_rendered_head": "psikiatr/o⟦心ᴾ医/o⟧",
+      "academic_rendered_head": "psikiatr/o⟦心ᴾ医/o⟧"
+    },
+    {
+      "line": 32579,
+      "learner_rendered_head": "psik/o⟦心ᴾ/o⟧",
+      "academic_rendered_head": "psik/o⟦心ᴾ/o⟧"
+    },
+    {
+      "line": 32580,
+      "learner_rendered_head": "psik/o/analiz/o⟦心ᴾ/o/析/o⟧",
+      "academic_rendered_head": "psik/o/analiz/o⟦心ᴾ/o/析/o⟧"
+    },
+    {
+      "line": 32581,
+      "learner_rendered_head": "psik/o/logi/a⟦心ᴾ/o/学ᴸᴳ/a⟧",
+      "academic_rendered_head": "psikologi/a⟦心ᴾ学ᴸᴳ/a⟧"
+    },
+    {
+      "line": 32582,
+      "learner_rendered_head": "psik/o/logi/a milit/o⟦心ᴾ/o/学ᴸᴳ/a 战/o⟧",
+      "academic_rendered_head": "psikologi/a milit/o⟦心ᴾ学ᴸᴳ/a 战/o⟧"
+    },
+    {
+      "line": 32583,
+      "learner_rendered_head": "psik/o/logi/a pri/skrib/o⟦心ᴾ/o/学ᴸᴳ/a 于/书ˢ/o⟧",
+      "academic_rendered_head": "psikologi/a pri/skrib/o⟦心ᴾ学ᴸᴳ/a 于/书ˢ/o⟧"
+    },
+    {
+      "line": 32584,
+      "learner_rendered_head": "psik/o/logi/a roman/o⟦心ᴾ/o/学ᴸᴳ/a 小说/o⟧",
+      "academic_rendered_head": "psikologi/a roman/o⟦心ᴾ学ᴸᴳ/a 小说/o⟧"
+    },
+    {
+      "line": 32585,
+      "learner_rendered_head": "psik/o/logi/o⟦心ᴾ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psikologi/o⟦心ᴾ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 32586,
+      "learner_rendered_head": "psik/o/log/o⟦心ᴾ/o/学家/o⟧",
+      "academic_rendered_head": "psikolog/o⟦心ᴾ学家/o⟧"
+    },
+    {
+      "line": 32587,
+      "learner_rendered_head": "psik/o/neu^r/oz/o⟦心ᴾ/o/神经ᴺᵁ̆/症ᴼ/o⟧",
+      "academic_rendered_head": "psik/o/neu^roz/o⟦心ᴾ/o/神经ᴺᵁ̆症ᴼ/o⟧"
+    },
+    {
+      "line": 32588,
+      "learner_rendered_head": "psik/o/terapi/ist/o⟦心ᴾ/o/疗/家/o⟧",
+      "academic_rendered_head": "psik/o/terapi/ist/o⟦心ᴾ/o/疗/家/o⟧"
+    },
+    {
+      "line": 32589,
+      "learner_rendered_head": "psik/o/terapi/o⟦心ᴾ/o/疗/o⟧",
+      "academic_rendered_head": "psik/o/terapi/o⟦心ᴾ/o/疗/o⟧"
+    },
+    {
+      "line": 32590,
+      "learner_rendered_head": "psik/oz/o⟦心ᴾ/症ᴼ/o⟧",
+      "academic_rendered_head": "psikoz/o⟦心ᴾ症ᴼ/o⟧"
+    },
+    {
+      "line": 32953,
+      "learner_rendered_head": "radi/o/tele/gram/o⟦射ᴿ/o/远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "radi/o/telegram/o⟦射ᴿ/o/报ᵀ/o⟧"
+    },
+    {
+      "line": 36321,
+      "learner_rendered_head": "seriol/o⟦鱼ˢᴱ/o⟧",
+      "academic_rendered_head": "seriol/o⟦鱼ˢᴱ/o⟧"
+    },
+    {
+      "line": 37948,
+      "learner_rendered_head": "sterled/o⟦鱼ˢᴸ/o⟧",
+      "academic_rendered_head": "sterled/o⟦鱼ˢᴸ/o⟧"
+    },
+    {
+      "line": 40132,
+      "learner_rendered_head": "tele/gram/kod/o⟦远/图ᴳᴹ/码/o⟧",
+      "academic_rendered_head": "telegram/kod/o⟦报ᵀ/码/o⟧"
+    },
+    {
+      "line": 40133,
+      "learner_rendered_head": "tele/gram/o⟦远/图ᴳᴹ/o⟧",
+      "academic_rendered_head": "telegram/o⟦报ᵀ/o⟧"
+    },
+    {
+      "line": 40134,
+      "learner_rendered_head": "tele/gram/port/ist/o⟦远/图ᴳᴹ/运/家/o⟧",
+      "academic_rendered_head": "telegram/port/ist/o⟦报ᵀ/运/家/o⟧"
+    },
+    {
+      "line": 40642,
+      "learner_rendered_head": "tipul/o⟦虫ᵀ/o⟧",
+      "academic_rendered_head": "tipul/o⟦虫ᵀ/o⟧"
+    },
+    {
+      "line": 40972,
+      "learner_rendered_head": "tragik/a⟦悲ᵀ/a⟧",
+      "academic_rendered_head": "tragik/a⟦悲ᵀ/a⟧"
+    },
+    {
+      "line": 40973,
+      "learner_rendered_head": "tragik/a ironi/o⟦悲ᵀ/a 反ᴵ/o⟧",
+      "academic_rendered_head": "tragik/a ironi/o⟦悲ᵀ/a 反ᴵ/o⟧"
+    },
+    {
+      "line": 44621,
+      "learner_rendered_head": "kalam-akor/o⟦木ᴷᴬ-草ᴬᴼ/o⟧",
+      "academic_rendered_head": "kalam-akor/o⟦木ᴷᴬ-草ᴬᴼ/o⟧"
+    },
+    {
+      "line": 44694,
+      "learner_rendered_head": "alatern/o⟦木ᴬᵀ/o⟧",
+      "academic_rendered_head": "alatern/o⟦木ᴬᵀ/o⟧"
+    },
+    {
+      "line": 44732,
+      "learner_rendered_head": "aleu^rit/o⟦木ᴬᴱ/o⟧",
+      "academic_rendered_head": "aleu^rit/o⟦木ᴬᴱ/o⟧"
+    },
+    {
+      "line": 44964,
+      "learner_rendered_head": "a/n/aer/o/bi/a⟦无ᴬ气生ᴮ/a⟧",
+      "academic_rendered_head": "anaerobi/a⟦无ᴬ气生ᴮ/a⟧"
+    },
+    {
+      "line": 45106,
+      "learner_rendered_head": "antiar/o⟦木ᴬᴺ/o⟧",
+      "academic_rendered_head": "antiar/o⟦木ᴬᴺ/o⟧"
+    },
+    {
+      "line": 45242,
+      "learner_rendered_head": "arenari/o⟦草ᴬᴱ/o⟧",
+      "academic_rendered_head": "arenari/o⟦草ᴬᴱ/o⟧"
+    },
+    {
+      "line": 45315,
+      "learner_rendered_head": "armeri/o⟦草ᴬᴹ/o⟧",
+      "academic_rendered_head": "armeri/o⟦草ᴬᴹ/o⟧"
+    },
+    {
+      "line": 45353,
+      "learner_rendered_head": "arum/o⟦草ᴬᴿ/o⟧",
+      "academic_rendered_head": "arum/o⟦草ᴬᴿ/o⟧"
+    },
+    {
+      "line": 45354,
+      "learner_rendered_head": "arum/ac/oj⟦草ᴬᴿ/科ᴬ/oj⟧",
+      "academic_rendered_head": "arum/ac/oj⟦草ᴬᴿ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 45841,
+      "learner_rendered_head": "bi/ont/o⟦生ᴮ/在ᴼ/o⟧",
+      "academic_rendered_head": "biont/o⟦生ᴮ在ᴼ/o⟧"
+    },
+    {
+      "line": 45884,
+      "learner_rendered_head": "blastocer/o⟦鹿ᴮ/o⟧",
+      "academic_rendered_head": "blastocer/o⟦鹿ᴮ/o⟧"
+    },
+    {
+      "line": 46213,
+      "learner_rendered_head": "celenter/o⟦腔肠ᴱ/o⟧",
+      "academic_rendered_head": "celenter/o⟦腔肠ᴱ/o⟧"
+    },
+    {
+      "line": 46264,
+      "learner_rendered_head": "cerkari/o⟦虫ᶜ/o⟧",
+      "academic_rendered_head": "cerkari/o⟦虫ᶜ/o⟧"
+    },
+    {
+      "line": 46546,
+      "learner_rendered_head": "dazipod/ed/oj⟦兽ᴰ/科ᴱ/oj⟧",
+      "academic_rendered_head": "dazipod/ed/oj⟦兽ᴰ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 46600,
+      "learner_rendered_head": "demodeks/o⟦虫ᴰ/o⟧",
+      "academic_rendered_head": "demodeks/o⟦虫ᴰ/o⟧"
+    },
+    {
+      "line": 46601,
+      "learner_rendered_head": "demodeks/oz/o⟦虫ᴰ/症ᴼ/o⟧",
+      "academic_rendered_head": "demodeks/oz/o⟦虫ᴰ/症ᴼ/o⟧"
+    },
+    {
+      "line": 46966,
+      "learner_rendered_head": "duri/o⟦木ᴰ/o⟧",
+      "academic_rendered_head": "duri/o⟦木ᴰ/o⟧"
+    },
+    {
+      "line": 47033,
+      "learner_rendered_head": "ekidn/o⟦兽ᴱ/o⟧",
+      "academic_rendered_head": "ekidn/o⟦兽ᴱ/o⟧"
+    },
+    {
+      "line": 47207,
+      "learner_rendered_head": "emu/o⟦鸟ᴱ/o⟧",
+      "academic_rendered_head": "emu/o⟦鸟ᴱ/o⟧"
+    },
+    {
+      "line": 47240,
+      "learner_rendered_head": "endokrin/o/log/o⟦内ᴱᴰ分泌/o/学家/o⟧",
+      "academic_rendered_head": "endokrinolog/o⟦内ᴱᴰ分泌学家/o⟧"
+    },
+    {
+      "line": 47241,
+      "learner_rendered_head": "endokrin/o/logi/o⟦内ᴱᴰ分泌/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "endokrinologi/o⟦内ᴱᴰ分泌学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 47672,
+      "learner_rendered_head": "femin/o⟦女ᶠ/o⟧",
+      "academic_rendered_head": "femin/o⟦女ᶠ/o⟧"
+    },
+    {
+      "line": 47673,
+      "learner_rendered_head": "femin/a⟦女ᶠ/a⟧",
+      "academic_rendered_head": "femin/a⟦女ᶠ/a⟧"
+    },
+    {
+      "line": 47749,
+      "learner_rendered_head": "fikari/o⟦草ᶠᴷ/o⟧",
+      "academic_rendered_head": "fikari/o⟦草ᶠᴷ/o⟧"
+    },
+    {
+      "line": 47877,
+      "learner_rendered_head": "floks/o⟦草ᶠ/o⟧",
+      "academic_rendered_head": "floks/o⟦草ᶠ/o⟧"
+    },
+    {
+      "line": 47932,
+      "learner_rendered_head": "fonet/ist/o⟦音ᶠ/家/o⟧",
+      "academic_rendered_head": "fonetist/o⟦音ᶠ家/o⟧"
+    },
+    {
+      "line": 47933,
+      "learner_rendered_head": "foni/o⟦声ᶠ/o⟧",
+      "academic_rendered_head": "foni/o⟦声ᶠ/o⟧"
+    },
+    {
+      "line": 47940,
+      "learner_rendered_head": "foradendr/o⟦木ᶠ/o⟧",
+      "academic_rendered_head": "foradendr/o⟦木ᶠ/o⟧"
+    },
+    {
+      "line": 48171,
+      "learner_rendered_head": "galag/o⟦猴ᴳ/o⟧",
+      "academic_rendered_head": "galag/o⟦猴ᴳ/o⟧"
+    },
+    {
+      "line": 48478,
+      "learner_rendered_head": "gordi/ul/oj⟦虫ᴳ/者/oj⟧",
+      "academic_rendered_head": "gordi/ul/oj⟦虫ᴳ/者/oj⟧"
+    },
+    {
+      "line": 48814,
+      "learner_rendered_head": "helikoni/o⟦草ᴴᴷ/o⟧",
+      "academic_rendered_head": "helikoni/o⟦草ᴴᴷ/o⟧"
+    },
+    {
+      "line": 48828,
+      "learner_rendered_head": "helode/o⟦草ᴴᴱᴸ/o⟧",
+      "academic_rendered_head": "helode/o⟦草ᴴᴱᴸ/o⟧"
+    },
+    {
+      "line": 48957,
+      "learner_rendered_head": "hidrokarit/o⟦草ᴴᴼ/o⟧",
+      "academic_rendered_head": "hidrokarit/o⟦草ᴴᴼ/o⟧"
+    },
+    {
+      "line": 48991,
+      "learner_rendered_head": "hikori/o⟦木ᴴ/o⟧",
+      "academic_rendered_head": "hikori/o⟦木ᴴ/o⟧"
+    },
+    {
+      "line": 49827,
+      "learner_rendered_head": "kalam/o⟦木ᴷᴬ/o⟧",
+      "academic_rendered_head": "kalam/o⟦木ᴷᴬ/o⟧"
+    },
+    {
+      "line": 49945,
+      "learner_rendered_head": "kandid/o⟦菌ᴷ/o⟧",
+      "academic_rendered_head": "kandid/o⟦菌ᴷ/o⟧"
+    },
+    {
+      "line": 49946,
+      "learner_rendered_head": "kandid/oz/o⟦菌ᴷ/症ᴼ/o⟧",
+      "academic_rendered_head": "kandid/oz/o⟦菌ᴷ/症ᴼ/o⟧"
+    },
+    {
+      "line": 50140,
+      "learner_rendered_head": "kaskaril/o⟦木ᴷᴬˢ/o⟧",
+      "academic_rendered_head": "kaskaril/o⟦木ᴷᴬˢ/o⟧"
+    },
+    {
+      "line": 50181,
+      "learner_rendered_head": "katalp/o⟦木ᴷᴾ/o⟧",
+      "academic_rendered_head": "katalp/o⟦木ᴷᴾ/o⟧"
+    },
+    {
+      "line": 50261,
+      "learner_rendered_head": "kenomel/o⟦木ᴷᴱ/o⟧",
+      "academic_rendered_head": "kenomel/o⟦木ᴷᴱ/o⟧"
+    },
+    {
+      "line": 50288,
+      "learner_rendered_head": "kilo/pod/oj⟦千ᴷ/足ᴾᴼ/oj⟧",
+      "academic_rendered_head": "kilopod/oj⟦千ᴷ足ᴾᴼ/oj⟧"
+    },
+    {
+      "line": 50388,
+      "learner_rendered_head": "klerodendr/o⟦木ᴷᴸᴱ/o⟧",
+      "academic_rendered_head": "klerodendr/o⟦木ᴷᴸᴱ/o⟧"
+    },
+    {
+      "line": 50471,
+      "learner_rendered_head": "koendu/o⟦兽ᴷ/o⟧",
+      "academic_rendered_head": "koendu/o⟦兽ᴷ/o⟧"
+    },
+    {
+      "line": 51121,
+      "learner_rendered_head": "kurl/o⟦鸟ᴷᵁ/o⟧",
+      "academic_rendered_head": "kurl/o⟦鸟ᴷᵁ/o⟧"
+    },
+    {
+      "line": 51128,
+      "learner_rendered_head": "kuruk/o⟦鸟ᴷᴿ/o⟧",
+      "academic_rendered_head": "kuruk/o⟦鸟ᴷᴿ/o⟧"
+    },
+    {
+      "line": 51157,
+      "learner_rendered_head": "kvasi/o⟦木ᴷˢ/o⟧",
+      "academic_rendered_head": "kvasi/o⟦木ᴷˢ/o⟧"
+    },
+    {
+      "line": 51158,
+      "learner_rendered_head": "kvasi/in/o⟦木ᴷˢ/in/o⟧",
+      "academic_rendered_head": "kvasiin/o"
+    },
+    {
+      "line": 51340,
+      "learner_rendered_head": "lecide/o⟦菌ᴸ/o⟧",
+      "academic_rendered_head": "lecide/o⟦菌ᴸ/o⟧"
+    },
+    {
+      "line": 51729,
+      "learner_rendered_head": "mangostan/o⟦木ᴹᴬᴺ/o⟧",
+      "academic_rendered_head": "mangostan/o⟦木ᴹᴬᴺ/o⟧"
+    },
+    {
+      "line": 51778,
+      "learner_rendered_head": "marmoz/o⟦兽ᴹ/o⟧",
+      "academic_rendered_head": "marmoz/o⟦兽ᴹ/o⟧"
+    },
+    {
+      "line": 52092,
+      "learner_rendered_head": "mirabil/o⟦草ᴹᴸ/o⟧",
+      "academic_rendered_head": "mirabil/o⟦草ᴹᴸ/o⟧"
+    },
+    {
+      "line": 52099,
+      "learner_rendered_head": "miristik/o⟦木ᴹᵀ/o⟧",
+      "academic_rendered_head": "miristik/o⟦木ᴹᵀ/o⟧"
+    },
+    {
+      "line": 52104,
+      "learner_rendered_head": "miroksil/o⟦木ᴹᴵ/o⟧",
+      "academic_rendered_head": "miroksil/o⟦木ᴹᴵ/o⟧"
+    },
+    {
+      "line": 52661,
+      "learner_rendered_head": "okapi/o⟦兽ᴼ/o⟧",
+      "academic_rendered_head": "okapi/o⟦兽ᴼ/o⟧"
+    },
+    {
+      "line": 52676,
+      "learner_rendered_head": "oksiur/o⟦虫ᴼ/o⟧",
+      "academic_rendered_head": "oksiur/o⟦虫ᴼ/o⟧"
+    },
+    {
+      "line": 52677,
+      "learner_rendered_head": "oksiur/oz/o⟦虫ᴼ/症ᴼ/o⟧",
+      "academic_rendered_head": "oksiur/oz/o⟦虫ᴼ/症ᴼ/o⟧"
+    },
+    {
+      "line": 52678,
+      "learner_rendered_head": "oksiur/icid/o⟦虫ᴼ/杀/o⟧",
+      "academic_rendered_head": "oksiuricid/o⟦虫ᴼ杀/o⟧"
+    },
+    {
+      "line": 53053,
+      "learner_rendered_head": "para/psik/o/logi/o⟦para/心ᴾ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "parapsikologi/o"
+    },
+    {
+      "line": 53078,
+      "learner_rendered_head": "parmeli/o⟦菌ᴾ/o⟧",
+      "academic_rendered_head": "parmeli/o⟦菌ᴾ/o⟧"
+    },
+    {
+      "line": 53093,
+      "learner_rendered_head": "paroniki/o⟦草ᴾᴬ/o⟧",
+      "academic_rendered_head": "paroniki/o⟦草ᴾᴬ/o⟧"
+    },
+    {
+      "line": 53140,
+      "learner_rendered_head": "patienc/o⟦草ᴾᶜ/o⟧",
+      "academic_rendered_head": "patienc/o⟦草ᴾᶜ/o⟧"
+    },
+    {
+      "line": 53384,
+      "learner_rendered_head": "pilokarp/o⟦木ᴾᴿ/o⟧",
+      "academic_rendered_head": "pilokarp/o⟦木ᴾᴿ/o⟧"
+    },
+    {
+      "line": 53385,
+      "learner_rendered_head": "pilokarp/in/o⟦木ᴾᴿ/in/o⟧",
+      "academic_rendered_head": "pilokarpin/o"
+    },
+    {
+      "line": 53423,
+      "learner_rendered_head": "piore/o⟦脓ᴾᴵ漏/o⟧",
+      "academic_rendered_head": "piore/o⟦脓ᴾᴵ漏/o⟧"
+    },
+    {
+      "line": 53432,
+      "learner_rendered_head": "pirakant/o⟦木ᴾᴷ/o⟧",
+      "academic_rendered_head": "pirakant/o⟦木ᴾᴷ/o⟧"
+    },
+    {
+      "line": 53838,
+      "learner_rendered_head": "procion/ed/oj⟦兽ᴾ/科ᴱ/oj⟧",
+      "academic_rendered_head": "procion/ed/oj⟦兽ᴾ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 53904,
+      "learner_rendered_head": "pronel/o⟦鸟ᴾᴿ/o⟧",
+      "academic_rendered_head": "pronel/o⟦鸟ᴾᴿ/o⟧"
+    },
+    {
+      "line": 53992,
+      "learner_rendered_head": "psik/ism/o⟦心ᴾ/主义/o⟧",
+      "academic_rendered_head": "psik/ism/o⟦心ᴾ/主义/o⟧"
+    },
+    {
+      "line": 53993,
+      "learner_rendered_head": "psik/o/pati/o⟦心ᴾ/o/病ᴾ/o⟧",
+      "academic_rendered_head": "psikopati/o⟦心ᴾ病ᴾ/o⟧"
+    },
+    {
+      "line": 53994,
+      "learner_rendered_head": "psik/o/pati/ul/o⟦心ᴾ/o/病ᴾ/者/o⟧",
+      "academic_rendered_head": "psikopati/ul/o⟦心ᴾ病ᴾ/者/o⟧"
+    },
+    {
+      "line": 53997,
+      "learner_rendered_head": "psikiatr/i/a⟦心ᴾ医/i/a⟧",
+      "academic_rendered_head": "psikiatr/i/a⟦心ᴾ医/i/a⟧"
+    },
+    {
+      "line": 53998,
+      "learner_rendered_head": "psik/o/pat/o⟦心ᴾ/o/病ᴾᴬ/o⟧",
+      "academic_rendered_head": "psikopat/o⟦心ᴾ病ᴾᴬ/o⟧"
+    },
+    {
+      "line": 54033,
+      "learner_rendered_head": "ptilonorink/o⟦鸟ᴾᴺ/o⟧",
+      "academic_rendered_head": "ptilonorink/o⟦鸟ᴾᴺ/o⟧"
+    },
+    {
+      "line": 54034,
+      "learner_rendered_head": "ptilonorink/ed/oj⟦鸟ᴾᴺ/科ᴱ/oj⟧",
+      "academic_rendered_head": "ptilonorink/ed/oj⟦鸟ᴾᴺ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 54069,
+      "learner_rendered_head": "pulsatil/o⟦草ᴾᴵ/o⟧",
+      "academic_rendered_head": "pulsatil/o⟦草ᴾᴵ/o⟧"
+    },
+    {
+      "line": 54491,
+      "learner_rendered_head": "rokcel/o⟦菌ᴿ/o⟧",
+      "academic_rendered_head": "rokcel/o⟦菌ᴿ/o⟧"
+    },
+    {
+      "line": 54649,
+      "learner_rendered_head": "salvelen/o⟦鱼ˢⱽ/o⟧",
+      "academic_rendered_head": "salvelen/o⟦鱼ˢⱽ/o⟧"
+    },
+    {
+      "line": 54671,
+      "learner_rendered_head": "sansevier/o⟦草ˢˢ/o⟧",
+      "academic_rendered_head": "sansevier/o⟦草ˢˢ/o⟧"
+    },
+    {
+      "line": 54987,
+      "learner_rendered_head": "simarub/o⟦木ˢ/o⟧",
+      "academic_rendered_head": "simarub/o⟦木ˢ/o⟧"
+    },
+    {
+      "line": 54988,
+      "learner_rendered_head": "simarub/ac/oj⟦木ˢ/科ᴬ/oj⟧",
+      "academic_rendered_head": "simarub/ac/oj⟦木ˢ/科ᴬ/oj⟧"
+    },
+    {
+      "line": 55898,
+      "learner_rendered_head": "tam/o⟦草ᵀ/o⟧",
+      "academic_rendered_head": "tam/o⟦草ᵀ/o⟧"
+    },
+    {
+      "line": 56213,
+      "learner_rendered_head": "tipul/ed/oj⟦虫ᵀ/科ᴱ/oj⟧",
+      "academic_rendered_head": "tipul/ed/oj⟦虫ᵀ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 56344,
+      "learner_rendered_head": "tragik/o⟦悲ᵀ/o⟧",
+      "academic_rendered_head": "tragik/o⟦悲ᵀ/o⟧"
+    },
+    {
+      "line": 57024,
+      "learner_rendered_head": "zigofil/o⟦草ᶻ/o⟧",
+      "academic_rendered_head": "zigofil/o⟦草ᶻ/o⟧"
+    },
+    {
+      "line": 57084,
+      "learner_rendered_head": "dazipod/o⟦兽ᴰ/o⟧",
+      "academic_rendered_head": "dazipod/o⟦兽ᴰ/o⟧"
+    },
+    {
+      "line": 57408,
+      "learner_rendered_head": "ne/aer/o/bi/a⟦不/气/o/生ᴮ/a⟧",
+      "academic_rendered_head": "ne/aerobi/a⟦不/气生ᴮ/a⟧"
+    },
+    {
+      "line": 58105,
+      "learner_rendered_head": "psik/o/dram/o⟦心ᴾ/o/剧ᴰ/o⟧",
+      "academic_rendered_head": "psik/o/dram/o⟦心ᴾ/o/剧ᴰ/o⟧"
+    },
+    {
+      "line": 58444,
+      "learner_rendered_head": "psik/o/fizi/o/logi/o⟦心ᴾ/o/生理/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psik/o/fiziologi/o⟦心ᴾ/o/生理学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 59272,
+      "learner_rendered_head": "psik/o/kirurg/i/o⟦心ᴾ/o/外科/i/o⟧",
+      "academic_rendered_head": "psik/o/kirurg/i/o⟦心ᴾ/o/外科/i/o⟧"
+    },
+    {
+      "line": 59681,
+      "learner_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/学ᴸᴺ/o⟧",
+      "academic_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 59862,
+      "learner_rendered_head": "kilo/metr/il/o⟦千ᴷ/计ᴹ/具/o⟧",
+      "academic_rendered_head": "kilometr/il/o⟦千ᴷ米/具/o⟧"
+    },
+    {
+      "line": 59960,
+      "learner_rendered_head": "psik/o/mov/o⟦心ᴾ/o/动/o⟧",
+      "academic_rendered_head": "psik/o/mov/o⟦心ᴾ/o/动/o⟧"
+    },
+    {
+      "line": 60260,
+      "learner_rendered_head": "psik/o/pat/o/logi/o⟦心ᴾ/o/病ᴾᴬ/o/学ᴸᴳ/o⟧",
+      "academic_rendered_head": "psik/o/patologi/o⟦心ᴾ/o/病ᴾᴬ学ᴸᴳ/o⟧"
+    },
+    {
+      "line": 60585,
+      "learner_rendered_head": "meta/psik/a⟦超ᴹ/心ᴾ/a⟧",
+      "academic_rendered_head": "meta/psik/a⟦超ᴹ/心ᴾ/a⟧"
+    },
+    {
+      "line": 61029,
+      "learner_rendered_head": "psik/o/somat/a⟦心ᴾ/o/体ˢᵀ/a⟧",
+      "academic_rendered_head": "psik/o/somat/a⟦心ᴾ/o/体ˢᵀ/a⟧"
+    },
+    {
+      "line": 61396,
+      "learner_rendered_head": "psik/o/teknik/o⟦心ᴾ/o/技/o⟧",
+      "academic_rendered_head": "psik/o/teknik/o⟦心ᴾ/o/技/o⟧"
+    },
+    {
+      "line": 62003,
+      "learner_rendered_head": "gordi/o⟦虫ᴳ/o⟧",
+      "academic_rendered_head": "gordi/o⟦虫ᴳ/o⟧"
+    },
+    {
+      "line": 62187,
+      "learner_rendered_head": "procion/o⟦兽ᴾ/o⟧",
+      "academic_rendered_head": "procion/o⟦兽ᴾ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "anter": "雄しべの葯。medikament の無印を保ち、apotek がかつて使った短い識別子を現役の語根に渡す。",
+    "prokur": "代理権。anstataŭ の無印を保ち、pronom がかつて使った短い識別子を現役の語根に渡す。",
+    "telegram": "電報。gazet の無印を保ち、telegraf がかつて使った短い識別子を現役の語根に渡す。",
+    "tragik": "悲劇的な、悲惨な。aflikt の無印を保ち、tragedi がかつて使った短い識別子を現役の語根に渡す。",
+    "bi": "生命・生物を示す成分。nask の無印を保ち、biologi がかつて使った短い識別子を現役の語根に渡す。",
+    "psik": "精神・心理。kor の無印を保ち、psikologi がかつて使った短い識別子を現役の語根に渡す。",
+    "kilo": "キロ、千倍を示す成分。mil の無印を保ち、kilometr がかつて使った短い識別子を現役の語根に渡す。",
+    "femin": "女性、女性に関する。in の無印を保ち、feminism がかつて使った短い識別子を現役の語根に渡す。",
+    "fonet": "音声・表音に関する成分。prononc の無印を保ち、fonetik がかつて使った短い識別子を現役の語根に渡す。",
+    "foni": "無線電話。son の無印を保ち、fonograf がかつて使った短い識別子を現役の語根に渡す。",
+    "blastocer": "南米のヌマジカ。cerv の無印を保ち、boac がかつて使った短い識別子を現役の語根に渡す。",
+    "cerkari": "吸虫の幼生、セルカリア。insekt の無印を保ち、cece がかつて使った短い識別子を現役の語根に渡す。",
+    "dazipod": "アルマジロの一属。best の無印を保ち、ding がかつて使った短い識別子を現役の語根に渡す。",
+    "demodeks": "ニキビダニ属。insekt の無印を保ち、ditisk がかつて使った短い識別子を現役の語根に渡す。",
+    "duri": "ドリアン属。lign の無印を保ち、der がかつて使った短い識別子を現役の語根に渡す。",
+    "eki": "シャゼンムラサキ属。herb の無印を保ち、elitrigi がかつて使った短い識別子を現役の語根に渡す。",
+    "ekidn": "ハリモグラの仲間。best の無印を保ち、ekv がかつて使った短い識別子を現役の語根に渡す。",
+    "emu": "エミュー。bird の無印を保ち、elani がかつて使った短い識別子を現役の語根に渡す。",
+    "floks": "フロックス属。herb の無印を保ち、fle がかつて使った短い識別子を現役の語根に渡す。",
+    "foradendr": "ヤドリギの仲間、Phoradendron。lign の無印を保ち、flog がかつて使った短い識別子を現役の語根に渡す。",
+    "galag": "ガラゴの仲間。ceb の無印を保ち、gibon がかつて使った短い識別子を現役の語根に渡す。",
+    "genot": "ジェネット。best の無印を保ち、gaŭr がかつて使った短い識別子を現役の語根に渡す。",
+    "gordi": "ハリガネムシの一属。insekt の無印を保ち、geotrup がかつて使った短い識別子を現役の語根に渡す。",
+    "hikori": "ヒッコリー。lign の無印を保ち、heve がかつて使った短い識別子を現役の語根に渡す。",
+    "kampanul": "ホタルブクロ属。herb の無印を保ち、kamemor がかつて使った短い識別子を現役の語根に渡す。",
+    "kandid": "カンジダ属。fung の無印を保ち、klatr がかつて使った短い識別子を現役の語根に渡す。",
+    "karpen": "クマシデ属。lign の無印を保ち、karagan がかつて使った短い識別子を現役の語根に渡す。",
+    "kaskaril": "カスカリラの木。lign の無印を保ち、kastane がかつて使った短い識別子を現役の語根に渡す。",
+    "katalp": "キササゲ属。lign の無印を保ち、kopaiv がかつて使った短い識別子を現役の語根に渡す。",
+    "kenomel": "ボケ属。lign の無印を保ち、kubeb がかつて使った短い識別子を現役の語根に渡す。",
+    "klerodendr": "クサギ属。lign の無印を保ち、klementin がかつて使った短い識別子を現役の語根に渡す。",
+    "koendu": "南米のヤマアラシの仲間。best の無印を保ち、kiang がかつて使った短い識別子を現役の語根に渡す。",
+    "lecide": "地衣類の一属、Lecidea。fung の無印を保ち、lakari がかつて使った短い識別子を現役の語根に渡す。",
+    "lobeli": "ロベリア、ミゾカクシ属。herb の無印を保ち、loli がかつて使った短い識別子を現役の語根に渡す。",
+    "mant": "カマキリ。insekt の無印を保ち、melo がかつて使った短い識別子を現役の語根に渡す。",
+    "marmoz": "小型のフクロネズミ類、Marmosa。best の無印を保ち、mirmekofag がかつて使った短い識別子を現役の語根に渡す。",
+    "meli": "センダン。lign の無印を保ち、metroksil がかつて使った短い識別子を現役の語根に渡す。",
+    "okapi": "オカピ。best の無印を保ち、otari がかつて使った短い識別子を現役の語根に渡す。",
+    "oksiur": "蟯虫の仲間。insekt の無印を保ち、ojstr がかつて使った短い識別子を現役の語根に渡す。",
+    "parmeli": "地衣類の一属、Parmelia。fung の無印を保ち、peziz がかつて使った短い識別子を現役の語根に渡す。",
+    "procion": "アライグマ属。best の無印を保ち、pudu がかつて使った短い識別子を現役の語根に渡す。",
+    "rokcel": "地衣類の一属、Roccella。fung の無印を保ち、rusul がかつて使った短い識別子を現役の語根に渡す。",
+    "sansevier": "サンスベリア。herb の無印を保ち、sesleri がかつて使った短い識別子を現役の語根に渡す。",
+    "simarub": "熱帯の樹木、PIVではkvasioの旧称。lign の無印を保ち、sorp がかつて使った短い識別子を現役の語根に渡す。",
+    "tam": "ヤマノイモ科のつる植物、Tamus。herb の無印を保ち、tragant がかつて使った短い識別子を現役の語根に渡す。",
+    "tipul": "ガガンボ。insekt の無印を保ち、tine がかつて使った短い識別子を現役の語根に渡す。",
+    "zigofil": "ハマビシ科の植物、Zygophyllum。herb の無印を保ち、ze がかつて使った短い識別子を現役の語根に渡す。",
+    "kalam": "ヤシ科のトウ属、別義に古代の葦ペン。lign の無印を保ち、kvasi の再採番と合わせて短い識別子を使う。",
+    "aleu^rit": "トウダイグサ科の樹木、Aleurites。lign の無印を保ち、alatern の再採番と合わせて短い識別子を使う。",
+    "arenari": "ノミノツヅリ属。herb の無印を保ち、armeri の再採番と合わせて短い識別子を使う。",
+    "filant": "コミカンソウ属。herb の無印を保ち、fikari の再採番と合わせて短い識別子を使う。",
+    "heliantem": "ハンニチバナ属。herb の無印を保ち、hidrokarit の再採番と合わせて短い識別子を使う。",
+    "helode": "水草のコカナダモ属の旧称。herb の無印を保ち、heliantem の再採番と合わせて短い識別子を使う。",
+    "hiperik": "オトギリソウ属。herb の無印を保ち、helikoni の再採番と合わせて短い識別子を使う。",
+    "kurl": "ダイシャクシギ属の鳥。bird の無印を保ち、kuruk の再採番と合わせて短い識別子を使う。",
+    "miozot": "ワスレナグサ属。herb の無印を保ち、mirabil の再採番と合わせて短い識別子を使う。",
+    "miroksil": "マメ科の樹木、Myroxylon。lign の無印を保ち、miristik の再採番と合わせて短い識別子を使う。",
+    "palisandr": "紫檀・紫檀材。lign の無印を保ち、pirakant の再採番と合わせて短い識別子を使う。",
+    "ptilonorink": "アオアズマヤドリ。bird の無印を保ち、pronel の再採番と合わせて短い識別子を使う。",
+    "pulsatil": "オキナグサ属。herb の無印を保ち、paroniki の再採番と合わせて短い識別子を使う。",
+    "seriol": "ブリ属、ブリ・ハマチ。fiŝ の無印を保ち、sterled の再採番と合わせて短い識別子を使う。",
+    "kvasi": "同じ漢字を使う kalam の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "alatern": "同じ漢字を使う aleŭrit の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "antiar": "同じ漢字を使う alatern の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "armeri": "同じ漢字を使う arenari の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "arum": "同じ漢字を使う armeri の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "fikari": "同じ漢字を使う filant の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "hidrokarit": "同じ漢字を使う heliantem の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "helikoni": "同じ漢字を使う hiperik の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "kuruk": "同じ漢字を使う kurl の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "mirabil": "同じ漢字を使う miozot の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "miristik": "同じ漢字を使う miroksil の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "mangostan": "同じ漢字を使う miristik の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "pirakant": "同じ漢字を使う palisandr の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "pilokarp": "同じ漢字を使う pirakant の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "pronel": "同じ漢字を使う ptilonorink の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "paroniki": "同じ漢字を使う pulsatil の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "patienc": "同じ漢字を使う paroniki の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "sterled": "同じ漢字を使う seriol の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "salvelen": "同じ漢字を使う sterled の短縮・再採番に伴い、現役の語根同士を区別する。",
+    "anaerobi": "bi の 生ᴮ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "biont": "bi の 生ᴮ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "biontologi": "bi の 生ᴮ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "aerobi": "bi の 生ᴮ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikologi": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikiatr": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikiatri": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikolog": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikopat": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikopati": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "metapsiki": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "psikoz": "psik の 心ᴾ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilometr": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilobajt": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilobit": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilocikl": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilolitr": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilopod": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilogram": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "kilovat": "kilo の 千ᴷ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "feminism": "femin の 女ᶠ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "feminist": "femin の 女ᶠ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "fonetik": "fonet の 音ᶠ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "fonetism": "fonet の 音ᶠ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "fonetist": "fonet の 音ᶠ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "oksiuricid": "oksiur の 虫ᴼ を識別子ごと引き継ぐ。既存の語根分解を保つ。",
+    "fenikopter": "11月23日。flameng が無印。火烈と鸟の組み合わせに上付き文字を予約せず、現行の採番順で識別する。",
+    "endokrin": "endo＝内ᴱᴰ を識別子ごと引き継ぐ。無印は en。",
+    "endokrinolog": "endo＝内ᴱᴰ を識別子ごと引き継ぐ。無印は en。",
+    "endokrinologi": "endo＝内ᴱᴰ を識別子ごと引き継ぐ。無印は en。",
+    "pakiderm": "derm＝皮ᴰ を識別子ごと引き継ぐ。無印は haŭt。",
+    "celenter": "enter＝肠ᴱ を識別子ごと引き継ぐ。無印は kolbas。",
+    "piore": "pio＝脓ᴾᴵ を識別子ごと引き継ぐ。無印は pus。"
+  },
+  "references": {
+    "直前の17語根の判断": "_lens17_20261228.json",
+    "2026年11月の鉱物義の判断": "_explicit_occurrence_approval_20261111.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_lens17_20261228.json": "c3801d13b4353decff08bd7fed4d82d81f07b113d85db6a85edf3be316746635",
+    "_diil_20261228.json": "bc19f52494cb5594135848b9fbdbed4fd4a6409ecc1715b34fa757d02d2f5bf2"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "chemistry": {},
+  "previously_deferred": {},
+  "explicit_occurrence": {
+    "sense_key": "nefrit.mineral",
+    "old_display": "软玉ᴺ",
+    "new_display": "软玉",
+    "default_display": "肾ᴺ炎ᵀ",
+    "selection": "explicit_occurrence"
+  },
+  "mapping_policy": "Only the approved 81 identifier rows use active-owner numbering. The 32 component updates retain whole-root boundaries. Other identifiers and readings are excluded from reallocation.",
+  "explicit_files": {
+    "_explicit_occurrence_senses.tsv": "2184103210a8fe249fe9c3c1912632f6f03d0762da6041e8fd8e1aae49f1acae",
+    "_explicit_occurrence_reserved.tsv": "a33c6a8a6baf5a41c71c0b485ed2369a5d6dce2446828eaeb1bb9a86033528b3",
+    "_explicit_occurrence_identifier_sidecar.tsv": "67568f34b74fcc76cb722e742a236c3c261c41914c102c8f347c4410d399f410",
+    "_explicit_occurrence_senses.json": "3bdc183313404ee497675552bb008d81e4478b9321f59f73ce4cf071f74bd546",
+    "_build_explicit_occurrence_senses.ps1": "5e5e73ad45c7d7230607e34ca3fc11b7156e959b79837f6a8887192efa5d3180"
+  }
+}

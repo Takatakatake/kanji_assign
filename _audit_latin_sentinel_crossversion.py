@@ -74,8 +74,8 @@ def parse(path):
         segs, disps = SEP.split(raw), SEP.split(disp)
         if path == G and raw == 'a/n/aer/o/bi/a':
             # The short form covers the entire stem. Preserve the source slots for the cross-edition audit.
-            disps = ['无ᴬ', '', '气', '', '生ᴮᴵ', 'a']
-            assert disp == '无ᴬ气生ᴮᴵ/a' and ''.join(disps) == disp.replace('/', '')
+            disps = ['无ᴬ', '', '气', '', '生ᴮ', 'a']
+            assert disp == '无ᴬ气生ᴮ/a' and ''.join(disps) == disp.replace('/', '')
         elif len(segs) != len(disps):
             disps = list(segs)
         bare = raw.replace('/', '').replace(' ', '')

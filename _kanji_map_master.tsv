@@ -1361,7 +1361,7 @@ content	hajl	雹
 content	ĥemi	化学
 content	huf	蹄
 content	kapric	任
-content	kilometr	千ᴷᴵ米
+content	kilometr	千ᴷ米
 content	kitel	罩
 content	komplez	惠
 content	konfit	糖
@@ -1790,7 +1790,7 @@ content	faktur	账
 content	fantom	幽
 content	fatal	命
 content	fekund	肥
-content	feminism	女ᶠᴱ主义
+content	feminism	女ᶠ主义
 content	femur	股
 content	festival	庆
 content	fiask	败
@@ -1800,7 +1800,7 @@ content	filozofi	哲
 content	filtr	滤
 content	firma	商
 content	fon	底
-content	fonetik	音ᶠᴼ学ᴵ
+content	fonetik	音ᶠ学ᴵ
 content	formal	形
 content	format	版
 content	fortun	运
@@ -2172,7 +2172,7 @@ content	pronom	代名
 content	prosper	荣
 content	proverb	谚
 content	provinc	省
-content	psikologi	心ᴾˢ学ᴸᴳ
+content	psikologi	心ᴾ学ᴸᴳ
 content	rafan	萝卜
 content	ran	蛙
 content	real	实
@@ -3562,7 +3562,7 @@ pejvo	hoke	曲棍球
 pejvo	harpun	叉
 pejvo	lagun	泻湖
 pejvo	spron	刺
-pejvo	endokrin	内分泌
+pejvo	endokrin	内ᴱᴰ分泌
 pejvo	sald	余
 pejvo	dec^ifr	密
 pejvo	s^ablon	模
@@ -4540,7 +4540,7 @@ content	averag^	均
 content	konstelaci	星座
 content	plegi	瘫
 content	albin	白
-content	psikiatri	心ᴾˢ医i
+content	psikiatri	心ᴾ医i
 content	sentimental	感伤
 content	avan	前
 content	sampl	样
@@ -6111,7 +6111,7 @@ content	podicip	潜鸟
 content	hihi	嘻
 content	skistosom	血虫
 content	seton	引流
-content	celenter	腔肠
+content	celenter	腔肠ᴱ
 content	hiacint	风信子
 content	tantiem	红利
 content	imperativ	令
@@ -6246,7 +6246,7 @@ content	signifik	著
 content	pastel	含片
 content	bukan	熏
 content	petiol	叶柄
-content	piore	脓漏
+content	piore	脓ᴾᴵ漏
 content	kreml	城堡
 content	musket	火枪
 content	promontor	海角
@@ -7670,7 +7670,7 @@ content	potam	河
 content	eritr	红
 content	gaster	胃
 pejvo	anatom	剖
-content	psikiatr	心ᴾˢ医
+content	psikiatr	心ᴾ医
 pejvo	ĥirurg	外科
 suf	ator	具
 pejvo	dramaturg	剧作
@@ -8381,7 +8381,7 @@ piv	altruist	他ᴬ家
 piv	aluminiat	铝盐ᴬ
 piv	ameboid	变形虫似ᴼ
 piv	amplifikator	扩ᴬᴷ具ᴬ
-piv	anaerobi	无ᴬ气生ᴮᴵ
+piv	anaerobi	无ᴬ气生ᴮ
 piv	anarkism	无政主义
 piv	anarkist	无政家
 piv	aneksit	并ᴬ炎ᵀ
@@ -8500,8 +8500,8 @@ piv	biokemi	生ᴮᴼ化学
 piv	biolog	生ᴮᴼ学家
 piv	biomas	生ᴮᴼ团ᴹ
 piv	biometri	生ᴮᴼ计ᴹᵀ
-piv	biont	生ᴮᴵ在ᴼ
-piv	biontologi	生ᴮᴵ在ᴼ学ᴸᴳ
+piv	biont	生ᴮ在ᴼ
+piv	biontologi	生ᴮ在ᴼ学ᴸᴳ
 piv	biosfer	生ᴮᴼ球ˢ
 piv	bioterapi	生ᴮᴼ疗
 piv	biotop	生ᴮᴼ境ᵀ
@@ -8653,7 +8653,7 @@ piv	endogami	内ᴱᴰ配ᴳ
 piv	endogen	内ᴱᴰ生ᴳ
 piv	endokard	内ᴱᴰ心ᴷᴬ
 piv	endokardit	内ᴱᴰ心ᴷᴬ炎ᵀ
-piv	endokrinologi	内分泌学ᴸᴳ
+piv	endokrinologi	内ᴱᴰ分泌学ᴸᴳ
 piv	endomorfi	内ᴱᴰ形ᴹᴵ
 piv	endoplasm	内ᴱᴰ浆
 piv	endoskop	内ᴱᴰ镜ˢᴷ
@@ -8708,7 +8708,7 @@ piv	faringoskopi	咽镜ˢᴷi
 piv	farmakolog	药ᶠ学家
 piv	farmakologi	药ᶠ学ᴸᴳ
 piv	fekul	粪者
-piv	feminist	女ᶠᴱ家
+piv	feminist	女ᶠ家
 piv	fenomenologi	现ᶠ学ᴸᴳ
 piv	fenotip	现ᶠᴱ型
 piv	ferocian	铁青
@@ -8729,8 +8729,8 @@ piv	fluometr	流计ᴹ
 piv	fluorid	气ᶠ化ᴵᴰ
 piv	fokusterapi	焦点疗
 piv	foliklit	囊ᶠ炎ᵀ
-piv	fonetism	音ᶠᴼ主义
-piv	fonetist	音ᶠᴼ家
+piv	fonetism	音ᶠ主义
+piv	fonetist	音ᶠ家
 piv	fonogram	声ᶠᴼ字ᴳᴹ
 piv	fonologi	声ᶠᴼ学ᴸᴳ
 piv	fonometr	声ᶠᴼ计ᴹ
@@ -9035,11 +9035,11 @@ piv	kartografi	卡志ᴳ
 piv	kazuist	疑难家
 piv	kemiterapi	化学疗
 piv	keratit	角ᴷᵀ炎ᵀ
-piv	kilobajt	千ᴷᴵ字节
-piv	kilobit	千ᴷᴵ位ᴮ
-piv	kilocikl	千ᴷᴵ环ᶜ
-piv	kilolitr	千ᴷᴵ升
-piv	kilopod	千ᴷᴵ足ᴾᴼ
+piv	kilobajt	千ᴷ字节
+piv	kilobit	千ᴷ位ᴮ
+piv	kilocikl	千ᴷ环ᶜ
+piv	kilolitr	千ᴷ升
+piv	kilopod	千ᴷ足ᴾᴼ
 piv	kinezopati	动ᴷᶻ病ᴾ
 piv	kinoskop	映镜ˢᴷ
 piv	kladogenez	支ᴷ源ᴳ
@@ -9192,7 +9192,7 @@ piv	mesoenter	中肠ᴱ
 piv	metacentr	超ᴹ央
 piv	metafaz	超ᴹ相ᶠ
 piv	metalografi	金ᴹ志ᴳ
-piv	metapsiki	超ᴹ心ᴾˢ
+piv	metapsiki	超ᴹ心ᴾ
 piv	metastabil	超ᴹ稳
 piv	metastaz	超ᴹ滞ˢᶻ
 piv	metatars	超ᴹ足根
@@ -9319,7 +9319,7 @@ piv	oftalmologi	目ᴼᶠ学ᴸᴳ
 piv	oftalmometr	目ᴼᶠ计ᴹ
 piv	oftalmoskop	目ᴼᶠ镜ˢᴷ
 piv	oftalmoskopi	目ᴼᶠ镜ˢᴷi
-piv	oksiuricid	虫ᴼᴷ杀
+piv	oksiuricid	虫ᴼ杀
 piv	oktaedr	八ᴼᵀ面ᴱ
 piv	oleometr	油计ᴹ
 piv	oleosom	油体ˢᴹ
@@ -9516,9 +9516,9 @@ piv	provirus	前ᴾᴼ毒ⱽᴿ
 piv	pseu^doartr	伪ᴾ节ᴬᴿ
 piv	pseu^donim	伪ᴾ名ᴺᴵ
 piv	pseu^dopod	伪ᴾ足ᴾᴼ
-piv	psikolog	心ᴾˢ学家
-piv	psikopat	心ᴾˢ病ᴾᴬ
-piv	psikoz	心ᴾˢ症ᴼ
+piv	psikolog	心ᴾ学家
+piv	psikopat	心ᴾ病ᴾᴬ
+piv	psikoz	心ᴾ症ᴼ
 piv	psokopter	咬虫翅
 piv	pteraspidmorf	翅甲形ᴹ
 piv	pteridofit	羊齿ᴾ植ᶠ
@@ -9833,7 +9833,7 @@ piv	au^tokataliz	自ᴬ催
 piv	au^tomorfi	自ᴬ形ᴹᴵ
 piv	adenit	腺ᴬ炎ᵀ
 piv	adenopati	腺ᴬ病ᴾ
-piv	aerobi	气生ᴮᴵ
+piv	aerobi	气生ᴮ
 piv	agronomi	农学ᴺ
 piv	aktinomicet	射ᴬ菌ᴹᶜ
 piv	amorf	无ᴬ形ᴹ
@@ -9908,8 +9908,8 @@ piv	karbonat	碳盐ᴬ
 piv	kardiograf	心ᴷᴰ记ᴳ
 piv	kardiogram	心ᴷᴰ图ᴳᴹ
 piv	kau^teriz	灼化
-piv	kilogram	千ᴷᴵ克
-piv	kilovat	千ᴷᴵ瓦ⱽ
+piv	kilogram	千ᴷ克
+piv	kilovat	千ᴷ瓦ⱽ
 piv	kinezoterapi	动ᴷᶻ疗
 piv	kleptomani	偷ᴷ狂
 piv	klimatologi	气候学ᴸᴳ
@@ -9954,7 +9954,7 @@ piv	polisakarid	多ᴾ蔗子
 piv	pornograf	淫记ᴳ
 piv	pornografi	淫志ᴳ
 piv	pseu^domorf	伪ᴾ形ᴹ
-piv	psikopati	心ᴾˢ病ᴾ
+piv	psikopati	心ᴾ病ᴾ
 piv	radiestez	射ᴿ感ᴱ
 piv	radioaktiv	射ᴿ活ᴬ
 piv	radiograf	射ᴿ记ᴳ
@@ -10005,7 +10005,7 @@ piv	ulvofic	藻ᵁ藻ᶠᶜ
 piv	mikobakteri	菌ᴹ菌ᴮ
 piv	agnostikism	不可知主义
 piv	duodenit	十二指肠炎ᵀ
-piv	endokrinolog	内分泌学家
+piv	endokrinolog	内ᴱᴰ分泌学家
 piv	treponemicid	密螺旋体杀
 piv	neologismem	新ᴺᴱ话ᴸ主义倾
 piv	geometr	地ᴳ计ᴹ
@@ -10309,7 +10309,7 @@ content	orangutang	猩
 content	osmant	木
 content	otid	鸟
 content	padus	李
-content	pakiderm	厚皮
+content	pakiderm	厚皮ᴰ
 content	palmiped	鸟
 content	palumb	鸽
 content	pandion	鹰

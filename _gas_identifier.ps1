@@ -88,6 +88,25 @@ foreach($file in @('_six_assignments_followup_20261121.json', '_unci_fenikopter_
     }
   }
 }
+# Scope the active-only run to approved owners. Preserve the historical
+# calculation for other members even when they share the same kanji.
+$numbering=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_free114_20261229.json') | ConvertFrom-Json
+$renumber=@{}
+$affected=@{}
+foreach($e in $numbering.changes){
+  if($e.root -cin $numbering.identifier_only_roots){
+    $renumber[$e.root]=$e
+    $affected[$e.new_k]=$true
+  }
+}
+if($renumber.Count -ne 81){ throw 'Unexpected active-only scope' }
+$liveInput=$rows
+foreach($activeOnly in @($false,$true)){
+  if($activeOnly){
+    $rows=@($liveInput | Where-Object { $affected.ContainsKey($_.k) })
+    $reservedSuffixes=@{}
+    $retired=@{}
+  }
 $rows=@(foreach($row in $rows){
   if($retired.ContainsKey($row.root)){
     $former=$retired[$row.root]
@@ -179,6 +198,21 @@ foreach($grp in ($rows | Group-Object k)){
     }
     $null=$out.Add([pscustomobject]@{root=$p.row.root;k=$p.row.k;id=$p.id;band=$p.row.band;F=$p.row.F}) }
 }
+  if(-not $activeOnly){$history=$out}
+}
+$activeByRoot=@{}
+foreach($r in $out){$activeByRoot[$r.root]=$r}
+$applied=0
+foreach($r in $history){
+  if(-not $renumber.ContainsKey($r.root)){continue}
+  $e=$renumber[$r.root]
+  $a=$activeByRoot[$r.root]
+  if($r.k -cne $e.new_k -or $r.id -cne $e.old_row.id -or $a.id -cne $e.new_id){throw "Recheck approved active allocation: $($r.root)"}
+  $r.id=$a.id
+  $applied++
+}
+if($applied -ne $renumber.Count){throw 'Missing approved active owner'}
+$out=$history
 # The unmarked display always belongs to exactly one independent root except for the approved trigon carry-over.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){
@@ -197,3 +231,5 @@ $out | Export-Csv "$dir\_gas_identifier_out.csv" -Encoding UTF8 -NoTypeInformati
 $dup=0; $out|Group-Object k|ForEach-Object{ ($_.Group|Group-Object id|Where-Object{$_.Count -gt 1 -and $_.Name -ne ''})|ForEach-Object{$dup++} }
 $num=@($out|Where-Object{$_.id -match '\d'}).Count
 Write-Host ("GAS移植 {0}行 / id重複 {1} / 数字id {2}" -f $out.Count,$dup,$num)
+
+if($dup -ne 0 -or $num -ne 0){throw "Duplicate or numeric identifiers"}
