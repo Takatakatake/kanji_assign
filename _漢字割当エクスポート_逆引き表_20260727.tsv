@@ -9,7 +9,7 @@ kuri疗	kuriterapi	語根表
 一月	januar	語根表	
 一神	unitari	語根表	
 丁	but	文脈トークン表	
-丁基水ᴴ氧	butilhidroksi	語根表	
+丁基ᴵ水ᴴ氧	butilhidroksi	語根表	
 丁香	siring	語根表	
 丁香ᴷ	kariofil	語根表	
 丁香ᴸ	lilak	語根表	
@@ -233,6 +233,7 @@ kuri疗	kuriterapi	語根表
 二ᴮ镜	binokl	語根表	
 二ᴮ齿	bident	語根表	
 二ᴰᴵ	di	同綴異義台帳(sep)	
+二ᴰᴵ乙ᴱᵀ基ᴵ	dietil	語根表	
 二ᴰᴵ价ⱽ	divalent	語根表	
 二ᴰᴵ体ˢᴹ	disom	語根表	
 二ᴰᴵ倍ᴾ	diploid	語根表	
@@ -244,6 +245,7 @@ kuri疗	kuriterapi	語根表
 二ᴰᴵ氮ᴬ	diazot	語根表	
 二ᴰᴵ氮ᴬ盐ᴬ	diazotat	語根表	
 二ᴰᴵ氯化ᴵᴰ	diklorid	語根表	
+二ᴰᴵ甲ᴹᴱ氧	dimetoksi	語根表	
 二ᴰᴵ硫化ᴵᴰ	disulfid	語根表	
 二ᴰᴵ翅	dipter	語根表	
 二ᴰᴵ翅果	dipterokarp	語根表	
@@ -252,10 +254,8 @@ kuri疗	kuriterapi	語根表
 二ᴰᴵ金ᴷᴿ盐ᴬ	dikromiat	語根表	
 二ᴰᴵ链节	dimer	語根表	
 二ᴰᴷ切ᵀᴼ	dikotom	語根表	
-二乙基	dietil	語根表	
 二度	dut	語根表	
 二月	februar	語根表	
-二甲氧	dimetoksi	語根表	
 二硫	ditionat	語根表	
 二色	dikro	語根表	
 二进	binar	語根表	
@@ -2691,7 +2691,7 @@ kuri疗	kuriterapi	語根表
 尿道	uretr	語根表	
 尿酸盐	urat	語根表	
 尿酸盐ᵁᴺ	urinat	語根表	
-尿酸盐血	uratemi	語根表	
+尿酸盐血ᴱ	uratemi	語根表	
 尿镜ˢᴷ	urinoskopi	語根表	
 屁	furz	語根表	
 层	etag^	語根表	
@@ -4459,7 +4459,7 @@ kuri疗	kuriterapi	語根表
 柳ᴾ	popl	語根表	
 柳ᵀ	tremol	語根表	
 柳ⱽ	vimen	語根表	
-柳基盐ᴬ	salikilat	語根表	
+柳基ᴵ盐ᴬ	salikilat	語根表	
 柳盐ᴬ	salikat	語根表	
 柳糖ᴼ子	salikozid	語根表	
 柴	alumet	語根表	
@@ -6308,7 +6308,7 @@ kuri疗	kuriterapi	語根表
 磁	magnet	語根表	
 磁勒ˢ	magnetostring	語根表	
 磁声ᶠᴼ	magnetofon	語根表	
-磁子	magneton	語根表	
+磁子ᴼ	magneton	語根表	
 磁球ˢ	magnetosfer	語根表	
 磁计ᴹ	magnetometr	語根表	
 磁铁矿	magnetit	語根表	
@@ -6793,7 +6793,7 @@ kuri疗	kuriterapi	語根表
 纤瘤	fibrom	語根表	
 纤素	celuloz	語根表	
 纤蛋白	fibrin	語根表	
-纤蛋白生	fibrinogen	語根表	
+纤蛋白生ᴳ	fibrinogen	語根表	
 纤镜ˢᴷ	fibroskop	語根表	
 约	kontrakt	語根表	
 约ᴷⱽ	konvenci	語根表	
@@ -9400,9 +9400,9 @@ kuri疗	kuriterapi	語根表
 道ᴮ	bulvard	語根表	
 道ᴰ	drom	語根表	
 道ᵀ	tao	語根表	
-道主义	taoism	語根表	
+道ᵀ主义	taoism	語根表	
+道ᵀ家	taoist	語根表	
 道具	rekvizit	語根表	
-道家	taoist	語根表	
 遗传	genetik	語根表	
 遗尿	enurez	語根表	
 遗物	relikv	語根表	
