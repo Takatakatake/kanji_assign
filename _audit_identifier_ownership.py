@@ -103,6 +103,10 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                 owners = disp2root.get(k)
                 if not owners or s in owners:
                     continue
+                # 2026-12-28 Only this learner head uses 戒 as a lexical translation.
+                if (ed=='学習者版' and n==6101 and (s,k)==('log','戒') and owners=={'abstin'}
+                        and (head,kanji)==('deka/log/o','十ᴰᴬ/戒/o')):
+                    continue
                 # 2026-12-27 Only the eight learner heads below use a whole-word translation
                 # over a retained split. The independent readings for 两, 性, 硫 remain in force.
                 if (ed == '学習者版' and (s, k, tuple(owners)) in {
