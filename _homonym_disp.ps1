@@ -24,12 +24,31 @@ function ToSuper([string]$id){ if(-not $id){return ''}; $o=''; foreach($L in (Eo
 $script:runUsed=@{}   # groupkey -> この実行で払い出し済みの id 集合
 $script:runSegs=@{}   # groupkey -> この実行で払い出し済みの分節綴り リスト
 $script:runMemo=@{}   # "groupkey`tseg" -> 払い出した id (同一分節の再出現に同じidを返す)
+# 2026-12-28. Keep the established second-sense identifiers even when a
+# shorter ID becomes available. Both fon entries and both arke entries
+# share a spelling. The old kuri record remains disabled by its selector.
+$script:fixedSenseIds=@{
+  "声`tfon"='fo'
+  "菌`tkok"='kk'
+  "菌`tarke"='ak'
+  "草`tmung"='mun'
+  "居`tkuri"='k'
+}
 function AddSegId([string]$K,[string]$seg){
   $memoKey=$K+"`t"+(ToHsys $seg)
   if($script:runMemo.ContainsKey($memoKey)){ return $script:runMemo[$memoKey] }
   if(-not $script:runUsed.ContainsKey($K)){ $script:runUsed[$K]=New-Object System.Collections.Generic.HashSet[string]; $script:runSegs[$K]=New-Object System.Collections.ArrayList }
   $ru=$script:runUsed[$K]; $rs=$script:runSegs[$K]
   $mem=@($sc|Where-Object{$_.groupkey -eq $K})
+  if($script:fixedSenseIds.ContainsKey($memoKey)){
+    $fixedId=$script:fixedSenseIds[$memoKey]
+    if(($mem.id -contains $fixedId) -or (-not $ru.Add($fixedId))){
+      throw "Approved identifier already in use: $K / $seg / $fixedId"
+    }
+    [void]$rs.Add($seg)
+    $script:runMemo[$memoKey]=$fixedId
+    return $fixedId
+  }
   if($mem.Count -eq 0 -and $rs.Count -eq 0){ [void]$rs.Add($seg); $script:runMemo[$memoKey]=''; return '' }   # その漢字が未使用→単独でbase(無印)
   foreach($m in $mem){ if((-not $m.id) -and ((ToHsys $m.root) -eq (ToHsys $seg))){ return '' } }   # seg が群Kの基本形そのもの(metr=米等)→無印。sep override が自己衝突でidを付けるのを防ぐ(2026-06-21)
   $used=New-Object System.Collections.Generic.HashSet[string]
