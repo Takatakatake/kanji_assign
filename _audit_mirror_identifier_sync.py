@@ -1800,16 +1800,50 @@ def audit(inputs_only=False,core_only=False):
     # approval. Source text/splits remain independently protected by invariants.
     learner=(ROOT/'漢字注入_学習者版_20260620.txt').read_text(encoding='utf-8-sig').splitlines()
     academic=(ROOT/'漢字注入_学術版_20260620.txt').read_text(encoding='utf-8-sig').splitlines()
+    # 2026-12-28. Only the explicitly approved chemistry components in 32
+    # learner entries may supersede an earlier proof. Its old display must
+    # still match the ledger exactly. All academic tokens and glosses stay.
+    diil_raw=(ROOT/'_diil_20261228.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(diil_raw).hexdigest()=='bc19f52494cb5594135848b9fbdbed4fd4a6409ecc1715b34fa757d02d2f5bf2', 'Unapproved di/il ledger'
+    diil={}
+    counts=collections.Counter()
+    for row in json.loads(diil_raw)['learner_only']:
+        ln,head=row['line'],row['head']
+        assert ln not in diil and head.replace('/','')==row['old_reading']==row['word']
+        old=row['before'].split('/')
+        new=row['after'].split('/')
+        tokens=head.split('/')
+        assert len(tokens)==len(old)==len(new)
+        edited=[]
+        for token,before,after in zip(tokens,old,new):
+            if before!=after:
+                assert (token,before,after) in {('il','基','基ᴵ'),('di','二','二ᴰᴵ')}
+                edited.append(token)
+        assert edited==row['segments'] and edited
+        counts.update(edited)
+        diil[ln]=(head+'⟦'+row['before']+'⟧', head+'⟦'+row['after']+'⟧')
+        assert learner[ln-1].split(':',1)[0]==diil[ln][1], f'Unexpected di/il rendering L{ln}'
+    assert len(diil)==32 and counts=={'di':4,'il':29}
+    for lines,expected in [(learner,'39cadd10f2e2cefd1f744bcb968f013d6c7ffcbefe3eef2fdde4314cf84aaa05'),(academic,'1bdaca90f84565ed5f81cf4b1bca7600ba9896e9ec2d6cb8f775913f4ee8c585')]:
+        locked='\n'.join(lines[ln-1] for ln in diil)
+        assert hashlib.sha256(locked.encode()).hexdigest()==expected, 'Changed di/il source, gloss or rendering'
+    def current_learner_head(proof):
+        ln=proof['line']
+        previous=proof['learner_rendered_head']
+        if ln not in diil:
+            return previous
+        assert previous==diil[ln][0], f'Before-image mismatch in di/il proof L{ln}'
+        return diil[ln][1]
     checked=0
     for r in changes:
         for proof in r['proof']:
             ln=proof['line'];le=learner[ln-1].split(':',1)[0];ac=academic[ln-1].split(':',1)[0]
-            assert le==proof['learner_rendered_head'],f'Fixed learner rendering drift: {r["root"]}:L{ln}'
+            assert le==current_learner_head(proof),f'Fixed learner rendering drift: {r["root"]}:L{ln}'
             assert ac==proof['academic_rendered_head'],f'Mirror output drift: {r["root"]}:L{ln}'
             checked+=1
     for example in four_biont['edition_proofs'] + geotrup_izo['edition_proofs'] + dromi_triceratop['edition_proofs'] + muskarden_anodont['edition_proofs'] + serval_anod['edition_proofs'] + spat_cece_glosin['edition_proofs'] + vukeri_paleont['edition_proofs'] + holoste_onkocerk['edition_proofs'] + skafark['edition_proofs'] + deer_vine['edition_proofs'] + engineer_saccharide['edition_proofs'] + tang_anti['edition_proofs'] + kredit_trilobit['edition_proofs'] + audio_devices['edition_proofs'] + mega_tele['edition_proofs'] + latir_wave['edition_proofs'] + term_wave['edition_proofs'] + regul_wave['edition_proofs'] + venado_wave['edition_proofs'] + glacier_wave['edition_proofs'] + sequoia_wave['edition_proofs'] + grouse_wave['edition_proofs'] + meter_wave['edition_proofs'] + ephedra_wave['edition_proofs'] + opposite_wave['edition_proofs'] + pouch_wave['edition_proofs'] + anti_bio_wave['edition_proofs'] + logi_wave['edition_proofs'] + gazelle_wave['edition_proofs'] + indik_wave['edition_proofs'] + eleven_wave['edition_proofs'] + wings_wave['edition_proofs'] + aviation_wave['edition_proofs'] + grasses_wave['edition_proofs'] + anti_alignment['edition_proofs'] + particle_wave['edition_proofs'] + previous_nine_examples + bonvol_wave['edition_proofs'] + chem_wave['edition_proofs'] + ortho_wave['edition_proofs'] + antlion_wave['edition_proofs'] + rhino_wave['edition_proofs'] + kokolit_wave['edition_proofs'] + trap_wave['edition_proofs'] + resin_wave['edition_proofs'] + pod_wave['edition_proofs'] + sym_wave['edition_proofs'] + seed_wave['edition_proofs'] + formi_wave['edition_proofs'] + condor_wave['edition_proofs'] + raflezi_wave['edition_proofs'] + naft_wave['edition_proofs'] + owl_wave['edition_proofs'] + dafn_wave['edition_proofs'] + logi7_wave['edition_proofs'] + heir_wave['edition_proofs']:
         line = example['line'] - 1
-        assert learner[line].split(':', 1)[0] == example['learner_rendered_head'], 'Scoped learner reading drift'
+        assert learner[line].split(':', 1)[0] == current_learner_head(example), 'Scoped learner reading drift'
         assert academic[line].split(':', 1)[0] == example['academic_rendered_head'], 'Scoped scholarly reading drift'
     alt = [r for r in rows('_homonym_disp.tsv') if r['segment']=='ant' and r['type']=='sep']
     assert [(r['disc'],r['overrideDisp']) for r in alt] == [('ant/onim/o,ant/heli/o','反ᴬ')]
