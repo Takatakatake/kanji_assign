@@ -1,0 +1,1215 @@
+{
+  "release": "lens17-20261228",
+  "approval": "語末の i を生かす16語根とトクサ属",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-28",
+  "changes": [
+    {
+      "root": "radiofoni",
+      "old_k": "射ᴿ声ᶠᴼ",
+      "new_k": "射ᴿ声ᶠᴼi",
+      "old_disp": "射ᴿ声ᶠᴼᴿᴵ",
+      "new_disp": "射ᴿ声ᶠᴼi",
+      "old_row": {
+        "root": "radiofoni",
+        "kanji": "射ᴿ声ᶠᴼ",
+        "id": "ri",
+        "id_super": "ᴿᴵ",
+        "disp": "射ᴿ声ᶠᴼᴿᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "射ᴿ声ᶠᴼ"
+      },
+      "new_row": {
+        "root": "radiofoni",
+        "kanji": "射ᴿ声ᶠᴼi",
+        "id": "",
+        "id_super": "",
+        "disp": "射ᴿ声ᶠᴼi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "射ᴿ声ᶠᴼi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stereofoni",
+      "old_k": "立体声ᶠᴼ",
+      "new_k": "立体声ᶠᴼi",
+      "old_disp": "立体声ᶠᴼˢᴵ",
+      "new_disp": "立体声ᶠᴼi",
+      "old_row": {
+        "root": "stereofoni",
+        "kanji": "立体声ᶠᴼ",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "立体声ᶠᴼˢᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体声ᶠᴼ"
+      },
+      "new_row": {
+        "root": "stereofoni",
+        "kanji": "立体声ᶠᴼi",
+        "id": "",
+        "id_super": "",
+        "disp": "立体声ᶠᴼi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体声ᶠᴼi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "endoskopi",
+      "old_k": "内ᴱᴰ镜ˢᴷ",
+      "new_k": "内ᴱᴰ镜ˢᴷi",
+      "old_disp": "内ᴱᴰ镜ˢᴷᴱᴵ",
+      "new_disp": "内ᴱᴰ镜ˢᴷi",
+      "old_row": {
+        "root": "endoskopi",
+        "kanji": "内ᴱᴰ镜ˢᴷ",
+        "id": "ei",
+        "id_super": "ᴱᴵ",
+        "disp": "内ᴱᴰ镜ˢᴷᴱᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内ᴱᴰ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "endoskopi",
+        "kanji": "内ᴱᴰ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "内ᴱᴰ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内ᴱᴰ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "mikroskopi",
+      "old_k": "微镜ˢᴷ",
+      "new_k": "微镜ˢᴷi",
+      "old_disp": "微镜ˢᴷᴹᴵ",
+      "new_disp": "微镜ˢᴷi",
+      "old_row": {
+        "root": "mikroskopi",
+        "kanji": "微镜ˢᴷ",
+        "id": "mi",
+        "id_super": "ᴹᴵ",
+        "disp": "微镜ˢᴷᴹᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "微镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "mikroskopi",
+        "kanji": "微镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "微镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "微镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "bronkoskopi",
+      "old_k": "支ᴮ镜ˢᴷ",
+      "new_k": "支ᴮ镜ˢᴷi",
+      "old_disp": "支ᴮ镜ˢᴷᴮᴵ",
+      "new_disp": "支ᴮ镜ˢᴷi",
+      "old_row": {
+        "root": "bronkoskopi",
+        "kanji": "支ᴮ镜ˢᴷ",
+        "id": "bi",
+        "id_super": "ᴮᴵ",
+        "disp": "支ᴮ镜ˢᴷᴮᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "支ᴮ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "bronkoskopi",
+        "kanji": "支ᴮ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "支ᴮ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "支ᴮ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ezofagoskopi",
+      "old_k": "食管镜ˢᴷ",
+      "new_k": "食管镜ˢᴷi",
+      "old_disp": "食管镜ˢᴷᴱᴵ",
+      "new_disp": "食管镜ˢᴷi",
+      "old_row": {
+        "root": "ezofagoskopi",
+        "kanji": "食管镜ˢᴷ",
+        "id": "ei",
+        "id_super": "ᴱᴵ",
+        "disp": "食管镜ˢᴷᴱᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "食管镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "ezofagoskopi",
+        "kanji": "食管镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "食管镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "食管镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "faringoskopi",
+      "old_k": "咽镜ˢᴷ",
+      "new_k": "咽镜ˢᴷi",
+      "old_disp": "咽镜ˢᴷᶠᴵ",
+      "new_disp": "咽镜ˢᴷi",
+      "old_row": {
+        "root": "faringoskopi",
+        "kanji": "咽镜ˢᴷ",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "咽镜ˢᴷᶠᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "咽镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "faringoskopi",
+        "kanji": "咽镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "咽镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "咽镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "gastroskopi",
+      "old_k": "胃ᴳ镜ˢᴷ",
+      "new_k": "胃ᴳ镜ˢᴷi",
+      "old_disp": "胃ᴳ镜ˢᴷᴳᴵ",
+      "new_disp": "胃ᴳ镜ˢᴷi",
+      "old_row": {
+        "root": "gastroskopi",
+        "kanji": "胃ᴳ镜ˢᴷ",
+        "id": "gi",
+        "id_super": "ᴳᴵ",
+        "disp": "胃ᴳ镜ˢᴷᴳᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "胃ᴳ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "gastroskopi",
+        "kanji": "胃ᴳ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "胃ᴳ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "胃ᴳ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "oftalmoskopi",
+      "old_k": "目ᴼᶠ镜ˢᴷ",
+      "new_k": "目ᴼᶠ镜ˢᴷi",
+      "old_disp": "目ᴼᶠ镜ˢᴷᴼᴵ",
+      "new_disp": "目ᴼᶠ镜ˢᴷi",
+      "old_row": {
+        "root": "oftalmoskopi",
+        "kanji": "目ᴼᶠ镜ˢᴷ",
+        "id": "oi",
+        "id_super": "ᴼᴵ",
+        "disp": "目ᴼᶠ镜ˢᴷᴼᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "目ᴼᶠ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "oftalmoskopi",
+        "kanji": "目ᴼᶠ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "目ᴼᶠ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "目ᴼᶠ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "otoskopi",
+      "old_k": "耳ᴼᵀ镜ˢᴷ",
+      "new_k": "耳ᴼᵀ镜ˢᴷi",
+      "old_disp": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+      "new_disp": "耳ᴼᵀ镜ˢᴷi",
+      "old_row": {
+        "root": "otoskopi",
+        "kanji": "耳ᴼᵀ镜ˢᴷ",
+        "id": "oi",
+        "id_super": "ᴼᴵ",
+        "disp": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "耳ᴼᵀ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "otoskopi",
+        "kanji": "耳ᴼᵀ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "耳ᴼᵀ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "耳ᴼᵀ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "rektumoskopi",
+      "old_k": "直肠镜ˢᴷ",
+      "new_k": "直肠镜ˢᴷi",
+      "old_disp": "直肠镜ˢᴷᴿᴵ",
+      "new_disp": "直肠镜ˢᴷi",
+      "old_row": {
+        "root": "rektumoskopi",
+        "kanji": "直肠镜ˢᴷ",
+        "id": "ri",
+        "id_super": "ᴿᴵ",
+        "disp": "直肠镜ˢᴷᴿᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "直肠镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "rektumoskopi",
+        "kanji": "直肠镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "直肠镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "直肠镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "spektroskopi",
+      "old_k": "谱镜ˢᴷ",
+      "new_k": "谱镜ˢᴷi",
+      "old_disp": "谱镜ˢᴷˢᴵ",
+      "new_disp": "谱镜ˢᴷi",
+      "old_row": {
+        "root": "spektroskopi",
+        "kanji": "谱镜ˢᴷ",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "谱镜ˢᴷˢᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "谱镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "spektroskopi",
+        "kanji": "谱镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "谱镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "谱镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stereoskopi",
+      "old_k": "立体镜ˢᴷ",
+      "new_k": "立体镜ˢᴷi",
+      "old_disp": "立体镜ˢᴷˢᴵ",
+      "new_disp": "立体镜ˢᴷi",
+      "old_row": {
+        "root": "stereoskopi",
+        "kanji": "立体镜ˢᴷ",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "立体镜ˢᴷˢᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "stereoskopi",
+        "kanji": "立体镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "立体镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "立体镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stomatoskopi",
+      "old_k": "口ˢ镜ˢᴷ",
+      "new_k": "口ˢ镜ˢᴷi",
+      "old_disp": "口ˢ镜ˢᴷˢᴵ",
+      "new_disp": "口ˢ镜ˢᴷi",
+      "old_row": {
+        "root": "stomatoskopi",
+        "kanji": "口ˢ镜ˢᴷ",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "口ˢ镜ˢᴷˢᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "口ˢ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "stomatoskopi",
+        "kanji": "口ˢ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "口ˢ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "口ˢ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "stroboskopi",
+      "old_k": "闪ˢ镜ˢᴷ",
+      "new_k": "闪ˢ镜ˢᴷi",
+      "old_disp": "闪ˢ镜ˢᴷˢᴵ",
+      "new_disp": "闪ˢ镜ˢᴷi",
+      "old_row": {
+        "root": "stroboskopi",
+        "kanji": "闪ˢ镜ˢᴷ",
+        "id": "si",
+        "id_super": "ˢᴵ",
+        "disp": "闪ˢ镜ˢᴷˢᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "闪ˢ镜ˢᴷ"
+      },
+      "new_row": {
+        "root": "stroboskopi",
+        "kanji": "闪ˢ镜ˢᴷi",
+        "id": "",
+        "id_super": "",
+        "disp": "闪ˢ镜ˢᴷi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "闪ˢ镜ˢᴷi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "hiperestezi",
+      "old_k": "超感ᴱ",
+      "new_k": "超感ᴱi",
+      "old_disp": "超感ᴱᴴᴵ",
+      "new_disp": "超感ᴱi",
+      "old_row": {
+        "root": "hiperestezi",
+        "kanji": "超感ᴱ",
+        "id": "hi",
+        "id_super": "ᴴᴵ",
+        "disp": "超感ᴱᴴᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超感ᴱ"
+      },
+      "new_row": {
+        "root": "hiperestezi",
+        "kanji": "超感ᴱi",
+        "id": "",
+        "id_super": "",
+        "disp": "超感ᴱi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "超感ᴱi"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "ekvizet",
+      "old_k": "问荆",
+      "new_k": "马ᴱ尾",
+      "old_disp": "问荆",
+      "new_disp": "马ᴱ尾",
+      "old_row": {
+        "root": "ekvizet",
+        "kanji": "问荆",
+        "id": "",
+        "id_super": "",
+        "disp": "问荆",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "问荆"
+      },
+      "new_row": {
+        "root": "ekvizet",
+        "kanji": "马ᴱ尾",
+        "id": "",
+        "id_super": "",
+        "disp": "马ᴱ尾",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "马ᴱ尾"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "radiofoni",
+    "stereofoni",
+    "endoskopi",
+    "mikroskopi",
+    "bronkoskopi",
+    "ezofagoskopi",
+    "faringoskopi",
+    "gastroskopi",
+    "oftalmoskopi",
+    "otoskopi",
+    "rektumoskopi",
+    "spektroskopi",
+    "stereoskopi",
+    "stomatoskopi",
+    "stroboskopi",
+    "hiperestezi",
+    "ekvizet"
+  ],
+  "identifier_only_roots": [],
+  "literal_i_roots": [
+    "radiofoni",
+    "stereofoni",
+    "endoskopi",
+    "mikroskopi",
+    "bronkoskopi",
+    "ezofagoskopi",
+    "faringoskopi",
+    "gastroskopi",
+    "oftalmoskopi",
+    "otoskopi",
+    "rektumoskopi",
+    "spektroskopi",
+    "stereoskopi",
+    "stomatoskopi",
+    "stroboskopi",
+    "hiperestezi"
+  ],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "radiofoni": {
+      "root": "radiofoni",
+      "k": "射ᴿ声ᶠᴼi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "stereofoni": {
+      "root": "stereofoni",
+      "k": "立体声ᶠᴼi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "10",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "endoskopi": {
+      "root": "endoskopi",
+      "k": "内ᴱᴰ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "mikroskopi": {
+      "root": "mikroskopi",
+      "k": "微镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "bronkoskopi": {
+      "root": "bronkoskopi",
+      "k": "支ᴮ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "ezofagoskopi": {
+      "root": "ezofagoskopi",
+      "k": "食管镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "12",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "faringoskopi": {
+      "root": "faringoskopi",
+      "k": "咽镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "12",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "gastroskopi": {
+      "root": "gastroskopi",
+      "k": "胃ᴳ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "oftalmoskopi": {
+      "root": "oftalmoskopi",
+      "k": "目ᴼᶠ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "12",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "otoskopi": {
+      "root": "otoskopi",
+      "k": "耳ᴼᵀ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "rektumoskopi": {
+      "root": "rektumoskopi",
+      "k": "直肠镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "12",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "spektroskopi": {
+      "root": "spektroskopi",
+      "k": "谱镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "12",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "stereoskopi": {
+      "root": "stereoskopi",
+      "k": "立体镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "11",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "stomatoskopi": {
+      "root": "stomatoskopi",
+      "k": "口ˢ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "12",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "stroboskopi": {
+      "root": "stroboskopi",
+      "k": "闪ˢ镜ˢᴷi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "hiperestezi": {
+      "root": "hiperestezi",
+      "k": "超感ᴱi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "ekvizet": {
+      "root": "ekvizet",
+      "k": "马ᴱ尾",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "-0.596"
+    }
+  },
+  "expected_master_classification": {
+    "radiofoni": "piv",
+    "stereofoni": "piv",
+    "endoskopi": "piv",
+    "mikroskopi": "piv",
+    "bronkoskopi": "piv",
+    "ezofagoskopi": "piv",
+    "faringoskopi": "piv",
+    "gastroskopi": "piv",
+    "oftalmoskopi": "piv",
+    "otoskopi": "piv",
+    "rektumoskopi": "piv",
+    "spektroskopi": "piv",
+    "stereoskopi": "piv",
+    "stomatoskopi": "piv",
+    "stroboskopi": "piv",
+    "hiperestezi": "piv",
+    "ekvizet": "content"
+  },
+  "verification_controls": {
+    "ĉeval": "马",
+    "ekv": "马ᴱ",
+    "ekvivalent": "等ᴱᴷ",
+    "vost": "尾",
+    "sent": "感",
+    "estez": "感ᴱ",
+    "hiper": "超",
+    "anestez": "无ᴬ感ᴱ",
+    "hipoestez": "亚感ᴱ",
+    "estezometr": "感ᴱ计ᴹ",
+    "telefon": "远声ᶠᴼ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "psikiatri": "心ᴾˢ医i",
+    "simetri": "称ˢ",
+    "radiofon": "射ᴿ声ᶠᴼ",
+    "stereofon": "立体声ᶠᴼ",
+    "endoskop": "内ᴱᴰ镜ˢᴷ",
+    "mikroskop": "微镜ˢᴷ",
+    "bronkoskop": "支ᴮ镜ˢᴷ",
+    "ezofagoskop": "食管镜ˢᴷ",
+    "faringoskop": "咽镜ˢᴷ",
+    "gastroskop": "胃ᴳ镜ˢᴷ",
+    "oftalmoskop": "目ᴼᶠ镜ˢᴷ",
+    "otoskop": "耳ᴼᵀ镜ˢᴷ",
+    "rektumoskop": "直肠镜ˢᴷ",
+    "spektroskop": "谱镜ˢᴷ",
+    "stereoskop": "立体镜ˢᴷ",
+    "stomatoskop": "口ˢ镜ˢᴷ",
+    "stroboskop": "闪ˢ镜ˢᴷ",
+    "hiperestez": "超感ᴱ"
+  },
+  "explicit_keep": {
+    "ekv": "马ᴱ",
+    "estez": "感ᴱ"
+  },
+  "retained_reasons": {
+    "ekv": "ĉeval の马との区別を保つ。",
+    "estez": "sent の感との区別を保つ。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "radiofoni": "射ᴿ声ᶠᴼᴿᴵ",
+    "stereofoni": "立体声ᶠᴼˢᴵ"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 8662,
+      "learner_rendered_head": "ekvizet/o⟦问荆/o⟧",
+      "academic_rendered_head": "ekvizet/o⟦问荆/o⟧"
+    },
+    {
+      "line": 12679,
+      "learner_rendered_head": "gastr/o/skop/i/o⟦胃ᴳ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "gastroskopi/o⟦胃ᴳ镜ˢᴷᴳᴵ/o⟧"
+    },
+    {
+      "line": 24206,
+      "learner_rendered_head": "mang^/ebl/a ekvizet/o⟦食/可/a 问荆/o⟧",
+      "academic_rendered_head": "mang^/ebl/a ekvizet/o⟦食/可/a 问荆/o⟧"
+    },
+    {
+      "line": 31134,
+      "learner_rendered_head": "polur/a ekvizet/o⟦磨ᴾ/a 问荆/o⟧",
+      "academic_rendered_head": "polur/a ekvizet/o⟦磨ᴾ/a 问荆/o⟧"
+    },
+    {
+      "line": 32928,
+      "learner_rendered_head": "radi/o/fon/i/o⟦射ᴿ/o/声ᶠᴼ/i/o⟧",
+      "academic_rendered_head": "radiofoni/o⟦射ᴿ声ᶠᴼᴿᴵ/o⟧"
+    },
+    {
+      "line": 33597,
+      "learner_rendered_head": "rektum/o/skop/i/o⟦直肠/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "rektumoskopi/o⟦直肠镜ˢᴷᴿᴵ/o⟧"
+    },
+    {
+      "line": 37563,
+      "learner_rendered_head": "spektr/o/skop/i/a analiz/o⟦谱/o/镜ˢᴷ/i/a 析/o⟧",
+      "academic_rendered_head": "spektroskopi/a analiz/o⟦谱镜ˢᴷˢᴵ/a 析/o⟧"
+    },
+    {
+      "line": 37564,
+      "learner_rendered_head": "spektr/o/skop/i/o⟦谱/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "spektroskopi/o⟦谱镜ˢᴷˢᴵ/o⟧"
+    },
+    {
+      "line": 37929,
+      "learner_rendered_head": "stereo/fon/i/a⟦立体/声ᶠᴼ/i/a⟧",
+      "academic_rendered_head": "stereofoni/a⟦立体声ᶠᴼˢᴵ/a⟧"
+    },
+    {
+      "line": 37930,
+      "learner_rendered_head": "stereo/fon/i/o⟦立体/声ᶠᴼ/i/o⟧",
+      "academic_rendered_head": "stereofoni/o⟦立体声ᶠᴼˢᴵ/o⟧"
+    },
+    {
+      "line": 37935,
+      "learner_rendered_head": "stereo/skop/i/o⟦立体/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stereoskopi/o⟦立体镜ˢᴷˢᴵ/o⟧"
+    },
+    {
+      "line": 46080,
+      "learner_rendered_head": "bronk/o/skop/i/o⟦支ᴮ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "bronkoskopi/o⟦支ᴮ镜ˢᴷᴮᴵ/o⟧"
+    },
+    {
+      "line": 47096,
+      "learner_rendered_head": "ekvizet/opsid/oj⟦问荆/opsid/oj⟧",
+      "academic_rendered_head": "ekvizetopsid/oj"
+    },
+    {
+      "line": 47244,
+      "learner_rendered_head": "endo/skop/i/o⟦内ᴱᴰ/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "endoskopi/o⟦内ᴱᴰ镜ˢᴷᴱᴵ/o⟧"
+    },
+    {
+      "line": 47531,
+      "learner_rendered_head": "ezofag/o/skop/i/o⟦食管/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "ezofagoskopi/o⟦食管镜ˢᴷᴱᴵ/o⟧"
+    },
+    {
+      "line": 47623,
+      "learner_rendered_head": "faring/o/skop/i/o⟦咽/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "faringoskopi/o⟦咽镜ˢᴷᶠᴵ/o⟧"
+    },
+    {
+      "line": 49013,
+      "learner_rendered_head": "hiper/estez/i/o⟦超/感ᴱ/i/o⟧",
+      "academic_rendered_head": "hiperestezi/o⟦超感ᴱᴴᴵ/o⟧"
+    },
+    {
+      "line": 52038,
+      "learner_rendered_head": "mikro/skop/i/o⟦微/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "mikroskopi/o⟦微镜ˢᴷᴹᴵ/o⟧"
+    },
+    {
+      "line": 52653,
+      "learner_rendered_head": "oftalm/o/skop/i/o⟦目ᴼᶠ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "oftalmoskopi/o⟦目ᴼᶠ镜ˢᴷᴼᴵ/o⟧"
+    },
+    {
+      "line": 52891,
+      "learner_rendered_head": "ot/o/skop/i/o⟦耳ᴼᵀ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "otoskopi/o⟦耳ᴼᵀ镜ˢᴷᴼᴵ/o⟧"
+    },
+    {
+      "line": 55481,
+      "learner_rendered_head": "stomat/o/skop/i/o⟦口ˢ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stomatoskopi/o⟦口ˢ镜ˢᴷˢᴵ/o⟧"
+    },
+    {
+      "line": 55531,
+      "learner_rendered_head": "strobo/skop/i/o⟦闪ˢ/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stroboskopi/o⟦闪ˢ镜ˢᴷˢᴵ/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "上付きは同じ意味の構成要素を引き継ぐために使う。既に無印を別の語根が使う場合は、対応する語根の識別子まで含める。ekvizet では馬に当たる部分を ekv と同じ扱いにする。ekvivalent 等の「等しい」を示す ekvi とは区別する。語根分解は従来どおり。",
+    "前回 telefoni などで採用した方式を、対になる語根がある音声2語と観察・検査13語、知覚過敏に適用。前回の対照例 radiofoni・stereofoni は今回の採用により更新。器具名の表記は保つ。逆変換の都合で識別子を追加しない。"
+  ],
+  "retired_identifiers": {
+    "radiofoni": {
+      "k": "射ᴿ声ᶠᴼ",
+      "id": "ri",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "stereofoni": {
+      "k": "立体声ᶠᴼ",
+      "id": "si",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "endoskopi": {
+      "k": "内ᴱᴰ镜ˢᴷ",
+      "id": "ei",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "mikroskopi": {
+      "k": "微镜ˢᴷ",
+      "id": "mi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "bronkoskopi": {
+      "k": "支ᴮ镜ˢᴷ",
+      "id": "bi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "ezofagoskopi": {
+      "k": "食管镜ˢᴷ",
+      "id": "ei",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "faringoskopi": {
+      "k": "咽镜ˢᴷ",
+      "id": "fi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "gastroskopi": {
+      "k": "胃ᴳ镜ˢᴷ",
+      "id": "gi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "oftalmoskopi": {
+      "k": "目ᴼᶠ镜ˢᴷ",
+      "id": "oi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "otoskopi": {
+      "k": "耳ᴼᵀ镜ˢᴷ",
+      "id": "oi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "rektumoskopi": {
+      "k": "直肠镜ˢᴷ",
+      "id": "ri",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "spektroskopi": {
+      "k": "谱镜ˢᴷ",
+      "id": "si",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "stereoskopi": {
+      "k": "立体镜ˢᴷ",
+      "id": "si",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "stomatoskopi": {
+      "k": "口ˢ镜ˢᴷ",
+      "id": "si",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "stroboskopi": {
+      "k": "闪ˢ镜ˢᴷ",
+      "id": "si",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "hiperestezi": {
+      "k": "超感ᴱ",
+      "id": "hi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    }
+  },
+  "retired_whole_displays": {
+    "问荆": "ekvizet"
+  },
+  "reverse_compatibility": {
+    "射ᴿ声ᶠᴼᴿᴵ": "radiofoni",
+    "立体声ᶠᴼˢᴵ": "stereofoni",
+    "内ᴱᴰ镜ˢᴷᴱᴵ": "endoskopi",
+    "微镜ˢᴷᴹᴵ": "mikroskopi",
+    "支ᴮ镜ˢᴷᴮᴵ": "bronkoskopi",
+    "食管镜ˢᴷᴱᴵ": "ezofagoskopi",
+    "咽镜ˢᴷᶠᴵ": "faringoskopi",
+    "胃ᴳ镜ˢᴷᴳᴵ": "gastroskopi",
+    "目ᴼᶠ镜ˢᴷᴼᴵ": "oftalmoskopi",
+    "耳ᴼᵀ镜ˢᴷᴼᴵ": "otoskopi",
+    "直肠镜ˢᴷᴿᴵ": "rektumoskopi",
+    "谱镜ˢᴷˢᴵ": "spektroskopi",
+    "立体镜ˢᴷˢᴵ": "stereoskopi",
+    "口ˢ镜ˢᴷˢᴵ": "stomatoskopi",
+    "闪ˢ镜ˢᴷˢᴵ": "stroboskopi",
+    "超感ᴱᴴᴵ": "hiperestezi",
+    "问荆": "ekvizet"
+  },
+  "edition_proofs": [
+    {
+      "line": 8662,
+      "learner_rendered_head": "ekvizet/o⟦马ᴱ尾/o⟧",
+      "academic_rendered_head": "ekvizet/o⟦马ᴱ尾/o⟧"
+    },
+    {
+      "line": 12679,
+      "learner_rendered_head": "gastr/o/skop/i/o⟦胃ᴳ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "gastroskopi/o⟦胃ᴳ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 24206,
+      "learner_rendered_head": "mang^/ebl/a ekvizet/o⟦食/可/a 马ᴱ尾/o⟧",
+      "academic_rendered_head": "mang^/ebl/a ekvizet/o⟦食/可/a 马ᴱ尾/o⟧"
+    },
+    {
+      "line": 31134,
+      "learner_rendered_head": "polur/a ekvizet/o⟦磨ᴾ/a 马ᴱ尾/o⟧",
+      "academic_rendered_head": "polur/a ekvizet/o⟦磨ᴾ/a 马ᴱ尾/o⟧"
+    },
+    {
+      "line": 32928,
+      "learner_rendered_head": "radi/o/fon/i/o⟦射ᴿ/o/声ᶠᴼ/i/o⟧",
+      "academic_rendered_head": "radiofoni/o⟦射ᴿ声ᶠᴼi/o⟧"
+    },
+    {
+      "line": 33597,
+      "learner_rendered_head": "rektum/o/skop/i/o⟦直肠/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "rektumoskopi/o⟦直肠镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 37563,
+      "learner_rendered_head": "spektr/o/skop/i/a analiz/o⟦谱/o/镜ˢᴷ/i/a 析/o⟧",
+      "academic_rendered_head": "spektroskopi/a analiz/o⟦谱镜ˢᴷi/a 析/o⟧"
+    },
+    {
+      "line": 37564,
+      "learner_rendered_head": "spektr/o/skop/i/o⟦谱/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "spektroskopi/o⟦谱镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 37929,
+      "learner_rendered_head": "stereo/fon/i/a⟦立体/声ᶠᴼ/i/a⟧",
+      "academic_rendered_head": "stereofoni/a⟦立体声ᶠᴼi/a⟧"
+    },
+    {
+      "line": 37930,
+      "learner_rendered_head": "stereo/fon/i/o⟦立体/声ᶠᴼ/i/o⟧",
+      "academic_rendered_head": "stereofoni/o⟦立体声ᶠᴼi/o⟧"
+    },
+    {
+      "line": 37935,
+      "learner_rendered_head": "stereo/skop/i/o⟦立体/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stereoskopi/o⟦立体镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 46080,
+      "learner_rendered_head": "bronk/o/skop/i/o⟦支ᴮ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "bronkoskopi/o⟦支ᴮ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 47096,
+      "learner_rendered_head": "ekvizet/opsid/oj⟦马ᴱ尾/opsid/oj⟧",
+      "academic_rendered_head": "ekvizetopsid/oj"
+    },
+    {
+      "line": 47244,
+      "learner_rendered_head": "endo/skop/i/o⟦内ᴱᴰ/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "endoskopi/o⟦内ᴱᴰ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 47531,
+      "learner_rendered_head": "ezofag/o/skop/i/o⟦食管/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "ezofagoskopi/o⟦食管镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 47623,
+      "learner_rendered_head": "faring/o/skop/i/o⟦咽/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "faringoskopi/o⟦咽镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 49013,
+      "learner_rendered_head": "hiper/estez/i/o⟦超/感ᴱ/i/o⟧",
+      "academic_rendered_head": "hiperestezi/o⟦超感ᴱi/o⟧"
+    },
+    {
+      "line": 52038,
+      "learner_rendered_head": "mikro/skop/i/o⟦微/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "mikroskopi/o⟦微镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 52653,
+      "learner_rendered_head": "oftalm/o/skop/i/o⟦目ᴼᶠ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "oftalmoskopi/o⟦目ᴼᶠ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 52891,
+      "learner_rendered_head": "ot/o/skop/i/o⟦耳ᴼᵀ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "otoskopi/o⟦耳ᴼᵀ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 55481,
+      "learner_rendered_head": "stomat/o/skop/i/o⟦口ˢ/o/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stomatoskopi/o⟦口ˢ镜ˢᴷi/o⟧"
+    },
+    {
+      "line": 55531,
+      "learner_rendered_head": "strobo/skop/i/o⟦闪ˢ/镜ˢᴷ/i/o⟧",
+      "academic_rendered_head": "stroboskopi/o⟦闪ˢ镜ˢᴷi/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "radiofoni": "無線電話・ラジオ放送。射ᴿ は電波を放つこと、声ᶠᴼ は音声。radiofon は受信機。radiofon の 射ᴿ声ᶠᴼ に小文字の i を添える。",
+    "stereofoni": "立体音響。立は立ち上がる方向、体は空間的な形。立体で stereo、声ᶠᴼ は音。stereofon は装置。stereofon の 立体声ᶠᴼ に小文字の i を添える。",
+    "endoskopi": "内視鏡検査。内ᴱᴰ が内部を見ることを示す。 镜ˢᴷ は観察器。endoskop の 内ᴱᴰ镜ˢᴷ に小文字の i を添える。",
+    "mikroskopi": "顕微鏡による観察。微で小さいものを拡大して見ることを示す。 镜ˢᴷ は観察器。mikroskop の 微镜ˢᴷ に小文字の i を添える。",
+    "bronkoskopi": "気管支鏡検査。支ᴮ は枝分かれした気管支。 镜ˢᴷ は観察器。bronkoskop の 支ᴮ镜ˢᴷ に小文字の i を添える。",
+    "ezofagoskopi": "食道鏡検査。食は食べ物、管はその通り道。食管で食道。 镜ˢᴷ は観察器。ezofagoskop の 食管镜ˢᴷ に小文字の i を添える。",
+    "faringoskopi": "咽頭鏡検査。咽で観察する咽頭を指す。 镜ˢᴷ は観察器。faringoskop の 咽镜ˢᴷ に小文字の i を添える。",
+    "gastroskopi": "胃鏡検査。胃ᴳ は観察する胃。 镜ˢᴷ は観察器。gastroskop の 胃ᴳ镜ˢᴷ に小文字の i を添える。",
+    "oftalmoskopi": "検眼鏡による検査。目ᴼᶠ は観察する眼。 镜ˢᴷ は観察器。oftalmoskop の 目ᴼᶠ镜ˢᴷ に小文字の i を添える。",
+    "otoskopi": "耳鏡検査。耳ᴼᵀ は耳の意味の ot。将然受動分詞は別義。 镜ˢᴷ は観察器。otoskop の 耳ᴼᵀ镜ˢᴷ に小文字の i を添える。",
+    "rektumoskopi": "直腸鏡検査。直と腸で観察する直腸を示す。 镜ˢᴷ は観察器。rektumoskop の 直肠镜ˢᴷ に小文字の i を添える。",
+    "spektroskopi": "分光学・分光法。谱は光などを分けて得るスペクトル。 镜ˢᴷ は観察器。spektroskop の 谱镜ˢᴷ に小文字の i を添える。",
+    "stereoskopi": "立体視法。立と体で奥行きのある立体を示す。 镜ˢᴷ は観察器。stereoskop の 立体镜ˢᴷ に小文字の i を添える。",
+    "stomatoskopi": "口腔鏡で調べる方法。口ˢ が口の中を指す。 镜ˢᴷ は観察器。stomatoskop の 口ˢ镜ˢᴷ に小文字の i を添える。",
+    "stroboskopi": "断続光による観察法。闪ˢ で短い発光の繰り返しを想起する。 镜ˢᴷ は観察器。stroboskop の 闪ˢ镜ˢᴷ に小文字の i を添える。",
+    "hiperestezi": "知覚過敏。無印の感は sent が使い、感覚を示す estez には感ᴱがある。hiperestez＝超感ᴱをそのまま使い、同義の別語形を小文字の i で示す。",
+    "ekvizet": "トクサ属。学名 Equisetum の equus（馬）と seta（剛毛）に由来する。無印の马は ĉeval、馬の意味の ekv は马ᴱを使う。尾は英名 horsetail にも表れる馬の尾の姿を示す意訳。剛毛を直接訳した字ではない。中国名の问荆はスギナを指す。"
+  },
+  "references": {
+    "直前の16語根の判断": "_short16_20261228.json",
+    "トクサ属の語源": "https://plants.sdsu.edu/sdpls/plants/Equisetum_arvense/",
+    "問荊の指す植物": "https://zwy.njucm.edu.cn/2019/0628/c4723a53401/pagem.htm"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_short16_20261228.json": "7b45bae9c334c1a3802e9918bf6837c72025dd2c58c945d0d9f22bcf2677f603",
+    "_diil_20261228.json": "bc19f52494cb5594135848b9fbdbed4fd4a6409ecc1715b34fa757d02d2f5bf2"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "chemistry": {},
+  "previously_deferred": {}
+}

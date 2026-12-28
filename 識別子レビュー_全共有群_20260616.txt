@@ -6582,10 +6582,6 @@
   homotet        位似         F=2     piv     【数】相似拡大であること
   homoteti       位似ᴴᴵ       F=2     piv     【数】相似拡大
 
-【胃ᴳ镜ˢᴷ】 2件
-  gastroskop     胃ᴳ镜ˢᴷ      F=1     piv     
-  gastroskopi    胃ᴳ镜ˢᴷᴳᴵ    F=1     piv     
-
 【衣】 2件
   vest           衣          F=70    basic   
   veŝt           衣ⱽˢ̂       F=4     basic   
@@ -6601,10 +6597,6 @@
 【芋】 2件
   kolokazi       芋          F=1     piv     【植】サトイモ属（Colocasia）
   kolokasi       芋ᴷˢ        F=1     piv     【植】サトイモ
-
-【咽镜ˢᴷ】 2件
-  faringoskop    咽镜ˢᴷ       F=1     piv     
-  faringoskopi   咽镜ˢᴷᶠᴵ     F=1     piv     
 
 【引】 2件
   cit            引          F=23    basic   
@@ -6946,10 +6938,6 @@
   krasul         厚叶         F=2     pejvo   
   semperviv      厚叶ˢ        F=1     pejvo   
 
-【口ˢ镜ˢᴷ】 2件
-  stomatoskop    口ˢ镜ˢᴷ      F=1     piv     
-  stomatoskopi   口ˢ镜ˢᴷˢᴵ    F=1     piv     
-
 【后】 2件
   post           后          F=106   prep    
   aposterior     后ᴬ         F=2     pejvo   
@@ -7142,10 +7130,6 @@
   ambici         志          F=4     basic   
   grafi          志ᴳ         F=94    sci     【医】書字障害(失書)
 
-【支ᴮ镜ˢᴷ】 2件
-  bronkoskop     支ᴮ镜ˢᴷ      F=1     piv     
-  bronkoskopi    支ᴮ镜ˢᴷᴮᴵ    F=1     piv     
-
 【止】 2件
   ĉes            止          F=10    basic   
   apne           止ᴬ         F=2     pejvo   
@@ -7161,10 +7145,6 @@
 【次】 2件
   foj            次          F=39    basic   
   sekundar       次ˢ         F=2     pejvo   
-
-【耳ᴼᵀ镜ˢᴷ】 2件
-  otoskop        耳ᴼᵀ镜ˢᴷ     F=1     piv     
-  otoskopi       耳ᴼᵀ镜ˢᴷᴼᴵ   F=1     piv     
 
 【自治】 2件
   au^tonom       自治         F=7     pejvo   
@@ -7189,10 +7169,6 @@
 【柴油】 2件
   dizel          柴油         F=6     pejvo   
   disel          柴油ᴰˢ       F=1     pejvo   
-
-【射ᴿ声ᶠᴼ】 2件
-  radiofon       射ᴿ声ᶠᴼ      F=1     piv     
-  radiofoni      射ᴿ声ᶠᴼᴿᴵ    F=1     piv     
 
 【赦】 2件
   amnesti        赦          F=3     pejvo   
@@ -7357,10 +7333,6 @@
 【食】 2件
   manĝ           食          F=86    basic   
   eklips         食ᴱ         F=16    pejvo   
-
-【食管镜ˢᴷ】 2件
-  ezofagoskop    食管镜ˢᴷ      F=1     piv     
-  ezofagoskopi   食管镜ˢᴷᴱᴵ    F=1     piv     
 
 【辱】 2件
   blasfem        辱          F=5     basic   
@@ -7646,10 +7618,6 @@
   likvesk        潮解         F=2     piv     【化】潮解する
   delikvesk      潮解ᴰ        F=1     piv     
 
-【超感ᴱ】 2件
-  hiperestez     超感ᴱ        F=1     piv     
-  hiperestezi    超感ᴱᴴᴵ      F=1     piv     
-
 【跳】 2件
   salt           跳          F=47    basic   
   kapriol        跳ᴷ         F=2     pejvo   
@@ -7661,10 +7629,6 @@
 【直升机】 2件
   helikopter     直升机        F=1     basic   
   ciklogir       直升机ᶜ       F=1     basic   
-
-【直肠镜ˢᴷ】 2件
-  rektumoskop    直肠镜ˢᴷ      F=1     piv     
-  rektumoskopi   直肠镜ˢᴷᴿᴵ    F=1     piv     
 
 【痛】 2件
   dolor          痛          F=42    basic   
@@ -7786,10 +7750,6 @@
   unik           独          F=7     basic   
   apart          独ᴬ         F=13    basic   
 
-【内ᴱᴰ镜ˢᴷ】 2件
-  endoskop       内ᴱᴰ镜ˢᴷ     F=1     piv     
-  endoskopi      内ᴱᴰ镜ˢᴷᴱᴵ   F=1     piv     
-
 【肉】 2件
   viand          肉          F=21    basic   
   karn           肉ᴷ         F=27    basic   
@@ -7909,10 +7869,6 @@
 【微分同胚】 2件
   difeomorf      微分同胚       F=2     piv     【数】微分同相性
   difeomorfi     微分同胚ᴰᴵ     F=2     piv     【数】微分同相写像
-
-【微镜ˢᴷ】 2件
-  mikroskop      微镜ˢᴷ       F=1     piv     
-  mikroskopi     微镜ˢᴷᴹᴵ     F=1     piv     
 
 【微风】 2件
   briz           微风         F=2     pejvo   
@@ -8126,10 +8082,6 @@
   okul           目          F=67    basic   
   oftalm         目ᴼᶠ        F=8     pejvo   
 
-【目ᴼᶠ镜ˢᴷ】 2件
-  oftalmoskop    目ᴼᶠ镜ˢᴷ     F=1     piv     
-  oftalmoskopi   目ᴼᶠ镜ˢᴷᴼᴵ   F=1     piv     
-
 【役】 2件
   servut         役          F=5     pejvo   
   kampanj        役ᴷ         F=10    pejvo   
@@ -8189,14 +8141,6 @@
 【立葵】 2件
   alte           立葵         F=2     pejvo   
   alce           立葵ᴬᶜ       F=2     piv     【植】タチアオイ属
-
-【立体声ᶠᴼ】 2件
-  stereofon      立体声ᶠᴼ      F=1     piv     
-  stereofoni     立体声ᶠᴼˢᴵ    F=1     piv     
-
-【立体镜ˢᴷ】 2件
-  stereoskop     立体镜ˢᴷ      F=1     piv     
-  stereoskopi    立体镜ˢᴷˢᴵ    F=1     piv     
 
 【流】 2件
   flu            流          F=85    basic   
@@ -9178,10 +9122,6 @@
   diskret        谨          F=6     pejvo   
   skrupul        谨ˢ         F=5     pejvo   
 
-【谱镜ˢᴷ】 2件
-  spektroskop    谱镜ˢᴷ       F=1     piv     
-  spektroskopi   谱镜ˢᴷˢᴵ     F=1     piv     
-
 【贡】 2件
   kontribu       贡          F=5     basic   
   tribut         贡ᵀ         F=3     pejvo   
@@ -9333,10 +9273,6 @@
 【长椅】 2件
   divan          长椅         F=2     pejvo   
   kanap          长椅ᴷ        F=2     pejvo   
-
-【闪ˢ镜ˢᴷ】 2件
-  stroboskop     闪ˢ镜ˢᴷ      F=1     piv     
-  stroboskopi    闪ˢ镜ˢᴷˢᴵ    F=1     piv     
 
 【问】 2件
   demand         问          F=26    basic   
