@@ -1,0 +1,626 @@
+{
+  "release": "inherit9-20261228",
+  "approval": "構成要素の識別子を引き継ぐ独立語根9件",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-28",
+  "changes": [
+    {
+      "root": "magneton",
+      "old_k": "磁子",
+      "new_k": "磁子ᴼ",
+      "old_disp": "磁子",
+      "new_disp": "磁子ᴼ",
+      "old_row": {
+        "root": "magneton",
+        "kanji": "磁子",
+        "id": "",
+        "id_super": "",
+        "disp": "磁子",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "磁子"
+      },
+      "new_row": {
+        "root": "magneton",
+        "kanji": "磁子ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "磁子ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "磁子ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "uratemi",
+      "old_k": "尿酸盐血",
+      "new_k": "尿酸盐血ᴱ",
+      "old_disp": "尿酸盐血",
+      "new_disp": "尿酸盐血ᴱ",
+      "old_row": {
+        "root": "uratemi",
+        "kanji": "尿酸盐血",
+        "id": "",
+        "id_super": "",
+        "disp": "尿酸盐血",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "尿酸盐血"
+      },
+      "new_row": {
+        "root": "uratemi",
+        "kanji": "尿酸盐血ᴱ",
+        "id": "",
+        "id_super": "",
+        "disp": "尿酸盐血ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "尿酸盐血ᴱ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "fibrinogen",
+      "old_k": "纤蛋白生",
+      "new_k": "纤蛋白生ᴳ",
+      "old_disp": "纤蛋白生",
+      "new_disp": "纤蛋白生ᴳ",
+      "old_row": {
+        "root": "fibrinogen",
+        "kanji": "纤蛋白生",
+        "id": "",
+        "id_super": "",
+        "disp": "纤蛋白生",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "纤蛋白生"
+      },
+      "new_row": {
+        "root": "fibrinogen",
+        "kanji": "纤蛋白生ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "纤蛋白生ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "纤蛋白生ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "taoism",
+      "old_k": "道主义",
+      "new_k": "道ᵀ主义",
+      "old_disp": "道主义",
+      "new_disp": "道ᵀ主义",
+      "old_row": {
+        "root": "taoism",
+        "kanji": "道主义",
+        "id": "",
+        "id_super": "",
+        "disp": "道主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "道主义"
+      },
+      "new_row": {
+        "root": "taoism",
+        "kanji": "道ᵀ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "道ᵀ主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "道ᵀ主义"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "taoist",
+      "old_k": "道家",
+      "new_k": "道ᵀ家",
+      "old_disp": "道家",
+      "new_disp": "道ᵀ家",
+      "old_row": {
+        "root": "taoist",
+        "kanji": "道家",
+        "id": "",
+        "id_super": "",
+        "disp": "道家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "道家"
+      },
+      "new_row": {
+        "root": "taoist",
+        "kanji": "道ᵀ家",
+        "id": "",
+        "id_super": "",
+        "disp": "道ᵀ家",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "道ᵀ家"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "salikilat",
+      "old_k": "柳基盐ᴬ",
+      "new_k": "柳基ᴵ盐ᴬ",
+      "old_disp": "柳基盐ᴬ",
+      "new_disp": "柳基ᴵ盐ᴬ",
+      "old_row": {
+        "root": "salikilat",
+        "kanji": "柳基盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "柳基盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柳基盐ᴬ"
+      },
+      "new_row": {
+        "root": "salikilat",
+        "kanji": "柳基ᴵ盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "柳基ᴵ盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柳基ᴵ盐ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "butilhidroksi",
+      "old_k": "丁基水ᴴ氧",
+      "new_k": "丁基ᴵ水ᴴ氧",
+      "old_disp": "丁基水ᴴ氧",
+      "new_disp": "丁基ᴵ水ᴴ氧",
+      "old_row": {
+        "root": "butilhidroksi",
+        "kanji": "丁基水ᴴ氧",
+        "id": "",
+        "id_super": "",
+        "disp": "丁基水ᴴ氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "丁基水ᴴ氧"
+      },
+      "new_row": {
+        "root": "butilhidroksi",
+        "kanji": "丁基ᴵ水ᴴ氧",
+        "id": "",
+        "id_super": "",
+        "disp": "丁基ᴵ水ᴴ氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "丁基ᴵ水ᴴ氧"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dimetoksi",
+      "old_k": "二甲氧",
+      "new_k": "二ᴰᴵ甲ᴹᴱ氧",
+      "old_disp": "二甲氧",
+      "new_disp": "二ᴰᴵ甲ᴹᴱ氧",
+      "old_row": {
+        "root": "dimetoksi",
+        "kanji": "二甲氧",
+        "id": "",
+        "id_super": "",
+        "disp": "二甲氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二甲氧"
+      },
+      "new_row": {
+        "root": "dimetoksi",
+        "kanji": "二ᴰᴵ甲ᴹᴱ氧",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴰᴵ甲ᴹᴱ氧",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二ᴰᴵ甲ᴹᴱ氧"
+      },
+      "new_id": "",
+      "k_changed": true
+    },
+    {
+      "root": "dietil",
+      "old_k": "二乙基",
+      "new_k": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+      "old_disp": "二乙基",
+      "new_disp": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+      "old_row": {
+        "root": "dietil",
+        "kanji": "二乙基",
+        "id": "",
+        "id_super": "",
+        "disp": "二乙基",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二乙基"
+      },
+      "new_row": {
+        "root": "dietil",
+        "kanji": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "二ᴰᴵ乙ᴱᵀ基ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true
+    }
+  ],
+  "assignment_roots": [
+    "magneton",
+    "uratemi",
+    "fibrinogen",
+    "taoism",
+    "taoist",
+    "salikilat",
+    "butilhidroksi",
+    "dimetoksi",
+    "dietil"
+  ],
+  "identifier_only_roots": [
+    "magneton",
+    "uratemi",
+    "fibrinogen",
+    "taoism",
+    "taoist",
+    "salikilat",
+    "butilhidroksi",
+    "dimetoksi",
+    "dietil"
+  ],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "magneton": {
+      "root": "magneton",
+      "k": "磁子ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "uratemi": {
+      "root": "uratemi",
+      "k": "尿酸盐血ᴱ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "7",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "fibrinogen": {
+      "root": "fibrinogen",
+      "k": "纤蛋白生ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "10",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "taoism": {
+      "root": "taoism",
+      "k": "道ᵀ主义",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "6",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "taoist": {
+      "root": "taoist",
+      "k": "道ᵀ家",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "salikilat": {
+      "root": "salikilat",
+      "k": "柳基ᴵ盐ᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "9",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "butilhidroksi": {
+      "root": "butilhidroksi",
+      "k": "丁基ᴵ水ᴴ氧",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "13",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "dimetoksi": {
+      "root": "dimetoksi",
+      "k": "二ᴰᴵ甲ᴹᴱ氧",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "9",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "dietil": {
+      "root": "dietil",
+      "k": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "6",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "magneton": "piv",
+    "uratemi": "piv",
+    "fibrinogen": "piv",
+    "taoism": "piv",
+    "taoist": "piv",
+    "salikilat": "piv",
+    "butilhidroksi": "piv",
+    "dimetoksi": "piv",
+    "dietil": "piv"
+  },
+  "verification_controls": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "metodik": "法ᴹ学ᴵ",
+    "metoksi": "甲ᴹᴱ氧",
+    "etoksi": "乙ᴱᵀ氧",
+    "eritropoezin": "红ᴱ生ᴾ素",
+    "hermafrodit": "两性",
+    "vulkaniz": "硫化",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "heteronomi": "他律ᴺ",
+    "notakant": "背刺ᴬ",
+    "gau^r": "牛ᴳ",
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "eritropoez": "红ᴱ生ᴾ",
+    "oksi": "氧",
+    "sulf": "硫",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "di": "神",
+    "il": "具",
+    "etil": "乙",
+    "propil": "丙",
+    "metil": "甲ᴹ",
+    "ambaŭ": "两",
+    "seks": "性ˢ",
+    "magnet": "磁",
+    "on": "分",
+    "urat": "尿酸盐",
+    "emi": "血ᴱ",
+    "fibrin": "纤蛋白",
+    "gen": "生ᴳ",
+    "tao": "道ᵀ",
+    "ism": "主义",
+    "ist": "家",
+    "salik": "柳",
+    "at": "被",
+    "but": "培",
+    "hidr": "水ᴴ",
+    "hidroksi": "水ᴴ氧"
+  },
+  "explicit_keep": {},
+  "retained_reasons": {},
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 22882,
+      "learner_rendered_head": "magnet/on/o⟦磁/子ᴼ/o⟧",
+      "academic_rendered_head": "magneton/o⟦磁子/o⟧"
+    },
+    {
+      "line": 39922,
+      "learner_rendered_head": "ta/o/ism/an/o⟦ta/o/主义/员/o⟧",
+      "academic_rendered_head": "taoism/an/o⟦道主义/员/o⟧"
+    },
+    {
+      "line": 39923,
+      "learner_rendered_head": "ta/o/ism/o⟦ta/o/主义/o⟧",
+      "academic_rendered_head": "taoism/o⟦道主义/o⟧"
+    },
+    {
+      "line": 47730,
+      "learner_rendered_head": "fibr/in/o/gen/o⟦纤/in/o/生ᴳ/o⟧",
+      "academic_rendered_head": "fibrinogen/o⟦纤蛋白生/o⟧"
+    },
+    {
+      "line": 54624,
+      "learner_rendered_head": "salik/il/at/o⟦柳/基ᴵ/盐ᴬ/o⟧",
+      "academic_rendered_head": "salikilat/o⟦柳基盐ᴬ/o⟧"
+    },
+    {
+      "line": 56625,
+      "learner_rendered_head": "ur/at/emi/o⟦ur/盐ᴬ/血ᴱ/o⟧",
+      "academic_rendered_head": "uratemi/o⟦尿酸盐血/o⟧"
+    },
+    {
+      "line": 57544,
+      "learner_rendered_head": "but/il/hidr/oksi/aniz/ol/o⟦丁/基ᴵ/水ᴴ/氧/果ᴬ/ol/o⟧",
+      "academic_rendered_head": "butilhidroksi/anizol/o⟦丁基水ᴴ氧/anizol/o⟧"
+    },
+    {
+      "line": 58337,
+      "learner_rendered_head": "di/met/oksi/fen/ol/o⟦二ᴰᴵ/甲ᴹᴱ/氧/fen/ol/o⟧",
+      "academic_rendered_head": "dimetoksi/fenol/o⟦二甲氧/fenol/o⟧"
+    },
+    {
+      "line": 59939,
+      "learner_rendered_head": "di/et/il/morfin/o⟦二ᴰᴵ/乙ᴱᵀ/基ᴵ/morfin/o⟧",
+      "academic_rendered_head": "dietil/morfin/o⟦二乙基/morfin/o⟧"
+    },
+    {
+      "line": 61514,
+      "learner_rendered_head": "but/il/hidr/oksi/toluen/o⟦丁/基ᴵ/水ᴴ/氧/toluen/o⟧",
+      "academic_rendered_head": "butilhidroksi/toluen/o⟦丁基水ᴴ氧/toluen/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "前回は化学用の di・il が現れる学習者版の32見出しに範囲を限り、独立語根の dimetoksi と dietil は別に判断するため保留した。今回は両者を含む独立語根9件の承認を受け、同じ成分を同じ意味で使う箇所に限って識別子を継承した。",
+    "学習者版の語根分解は全件維持する。分節した語と独立語根で同じ字面になっても、それだけを理由に識別子を追加しない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "磁子": "magneton",
+    "尿酸盐血": "uratemi",
+    "纤蛋白生": "fibrinogen",
+    "道主义": "taoism",
+    "道家": "taoist",
+    "柳基盐ᴬ": "salikilat",
+    "丁基水ᴴ氧": "butilhidroksi",
+    "二甲氧": "dimetoksi",
+    "二乙基": "dietil"
+  },
+  "reverse_compatibility": {
+    "磁子": "magneton",
+    "尿酸盐血": "uratemi",
+    "纤蛋白生": "fibrinogen",
+    "道主义": "taoism",
+    "道家": "taoist",
+    "柳基盐ᴬ": "salikilat",
+    "丁基水ᴴ氧": "butilhidroksi",
+    "二甲氧": "dimetoksi",
+    "二乙基": "dietil"
+  },
+  "edition_proofs": [
+    {
+      "line": 22882,
+      "learner_rendered_head": "magnet/on/o⟦磁/子ᴼ/o⟧",
+      "academic_rendered_head": "magneton/o⟦磁子ᴼ/o⟧"
+    },
+    {
+      "line": 39922,
+      "learner_rendered_head": "ta/o/ism/an/o⟦ta/o/主义/员/o⟧",
+      "academic_rendered_head": "taoism/an/o⟦道ᵀ主义/员/o⟧"
+    },
+    {
+      "line": 39923,
+      "learner_rendered_head": "ta/o/ism/o⟦ta/o/主义/o⟧",
+      "academic_rendered_head": "taoism/o⟦道ᵀ主义/o⟧"
+    },
+    {
+      "line": 47730,
+      "learner_rendered_head": "fibr/in/o/gen/o⟦纤/in/o/生ᴳ/o⟧",
+      "academic_rendered_head": "fibrinogen/o⟦纤蛋白生ᴳ/o⟧"
+    },
+    {
+      "line": 54624,
+      "learner_rendered_head": "salik/il/at/o⟦柳/基ᴵ/盐ᴬ/o⟧",
+      "academic_rendered_head": "salikilat/o⟦柳基ᴵ盐ᴬ/o⟧"
+    },
+    {
+      "line": 56625,
+      "learner_rendered_head": "ur/at/emi/o⟦ur/盐ᴬ/血ᴱ/o⟧",
+      "academic_rendered_head": "uratemi/o⟦尿酸盐血ᴱ/o⟧"
+    },
+    {
+      "line": 57544,
+      "learner_rendered_head": "but/il/hidr/oksi/aniz/ol/o⟦丁/基ᴵ/水ᴴ/氧/果ᴬ/ol/o⟧",
+      "academic_rendered_head": "butilhidroksi/anizol/o⟦丁基ᴵ水ᴴ氧/anizol/o⟧"
+    },
+    {
+      "line": 58337,
+      "learner_rendered_head": "di/met/oksi/fen/ol/o⟦二ᴰᴵ/甲ᴹᴱ/氧/fen/ol/o⟧",
+      "academic_rendered_head": "dimetoksi/fenol/o⟦二ᴰᴵ甲ᴹᴱ氧/fenol/o⟧"
+    },
+    {
+      "line": 59939,
+      "learner_rendered_head": "di/et/il/morfin/o⟦二ᴰᴵ/乙ᴱᵀ/基ᴵ/morfin/o⟧",
+      "academic_rendered_head": "dietil/morfin/o⟦二ᴰᴵ乙ᴱᵀ基ᴵ/morfin/o⟧"
+    },
+    {
+      "line": 61514,
+      "learner_rendered_head": "but/il/hidr/oksi/toluen/o⟦丁/基ᴵ/水ᴴ/氧/toluen/o⟧",
+      "academic_rendered_head": "butilhidroksi/toluen/o⟦丁基ᴵ水ᴴ氧/toluen/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "magneton": "磁子。magnet の磁と、物理用語の on に使う子ᴼを合わせる。学習者版の magnet/on/o と同じ印を独立語根でも保つ。",
+    "uratemi": "血中の尿酸。尿酸塩の urat＝尿酸盐に、血液を表す emi＝血ᴱを添える。urat はまとまった表記として引き継ぐ。",
+    "fibrinogen": "フィブリノゲン。fibrin の纤蛋白と、生成に関わる gen の生ᴳを組み合わせる。語中の o は接続母音で、独立語根の漢字には足さない。",
+    "taoism": "道教。tao の道ᵀと ism の主义を組み合わせ、道そのものを指す tao と同じ印を保つ。",
+    "taoist": "道教の信奉者、道士。tao の道ᵀに人を表す ist の家を合わせる。taoism と同じ道ᵀを引き継ぐ。",
+    "salikilat": "サリチル酸塩。salik の柳に、化学基の il＝基ᴵ、塩の at＝盐ᴬを合わせる。学習者版の salik/il/at/o とそろえる。",
+    "butilhidroksi": "化学用語のブチルヒドロキシ。but の丁、化学基の il＝基ᴵ、水酸基の hidroksi＝水ᴴ氧を合わせる。水ᴴの印を保ち、基にも既存の印を戻す。",
+    "dimetoksi": "メトキシ基が二つあることを表す。数を表す di＝二ᴰᴵに、採用済みの metoksi＝甲ᴹᴱ氧を合わせる。前回は学習者版だけを更新し、独立語根は保留していた。",
+    "dietil": "エチル基が二つあることを表す。化学の di＝二ᴰᴵ、et＝乙ᴱᵀ、il＝基ᴵを合わせる。前回は学習者版だけを更新し、独立語根は保留していた。"
+  },
+  "references": {
+    "前回の学習者版32見出し": "_diil_20261228.json",
+    "メトキシ基など6語根の判断": "_heir_20261227.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_heir_20261227.json": "83af8bff31d415885a32fe0c4a7b88cc12f73d993aad8a1d9ece3cacf3b93f24",
+    "_diil_20261228.json": "bc19f52494cb5594135848b9fbdbed4fd4a6409ecc1715b34fa757d02d2f5bf2"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "chemistry": {},
+  "previously_deferred": {
+    "dimetoksi": "前回は学習者版と独立語根を別々に扱い、後者を保留。今回承認。",
+    "dietil": "前回は学習者版と独立語根を別々に扱い、後者を保留。今回承認。"
+  }
+}
