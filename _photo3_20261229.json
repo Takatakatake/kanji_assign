@@ -1,0 +1,540 @@
+{
+  "release": "photo3-20261229",
+  "approval": "撮影の拍记ᴳ、照明の照、新鳥類の新ᴺᴱ鸟ᴼ",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-29",
+  "changes": [
+    {
+      "root": "fotograf",
+      "old_k": "照",
+      "new_k": "拍记ᴳ",
+      "old_disp": "照",
+      "new_disp": "拍记ᴳ",
+      "old_row": {
+        "root": "fotograf",
+        "kanji": "照",
+        "id": "",
+        "id_super": "",
+        "disp": "照",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "照"
+      },
+      "new_row": {
+        "root": "fotograf",
+        "kanji": "拍记ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "拍记ᴳ",
+        "band": "basic",
+        "F": "0",
+        "groupkey": "拍记ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "照"
+    },
+    {
+      "root": "ilumin",
+      "old_k": "照",
+      "new_k": "照",
+      "old_disp": "照ᴵ",
+      "new_disp": "照",
+      "old_row": {
+        "root": "ilumin",
+        "kanji": "照",
+        "id": "i",
+        "id_super": "ᴵ",
+        "disp": "照ᴵ",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "照"
+      },
+      "new_row": {
+        "root": "ilumin",
+        "kanji": "照",
+        "id": "",
+        "id_super": "",
+        "disp": "照",
+        "band": "pejvo",
+        "F": "10",
+        "groupkey": "照"
+      },
+      "new_id": "",
+      "k_changed": false,
+      "old_master": "照"
+    },
+    {
+      "root": "neornit",
+      "old_k": "新鸟ᴼ",
+      "new_k": "新ᴺᴱ鸟ᴼ",
+      "old_disp": "新鸟ᴼ",
+      "new_disp": "新ᴺᴱ鸟ᴼ",
+      "old_row": {
+        "root": "neornit",
+        "kanji": "新鸟ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "新鸟ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新鸟ᴼ"
+      },
+      "new_row": {
+        "root": "neornit",
+        "kanji": "新ᴺᴱ鸟ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "新ᴺᴱ鸟ᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "新ᴺᴱ鸟ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "新鸟ᴼ"
+    }
+  ],
+  "assignment_roots": [
+    "fotograf",
+    "neornit"
+  ],
+  "identifier_only_roots": [
+    "ilumin"
+  ],
+  "literal_i_roots": [],
+  "linked_roots": [
+    "ilumin"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "fotograf": {
+      "root": "fotograf",
+      "k": "拍记ᴳ",
+      "band": "basic",
+      "br": "0",
+      "F": "0",
+      "st": "13",
+      "lat": "8",
+      "E": "0.615",
+      "D": "13",
+      "P": "1.116"
+    },
+    "ilumin": {
+      "root": "ilumin",
+      "k": "照",
+      "band": "pejvo",
+      "br": "1",
+      "F": "10",
+      "st": "13",
+      "lat": "6",
+      "E": "0.462",
+      "D": "13",
+      "P": "-1.236"
+    },
+    "neornit": {
+      "root": "neornit",
+      "k": "新ᴺᴱ鸟ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "fotograf": "content",
+    "ilumin": "pejvo",
+    "neornit": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "telefotograf": "远拍记ᴳ",
+    "ne": "不",
+    "albuminuri": "白蛋白尿",
+    "anuri": "无ᴬ尿",
+    "azoturi": "氮ᴬ尿",
+    "fosfaturi": "磷盐ᴬ尿",
+    "glukuri": "糖ᴳᴸ尿",
+    "glukozuri": "糖ᴳ尿",
+    "urinoskopi": "尿镜ˢᴷ"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "neornit": "新鸟ᴼ"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 11895,
+      "learner_rendered_head": "fot/o/graf/a dens/ec/o⟦拍/o/记ᴳ/a 密/性/o⟧",
+      "academic_rendered_head": "fotograf/a dens/ec/o⟦照/a 密/性/o⟧"
+    },
+    {
+      "line": 11896,
+      "learner_rendered_head": "fot/o/graf/ad/o⟦拍/o/记ᴳ/行/o⟧",
+      "academic_rendered_head": "fotograf/ad/o⟦照/行/o⟧"
+    },
+    {
+      "line": 11897,
+      "learner_rendered_head": "fot/o/graf/aj^/o⟦拍/o/记ᴳ/物/o⟧",
+      "academic_rendered_head": "fotograf/aj^/o⟦照/物/o⟧"
+    },
+    {
+      "line": 11898,
+      "learner_rendered_head": "fot/o/graf/a plak/o⟦拍/o/记ᴳ/a 板ᴾᴷ/o⟧",
+      "academic_rendered_head": "fotograf/a plak/o⟦照/a 板ᴾᴷ/o⟧"
+    },
+    {
+      "line": 11899,
+      "learner_rendered_head": "fot/o/graf/art/o⟦拍/o/记ᴳ/艺/o⟧",
+      "academic_rendered_head": "fotograf/art/o⟦照/艺/o⟧"
+    },
+    {
+      "line": 11900,
+      "learner_rendered_head": "fot/o/graf/i⟦拍/o/记ᴳ/i⟧",
+      "academic_rendered_head": "fotograf/i⟦照/i⟧"
+    },
+    {
+      "line": 11901,
+      "learner_rendered_head": "fot/o/graf/il/o⟦拍/o/记ᴳ/具/o⟧",
+      "academic_rendered_head": "fotograf/il/o⟦照/具/o⟧"
+    },
+    {
+      "line": 11903,
+      "learner_rendered_head": "fot/o/graf/ist/o⟦拍/o/记ᴳ/家/o⟧",
+      "academic_rendered_head": "fotograf/ist/o⟦照/家/o⟧"
+    },
+    {
+      "line": 11904,
+      "learner_rendered_head": "fot/o/graf/o⟦拍/o/记ᴳ/o⟧",
+      "academic_rendered_head": "fotograf/o⟦照/o⟧"
+    },
+    {
+      "line": 14961,
+      "learner_rendered_head": "ilumin/ad/o⟦照ᴵ/行/o⟧",
+      "academic_rendered_head": "ilumin/ad/o⟦照ᴵ/行/o⟧"
+    },
+    {
+      "line": 14962,
+      "learner_rendered_head": "ilumin/aj^/o⟦照ᴵ/物/o⟧",
+      "academic_rendered_head": "ilumin/aj^/o⟦照ᴵ/物/o⟧"
+    },
+    {
+      "line": 14963,
+      "learner_rendered_head": "ilumin/at/o⟦照ᴵ/被/o⟧",
+      "academic_rendered_head": "ilumin/at/o⟦照ᴵ/被/o⟧"
+    },
+    {
+      "line": 14964,
+      "learner_rendered_head": "ilumin/i⟦照ᴵ/i⟧",
+      "academic_rendered_head": "ilumin/i⟦照ᴵ/i⟧"
+    },
+    {
+      "line": 14965,
+      "learner_rendered_head": "ilumin/ig^/i⟦照ᴵ/成/i⟧",
+      "academic_rendered_head": "ilumin/ig^/i⟦照ᴵ/成/i⟧"
+    },
+    {
+      "line": 14966,
+      "learner_rendered_head": "ilumin/ig^/int/o⟦照ᴵ/成/过/o⟧",
+      "academic_rendered_head": "ilumin/ig^/int/o⟦照ᴵ/成/过/o⟧"
+    },
+    {
+      "line": 14967,
+      "learner_rendered_head": "ilumin/ig^/o⟦照ᴵ/成/o⟧",
+      "academic_rendered_head": "ilumin/ig^/o⟦照ᴵ/成/o⟧"
+    },
+    {
+      "line": 14968,
+      "learner_rendered_head": "ilumin/il/o⟦照ᴵ/具/o⟧",
+      "academic_rendered_head": "ilumin/il/o⟦照ᴵ/具/o⟧"
+    },
+    {
+      "line": 14969,
+      "learner_rendered_head": "ilumin/ism/o⟦照ᴵ/主义/o⟧",
+      "academic_rendered_head": "ilumin/ism/o⟦照ᴵ/主义/o⟧"
+    },
+    {
+      "line": 47980,
+      "learner_rendered_head": "fot/o/graf/a⟦拍/o/记ᴳ/a⟧",
+      "academic_rendered_head": "fotograf/a⟦照/a⟧"
+    },
+    {
+      "line": 47981,
+      "learner_rendered_head": "iks/fot/o/graf/aj^/o⟦iks/拍/o/记ᴳ/物/o⟧",
+      "academic_rendered_head": "iks/fotograf/aj^/o⟦iks/照/物/o⟧"
+    },
+    {
+      "line": 49323,
+      "learner_rendered_head": "ilumin/ist/o⟦照ᴵ/家/o⟧",
+      "academic_rendered_head": "ilumin/ist/o⟦照ᴵ/家/o⟧"
+    },
+    {
+      "line": 52416,
+      "learner_rendered_head": "ne/ornit/oj⟦新/鸟ᴼ/oj⟧",
+      "academic_rendered_head": "neornit/oj⟦新鸟ᴼ/oj⟧"
+    },
+    {
+      "line": 58620,
+      "learner_rendered_head": "radi/o/fot/o/graf/o⟦射ᴿ/o/拍/o/记ᴳ/o⟧",
+      "academic_rendered_head": "radi/o/fotograf/o⟦射ᴿ/o/照/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "照o": {
+      "current": "ilumino",
+      "legacy": "fotografo"
+    }
+  },
+  "decision_history": [
+    "既存の語根や結合形を同じ意味で組み合わせるときは、識別子を含めて継承する。照o は新版で ilumino、固定旧版で fotografo に戻る。旧文の読みは版ごとに扱い、旧表記を予約しておく必要はない。",
+    "fotograf の独立指定は拍记ᴳ、通常の fotografo は従来どおり拍o记ᴳo。fotografi の拍志ᴳは変更しない。",
+    "新鳥類を表す neornit は新を採用した以前の判断を保つ。同じ意味の neo の識別子だけを補い、学習者版の ne を neo に書き換えない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "新鸟ᴼ": "neornit"
+  },
+  "reverse_compatibility": {
+    "照ᴵ": "ilumin",
+    "新鸟ᴼ": "neornit"
+  },
+  "edition_proofs": [
+    {
+      "line": 11895,
+      "learner_rendered_head": "fot/o/graf/a dens/ec/o⟦拍/o/记ᴳ/a 密/性/o⟧",
+      "academic_rendered_head": "fotograf/a dens/ec/o⟦拍记ᴳ/a 密/性/o⟧"
+    },
+    {
+      "line": 11896,
+      "learner_rendered_head": "fot/o/graf/ad/o⟦拍/o/记ᴳ/行/o⟧",
+      "academic_rendered_head": "fotograf/ad/o⟦拍记ᴳ/行/o⟧"
+    },
+    {
+      "line": 11897,
+      "learner_rendered_head": "fot/o/graf/aj^/o⟦拍/o/记ᴳ/物/o⟧",
+      "academic_rendered_head": "fotograf/aj^/o⟦拍记ᴳ/物/o⟧"
+    },
+    {
+      "line": 11898,
+      "learner_rendered_head": "fot/o/graf/a plak/o⟦拍/o/记ᴳ/a 板ᴾᴷ/o⟧",
+      "academic_rendered_head": "fotograf/a plak/o⟦拍记ᴳ/a 板ᴾᴷ/o⟧"
+    },
+    {
+      "line": 11899,
+      "learner_rendered_head": "fot/o/graf/art/o⟦拍/o/记ᴳ/艺/o⟧",
+      "academic_rendered_head": "fotograf/art/o⟦拍记ᴳ/艺/o⟧"
+    },
+    {
+      "line": 11900,
+      "learner_rendered_head": "fot/o/graf/i⟦拍/o/记ᴳ/i⟧",
+      "academic_rendered_head": "fotograf/i⟦拍记ᴳ/i⟧"
+    },
+    {
+      "line": 11901,
+      "learner_rendered_head": "fot/o/graf/il/o⟦拍/o/记ᴳ/具/o⟧",
+      "academic_rendered_head": "fotograf/il/o⟦拍记ᴳ/具/o⟧"
+    },
+    {
+      "line": 11903,
+      "learner_rendered_head": "fot/o/graf/ist/o⟦拍/o/记ᴳ/家/o⟧",
+      "academic_rendered_head": "fotograf/ist/o⟦拍记ᴳ/家/o⟧"
+    },
+    {
+      "line": 11904,
+      "learner_rendered_head": "fot/o/graf/o⟦拍/o/记ᴳ/o⟧",
+      "academic_rendered_head": "fotograf/o⟦拍记ᴳ/o⟧"
+    },
+    {
+      "line": 14961,
+      "learner_rendered_head": "ilumin/ad/o⟦照/行/o⟧",
+      "academic_rendered_head": "ilumin/ad/o⟦照/行/o⟧"
+    },
+    {
+      "line": 14962,
+      "learner_rendered_head": "ilumin/aj^/o⟦照/物/o⟧",
+      "academic_rendered_head": "ilumin/aj^/o⟦照/物/o⟧"
+    },
+    {
+      "line": 14963,
+      "learner_rendered_head": "ilumin/at/o⟦照/被/o⟧",
+      "academic_rendered_head": "ilumin/at/o⟦照/被/o⟧"
+    },
+    {
+      "line": 14964,
+      "learner_rendered_head": "ilumin/i⟦照/i⟧",
+      "academic_rendered_head": "ilumin/i⟦照/i⟧"
+    },
+    {
+      "line": 14965,
+      "learner_rendered_head": "ilumin/ig^/i⟦照/成/i⟧",
+      "academic_rendered_head": "ilumin/ig^/i⟦照/成/i⟧"
+    },
+    {
+      "line": 14966,
+      "learner_rendered_head": "ilumin/ig^/int/o⟦照/成/过/o⟧",
+      "academic_rendered_head": "ilumin/ig^/int/o⟦照/成/过/o⟧"
+    },
+    {
+      "line": 14967,
+      "learner_rendered_head": "ilumin/ig^/o⟦照/成/o⟧",
+      "academic_rendered_head": "ilumin/ig^/o⟦照/成/o⟧"
+    },
+    {
+      "line": 14968,
+      "learner_rendered_head": "ilumin/il/o⟦照/具/o⟧",
+      "academic_rendered_head": "ilumin/il/o⟦照/具/o⟧"
+    },
+    {
+      "line": 14969,
+      "learner_rendered_head": "ilumin/ism/o⟦照/主义/o⟧",
+      "academic_rendered_head": "ilumin/ism/o⟦照/主义/o⟧"
+    },
+    {
+      "line": 47980,
+      "learner_rendered_head": "fot/o/graf/a⟦拍/o/记ᴳ/a⟧",
+      "academic_rendered_head": "fotograf/a⟦拍记ᴳ/a⟧"
+    },
+    {
+      "line": 47981,
+      "learner_rendered_head": "iks/fot/o/graf/aj^/o⟦iks/拍/o/记ᴳ/物/o⟧",
+      "academic_rendered_head": "iks/fotograf/aj^/o⟦iks/拍记ᴳ/物/o⟧"
+    },
+    {
+      "line": 49323,
+      "learner_rendered_head": "ilumin/ist/o⟦照/家/o⟧",
+      "academic_rendered_head": "ilumin/ist/o⟦照/家/o⟧"
+    },
+    {
+      "line": 52416,
+      "learner_rendered_head": "ne/ornit/oj⟦新ᴺᴱ/鸟ᴼ/oj⟧",
+      "academic_rendered_head": "neornit/oj⟦新ᴺᴱ鸟ᴼ/oj⟧"
+    },
+    {
+      "line": 58620,
+      "learner_rendered_head": "radi/o/fot/o/graf/o⟦射ᴿ/o/拍/o/记ᴳ/o⟧",
+      "academic_rendered_head": "radi/o/fotograf/o⟦射ᴿ/o/拍记ᴳ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "fotograf": "写真を撮る。撮影の fot＝拍 と記録の graf＝记ᴳ を識別子ごと継承する。照と同じ13画で、telefotograf＝远拍记ᴳ ともそろう。学習者版は連結母音 o を残す。",
+    "ilumin": "照らす。撮影を示す fotograf が拍记ᴳとなったので、光を当てる意味を無印の照に移す。iluminaci は従来の照ᴵᶜを保つ。",
+    "neornit": "新鳥類。Neornithes の ne- は「新しい」を表す neo の形なので新ᴺᴱを継承し、ornit＝鸟ᴼ と組み合わせる。学習者版では既存の分け方を保ち、否定の ne と区別する。"
+  },
+  "references": {
+    "直前の識別子の判断": "_hipo9_20261229.json",
+    "鳥類の構成要素の判断": "_arke8_20261229.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_hipo9_20261229.json": "ec085d9da1e7d31cde6ad8018b15fde8082ee4303aea1dab03e6a14dec47187b"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [
+    {
+      "root": "ne",
+      "sense": "neo",
+      "old_disp": "新",
+      "new_disp": "新ᴺᴱ",
+      "learner_lines": [
+        52416
+      ]
+    }
+  ]
+}

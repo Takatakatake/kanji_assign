@@ -5366,11 +5366,6 @@
   solen          庄ˢ         F=16    basic   
   latifundi      庄ᴸ         F=1     piv     
 
-【照】 3件
-  fotograf       照          F=0     basic   
-  ilumin         照ᴵ         F=10    pejvo   
-  iluminaci      照ᴵᶜ        F=1     piv     
-
 【蕉】 3件
   banan          蕉          F=4     basic   
   pizang         蕉ᴾ         F=1     pejvo   
@@ -7285,6 +7280,10 @@
 【松鼠】 2件
   sciur          松鼠         F=3     basic   
   zizel          松鼠ᶻ        F=1     pejvo   
+
+【照】 2件
+  ilumin         照          F=10    pejvo   
+  iluminaci      照ᴵᶜ        F=1     piv     
 
 【症】 2件
   simptom        症          F=6     pejvo   
