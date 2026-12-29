@@ -119,12 +119,6 @@ foreach($grp in ($rows | Group-Object k)){
   # A group with only retired rows has no live output or owner.
   if(-not $liveBareOwners.ContainsKey([string]$grp.Name)){ continue }
   $G=@($grp.Group)
-  # Preserve the existing trigon identifier, including its use inside trigonometri.
-  if($grp.Name -ceq '三角'){
-    if($G.Count -ne 1 -or $G[0].root -cne 'trigon'){ throw 'Unexpected trigon group' }
-    $null=$out.Add([pscustomobject]@{root=$G[0].root;k=$G[0].k;id='tr';band=$G[0].band;F=$G[0].F})
-    continue
-  }
   if($G.Count -eq 1){ $null=$out.Add([pscustomobject]@{root=$G[0].root;k=$G[0].k;id='';band=$G[0].band;F=$G[0].F}); continue }
   # --- 安定挿入ソート(GAS比較器: pd<=1.0なら文字数, それ以外C) ---
   $a=New-Object System.Collections.ArrayList; foreach($x in $G){ [void]$a.Add($x) }
@@ -213,7 +207,7 @@ foreach($r in $history){
 }
 if($applied -ne $renumber.Count){throw 'Missing approved active owner'}
 $out=$history
-# The unmarked display always belongs to exactly one independent root except for the approved trigon carry-over.
+# The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){
   $key=[string]$assigned.k
@@ -221,10 +215,6 @@ foreach($assigned in $out){
   if([string]::IsNullOrEmpty([string]$assigned.id)){ $liveBareOwners[$key]++ }
 }
 foreach($entry in $liveBareOwners.GetEnumerator()){
-  if($entry.Key -ceq '三角'){
-    if($entry.Value -ne 0){ throw 'Unexpected bare trigon' }
-    continue
-  }
   if($entry.Value -ne 1){ throw "Expected exactly one unmarked live root: $($entry.Key) ($($entry.Value) owners)" }
 }
 $out | Export-Csv "$dir\_gas_identifier_out.csv" -Encoding UTF8 -NoTypeInformation

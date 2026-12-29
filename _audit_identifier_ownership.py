@@ -44,7 +44,7 @@ KNOWN = set([
     #   登録し、インライン規則の $tok='航' 直書きを撤去した → 自前の識別子 航ᴺᴬ を取得。
     #   無印の航は所有者 aviad(CSV2890・F=30)に戻り、§9 の逆復号が正しく着地する。
     ('uri','尿'), ('fag','吞'), ('dur','币'), ('end','内'),
-    ('om','瘤'), ('himen','膜'), ('hipo','马'), ('rink','嘴'), ('cer','角'),
+    ('om','瘤'), ('himen','膜'), ('rink','嘴'), ('cer','角'),
     ('kat','股'), ('lip','脂'), ('mes','中'), ('ne','新'), ('ort','直'),
     ('po','草'), ('sial','唾'), ('torn','旋'), ('lizin','解'),
 ])
@@ -102,6 +102,10 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                     continue
                 owners = disp2root.get(k)
                 if not owners or s in owners:
+                    continue
+                # The triangle shape belongs to the letter delta in this learner head.
+                if (ed=='学習者版' and (s,k)==('delt','三角') and owners=={'trigon'}
+                        and (head,kanji)==('delt/oid/o','三角/似ᴼ/o')):
                     continue
                 # 2026-12-28 Only this learner head uses 戒 as a lexical translation.
                 if (ed=='学習者版' and n==6101 and (s,k)==('log','戒') and owners=={'abstin'}

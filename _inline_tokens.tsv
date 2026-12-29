@@ -9,7 +9,7 @@
 # 【2026年12月19日】炭素鎖に使う十干のうち、甲・乙・丙・己だけを上付きで区別する。
 #   甲ᴹᴱ＝met は既に _homonym_disp.tsv にある。乙ᴱᵀ、丙ᴾᴿ、己ᴴ は本表に記録した。
 #   甲＝kiras、乙＝etil、丙＝propil、己＝si の独立表示を維持する。
-#   吞(fag←glut)・马(hipo←c^eval)・瘤(om←veruk)・尿(uri←urin) など別の文脈共有はそのまま。
+#   吞(fag←glut)・瘤(om←veruk)・尿(uri←urin) など別の文脈共有はそのまま。
 #
 # 列: token(描画トークン) / segment(戻る分節) / rule(注入側の規則) / note
 token	segment	rule	note
@@ -31,3 +31,4 @@ token	segment	rule	note
 碱ᴵ	in	$ephedrineIn	efedr/in の薬名に限る。pseŭdo を付けても同じ。女性接尾辞の女、他の化学名の in は変更しない。
 压ᴹᴺ	man	$hsep	圧力計 man/o/metr/o と血圧計 sfigm/o/man/o/metr/o に限定。手を意味する man は手のまま。
 原油ol	naftol	naftol/o	学術版のナフトール。naft は原油、化学の ol はそのまま。学習者版の naft/ol/o と同じ字面にする。
+马ᴴ	hipo	hipo + drom, grif, kas^tan, kastan, potam	馬の意味を持つ結合形に限る。独立の hipo は亚、ĉeval は马。

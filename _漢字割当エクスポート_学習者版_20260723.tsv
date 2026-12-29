@@ -1722,7 +1722,7 @@ an/emi/em/o	无ᴬ/血ᴱ/倾/o	anemiemo	无ᴬ血ᴱ倾o
 an/emi/o	无ᴬ/血ᴱ/o	anemio	无ᴬ血ᴱo
 anem/o/metr/o	风ᴬ/o/计ᴹ/o	anemometro	风ᴬo计ᴹo
 anemon/o	银莲/o	anemono	银莲o
-aneroid/a bar/o/metr/o	无液/a 压ᴮ/o/计ᴹ/o	aneroida barometro	无液a 压ᴮo计ᴹo
+aneroid/a bar/o/metr/o	无ᴬ液/a 压ᴮ/o/计ᴹ/o	aneroida barometro	无ᴬ液a 压ᴮo计ᴹo
 an/estez/aj^/o	无ᴬ/感ᴱ/物/o	anestezaj^o	无ᴬ感ᴱ物o
 an/estez/i	无ᴬ/感ᴱ/i	anestezi	无ᴬ感ᴱi
 an/estez/il/o	无ᴬ/感ᴱ/具/o	anestezilo	无ᴬ感ᴱ具o
@@ -14410,9 +14410,9 @@ hipnot/ig/i	催眠/使/i	hipnotigi	催眠使i
 hipnot/ism/o	催眠/主义/o	hipnotismo	催眠主义o
 hipnot/o	催眠/o	hipnoto	催眠o
 hipo/cikl/oid/o	亚/环ᶜ/似ᴼ/o	hipocikloido	亚环ᶜ似ᴼo
-hipo/drom/o	马/道ᴰ/o	hipodromo	马道ᴰo
+hipo/drom/o	马ᴴ/道ᴰ/o	hipodromo	马ᴴ道ᴰo
 hipoh^ondri/o	疑病ᴴᴴ̂/o	hipoh^ondrio	疑病ᴴᴴ̂o
-hipo/kas^tan/o	马/栗/o	hipokas^tano	马栗o
+hipo/kas^tan/o	马ᴴ/栗/o	hipokas^tano	马ᴴ栗o
 hipokondri/o	疑病/o	hipokondrio	疑病o
 hipokondri/ul/o	疑病/者/o	hipokondriulo	疑病者o
 Hipokrat/o	Hipokrat/o	Hipokrato	Hipokrato
@@ -14422,7 +14422,7 @@ hipokrit/i	伪善/i	hipokriti	伪善i
 hipokrit/o	伪善/o	hipokrito	伪善o
 hipokrit/ul/o	伪善/者/o	hipokritulo	伪善者o
 hipo/nim/o	亚/名ᴺᴵ/o	hiponimo	亚名ᴺᴵo
-hipo/potam/o	马/河ᴾ/o	hipopotamo	马河ᴾo
+hipo/potam/o	马ᴴ/河ᴾ/o	hipopotamo	马ᴴ河ᴾo
 hipotek/aj^/o	抵/物/o	hipotekaj^o	抵物o
 hipotek/a kred/it/o	抵/a 信/受/o	hipoteka kredito	抵a 信受o
 hipotek/a merkat/o	抵/a 市ᴹ/o	hipoteka merkato	抵a 市ᴹo
@@ -41363,8 +41363,8 @@ tri/foj/a	三/次/a	trifoja	三次a
 tri/foj/e	三/次/e	trifoje	三次e
 tri/foli/o	三/叶/o	trifolio	三叶o
 trifori/o	trifori/o	triforio	triforio
-trigon/o/metri/a funkci/o	三角ᵀᴿ/o/计ᴹᵀ/a 功/o	trigonometria funkcio	三角ᵀᴿo计ᴹᵀa 功o
-trigon/o/metri/o	三角ᵀᴿ/o/计ᴹᵀ/o	trigonometrio	三角ᵀᴿo计ᴹᵀo
+trigon/o/metri/a funkci/o	三角/o/计ᴹᵀ/a 功/o	trigonometria funkcio	三角o计ᴹᵀa 功o
+trigon/o/metri/o	三角/o/计ᴹᵀ/o	trigonometrio	三角o计ᴹᵀo
 tri/g^emel/oj	三/双胎/oj	trig^emeloj	三双胎oj
 trih^in/o	trih^in/o	trih^ino	trih^ino
 tri/ilion/o	三/ilion/o	triiliono	三iliono
@@ -45021,7 +45021,7 @@ an/emi/i	无ᴬ/血ᴱ/i	anemii	无ᴬ血ᴱi
 an/emi/ig^/i	无ᴬ/血ᴱ/成/i	anemiig^i	无ᴬ血ᴱ成i
 anem/o/gram/o	风ᴬ/o/图ᴳᴹ/o	anemogramo	风ᴬo图ᴳᴹo
 anem/o/metri/o	风ᴬ/o/计ᴹᵀ/o	anemometrio	风ᴬo计ᴹᵀo
-aneroid/a	无液/a	aneroida	无液a
+aneroid/a	无ᴬ液/a	aneroida	无ᴬ液a
 an/estez/a	无ᴬ/感ᴱ/a	anesteza	无ᴬ感ᴱa
 an/estez/ant/o	无ᴬ/感ᴱ/在/o	anestezanto	无ᴬ感ᴱ在o
 an/estez/ant/aj^/o	无ᴬ/感ᴱ/在/物/o	anestezantaj^o	无ᴬ感ᴱ在物o
@@ -49028,10 +49028,10 @@ hipo/gastr/o	亚/胃ᴳ/o	hipogastro	亚胃ᴳo
 hipoge/o	hipoge/o	hipogeo	hipogeo
 hipogin/a	hipogin/a	hipogina	hipogina
 hipo/glos/o	亚/舌ᴳ/o	hipogloso	亚舌ᴳo
-hipo/grif/o	马/狮鹰/o	hipogrifo	马狮鹰o
+hipo/grif/o	马ᴴ/狮鹰/o	hipogrifo	马ᴴ狮鹰o
 hipokamp/o	hipokamp/o	hipokampo	hipokampo
-hipo/kastan/o	马/栗/o	hipokastano	马栗o
-hipo/kastan/ac/oj	马/栗/科ᴬ/oj	hipokastanacoj	马栗科ᴬoj
+hipo/kastan/o	马ᴴ/栗/o	hipokastano	马ᴴ栗o
+hipo/kastan/ac/oj	马ᴴ/栗/科ᴬ/oj	hipokastanacoj	马ᴴ栗科ᴬoj
 hipokau^st/o	hipokau^st/o	hipokau^sto	hipokau^sto
 hipo/kondr/o	亚/软骨ᴷᴺ/o	hipokondro	亚软骨ᴷᴺo
 Hipokrat/a	Hipokrat/a	Hipokrata	Hipokrata
@@ -56427,10 +56427,10 @@ triftong/o	triftong/o	triftongo	triftongo
 trigl/o	鱼ᵀᴿ/o	triglo	鱼ᵀᴿo
 trigl/ed/oj	鱼ᵀᴿ/科ᴱ/oj	trigledoj	鱼ᵀᴿ科ᴱoj
 triglif/o	triglif/o	triglifo	triglifo
-trigon/o	三角ᵀᴿ/o	trigono	三角ᵀᴿo
-trigon/a	三角ᵀᴿ/a	trigona	三角ᵀᴿa
+trigon/o	三角/o	trigono	三角o
+trigon/a	三角/a	trigona	三角a
 trigonel/o	豆ᵀ/o	trigonelo	豆ᵀo
-trigon/o/metri/a	三角ᵀᴿ/o/计ᴹᵀ/a	trigonometria	三角ᵀᴿo计ᴹᵀa
+trigon/o/metri/a	三角/o/计ᴹᵀ/a	trigonometria	三角o计ᴹᵀa
 trih^/o	trih^/o	trih^o	trih^o
 trih^ofit/o	毛癣菌ᵀᴴ̂/o	trih^ofito	毛癣菌ᵀᴴ̂o
 trih^/o/pter/oj	trih^/o/翅/oj	trih^opteroj	trih^o翅oj

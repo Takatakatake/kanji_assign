@@ -27,7 +27,7 @@ KNOWN = {
     '中/o':       '(b) mez/o まん中 ↔ meso/o 腹膜ひだ。meso-(希mesos)は mez と同源ゆえ 中 に統一する設計(_inject_final.ps1 L140)',
     '中/肠ᴱ/o':   '(a) mes/enter/o ・ meso/enter/o ・ mez/enter/o = すべて腸間膜(mesentero)の綴り変種',
     '内/渗/o':    '(a) end/osmoz/o ・ en/osmoz/o = ともに内方浸透(endosmosis)',
-    '马/栗/o':    '(a) c^eval/kas^tan/o ・ hipo/kas^tan/o ・ hipo/kastan/o = すべてマロニエ',
+    '马ᴴ/栗/o':   '(a) hipo/kas^tan/o ・ hipo/kastan/o = ともにマロニエ',
     '币/o':       '(c) valut/o 通貨 ↔ dur/o ドゥーロ銀貨(【史】)。ともに貨幣領域で隣接',
     '草/o':       '(c) herb/o 草 ↔ po/o イチゴツナギ属(Poa=イネ科)。Poaは草そのものなので隣接',
     '侧柏/o':     '(c) tuj/o クロベ属 ↔ tujan/o ツヤン C10H18。テルペンは Thuja 由来で隣接(学術版のみ)',

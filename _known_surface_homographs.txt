@@ -79,12 +79,12 @@
 学習者版	雨云o	# nimbus/o / pluv/nub/o
 学習者版	首柱o	# c^ef/mast/o / steven/o
 学習者版	香草o	# lavend/o / spic/herb/o
-学習者版	马栗o	# c^eval/kas^tan/o / hipo/kas^tan/o / hipo/kastan/o
+学習者版	马ᴴ栗o	# hipo/kas^tan/o / hipo/kastan/o
 学術版	一性a	# unu/ec/a / monofizit/a
 学術版	一性o	# unu/ec/o / monofizit/o
 学術版	一神主义o	# unu/di/ism/o / unitari/ism/o
-学術版	三角a	# tri/angul/a / trigonometri/a
-学術版	三角o	# tri/angul/o / trigonometri/o
+学術版	三角a	# tri/angul/a / trigon/a
+学術版	三角o	# tri/angul/o / trigon/o
 学術版	不育化具o	# sterilizator/o / steril/iz/il/o
 学術版	不长a	# ne/long/a / nelg/a
 学術版	不长e	# ne/long/e / nelg/e
@@ -227,7 +227,6 @@
 学術版	雨云o	# nimbus/o / pluv/nub/o
 学術版	首柱o	# c^ef/mast/o / steven/o
 学術版	香草o	# lavend/o / spic/herb/o
-学術版	马栗o	# c^eval/kas^tan/o / hipokas^tan/o
 学術版	鸟足o	# ornitopod/o / bird/pied/o
 学術版	鼻炎o	# koriz/o / naz/katar/o
 
@@ -276,3 +275,5 @@
 # 2026-12-01　ウミワシ属を表す haliaet と同義の mar/agl は、それぞれの分解を保つ。無印「海雕」は独立語根 haliaet が読む。
 学習者版	海雕o	# haliaet/o / mar/agl/o
 学術版	海雕o	# haliaet/o / mar/agl/o
+学習者版	三角a	# tri/angul/a / trigon/a
+学習者版	三角o	# tri/angul/o / trigon/o
