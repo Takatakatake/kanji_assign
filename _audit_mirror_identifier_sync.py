@@ -18,6 +18,45 @@ def read_rows(name,delimiter='\t'):
     with (ROOT/name).open(encoding='utf-8-sig',newline='') as f:
         return list(csv.DictReader(f,delimiter=delimiter))
 
+# The current assertions are checked against the released tables first.
+# Older approvals below use their own historical spellings in memory.
+def load_arke8():
+    raw=(ROOT/'_arke8_20261229.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='90d3852a4709edb70a70bfce8d7cd7565928da9a278501476376ef615b53d1ec', 'Unapproved Archaea migration'
+    return json.loads(raw)
+
+arke8=load_arke8()
+primary8={e['root']:e for e in arke8['changes']}
+
+def check_arke8(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in primary8:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(primary8)==7 and len(p)==10470
+    for k,v in primary8.items():
+        assert master[k][:3]==[arke8['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==arke8['expected_priority_rows'][k],k
+    for name,sha in arke8['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in primary8.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],''),k
+    for k,v in arke8['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert not any(v['disp']=='菌ᴬ' for v in sc.values())
+    senses=read_rows('_homonym_disp.tsv')
+    assert {(v['segment'],v['type'],v['disc']) for v in senses if v['overrideDisp']=='菌ᴬ'}=={('arke','sep','arke/oj'),('arke','amb','古細菌')}
+    assert [(v['disc'],v['overrideDisp']) for v in senses if v['segment']=='arke' and v['type']=='sep']==[('arke/tip/o','原ᴬ'),('arke/oj','菌ᴬ')]
+    assert all(v['overrideDisp']!='菌ᴬᴷ' for v in senses)
+    print('[MIRROR] PASS seven inherited forms and one Archaea sense')
+
 def read_approval_114():
     b=(ROOT/'_free114_20261229.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(b).hexdigest()=='4b83f401b8678ff3b3e82dc7731cc5eaf837e0e6ec2e2f415c158e82eea36789', 'Unapproved 2026-12-29 identifier migration'
@@ -32,7 +71,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root'])
+        v=primary8.get(row['root']) or changed114.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -47,9 +86,16 @@ def historical_master():
         x=line.split('\t')
         if len(x)>=3 and x[1] in changed114:
             x[2]=changed114[x[1]]['old_k']
+        if len(x)>=3 and x[1] in primary8:
+            x[2]=primary8[x[1]]['old_master']
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(arke8['prior_edition_proofs'],arke8['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(current114['prior_edition_proofs'],current114['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1009,6 +1055,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_arke8(inputs_only)
     check_current114(inputs_only)
     m=json.loads((ROOT/MANIFEST).read_text(encoding='utf-8'))
     m,followup=approved_uve_followup(m)

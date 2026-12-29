@@ -230,7 +230,7 @@ $existing=@(
  @('pic^','调','pic^/norm/o','','pic^(【楽】音高pitch)→调。標準音高 pic^/norm/o=调ᴾ/范。俗語の陰門 pic^/lek/i 等は 阴户 維持。同綴2行の pic^/o は語釈scoped(『tonalto（音高』)で是正済み'),
  # === 2026-07-27 続39 ユーザー裁定「3件とも第2義の字を当てる」で保留解除(§14続13で『要ユーザー裁定』だった2件+続12の1件) ===
  @('panikl','脂','panikl/it/o','','panikl(【解】皮下脂肪 panniculus)→脂。皮下脂肪炎 panikl/it/o(【医】Inflamo de la paniklo 1)=脂ᴾ/炎ᵀ。bare panikl/o は「【解】皮下脂肪;【植】円錐花序」の混在行ゆえ 圆锥 を維持(第1義)。2026-07-27 ユーザー裁定で保留解除'),
- @('arke','菌','arke/oj','','arke(【生】Archaea=古細菌)→菌。arke/oj(【PIV】Prabakterioj)=菌ᴬᴷ/oj。ノアの箱船 arke/o は 方舟 維持、数学 arke/a(arkea funkcio)は適切字未確定ゆえ 方舟 のまま据置。2026-07-27 ユーザー裁定で保留解除'),
+ @('arke','菌','arke/oj','','arke(【生】Archaea=古細菌)→菌。arke/oj(【PIV】Prabakterioj)=菌ᴬ/oj。ノアの箱船 arke/o は 方舟 維持、数学 arke/a(arkea funkcio)は適切字未確定ゆえ 方舟 のまま据置。2026-07-27 ユーザー裁定で保留解除'),
  @('mat','将','mat/i,mat/ig/i,mat/ig/o','','mat(チェス/将棋の詰み checkmate)→将。詰むmat/i・詰めるmat/ig/i・詰めmat/ig/o。敷物義(mus/mat マウスパッド・pord/mat ドアマット・pajl/mat むしろ 等)は席維持。同綴2行の mat/o と s^ak/mat/o は語釈scoped(『チェックメイト』)で是正'),
  @('kanon','典','kanon/ec/o,kanon/ig/i,en/kanon/ig/i,du/a/kanon/a','','kanon(希kanon=規範→聖書正典/教会法/カノン)→典。聖典性kanon/ec・列聖kanon/ig/i・en/kanon/ig/i・第二正典du/a/kanon/a。大砲義(kanon/ad砲撃・kanon/boat砲艦・kanon/tub砲身 等)は炮維持。kanon/ist(砲手/教会法学者)・kanon/a(PIV=砲列)は混在/砲義ゆえ炮維持。同綴2行の kanon/o は語釈scoped(『聖書正典』)で是正'),
  @('orkid','丸','orkid/it/o,orkid/ektomi/o,orkid/o/terapi/o','','orkid(希orkhis=睾丸。ラン科の塊茎が睾丸状であることに由来)→丸。精巣炎orkid/it(丸ᴼ/炎ᵀ)・精巣摘出orkid/ektomi・精巣製剤療法orkid/o/terapi。ラン義(orkid/ac/oj ラン科)は兰維持。bare orkid/o は「【植】ハクサンチドリ;【解】精巣,睾丸」の混在行ゆえ $forceAmb で兰を維持'),

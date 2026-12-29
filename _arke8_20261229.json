@@ -1,0 +1,621 @@
+{
+  "release": "arke8-20261229",
+  "approval": "古細菌の短い識別子と既存の構成要素を引き継ぐ7語根",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-29",
+  "changes": [
+    {
+      "root": "heliograf",
+      "old_k": "日光镜",
+      "new_k": "日ᴴ记ᴳ",
+      "old_disp": "日光镜",
+      "new_disp": "日ᴴ记ᴳ",
+      "old_row": {
+        "root": "heliograf",
+        "kanji": "日光镜",
+        "id": "",
+        "id_super": "",
+        "disp": "日光镜",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "日光镜"
+      },
+      "new_row": {
+        "root": "heliograf",
+        "kanji": "日ᴴ记ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "日ᴴ记ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "日ᴴ记ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "日记"
+    },
+    {
+      "root": "heliografi",
+      "old_k": "日光信",
+      "new_k": "日ᴴ志ᴳ",
+      "old_disp": "日光信",
+      "new_disp": "日ᴴ志ᴳ",
+      "old_row": {
+        "root": "heliografi",
+        "kanji": "日光信",
+        "id": "",
+        "id_super": "",
+        "disp": "日光信",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "日光信"
+      },
+      "new_row": {
+        "root": "heliografi",
+        "kanji": "日ᴴ志ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "日ᴴ志ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "日ᴴ志ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "日志"
+    },
+    {
+      "root": "mizantrop",
+      "old_k": "厌人",
+      "new_k": "厌人ᴬ",
+      "old_disp": "厌人",
+      "new_disp": "厌人ᴬ",
+      "old_row": {
+        "root": "mizantrop",
+        "kanji": "厌人",
+        "id": "",
+        "id_super": "",
+        "disp": "厌人",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "厌人"
+      },
+      "new_row": {
+        "root": "mizantrop",
+        "kanji": "厌人ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "厌人ᴬ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "厌人ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "厌人"
+    },
+    {
+      "root": "dinornit",
+      "old_k": "恐鸟",
+      "new_k": "恐鸟ᴼ",
+      "old_disp": "恐鸟",
+      "new_disp": "恐鸟ᴼ",
+      "old_row": {
+        "root": "dinornit",
+        "kanji": "恐鸟",
+        "id": "",
+        "id_super": "",
+        "disp": "恐鸟",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "恐鸟"
+      },
+      "new_row": {
+        "root": "dinornit",
+        "kanji": "恐鸟ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "恐鸟ᴼ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "恐鸟ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "恐鸟"
+    },
+    {
+      "root": "epiornit",
+      "old_k": "隆鸟",
+      "new_k": "隆鸟ᴼ",
+      "old_disp": "隆鸟",
+      "new_disp": "隆鸟ᴼ",
+      "old_row": {
+        "root": "epiornit",
+        "kanji": "隆鸟",
+        "id": "",
+        "id_super": "",
+        "disp": "隆鸟",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "隆鸟"
+      },
+      "new_row": {
+        "root": "epiornit",
+        "kanji": "隆鸟ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "隆鸟ᴼ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "隆鸟ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "隆鸟"
+    },
+    {
+      "root": "hesperornit",
+      "old_k": "黄昏鸟",
+      "new_k": "黄昏鸟ᴼ",
+      "old_disp": "黄昏鸟",
+      "new_disp": "黄昏鸟ᴼ",
+      "old_row": {
+        "root": "hesperornit",
+        "kanji": "黄昏鸟",
+        "id": "",
+        "id_super": "",
+        "disp": "黄昏鸟",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "黄昏鸟"
+      },
+      "new_row": {
+        "root": "hesperornit",
+        "kanji": "黄昏鸟ᴼ",
+        "id": "",
+        "id_super": "",
+        "disp": "黄昏鸟ᴼ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "黄昏鸟ᴼ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "黄昏鸟"
+    },
+    {
+      "root": "alotrop",
+      "old_k": "异形",
+      "new_k": "异ᴬᴸ形",
+      "old_disp": "异形",
+      "new_disp": "异ᴬᴸ形",
+      "old_row": {
+        "root": "alotrop",
+        "kanji": "异形",
+        "id": "",
+        "id_super": "",
+        "disp": "异形",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "异形"
+      },
+      "new_row": {
+        "root": "alotrop",
+        "kanji": "异ᴬᴸ形",
+        "id": "",
+        "id_super": "",
+        "disp": "异ᴬᴸ形",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "异ᴬᴸ形"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "异形"
+    }
+  ],
+  "assignment_roots": [
+    "heliograf",
+    "heliografi",
+    "mizantrop",
+    "dinornit",
+    "epiornit",
+    "hesperornit",
+    "alotrop"
+  ],
+  "identifier_only_roots": [],
+  "literal_i_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "heliograf": {
+      "root": "heliograf",
+      "k": "日ᴴ记ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "heliografi": {
+      "root": "heliografi",
+      "k": "日ᴴ志ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "mizantrop": {
+      "root": "mizantrop",
+      "k": "厌人ᴬ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "8",
+      "lat": "9",
+      "E": "1.125",
+      "D": "8",
+      "P": "-0.636"
+    },
+    "dinornit": {
+      "root": "dinornit",
+      "k": "恐鸟ᴼ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "15",
+      "lat": "8",
+      "E": "0.533",
+      "D": "15",
+      "P": "0.241"
+    },
+    "epiornit": {
+      "root": "epiornit",
+      "k": "隆鸟ᴼ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "0.351"
+    },
+    "hesperornit": {
+      "root": "hesperornit",
+      "k": "黄昏鸟ᴼ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "24",
+      "lat": "11",
+      "E": "0.458",
+      "D": "24",
+      "P": "1.164"
+    },
+    "alotrop": {
+      "root": "alotrop",
+      "k": "异ᴬᴸ形",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "13",
+      "lat": "7",
+      "E": "0.538",
+      "D": "13",
+      "P": "-0.248"
+    }
+  },
+  "expected_master_classification": {
+    "heliograf": "piv",
+    "heliografi": "piv",
+    "mizantrop": "content",
+    "dinornit": "content",
+    "epiornit": "content",
+    "hesperornit": "content",
+    "alotrop": "content"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "neornit": "新鸟ᴼ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "alo": "草ᴬ",
+    "trop": "喻",
+    "morf": "形ᴹ",
+    "form": "形",
+    "heli": "气ᴴ"
+  },
+  "explicit_keep": {
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "alomorf": "异ᴬᴸ形ᴹ"
+  },
+  "retained_reasons": {
+    "arke": "古細菌の見出しだけは菌ᴬを使う。",
+    "astre": "ツチグリ属の現行表記を保つ。",
+    "fung": "菌の無印を保つ。",
+    "alomorf": "既存の morf の識別子も継承する。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 6901,
+      "learner_rendered_head": "dinornit/o⟦恐鸟/o⟧",
+      "academic_rendered_head": "dinornit/o⟦恐鸟/o⟧"
+    },
+    {
+      "line": 9753,
+      "learner_rendered_head": "epiornit/o⟦隆鸟/o⟧",
+      "academic_rendered_head": "epiornit/o⟦隆鸟/o⟧"
+    },
+    {
+      "line": 25770,
+      "learner_rendered_head": "mizantrop/ec/o⟦厌人/性/o⟧",
+      "academic_rendered_head": "mizantrop/ec/o⟦厌人/性/o⟧"
+    },
+    {
+      "line": 25771,
+      "learner_rendered_head": "mizantrop/o⟦厌人/o⟧",
+      "academic_rendered_head": "mizantrop/o⟦厌人/o⟧"
+    },
+    {
+      "line": 44824,
+      "learner_rendered_head": "alotrop/a⟦异形/a⟧",
+      "academic_rendered_head": "alotrop/a⟦异形/a⟧"
+    },
+    {
+      "line": 44825,
+      "learner_rendered_head": "alotrop/aj^/o⟦异形/物/o⟧",
+      "academic_rendered_head": "alotrop/aj^/o⟦异形/物/o⟧"
+    },
+    {
+      "line": 44826,
+      "learner_rendered_head": "alotrop/ec/o⟦异形/性/o⟧",
+      "academic_rendered_head": "alotrop/ec/o⟦异形/性/o⟧"
+    },
+    {
+      "line": 45283,
+      "learner_rendered_head": "arke/oj⟦菌ᴬᴷ/oj⟧",
+      "academic_rendered_head": "arke/oj⟦菌ᴬᴷ/oj⟧"
+    },
+    {
+      "line": 46769,
+      "learner_rendered_head": "dinornit/form/aj⟦恐鸟/形/aj⟧",
+      "academic_rendered_head": "dinornit/form/aj⟦恐鸟/形/aj⟧"
+    },
+    {
+      "line": 47325,
+      "learner_rendered_head": "epiornit/o/form/aj⟦隆鸟/o/形/aj⟧",
+      "academic_rendered_head": "epiornit/o/form/aj⟦隆鸟/o/形/aj⟧"
+    },
+    {
+      "line": 48817,
+      "learner_rendered_head": "helio/graf/o⟦日ᴴ/记ᴳ/o⟧",
+      "academic_rendered_head": "heliograf/o⟦日光镜/o⟧"
+    },
+    {
+      "line": 48818,
+      "learner_rendered_head": "helio/grafi/o⟦日ᴴ/志ᴳ/o⟧",
+      "academic_rendered_head": "heliografi/o⟦日光信/o⟧"
+    },
+    {
+      "line": 48910,
+      "learner_rendered_head": "hesperornit/o⟦黄昏鸟/o⟧",
+      "academic_rendered_head": "hesperornit/o⟦黄昏鸟/o⟧"
+    },
+    {
+      "line": 48911,
+      "learner_rendered_head": "hesperornit/o/form/aj⟦黄昏鸟/o/形/aj⟧",
+      "academic_rendered_head": "hesperornit/o/form/aj⟦黄昏鸟/o/形/aj⟧"
+    }
+  ],
+  "versioned_readings": {
+    "菌ᴬoj": {
+      "current": "arkeoj",
+      "legacy": "astreoj"
+    }
+  },
+  "decision_history": [
+    "古細菌を表す arke/oj は菌ᴬᴷojから菌ᴬojへ。7月27日に選んだ菌を保ち、旧所有者 astre が12月1日に茸ᴬへ移ったため、現役の別義に短い識別子を使う。菌は fung のまま。arke の既定の方舟、arke/tip/o の原ᴬ、数学の arke/a は変えない。",
+    "7月19日には日记・日志が既成の中国語と重なるため日光镜・日光信を選んだ。今回は学習者版の区切りと識別子に合わせ、学術版と独立語根に日ᴴ记ᴳ・日ᴴ志ᴳを採用する。",
+    "実際に組み合わせる既存の語根には識別子をそのまま使う。語ごとの意味を表す漢字には機械的に識別子を加えない。鳥類の関連見出しにある連結母音 o の有無、両辞書の注釈と語根分解はそのまま。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "日光镜": "heliograf",
+    "日光信": "heliografi",
+    "厌人": "mizantrop",
+    "恐鸟": "dinornit",
+    "隆鸟": "epiornit",
+    "黄昏鸟": "hesperornit",
+    "异形": "alotrop"
+  },
+  "reverse_compatibility": {
+    "日光镜": "heliograf",
+    "日光信": "heliografi",
+    "厌人": "mizantrop",
+    "恐鸟": "dinornit",
+    "隆鸟": "epiornit",
+    "黄昏鸟": "hesperornit",
+    "异形": "alotrop",
+    "菌ᴬᴷ": "arke"
+  },
+  "edition_proofs": [
+    {
+      "line": 6901,
+      "learner_rendered_head": "dinornit/o⟦恐鸟ᴼ/o⟧",
+      "academic_rendered_head": "dinornit/o⟦恐鸟ᴼ/o⟧"
+    },
+    {
+      "line": 9753,
+      "learner_rendered_head": "epiornit/o⟦隆鸟ᴼ/o⟧",
+      "academic_rendered_head": "epiornit/o⟦隆鸟ᴼ/o⟧"
+    },
+    {
+      "line": 25770,
+      "learner_rendered_head": "mizantrop/ec/o⟦厌人ᴬ/性/o⟧",
+      "academic_rendered_head": "mizantrop/ec/o⟦厌人ᴬ/性/o⟧"
+    },
+    {
+      "line": 25771,
+      "learner_rendered_head": "mizantrop/o⟦厌人ᴬ/o⟧",
+      "academic_rendered_head": "mizantrop/o⟦厌人ᴬ/o⟧"
+    },
+    {
+      "line": 44824,
+      "learner_rendered_head": "alotrop/a⟦异ᴬᴸ形/a⟧",
+      "academic_rendered_head": "alotrop/a⟦异ᴬᴸ形/a⟧"
+    },
+    {
+      "line": 44825,
+      "learner_rendered_head": "alotrop/aj^/o⟦异ᴬᴸ形/物/o⟧",
+      "academic_rendered_head": "alotrop/aj^/o⟦异ᴬᴸ形/物/o⟧"
+    },
+    {
+      "line": 44826,
+      "learner_rendered_head": "alotrop/ec/o⟦异ᴬᴸ形/性/o⟧",
+      "academic_rendered_head": "alotrop/ec/o⟦异ᴬᴸ形/性/o⟧"
+    },
+    {
+      "line": 45283,
+      "learner_rendered_head": "arke/oj⟦菌ᴬ/oj⟧",
+      "academic_rendered_head": "arke/oj⟦菌ᴬ/oj⟧"
+    },
+    {
+      "line": 46769,
+      "learner_rendered_head": "dinornit/form/aj⟦恐鸟ᴼ/形/aj⟧",
+      "academic_rendered_head": "dinornit/form/aj⟦恐鸟ᴼ/形/aj⟧"
+    },
+    {
+      "line": 47325,
+      "learner_rendered_head": "epiornit/o/form/aj⟦隆鸟ᴼ/o/形/aj⟧",
+      "academic_rendered_head": "epiornit/o/form/aj⟦隆鸟ᴼ/o/形/aj⟧"
+    },
+    {
+      "line": 48817,
+      "learner_rendered_head": "helio/graf/o⟦日ᴴ/记ᴳ/o⟧",
+      "academic_rendered_head": "heliograf/o⟦日ᴴ记ᴳ/o⟧"
+    },
+    {
+      "line": 48818,
+      "learner_rendered_head": "helio/grafi/o⟦日ᴴ/志ᴳ/o⟧",
+      "academic_rendered_head": "heliografi/o⟦日ᴴ志ᴳ/o⟧"
+    },
+    {
+      "line": 48910,
+      "learner_rendered_head": "hesperornit/o⟦黄昏鸟ᴼ/o⟧",
+      "academic_rendered_head": "hesperornit/o⟦黄昏鸟ᴼ/o⟧"
+    },
+    {
+      "line": 48911,
+      "learner_rendered_head": "hesperornit/o/form/aj⟦黄昏鸟ᴼ/o/形/aj⟧",
+      "academic_rendered_head": "hesperornit/o/form/aj⟦黄昏鸟ᴼ/o/形/aj⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "heliograf": "日光を使う通信器または日照時間の記録計。学習者版の helio と graf を日ᴴ・记ᴳのまま重ねる。日光镜では記録の意味が見えにくい。",
+    "heliografi": "光信号を鏡で伝える通信法。helio と grafi の日ᴴ・志ᴳを継承し、器具を表す heliograf と区別する。",
+    "mizantrop": "人間嫌いの人。厌は嫌うという意味を示し、人の部分には antrop の人ᴬを使う。人は hom のまま。",
+    "dinornit": "モアの仲間。従来の恐を保ち、鳥を表す ornit の鸟ᴼを引き継ぐ。恐に独立語根の印は加えない。",
+    "epiornit": "エピオルニス。大きな鳥の姿を伝える隆を残し、ornit の鸟ᴼを引き継ぐ。",
+    "hesperornit": "ヘスペロルニス。黄昏を保ち、ornit の鸟ᴼを引き継ぐ。黄昏を語ごとの表現として扱う。",
+    "alotrop": "同一物質が異なる形態をとる性質。異なるという意味の結合形 alo に异ᴬᴸを使う。形はこの語の意味を表す字。alomorf の morf に対応する形ᴹとは区別する。"
+  },
+  "references": {
+    "直前の識別子の判断": "_free114_20261229.json",
+    "旧所有者 astre の移転": "_mushroom_assignments_followup_20261201.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_free114_20261229.json": "4b83f401b8678ff3b3e82dc7731cc5eaf837e0e6ec2e2f415c158e82eea36789",
+    "_mushroom_assignments_followup_20261201.json": "367375fcb0198809a579333921718eb00861d8a3740038c47394898ef8269538"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {
+    "菌ᴬ": "astre"
+  },
+  "restored_identifiers": {},
+  "sense_changes": [
+    {
+      "root": "arke",
+      "head": "arke/oj",
+      "line": 45283,
+      "old_disp": "菌ᴬᴷ",
+      "new_disp": "菌ᴬ",
+      "default_disp": "方舟",
+      "rationale": "古細菌を表す arke/oj は菌ᴬᴷojから菌ᴬojへ。7月27日に選んだ菌を保ち、旧所有者 astre が12月1日に茸ᴬへ移ったため、現役の別義に短い識別子を使う。菌は fung のまま。arke の既定の方舟、arke/tip/o の原ᴬ、数学の arke/a は変えない。"
+    }
+  ]
+}
