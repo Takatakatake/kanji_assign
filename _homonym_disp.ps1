@@ -30,7 +30,7 @@ $script:runMemo=@{}   # "groupkey`tseg" -> 払い出した id (同一分節の�
 $script:fixedSenseIds=@{
   "声`tfon"='fo'
   "菌`tkok"='kk'
-  "菌`tarke"='ak'
+  # Archaea now take the first available initial. astre uses 茸ᴬ.
   "草`tmung"='mun'
   "居`tkuri"='k'
 }
