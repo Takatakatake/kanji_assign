@@ -100,6 +100,24 @@ foreach($e in $numbering.changes){
   }
 }
 if($renumber.Count -ne 81){ throw 'Unexpected active-only scope' }
+# Reconstruct the previous allocation only for the historical pass.
+# The active pass gives three freed wood labels to their current owners.
+$woodWave=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_xyl5_20261230.json') | ConvertFrom-Json
+foreach($entry in $woodWave.historical_priority_inputs.PSObject.Properties){
+  if($retired.ContainsKey($entry.Name)){throw "Duplicate historical input: $($entry.Name)"}
+  $retired[$entry.Name]=$entry.Value
+}
+foreach($change in $woodWave.changes){
+  if($change.root -cnotin $woodWave.identifier_only_roots){continue}
+  if($renumber.ContainsKey($change.root)){
+    $prior=$renumber[$change.root]
+    if($prior.new_id -cne $change.old_row.id -or $prior.new_k -cne $change.new_k){throw "Mismatched owner: $($change.root)"}
+    $change.old_row.id=$prior.old_row.id
+  }
+  $renumber[$change.root]=$change
+  $affected[$change.new_k]=$true
+}
+if($renumber.Count -ne 83){throw 'Unexpected wood scope'}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){

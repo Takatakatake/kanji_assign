@@ -22,6 +22,48 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_xyl5():
+    raw=(ROOT/'_xyl5_20261230.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='6532ed1d041b02e95e427f8685377529b031216f26b59a17484f3c5659dffe77', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+xyl5=load_xyl5()
+xyl_changes={e['root']:e for e in xyl5['changes']}
+
+def check_xyl5(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in xyl_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(xyl_changes)==8 and len(p)==10470
+    for k,v in xyl_changes.items():
+        assert master[k][:3]==[xyl5['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==xyl5['expected_priority_rows'][k],k
+    for name,sha in xyl5['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in xyl_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in xyl5['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    for root,first in [('hematoksil','hemat'),('eritroksil','eritr')]:
+        assert sc[root]['disp']==sc[first]['disp']+sc['ksil']['disp']
+    for owner,old in [('hortensi','hematoksil'),('eŭkalipt','eritroksil'),('palisandr','podokarp')]:
+        assert sc[owner]['disp']==xyl_changes[old]['old_disp']
+    assert sc['podokarp']['disp']==sc['pod']['disp']+'果'
+    assert sc['artokarp']['disp']==sc['pan']['disp']+'果'
+    assert sc['latimeri']['disp']==sc['celakant']['disp']+'ᴸ'
+    print('[MIRROR] PASS five genera and three reassigned identifiers')
+
 def load_fag29():
     raw=(ROOT/'_fag29_20261229.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='cf512b1fe43e3e6c419440019df6091c26ce158f782053208c49727291d9b2e3', 'Unapproved inheritance migration'
@@ -205,7 +247,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in xyl_changes and row['root'] in changed114 else xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -218,6 +260,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in xyl_changes:
+            x[2]=xyl_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in fag_changes:
             x[2]=fag_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in photo_changes:
@@ -231,6 +275,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(xyl5['prior_edition_proofs'],xyl5['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(fag29['prior_edition_proofs'],fag29['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -284,6 +333,10 @@ def check_current114(inputs_only):
     assert len(sc)==len(gas)==10470 and set(sc)==set(gas)==set(p)
     assert '软玉' not in {r['disp'] for r in sc.values()}
     for k,v in changed114.items():
+        if k in xyl_changes:
+            assert k=='palisandr' and xyl_changes[k]['old_row']==v['new_row']
+            assert sc[k]==xyl_changes[k]['new_row']
+            continue
         assert sc[k]==v['new_row'],k
         assert (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
         assert v['new_disp']==v['new_k']+sc[k]['id_super'] and not re.search(r'\d',sc[k]['id']),k
@@ -1213,6 +1266,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_xyl5(inputs_only)
     check_fag29(inputs_only)
     check_photo3(inputs_only)
     check_hipo9(inputs_only)

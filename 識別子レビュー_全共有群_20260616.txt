@@ -334,7 +334,7 @@
   zigofil        草ᶻ         F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 219件
+【木】 215件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -353,7 +353,7 @@
   fatsi          木ᶠᵀ        F=1     pejvo   
   gnet           木ᴳ         F=1     pejvo   
   hidrange       木ᴴᴰ        F=1     pejvo   
-  hortensi       木ᴴᴼ        F=1     pejvo   
+  hortensi       木ᴴᵀ        F=1     pejvo   
   ilici          木ᴵᴸ        F=1     pejvo   
   jasmen         木ᴶˢ        F=1     pejvo   
   karpen         木ᴷᴬᴿ       F=1     pejvo   
@@ -392,7 +392,6 @@
   antiar         木ᴬᴺ        F=1     piv     
   anamirt        木ᴬᴺᴬ       F=1     piv     
   arktostafil    木ᴬᴼ        F=1     piv     
-  artokarp       木ᴬᴾ        F=1     piv     
   arali          木ᴬᴿ        F=1     piv     
   astrakant      木ᴬˢᵀ       F=1     piv     
   alatern        木ᴬᵀ        F=1     piv     
@@ -426,12 +425,11 @@
   damar          木ᴰᴹ        F=1     piv     
   dipterik       木ᴰᴾ        F=1     piv     
   drimis         木ᴰᴿ        F=1     piv     
-  eritroksil     木ᴱᴷ        F=1     piv     
+  eŭkalipt       木ᴱᴷ        F=1     piv     
   empetr         木ᴱᴹ        F=1     piv     
   epakrid        木ᴱᴾ        F=1     piv     
   ereti          木ᴱᴿ        F=1     piv     
   eskul          木ᴱˢ        F=1     piv     
-  eŭkalipt       木ᴱᵀ        F=1     piv     
   eu^geni        木ᴱᵁ̆       F=1     piv     
   foradendr      木ᶠ         F=1     piv     
   forsiti        木ᶠᴼ        F=1     piv     
@@ -450,7 +448,6 @@
   hipofe         木ᴴᴾ        F=1     piv     
   hur            木ᴴᴿ        F=1     piv     
   hipokastan     木ᴴˢ        F=1     piv     
-  hematoksil     木ᴴᵀ        F=1     piv     
   iksor          木ᴵ         F=1     piv     
   jambos         木ᴶ         F=1     piv     
   jaborand       木ᴶᴮ        F=1     piv     
@@ -511,9 +508,8 @@
   nau^l          木ᴺ         F=1     piv     
   orn            木ᴼ         F=1     piv     
   opul           木ᴼᴾ        F=1     piv     
-  palisandr      木ᴾᴬ        F=1     piv     
   pistaci        木ᴾᶜ        F=1     piv     
-  podokarp       木ᴾᴰ        F=1     piv     
+  palisandr      木ᴾᴰ        F=1     piv     
   pajen          木ᴾᴶ        F=1     piv     
   pirakant       木ᴾᴷ        F=1     piv     
   palakvi        木ᴾᴸ        F=1     piv     
@@ -555,7 +551,7 @@
   vikstremi      木ⱽᴷ        F=1     piv     
   zelkov         木ᶻ         F=1     piv     
 
-【鱼】 104件
+【鱼】 103件
   fiŝ            鱼          F=83    basic   
   haring         鱼ᴴ         F=5     basic   
   angil          鱼ᴬ         F=4     basic   
@@ -631,7 +627,6 @@
   leptocefal     鱼ᴸᶜ        F=1     piv     
   labrak         鱼ᴸᴷ        F=1     piv     
   lampetr        鱼ᴸᴾ        F=1     piv     
-  latimeri       鱼ᴸᵀ        F=1     piv     
   leu^cisk       鱼ᴸᵁ̆       F=1     piv     
   merluc^        鱼ᴹᶜ̂       F=1     piv     
   mola           鱼ᴹᴸ        F=1     piv     
@@ -8018,6 +8013,10 @@
 【矛】 2件
   lanc           矛          F=8     basic   
   halebard       矛ᴴ         F=2     pejvo   
+
+【矛尾鱼】 2件
+  celakant       矛尾鱼        F=2     pejvo   
+  latimeri       矛尾鱼ᴸ       F=1     piv     
 
 【迷】 2件
   superstiĉ      迷          F=2     basic   
