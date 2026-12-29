@@ -1,5 +1,8 @@
 esperanto,kanji,priority
+hemoglobinuri,hemoglobin尿ᵁᴿ,0
+hemoglobinuri,hemoglobin尿,0
 otorinolaringologi,耳ᴼᵀ鼻ᴿ喉ᴸ学ᴸᴳ,0
+acetonuri,aceton尿ᵁᴿ,0
 epipaleolitik,后ᴱ古ᴾ石ᴸᵀ学ᴵ,0
 dietil,二ᴰᴵ乙ᴱᵀ基ᴵ,0
 dikromiat,二ᴰᴵ金ᴷᴿ盐ᴬ,0
@@ -15,10 +18,12 @@ anaerobi,无ᴬn气o生ᴮᴵ,0
 traĥeotomi,气管ᵀᴴ̂切ᵀᴹ,0
 biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ,0
+neŭrokirurgi,神经ᴺᵁ̆外科i,0
 neŭrologi,神经ᴺᵁ̆学ᴸᴳ,0
 granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ,0
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ,0
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ,0
+acetonuri,aceton尿,0
 trigonometri,三角ᵀᴿ测ᴹᵀ,0
 trigonometri,三角ᵀᴿ计ᴹᵀ,0
 diazotat,二ᴰᴵ氮ᴬ盐ᴬ,0
@@ -136,6 +141,7 @@ arkeopterig,古ᴬᴼ翅ᴾᴳ,0
 paleontologi,古ᴾᴺ学ᴸᴳ,0
 paleontolog,古ᴾ在ᴼ学家,0
 paleolitik,古ᴾ石ᴸᵀ纪,0
+fagocit,吞ᶠᴳ胞ᶜᴵ,0
 faringoskopi,咽镜ˢᴷᶠᴵ,0
 tetragram,四ᵀᴬ字ᴳᴹ,0
 gramofon,图ᴳᴹ声ᶠᴼ,0
@@ -211,6 +217,7 @@ biometri,生ᴮᴼ计ᴹᵀ,0
 elektrodinamism,电力ᴰᴵ主义,0
 patologi,病ᴾᴬ学ᴸᴳ,0
 leŭkemi,白ᴸᴱ血ᴱ病,0
+albuminuri,白蛋白尿ᵁᴿ,0
 megavat,百万ᴹᴳ瓦ⱽ,0
 dermatologi,皮ᴰᵀ学ᴸᴳ,0
 oftalmologi,目ᴼᶠ学ᴸᴳ,0
@@ -222,6 +229,7 @@ litologi,石ᴸᵀ学ᴸᴳ,0
 litoskop,石ᴸᵀ镜ˢᴷ,0
 mineralogi,矿ᴹᴵ学ᴸᴳ,0
 siliciid,硅ˢᴵ化ᴵᴰ,0
+fosfaturi,磷盐ᴬ尿ᵁᴿ,0
 neŭrom,神经ᴺᵁ̆瘤,0
 neŭropter,神经ᴺᵁ̆翅,0
 stereofoni,立体声ᶠᴼi,0
@@ -230,6 +238,7 @@ pedofilio,童ᴾ爱ᶠio,0
 semiologi,符ˢᴱ学ᴸᴳ,0
 polenologi,粉ᴾᴺ学ᴸᴳ,0
 granulocit,粒ᴳᴺ胞ᶜᴵ,0
+glukuri,糖ᴳᴸ尿ᵁᴿ,0
 papirolog,纸草ᴾᴬ学家,0
 krimologi,罪ᴷᴿ学ᴸᴳ,0
 otologi,耳ᴼᵀ学ᴸᴳ,0
@@ -311,6 +320,7 @@ pentagram,五ᴾ图ᴳᴹ,0
 hipokondr,亚软骨ᴷᴺ,0
 simpatektomi,交感除ᴱᴷ,0
 akuŝologi,产ᴬ学ᴸᴳ,0
+antropofag,人ᴬ吞ᶠᴳ,0
 antropologi,人ᴬ学ᴸᴳ,0
 antropometri,人ᴬ测ᴹᵀ,0
 antropometri,人ᴬ计ᴹᵀ,0
@@ -403,6 +413,7 @@ homologi,同ᴴ学ᴸᴳ,0
 homomorfi,同ᴴ形ᴹᴵ,0
 homokromi,同ᴴ色ᴷᴵ,0
 monarĥ,君主ᴹᴴ̂,0
+fagocit,吞o胞ᶜᴵ,0
 pacifism,和ᴾᶠ主义,0
 faringoskopi,咽镜ˢᴷi,0
 laringotomi,喉ᴸ切ᵀᴹ,0
@@ -452,6 +463,7 @@ ginekologi,女ᴳ学ᴸᴳ,0
 feminism,女ᶠᴱ主义,0
 ekzistencialism,存ᴱᴺ主义,0
 benzoil,安息香基ᴵ,0
+makrofag,宏ᴹ吞ᶠᴳ,0
 makropod,宏ᴹ足ᴾᴼ,0
 makroskop,宏ᴹ镜ˢᴷ,0
 parazitologi,寄生学ᴸᴳ,0
@@ -484,6 +496,7 @@ alopati,异ᴬᴸ病ᴾ,0
 gravitometri,引ᴳ测ᴹᵀ,0
 gravitometri,引ᴳ计ᴹᵀ,0
 morfologi,形ᴹ学ᴸᴳ,0
+difeomorfi,微分同胚i,0
 mikroorganism,微器ᴼ主义,0
 mikroskopi,微镜ˢᴷi,0
 kardioid,心ᴷᴰ似ᴼ,0
@@ -527,6 +540,7 @@ etnologi,族ᴱ学ᴸᴳ,0
 veksilologi,旗ⱽ学ᴸᴳ,0
 akinezi,无ᴬ动ᴷᶻ,0
 afoni,无ᴬ声ᶠᴼ,0
+anuri,无ᴬ尿ᵁᴿ,0
 anaerobi,无ᴬ气生ᴮ,0
 ateist,无ᴬ神ᵀ家,0
 akromat,无ᴬ色ᴷᴿ,0
@@ -581,6 +595,7 @@ fluorid,气ᶠ化ᴵᴰ,0
 klimatologi,气候学ᴸᴳ,0
 traĥe,气管ᵀᴴ̂,0
 trakeotomi,气管切ᵀᴹ,0
+azoturi,氮ᴬ尿ᵁᴿ,0
 hidrofon,水ᴴ声ᶠᴼ,0
 hidrologi,水ᴴ学ᴸᴳ,0
 hidrofob,水ᴴ怕ᶠᴼ,0
@@ -713,6 +728,7 @@ spermogoni,精液源ᴳᴼ,0
 glukogenez,糖ᴳᴸ源ᴳ,0
 glukemi,糖ᴳᴸ血ᴱ,0
 glukoliz,糖ᴳᴸ解ᴸ,0
+glukozuri,糖ᴳ尿ᵁᴿ,0
 genealogi,系ᴳ学ᴸᴳ,0
 filogenez,系ᶠᴸ源ᴳ,0
 eritropoezin,红ᴱ生ᴾ素,0
@@ -793,6 +809,7 @@ partenocis,草ᴾᴬᴿᵀ,0
 pulmonari,草ᴾᵁᴸᴹ,0
 rutozid,草ᴿ糖ᴼ子,0
 farmakologi,药ᶠ学ᴸᴳ,0
+bakteriofag,菌ᴮ吞ᶠᴳ,0
 bakteriologi,菌ᴮ学ᴸᴳ,0
 mikologi,菌ᴹ学ᴸᴳ,0
 mikoriz,菌ᴹ根ᴿᶻ,0
@@ -926,6 +943,7 @@ hiponim,亚名ᴺᴵ,0
 hipostaz,亚滞ˢᶻ,0
 meten,亚甲ᴹᴺ,0
 hipotez,亚题ᵀᶻ,0
+antropofag,人ᴬo吞,0
 antropoid,人ᴬ似ᴼ,0
 antropolog,人ᴬ学家,0
 antropomorf,人ᴬ形ᴹ,0
@@ -1735,6 +1753,7 @@ eŭpatori,菊ᴱᵁ̆,0
 leŭkant,菊ᴸᵁ̆,0
 taĝet,菊ᵀᴳ̂,0
 aŭrikulari,菌ᴬᵁ̆,0
+bakteriofag,菌ᴮo吞,0
 baktericid,菌ᴮᴬ杀,0
 bakteriofaĝ,菌ᴮ吞ᶠ,0
 bakteriolog,菌ᴮ学家,0
@@ -1769,6 +1788,7 @@ irisit,虹膜炎ᵀ,0
 kaŭstik,蚀ᴷᵁ̆,0
 formiil,蚁i基ᴵ,0
 formiat,蚁i盐ᴬ,0
+mirmekofag,蚁吞ᶠᴳ,0
 serpentologi,蛇学ᴸᴳ,0
 proteid,蛋白ᴾᴰ,0
 araknoidit,蛛膜炎ᵀ,0
@@ -2044,6 +2064,7 @@ kompani,伴ᴷᴹ,0
 kompan,伴ᴷᴼ,0
 kamarad,伴ᴷᴿ,0
 ekstens,伸ᴱᴷ,0
+homoteti,位似i,0
 som,体ˢᴹ,0
 somat,体ˢᵀ,0
 rezidu,余ᴿᶻ,0
@@ -2295,6 +2316,7 @@ konform,合ᴷᴺ,0
 kombinaci,合ᴷᶜ,0
 korus,合唱ᴷ,0
 homopter,同ᴴ翅,0
+homotopi,同伦i,0
 izotop,同位素,0
 nominal,名ᴺᴺ,0
 heliant,向日葵,0
@@ -2398,6 +2420,7 @@ ekto,外ᴱᴷ,0
 ekt,外ᴱᵀ,0
 ekzo,外ᴱᶻ,0
 ksen,外ᴷˢ,0
+kirurgi,外科i,0
 plur,多ᴾᴿ,0
 politeknik,多ᴾ技,0
 polipter,多ᴾ翅,0
@@ -2618,6 +2641,7 @@ kramf,抽筋ᴷ,0
 konvulsiterapi,抽风疗,0
 trakci,拉ᵀᴷ,0
 fotogravur,拍刻ᴳ,0
+fototipi,拍型i,0
 fotografi,拍志ᴳ,0
 fotogliptik,拍玉雕,0
 fotograf,拍记ᴳ,0
@@ -2648,6 +2672,7 @@ polit,政ᴾᴼ,0
 politikolog,政学家,0
 efekt,效ᴱᵀ,0
 antagon,敌ᴬᴺ,0
+pedagogi,教ᴾi,0
 pedagogi,教ᴾᴵ,0
 dispers,散ᴰᴾ,0
 distr,散ᴰᵀ,0
@@ -3153,6 +3178,7 @@ furor,热ᶠᴿ,0
 kulinar,烹ᴷᴸ,0
 fokusterapi,焦点疗,0
 iluminaci,照ᴵᶜ,0
+demagogi,煽动i,0
 fuz,燃ᶠᶻ,0
 reptili,爬虫ᴿ,0
 patri,父ᴾᴵ,0
@@ -3249,6 +3275,7 @@ cicindel,甲ᶜᶜ,0
 elektronik,电ᴱᴺ,0
 galvanoterapi,电ᴳ疗,0
 elektrovalent,电价ⱽ,0
+elektrotipi,电型i,0
 elektron,电子ᴼ,0
 elektroliz,电解ᴸ,0
 elektrometr,电计ᴹ,0
@@ -3271,6 +3298,7 @@ kancerogen,癌生ᴳ,0
 katarakt,白内障,0
 albumin,白蛋白,0
 leŭkemi,白血病,0
+hektar,百ᴴ亩,0
 hektogram,百ᴴ克,0
 hektolitr,百ᴴ升,0
 hektometr,百ᴴ米,0
@@ -4587,7 +4615,7 @@ surmulet,鱼ˢᵀ,0
 sturg,鱼ˢᵁ,0
 salvelen,鱼ˢⱽ,0
 aland,鱼ᴬᴰ,0
-akantias,鱼ᴬᴷ,0
+arkiteŭt,鱼ᴬᴷ,0
 aloz,鱼ᴬᴸ,0
 acipenser,鱼ᴬᴾ,0
 anarik,鱼ᴬᴿ,0
@@ -5433,6 +5461,7 @@ prelud,前奏,0
 premis,前提,0
 spad,剑ˢ,0
 rapir,剑ᴿ,0
+anatomi,剖i,0
 skeĉ,剧ˢ,0
 dram,剧ᴰ,0
 komedi,剧ᴷ,0
@@ -5714,6 +5743,7 @@ laŭt,响ᴸ,0
 raŭk,哑ᴿ,0
 pantomim,哑剧,0
 halter,哑铃,0
+filozofi,哲i,0
 grunt,哼ᴳ,0
 solfeĝ,唱名,0
 peg,啄木,0
@@ -8098,16 +8128,21 @@ kulm,茎ᴷ,0
 sazank,茶ˢ,0
 kameli,茶ᴷ,0
 mate,茶ᴹ,0
+strofari,茸ˢ,0
 astre,茸ᴬ,0
 bolet,茸ᴮ,0
+entolom,茸ᴱ,0
 geastr,茸ᴳ,0
 hidn,茸ᴴ,0
 inocib,茸ᴵ,0
 klatr,茸ᴷ,0
 lakari,茸ᴸ,0
+micen,茸ᴹ,0
 peziz,茸ᴾ,0
 rusul,茸ᴿ,0
 truf,茸ᵀ,0
+foliot,茸ᶠ,0
+volvariel,茸ⱽ,0
 skiz,草ˢ,0
 alo,草ᴬ,0
 betel,草ᴮ,0

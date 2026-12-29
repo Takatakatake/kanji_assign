@@ -1,0 +1,1909 @@
+{
+  "release": "fag29-20261229",
+  "approval": "食べる fag、尿を表す uri、語末の i、面積単位と現役の識別子29件",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-29",
+  "changes": [
+    {
+      "root": "arkiteu^t",
+      "old_k": "鱼",
+      "new_k": "鱼",
+      "old_disp": "鱼ᴬᴿᴷ",
+      "new_disp": "鱼ᴬᴷ",
+      "old_row": {
+        "root": "arkiteu^t",
+        "kanji": "鱼",
+        "id": "ark",
+        "id_super": "ᴬᴿᴷ",
+        "disp": "鱼ᴬᴿᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "arkiteu^t",
+        "kanji": "鱼",
+        "id": "ak",
+        "id_super": "ᴬᴷ",
+        "disp": "鱼ᴬᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_id": "ak",
+      "k_changed": false,
+      "old_master": "鱼"
+    },
+    {
+      "root": "micen",
+      "old_k": "茸",
+      "new_k": "茸",
+      "old_disp": "茸ᴹᴺ",
+      "new_disp": "茸ᴹ",
+      "old_row": {
+        "root": "micen",
+        "kanji": "茸",
+        "id": "mn",
+        "id_super": "ᴹᴺ",
+        "disp": "茸ᴹᴺ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "茸"
+      },
+      "new_row": {
+        "root": "micen",
+        "kanji": "茸",
+        "id": "m",
+        "id_super": "ᴹ",
+        "disp": "茸ᴹ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "茸"
+      },
+      "new_id": "m",
+      "k_changed": false,
+      "old_master": "茸"
+    },
+    {
+      "root": "foliot",
+      "old_k": "茸",
+      "new_k": "茸",
+      "old_disp": "茸ᶠᴸ",
+      "new_disp": "茸ᶠ",
+      "old_row": {
+        "root": "foliot",
+        "kanji": "茸",
+        "id": "fl",
+        "id_super": "ᶠᴸ",
+        "disp": "茸ᶠᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_row": {
+        "root": "foliot",
+        "kanji": "茸",
+        "id": "f",
+        "id_super": "ᶠ",
+        "disp": "茸ᶠ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_id": "f",
+      "k_changed": false,
+      "old_master": "茸"
+    },
+    {
+      "root": "entolom",
+      "old_k": "茸",
+      "new_k": "茸",
+      "old_disp": "茸ᴱᴺ",
+      "new_disp": "茸ᴱ",
+      "old_row": {
+        "root": "entolom",
+        "kanji": "茸",
+        "id": "en",
+        "id_super": "ᴱᴺ",
+        "disp": "茸ᴱᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_row": {
+        "root": "entolom",
+        "kanji": "茸",
+        "id": "e",
+        "id_super": "ᴱ",
+        "disp": "茸ᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_id": "e",
+      "k_changed": false,
+      "old_master": "茸"
+    },
+    {
+      "root": "strofari",
+      "old_k": "茸",
+      "new_k": "茸",
+      "old_disp": "茸ˢᵀ",
+      "new_disp": "茸ˢ",
+      "old_row": {
+        "root": "strofari",
+        "kanji": "茸",
+        "id": "st",
+        "id_super": "ˢᵀ",
+        "disp": "茸ˢᵀ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_row": {
+        "root": "strofari",
+        "kanji": "茸",
+        "id": "s",
+        "id_super": "ˢ",
+        "disp": "茸ˢ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_id": "s",
+      "k_changed": false,
+      "old_master": "茸"
+    },
+    {
+      "root": "volvariel",
+      "old_k": "茸",
+      "new_k": "茸",
+      "old_disp": "茸ⱽᴸ",
+      "new_disp": "茸ⱽ",
+      "old_row": {
+        "root": "volvariel",
+        "kanji": "茸",
+        "id": "vl",
+        "id_super": "ⱽᴸ",
+        "disp": "茸ⱽᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_row": {
+        "root": "volvariel",
+        "kanji": "茸",
+        "id": "v",
+        "id_super": "ⱽ",
+        "disp": "茸ⱽ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "茸"
+      },
+      "new_id": "v",
+      "k_changed": false,
+      "old_master": "茸"
+    },
+    {
+      "root": "bakteriofag",
+      "old_k": "菌ᴮ吞",
+      "new_k": "菌ᴮ吞ᶠᴳ",
+      "old_disp": "菌ᴮ吞",
+      "new_disp": "菌ᴮ吞ᶠᴳ",
+      "old_row": {
+        "root": "bakteriofag",
+        "kanji": "菌ᴮ吞",
+        "id": "",
+        "id_super": "",
+        "disp": "菌ᴮ吞",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌ᴮ吞"
+      },
+      "new_row": {
+        "root": "bakteriofag",
+        "kanji": "菌ᴮ吞ᶠᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "菌ᴮ吞ᶠᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菌ᴮ吞ᶠᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "菌ᴮ吞"
+    },
+    {
+      "root": "fagocit",
+      "old_k": "吞胞ᶜᴵ",
+      "new_k": "吞ᶠᴳ胞ᶜᴵ",
+      "old_disp": "吞胞ᶜᴵ",
+      "new_disp": "吞ᶠᴳ胞ᶜᴵ",
+      "old_row": {
+        "root": "fagocit",
+        "kanji": "吞胞ᶜᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "吞胞ᶜᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "吞胞ᶜᴵ"
+      },
+      "new_row": {
+        "root": "fagocit",
+        "kanji": "吞ᶠᴳ胞ᶜᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "吞ᶠᴳ胞ᶜᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "吞ᶠᴳ胞ᶜᴵ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "吞胞ᶜᴵ"
+    },
+    {
+      "root": "antropofag",
+      "old_k": "人ᴬ吞",
+      "new_k": "人ᴬ吞ᶠᴳ",
+      "old_disp": "人ᴬ吞",
+      "new_disp": "人ᴬ吞ᶠᴳ",
+      "old_row": {
+        "root": "antropofag",
+        "kanji": "人ᴬ吞",
+        "id": "",
+        "id_super": "",
+        "disp": "人ᴬ吞",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "人ᴬ吞"
+      },
+      "new_row": {
+        "root": "antropofag",
+        "kanji": "人ᴬ吞ᶠᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "人ᴬ吞ᶠᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "人ᴬ吞ᶠᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "人ᴬ吞"
+    },
+    {
+      "root": "makrofag",
+      "old_k": "宏ᴹ吞",
+      "new_k": "宏ᴹ吞ᶠᴳ",
+      "old_disp": "宏ᴹ吞",
+      "new_disp": "宏ᴹ吞ᶠᴳ",
+      "old_row": {
+        "root": "makrofag",
+        "kanji": "宏ᴹ吞",
+        "id": "",
+        "id_super": "",
+        "disp": "宏ᴹ吞",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "宏ᴹ吞"
+      },
+      "new_row": {
+        "root": "makrofag",
+        "kanji": "宏ᴹ吞ᶠᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "宏ᴹ吞ᶠᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "宏ᴹ吞ᶠᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "宏ᴹ吞"
+    },
+    {
+      "root": "fototipi",
+      "old_k": "拍型",
+      "new_k": "拍型i",
+      "old_disp": "拍型ᶠᴵ",
+      "new_disp": "拍型i",
+      "old_row": {
+        "root": "fototipi",
+        "kanji": "拍型",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "拍型ᶠᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "拍型"
+      },
+      "new_row": {
+        "root": "fototipi",
+        "kanji": "拍型i",
+        "id": "",
+        "id_super": "",
+        "disp": "拍型i",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "拍型i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "拍型"
+    },
+    {
+      "root": "elektrotipi",
+      "old_k": "电型",
+      "new_k": "电型i",
+      "old_disp": "电型ᴱᴵ",
+      "new_disp": "电型i",
+      "old_row": {
+        "root": "elektrotipi",
+        "kanji": "电型",
+        "id": "ei",
+        "id_super": "ᴱᴵ",
+        "disp": "电型ᴱᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电型"
+      },
+      "new_row": {
+        "root": "elektrotipi",
+        "kanji": "电型i",
+        "id": "",
+        "id_super": "",
+        "disp": "电型i",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "电型i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "电型"
+    },
+    {
+      "root": "hektar",
+      "old_k": "百亩",
+      "new_k": "百ᴴ亩",
+      "old_disp": "百亩",
+      "new_disp": "百ᴴ亩",
+      "old_row": {
+        "root": "hektar",
+        "kanji": "百亩",
+        "id": "",
+        "id_super": "",
+        "disp": "百亩",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "百亩"
+      },
+      "new_row": {
+        "root": "hektar",
+        "kanji": "百ᴴ亩",
+        "id": "",
+        "id_super": "",
+        "disp": "百ᴴ亩",
+        "band": "basic",
+        "F": "1",
+        "groupkey": "百ᴴ亩"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "百亩"
+    },
+    {
+      "root": "anuri",
+      "old_k": "无ᴬ尿",
+      "new_k": "无ᴬ尿ᵁᴿ",
+      "old_disp": "无ᴬ尿",
+      "new_disp": "无ᴬ尿ᵁᴿ",
+      "old_row": {
+        "root": "anuri",
+        "kanji": "无ᴬ尿",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无ᴬ尿"
+      },
+      "new_row": {
+        "root": "anuri",
+        "kanji": "无ᴬ尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "无ᴬ尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "无ᴬ尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "无ᴬ尿"
+    },
+    {
+      "root": "albuminuri",
+      "old_k": "白蛋白尿",
+      "new_k": "白蛋白尿ᵁᴿ",
+      "old_disp": "白蛋白尿",
+      "new_disp": "白蛋白尿ᵁᴿ",
+      "old_row": {
+        "root": "albuminuri",
+        "kanji": "白蛋白尿",
+        "id": "",
+        "id_super": "",
+        "disp": "白蛋白尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "白蛋白尿"
+      },
+      "new_row": {
+        "root": "albuminuri",
+        "kanji": "白蛋白尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "白蛋白尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "白蛋白尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "白蛋白尿"
+    },
+    {
+      "root": "azoturi",
+      "old_k": "氮ᴬ尿",
+      "new_k": "氮ᴬ尿ᵁᴿ",
+      "old_disp": "氮ᴬ尿",
+      "new_disp": "氮ᴬ尿ᵁᴿ",
+      "old_row": {
+        "root": "azoturi",
+        "kanji": "氮ᴬ尿",
+        "id": "",
+        "id_super": "",
+        "disp": "氮ᴬ尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "氮ᴬ尿"
+      },
+      "new_row": {
+        "root": "azoturi",
+        "kanji": "氮ᴬ尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "氮ᴬ尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "氮ᴬ尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "氮ᴬ尿"
+    },
+    {
+      "root": "fosfaturi",
+      "old_k": "磷盐ᴬ尿",
+      "new_k": "磷盐ᴬ尿ᵁᴿ",
+      "old_disp": "磷盐ᴬ尿",
+      "new_disp": "磷盐ᴬ尿ᵁᴿ",
+      "old_row": {
+        "root": "fosfaturi",
+        "kanji": "磷盐ᴬ尿",
+        "id": "",
+        "id_super": "",
+        "disp": "磷盐ᴬ尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "磷盐ᴬ尿"
+      },
+      "new_row": {
+        "root": "fosfaturi",
+        "kanji": "磷盐ᴬ尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "磷盐ᴬ尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "磷盐ᴬ尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "磷盐ᴬ尿"
+    },
+    {
+      "root": "glukuri",
+      "old_k": "糖ᴳᴸ尿",
+      "new_k": "糖ᴳᴸ尿ᵁᴿ",
+      "old_disp": "糖ᴳᴸ尿",
+      "new_disp": "糖ᴳᴸ尿ᵁᴿ",
+      "old_row": {
+        "root": "glukuri",
+        "kanji": "糖ᴳᴸ尿",
+        "id": "",
+        "id_super": "",
+        "disp": "糖ᴳᴸ尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "糖ᴳᴸ尿"
+      },
+      "new_row": {
+        "root": "glukuri",
+        "kanji": "糖ᴳᴸ尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "糖ᴳᴸ尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "糖ᴳᴸ尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "糖ᴳᴸ尿"
+    },
+    {
+      "root": "glukozuri",
+      "old_k": "糖ᴳ尿",
+      "new_k": "糖ᴳ尿ᵁᴿ",
+      "old_disp": "糖ᴳ尿",
+      "new_disp": "糖ᴳ尿ᵁᴿ",
+      "old_row": {
+        "root": "glukozuri",
+        "kanji": "糖ᴳ尿",
+        "id": "",
+        "id_super": "",
+        "disp": "糖ᴳ尿",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "糖ᴳ尿"
+      },
+      "new_row": {
+        "root": "glukozuri",
+        "kanji": "糖ᴳ尿ᵁᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "糖ᴳ尿ᵁᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "糖ᴳ尿ᵁᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "糖ᴳ尿"
+    },
+    {
+      "root": "mirmekofag",
+      "old_k": "蚁吞",
+      "new_k": "蚁吞ᶠᴳ",
+      "old_disp": "蚁吞",
+      "new_disp": "蚁吞ᶠᴳ",
+      "old_row": {
+        "root": "mirmekofag",
+        "kanji": "蚁吞",
+        "id": "",
+        "id_super": "",
+        "disp": "蚁吞",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蚁吞"
+      },
+      "new_row": {
+        "root": "mirmekofag",
+        "kanji": "蚁吞ᶠᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "蚁吞ᶠᴳ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "蚁吞ᶠᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "蚁吞"
+    },
+    {
+      "root": "anatomi",
+      "old_k": "剖",
+      "new_k": "剖i",
+      "old_disp": "剖ᴬᴵ",
+      "new_disp": "剖i",
+      "old_row": {
+        "root": "anatomi",
+        "kanji": "剖",
+        "id": "ai",
+        "id_super": "ᴬᴵ",
+        "disp": "剖ᴬᴵ",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "剖"
+      },
+      "new_row": {
+        "root": "anatomi",
+        "kanji": "剖i",
+        "id": "",
+        "id_super": "",
+        "disp": "剖i",
+        "band": "pejvo",
+        "F": "4",
+        "groupkey": "剖i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "剖"
+    },
+    {
+      "root": "demagogi",
+      "old_k": "煽动",
+      "new_k": "煽动i",
+      "old_disp": "煽动ᴰᴵ",
+      "new_disp": "煽动i",
+      "old_row": {
+        "root": "demagogi",
+        "kanji": "煽动",
+        "id": "di",
+        "id_super": "ᴰᴵ",
+        "disp": "煽动ᴰᴵ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "煽动"
+      },
+      "new_row": {
+        "root": "demagogi",
+        "kanji": "煽动i",
+        "id": "",
+        "id_super": "",
+        "disp": "煽动i",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "煽动i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "煽动"
+    },
+    {
+      "root": "difeomorfi",
+      "old_k": "微分同胚",
+      "new_k": "微分同胚i",
+      "old_disp": "微分同胚ᴰᴵ",
+      "new_disp": "微分同胚i",
+      "old_row": {
+        "root": "difeomorfi",
+        "kanji": "微分同胚",
+        "id": "di",
+        "id_super": "ᴰᴵ",
+        "disp": "微分同胚ᴰᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "微分同胚"
+      },
+      "new_row": {
+        "root": "difeomorfi",
+        "kanji": "微分同胚i",
+        "id": "",
+        "id_super": "",
+        "disp": "微分同胚i",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "微分同胚i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "微分同胚"
+    },
+    {
+      "root": "filozofi",
+      "old_k": "哲",
+      "new_k": "哲i",
+      "old_disp": "哲ᶠᴵ",
+      "new_disp": "哲i",
+      "old_row": {
+        "root": "filozofi",
+        "kanji": "哲",
+        "id": "fi",
+        "id_super": "ᶠᴵ",
+        "disp": "哲ᶠᴵ",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "哲"
+      },
+      "new_row": {
+        "root": "filozofi",
+        "kanji": "哲i",
+        "id": "",
+        "id_super": "",
+        "disp": "哲i",
+        "band": "basic",
+        "F": "4",
+        "groupkey": "哲i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "哲"
+    },
+    {
+      "root": "homoteti",
+      "old_k": "位似",
+      "new_k": "位似i",
+      "old_disp": "位似ᴴᴵ",
+      "new_disp": "位似i",
+      "old_row": {
+        "root": "homoteti",
+        "kanji": "位似",
+        "id": "hi",
+        "id_super": "ᴴᴵ",
+        "disp": "位似ᴴᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "位似"
+      },
+      "new_row": {
+        "root": "homoteti",
+        "kanji": "位似i",
+        "id": "",
+        "id_super": "",
+        "disp": "位似i",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "位似i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "位似"
+    },
+    {
+      "root": "homotopi",
+      "old_k": "同伦",
+      "new_k": "同伦i",
+      "old_disp": "同伦ᴴᴵ",
+      "new_disp": "同伦i",
+      "old_row": {
+        "root": "homotopi",
+        "kanji": "同伦",
+        "id": "hi",
+        "id_super": "ᴴᴵ",
+        "disp": "同伦ᴴᴵ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "同伦"
+      },
+      "new_row": {
+        "root": "homotopi",
+        "kanji": "同伦i",
+        "id": "",
+        "id_super": "",
+        "disp": "同伦i",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "同伦i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "同伦"
+    },
+    {
+      "root": "kirurgi",
+      "old_k": "外科",
+      "new_k": "外科i",
+      "old_disp": "外科ᴷᴵ",
+      "new_disp": "外科i",
+      "old_row": {
+        "root": "kirurgi",
+        "kanji": "外科",
+        "id": "ki",
+        "id_super": "ᴷᴵ",
+        "disp": "外科ᴷᴵ",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "外科"
+      },
+      "new_row": {
+        "root": "kirurgi",
+        "kanji": "外科i",
+        "id": "",
+        "id_super": "",
+        "disp": "外科i",
+        "band": "basic",
+        "F": "6",
+        "groupkey": "外科i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "外科"
+    },
+    {
+      "root": "pedagogi",
+      "old_k": "教",
+      "new_k": "教ᴾi",
+      "old_disp": "教ᴾᴵ",
+      "new_disp": "教ᴾi",
+      "old_row": {
+        "root": "pedagogi",
+        "kanji": "教",
+        "id": "pi",
+        "id_super": "ᴾᴵ",
+        "disp": "教ᴾᴵ",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "教"
+      },
+      "new_row": {
+        "root": "pedagogi",
+        "kanji": "教ᴾi",
+        "id": "",
+        "id_super": "",
+        "disp": "教ᴾi",
+        "band": "pejvo",
+        "F": "3",
+        "groupkey": "教ᴾi"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "教"
+    },
+    {
+      "root": "neu^rokirurgi",
+      "old_k": "神经ᴺᵁ̆外科",
+      "new_k": "神经ᴺᵁ̆外科i",
+      "old_disp": "神经ᴺᵁ̆外科",
+      "new_disp": "神经ᴺᵁ̆外科i",
+      "old_row": {
+        "root": "neu^rokirurgi",
+        "kanji": "神经ᴺᵁ̆外科",
+        "id": "",
+        "id_super": "",
+        "disp": "神经ᴺᵁ̆外科",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神经ᴺᵁ̆外科"
+      },
+      "new_row": {
+        "root": "neu^rokirurgi",
+        "kanji": "神经ᴺᵁ̆外科i",
+        "id": "",
+        "id_super": "",
+        "disp": "神经ᴺᵁ̆外科i",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神经ᴺᵁ̆外科i"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "神经ᴺᵁ̆外科"
+    }
+  ],
+  "assignment_roots": [
+    "arkiteu^t",
+    "micen",
+    "foliot",
+    "entolom",
+    "strofari",
+    "volvariel",
+    "bakteriofag",
+    "fagocit",
+    "antropofag",
+    "makrofag",
+    "fototipi",
+    "elektrotipi",
+    "hektar",
+    "anuri",
+    "albuminuri",
+    "azoturi",
+    "fosfaturi",
+    "glukuri",
+    "glukozuri",
+    "mirmekofag",
+    "anatomi",
+    "demagogi",
+    "difeomorfi",
+    "filozofi",
+    "homoteti",
+    "homotopi",
+    "kirurgi",
+    "pedagogi"
+  ],
+  "identifier_only_roots": [
+    "arkiteu^t",
+    "micen",
+    "foliot",
+    "entolom",
+    "strofari",
+    "volvariel"
+  ],
+  "literal_i_roots": [
+    "fototipi",
+    "elektrotipi",
+    "anatomi",
+    "demagogi",
+    "difeomorfi",
+    "filozofi",
+    "homoteti",
+    "homotopi",
+    "kirurgi",
+    "pedagogi",
+    "neu^rokirurgi"
+  ],
+  "linked_roots": [
+    "neu^rokirurgi"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "arkiteu^t": {
+      "root": "arkiteu^t",
+      "k": "鱼",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "8",
+      "lat": "8",
+      "E": "1",
+      "D": "8",
+      "P": "-0.193"
+    },
+    "micen": {
+      "root": "micen",
+      "k": "茸",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "9",
+      "lat": "5",
+      "E": "0.5556",
+      "D": "9",
+      "P": "-0.365"
+    },
+    "foliot": {
+      "root": "foliot",
+      "k": "茸",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "0.007"
+    },
+    "entolom": {
+      "root": "entolom",
+      "k": "茸",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "7",
+      "E": "0.7778",
+      "D": "9",
+      "P": "-0.026"
+    },
+    "strofari": {
+      "root": "strofari",
+      "k": "茸",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.060"
+    },
+    "volvariel": {
+      "root": "volvariel",
+      "k": "茸",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "-0.093"
+    },
+    "bakteriofag": {
+      "root": "bakteriofag",
+      "k": "菌ᴮ吞ᶠᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "fagocit": {
+      "root": "fagocit",
+      "k": "吞ᶠᴳ胞ᶜᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "antropofag": {
+      "root": "antropofag",
+      "k": "人ᴬ吞ᶠᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "makrofag": {
+      "root": "makrofag",
+      "k": "宏ᴹ吞ᶠᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "fototipi": {
+      "root": "fototipi",
+      "k": "拍型i",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "elektrotipi": {
+      "root": "elektrotipi",
+      "k": "电型i",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "11",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "hektar": {
+      "root": "hektar",
+      "k": "百ᴴ亩",
+      "band": "basic",
+      "br": "0",
+      "F": "1",
+      "st": "13",
+      "lat": "6",
+      "E": "0.46153846153846156",
+      "D": "13",
+      "P": "0.468"
+    },
+    "anuri": {
+      "root": "anuri",
+      "k": "无ᴬ尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "5",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "albuminuri": {
+      "root": "albuminuri",
+      "k": "白蛋白尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "10",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    },
+    "azoturi": {
+      "root": "azoturi",
+      "k": "氮ᴬ尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "fosfaturi": {
+      "root": "fosfaturi",
+      "k": "磷盐ᴬ尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "9",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "glukuri": {
+      "root": "glukuri",
+      "k": "糖ᴳᴸ尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "glukozuri": {
+      "root": "glukozuri",
+      "k": "糖ᴳ尿ᵁᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "9",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "mirmekofag": {
+      "root": "mirmekofag",
+      "k": "蚁吞ᶠᴳ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "16",
+      "lat": "10",
+      "E": "0.625",
+      "D": "16",
+      "P": "0.719"
+    },
+    "anatomi": {
+      "root": "anatomi",
+      "k": "剖i",
+      "band": "pejvo",
+      "br": "1",
+      "F": "4",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "-0.819"
+    },
+    "demagogi": {
+      "root": "demagogi",
+      "k": "煽动i",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "20",
+      "lat": "8",
+      "E": "0.4",
+      "D": "20",
+      "P": "0.781"
+    },
+    "difeomorfi": {
+      "root": "difeomorfi",
+      "k": "微分同胚i",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "32",
+      "lat": "10",
+      "E": "0.312",
+      "D": "32",
+      "P": "2.008"
+    },
+    "filozofi": {
+      "root": "filozofi",
+      "k": "哲i",
+      "band": "basic",
+      "br": "0",
+      "F": "4",
+      "st": "10",
+      "lat": "8",
+      "E": "0.8",
+      "D": "10",
+      "P": "-0.849"
+    },
+    "homoteti": {
+      "root": "homoteti",
+      "k": "位似i",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "13",
+      "lat": "8",
+      "E": "0.615",
+      "D": "13",
+      "P": "0.017"
+    },
+    "homotopi": {
+      "root": "homotopi",
+      "k": "同伦i",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "12",
+      "lat": "8",
+      "E": "0.667",
+      "D": "12",
+      "P": "-0.099"
+    },
+    "kirurgi": {
+      "root": "kirurgi",
+      "k": "外科i",
+      "band": "basic",
+      "br": "0",
+      "F": "6",
+      "st": "14",
+      "lat": "7",
+      "E": "0.5",
+      "D": "14",
+      "P": "-0.696"
+    },
+    "pedagogi": {
+      "root": "pedagogi",
+      "k": "教ᴾi",
+      "band": "pejvo",
+      "br": "1",
+      "F": "3",
+      "st": "11",
+      "lat": "8",
+      "E": "0.727",
+      "D": "11",
+      "P": "-0.504"
+    },
+    "neu^rokirurgi": {
+      "root": "neu^rokirurgi",
+      "k": "神经ᴺᵁ̆外科i",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "4",
+      "lat": "12",
+      "E": "1",
+      "D": "4",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "arkiteu^t": "piv",
+    "micen": "piv",
+    "foliot": "piv",
+    "entolom": "piv",
+    "strofari": "piv",
+    "volvariel": "piv",
+    "bakteriofag": "piv",
+    "fagocit": "piv",
+    "antropofag": "piv",
+    "makrofag": "piv",
+    "fototipi": "piv",
+    "elektrotipi": "piv",
+    "hektar": "content",
+    "anuri": "piv",
+    "albuminuri": "piv",
+    "azoturi": "piv",
+    "fosfaturi": "piv",
+    "glukuri": "piv",
+    "glukozuri": "piv",
+    "mirmekofag": "pejvo",
+    "anatomi": "pejvo",
+    "demagogi": "content",
+    "difeomorfi": "content",
+    "filozofi": "content",
+    "homoteti": "content",
+    "homotopi": "content",
+    "kirurgi": "content",
+    "pedagogi": "content",
+    "neu^rokirurgi": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "akantias": "鲨ᴬ",
+    "fag": "树ᶠ",
+    "fag^": "吞ᶠ",
+    "bakteriofag^": "菌ᴮ吞ᶠ",
+    "ingest": "吞ᴵ",
+    "glut": "吞",
+    "ur": "原牛",
+    "uri": "鸟ᵁᴿ",
+    "urin": "尿",
+    "uro": "尿ᵁᴼ",
+    "hekto": "百ᴴ",
+    "ar": "群",
+    "fototip": "拍型",
+    "elektrotip": "电型",
+    "anatom": "剖",
+    "demagog": "煽动",
+    "difeomorf": "微分同胚",
+    "filozof": "哲",
+    "homotet": "位似",
+    "homotop": "同伦",
+    "kirurg": "外科",
+    "pedagog": "教ᴾ",
+    "ornitorink": "鸟ᴼ嘴",
+    "endosmoz": "内渗",
+    "sialogen": "唾生ᴳ"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 1035,
+      "learner_rendered_head": "albumin/uri/o⟦白蛋白/尿/o⟧",
+      "academic_rendered_head": "albuminuri/o⟦白蛋白尿/o⟧"
+    },
+    {
+      "line": 3063,
+      "learner_rendered_head": "bakteri/o/fag/o⟦菌ᴮ/o/吞/o⟧",
+      "academic_rendered_head": "bakteriofag/o⟦菌ᴮ吞/o⟧"
+    },
+    {
+      "line": 10257,
+      "learner_rendered_head": "fag/o/cit/ad/o⟦吞/o/胞ᶜᴵ/行/o⟧",
+      "academic_rendered_head": "fagocit/ad/o⟦吞胞ᶜᴵ/行/o⟧"
+    },
+    {
+      "line": 10258,
+      "learner_rendered_head": "fag/o/cit/i⟦吞/o/胞ᶜᴵ/i⟧",
+      "academic_rendered_head": "fagocit/i⟦吞胞ᶜᴵ/i⟧"
+    },
+    {
+      "line": 10259,
+      "learner_rendered_head": "fag/o/cit/o⟦吞/o/胞ᶜᴵ/o⟧",
+      "academic_rendered_head": "fagocit/o⟦吞胞ᶜᴵ/o⟧"
+    },
+    {
+      "line": 10260,
+      "learner_rendered_head": "fag/o/cit/oz/o⟦吞/o/胞ᶜᴵ/症ᴼ/o⟧",
+      "academic_rendered_head": "fagocit/oz/o⟦吞胞ᶜᴵ/症ᴼ/o⟧"
+    },
+    {
+      "line": 11860,
+      "learner_rendered_head": "fosf/at/uri/o⟦磷/盐ᴬ/尿/o⟧",
+      "academic_rendered_head": "fosfaturi/o⟦磷盐ᴬ尿/o⟧"
+    },
+    {
+      "line": 14089,
+      "learner_rendered_head": "hektar/o⟦百亩/o⟧",
+      "academic_rendered_head": "hektar/o⟦百亩/o⟧"
+    },
+    {
+      "line": 25657,
+      "learner_rendered_head": "mirmekofag/o⟦蚁吞/o⟧",
+      "academic_rendered_head": "mirmekofag/o⟦蚁吞/o⟧"
+    },
+    {
+      "line": 27428,
+      "learner_rendered_head": "neu^r/o/kirurg/i/o⟦神经ᴺᵁ̆/o/外科/i/o⟧",
+      "academic_rendered_head": "neu^rokirurgi/o⟦神经ᴺᵁ̆外科/o⟧"
+    },
+    {
+      "line": 44478,
+      "learner_rendered_head": "aceton/uri/o⟦aceton/尿/o⟧",
+      "academic_rendered_head": "acetonuri/o"
+    },
+    {
+      "line": 45134,
+      "learner_rendered_head": "antrop/o/fag/o⟦人ᴬ/o/吞/o⟧",
+      "academic_rendered_head": "antropofag/o⟦人ᴬ吞/o⟧"
+    },
+    {
+      "line": 45135,
+      "learner_rendered_head": "antrop/o/fag/ism/o⟦人ᴬ/o/吞/主义/o⟧",
+      "academic_rendered_head": "antropofag/ism/o⟦人ᴬ吞/主义/o⟧"
+    },
+    {
+      "line": 45142,
+      "learner_rendered_head": "an/uri/o⟦无ᴬ/尿/o⟧",
+      "academic_rendered_head": "anuri/o⟦无ᴬ尿/o⟧"
+    },
+    {
+      "line": 45295,
+      "learner_rendered_head": "arkiteu^t/o⟦鱼ᴬᴿᴷ/o⟧",
+      "academic_rendered_head": "arkiteu^t/o⟦鱼ᴬᴿᴷ/o⟧"
+    },
+    {
+      "line": 45562,
+      "learner_rendered_head": "azot/uri/o⟦氮ᴬ/尿/o⟧",
+      "academic_rendered_head": "azoturi/o⟦氮ᴬ尿/o⟧"
+    },
+    {
+      "line": 47274,
+      "learner_rendered_head": "entolom/o⟦茸ᴱᴺ/o⟧",
+      "academic_rendered_head": "entolom/o⟦茸ᴱᴺ/o⟧"
+    },
+    {
+      "line": 47925,
+      "learner_rendered_head": "foliot/o⟦茸ᶠᴸ/o⟧",
+      "academic_rendered_head": "foliot/o⟦茸ᶠᴸ/o⟧"
+    },
+    {
+      "line": 48422,
+      "learner_rendered_head": "gluk/uri/o⟦糖ᴳᴸ/尿/o⟧",
+      "academic_rendered_head": "glukuri/o⟦糖ᴳᴸ尿/o⟧"
+    },
+    {
+      "line": 48427,
+      "learner_rendered_head": "glukoz/uri/o⟦糖ᴳ/尿/o⟧",
+      "academic_rendered_head": "glukozuri/o⟦糖ᴳ尿/o⟧"
+    },
+    {
+      "line": 51682,
+      "learner_rendered_head": "makro/fag/o⟦宏ᴹ/吞/o⟧",
+      "academic_rendered_head": "makrofag/o⟦宏ᴹ吞/o⟧"
+    },
+    {
+      "line": 52101,
+      "learner_rendered_head": "mirmekofag/ed/oj⟦蚁吞/科ᴱ/oj⟧",
+      "academic_rendered_head": "mirmekofag/ed/oj⟦蚁吞/科ᴱ/oj⟧"
+    },
+    {
+      "line": 55535,
+      "learner_rendered_head": "strofari/o⟦茸ˢᵀ/o⟧",
+      "academic_rendered_head": "strofari/o⟦茸ˢᵀ/o⟧"
+    },
+    {
+      "line": 56975,
+      "learner_rendered_head": "volvariel/o⟦茸ⱽᴸ/o⟧",
+      "academic_rendered_head": "volvariel/o⟦茸ⱽᴸ/o⟧"
+    },
+    {
+      "line": 58783,
+      "learner_rendered_head": "hemoglobin/uri/o⟦hemoglobin/尿/o⟧",
+      "academic_rendered_head": "hemoglobinuri/o"
+    },
+    {
+      "line": 62121,
+      "learner_rendered_head": "micen/o⟦茸ᴹᴺ/o⟧",
+      "academic_rendered_head": "micen/o⟦茸ᴹᴺ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "鱼ᴬᴷo": {
+      "current": "arkiteŭto",
+      "legacy": "akantiaso"
+    }
+  },
+  "decision_history": [
+    "既存の語根・結合形を同じ意味で使うときは、その意味の識別子まで継承する。語全体の意訳や個別の当て字には付け足さない。逆変換の難易度や旧版での使用は採否の根拠にしない。",
+    "無印の吞は glut。食べる意味の fag には吞ᶠᴳを継承する。sang/o/fag/o は赤い葉のブナで、血/o/树ᶠ/o を保つ。旧記録の makr/o/fag/o は既存の学習者版の makro/fag/o にそろえる。",
+    "非語頭の uri は一まとまりで尿ᵁᴿ。独立登録の6件と学習者版の aceton/uri/o、hemoglobin/uri/o に適用し、学術版の未割当は保つ。",
+    "語幹に添える i は語形の一部。表示と識別子を分けて扱う。魚と茸の6件は現役の割り当てで再利用できる短い識別子にする。"
+  ],
+  "retired_identifiers": {
+    "fototipi": {
+      "k": "拍型",
+      "id": "fi",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "elektrotipi": {
+      "k": "电型",
+      "id": "ei",
+      "band": "piv",
+      "F": 1,
+      "P": 5.0
+    },
+    "anatomi": {
+      "k": "剖",
+      "id": "ai",
+      "band": "pejvo",
+      "F": 4,
+      "P": -0.819
+    },
+    "demagogi": {
+      "k": "煽动",
+      "id": "di",
+      "band": "pejvo",
+      "F": 2,
+      "P": 0.781
+    },
+    "difeomorfi": {
+      "k": "微分同胚",
+      "id": "di",
+      "band": "piv",
+      "F": 2,
+      "P": 2.008
+    },
+    "filozofi": {
+      "k": "哲",
+      "id": "fi",
+      "band": "basic",
+      "F": 4,
+      "P": -0.849
+    },
+    "homoteti": {
+      "k": "位似",
+      "id": "hi",
+      "band": "piv",
+      "F": 2,
+      "P": 0.017
+    },
+    "homotopi": {
+      "k": "同伦",
+      "id": "hi",
+      "band": "piv",
+      "F": 2,
+      "P": -0.099
+    },
+    "kirurgi": {
+      "k": "外科",
+      "id": "ki",
+      "band": "basic",
+      "F": 6,
+      "P": -0.696
+    },
+    "pedagogi": {
+      "k": "教",
+      "id": "pi",
+      "band": "pejvo",
+      "F": 3,
+      "P": -0.504
+    }
+  },
+  "retired_whole_displays": {
+    "菌ᴮ吞": "bakteriofag",
+    "吞胞ᶜᴵ": "fagocit",
+    "人ᴬ吞": "antropofag",
+    "宏ᴹ吞": "makrofag",
+    "百亩": "hektar",
+    "无ᴬ尿": "anuri",
+    "白蛋白尿": "albuminuri",
+    "氮ᴬ尿": "azoturi",
+    "磷盐ᴬ尿": "fosfaturi",
+    "糖ᴳᴸ尿": "glukuri",
+    "糖ᴳ尿": "glukozuri",
+    "蚁吞": "mirmekofag",
+    "神经ᴺᵁ̆外科": "neu^rokirurgi"
+  },
+  "reverse_compatibility": {
+    "鱼ᴬᴿᴷ": "arkiteu^t",
+    "茸ᴹᴺ": "micen",
+    "茸ᶠᴸ": "foliot",
+    "茸ᴱᴺ": "entolom",
+    "茸ˢᵀ": "strofari",
+    "茸ⱽᴸ": "volvariel",
+    "菌ᴮ吞": "bakteriofag",
+    "吞胞ᶜᴵ": "fagocit",
+    "人ᴬ吞": "antropofag",
+    "宏ᴹ吞": "makrofag",
+    "拍型ᶠᴵ": "fototipi",
+    "电型ᴱᴵ": "elektrotipi",
+    "百亩": "hektar",
+    "无ᴬ尿": "anuri",
+    "白蛋白尿": "albuminuri",
+    "氮ᴬ尿": "azoturi",
+    "磷盐ᴬ尿": "fosfaturi",
+    "糖ᴳᴸ尿": "glukuri",
+    "糖ᴳ尿": "glukozuri",
+    "蚁吞": "mirmekofag",
+    "剖ᴬᴵ": "anatomi",
+    "煽动ᴰᴵ": "demagogi",
+    "微分同胚ᴰᴵ": "difeomorfi",
+    "哲ᶠᴵ": "filozofi",
+    "位似ᴴᴵ": "homoteti",
+    "同伦ᴴᴵ": "homotopi",
+    "外科ᴷᴵ": "kirurgi",
+    "教ᴾᴵ": "pedagogi",
+    "神经ᴺᵁ̆外科": "neu^rokirurgi"
+  },
+  "edition_proofs": [
+    {
+      "line": 1035,
+      "learner_rendered_head": "albumin/uri/o⟦白蛋白/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "albuminuri/o⟦白蛋白尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 3063,
+      "learner_rendered_head": "bakteri/o/fag/o⟦菌ᴮ/o/吞ᶠᴳ/o⟧",
+      "academic_rendered_head": "bakteriofag/o⟦菌ᴮ吞ᶠᴳ/o⟧"
+    },
+    {
+      "line": 10257,
+      "learner_rendered_head": "fag/o/cit/ad/o⟦吞ᶠᴳ/o/胞ᶜᴵ/行/o⟧",
+      "academic_rendered_head": "fagocit/ad/o⟦吞ᶠᴳ胞ᶜᴵ/行/o⟧"
+    },
+    {
+      "line": 10258,
+      "learner_rendered_head": "fag/o/cit/i⟦吞ᶠᴳ/o/胞ᶜᴵ/i⟧",
+      "academic_rendered_head": "fagocit/i⟦吞ᶠᴳ胞ᶜᴵ/i⟧"
+    },
+    {
+      "line": 10259,
+      "learner_rendered_head": "fag/o/cit/o⟦吞ᶠᴳ/o/胞ᶜᴵ/o⟧",
+      "academic_rendered_head": "fagocit/o⟦吞ᶠᴳ胞ᶜᴵ/o⟧"
+    },
+    {
+      "line": 10260,
+      "learner_rendered_head": "fag/o/cit/oz/o⟦吞ᶠᴳ/o/胞ᶜᴵ/症ᴼ/o⟧",
+      "academic_rendered_head": "fagocit/oz/o⟦吞ᶠᴳ胞ᶜᴵ/症ᴼ/o⟧"
+    },
+    {
+      "line": 11860,
+      "learner_rendered_head": "fosf/at/uri/o⟦磷/盐ᴬ/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "fosfaturi/o⟦磷盐ᴬ尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 14089,
+      "learner_rendered_head": "hektar/o⟦百ᴴ亩/o⟧",
+      "academic_rendered_head": "hektar/o⟦百ᴴ亩/o⟧"
+    },
+    {
+      "line": 25657,
+      "learner_rendered_head": "mirmekofag/o⟦蚁吞ᶠᴳ/o⟧",
+      "academic_rendered_head": "mirmekofag/o⟦蚁吞ᶠᴳ/o⟧"
+    },
+    {
+      "line": 27428,
+      "learner_rendered_head": "neu^r/o/kirurg/i/o⟦神经ᴺᵁ̆/o/外科/i/o⟧",
+      "academic_rendered_head": "neu^rokirurgi/o⟦神经ᴺᵁ̆外科i/o⟧"
+    },
+    {
+      "line": 44478,
+      "learner_rendered_head": "aceton/uri/o⟦aceton/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "acetonuri/o"
+    },
+    {
+      "line": 45134,
+      "learner_rendered_head": "antrop/o/fag/o⟦人ᴬ/o/吞ᶠᴳ/o⟧",
+      "academic_rendered_head": "antropofag/o⟦人ᴬ吞ᶠᴳ/o⟧"
+    },
+    {
+      "line": 45135,
+      "learner_rendered_head": "antrop/o/fag/ism/o⟦人ᴬ/o/吞ᶠᴳ/主义/o⟧",
+      "academic_rendered_head": "antropofag/ism/o⟦人ᴬ吞ᶠᴳ/主义/o⟧"
+    },
+    {
+      "line": 45142,
+      "learner_rendered_head": "an/uri/o⟦无ᴬ/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "anuri/o⟦无ᴬ尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 45295,
+      "learner_rendered_head": "arkiteu^t/o⟦鱼ᴬᴷ/o⟧",
+      "academic_rendered_head": "arkiteu^t/o⟦鱼ᴬᴷ/o⟧"
+    },
+    {
+      "line": 45562,
+      "learner_rendered_head": "azot/uri/o⟦氮ᴬ/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "azoturi/o⟦氮ᴬ尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 47274,
+      "learner_rendered_head": "entolom/o⟦茸ᴱ/o⟧",
+      "academic_rendered_head": "entolom/o⟦茸ᴱ/o⟧"
+    },
+    {
+      "line": 47925,
+      "learner_rendered_head": "foliot/o⟦茸ᶠ/o⟧",
+      "academic_rendered_head": "foliot/o⟦茸ᶠ/o⟧"
+    },
+    {
+      "line": 48422,
+      "learner_rendered_head": "gluk/uri/o⟦糖ᴳᴸ/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "glukuri/o⟦糖ᴳᴸ尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 48427,
+      "learner_rendered_head": "glukoz/uri/o⟦糖ᴳ/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "glukozuri/o⟦糖ᴳ尿ᵁᴿ/o⟧"
+    },
+    {
+      "line": 51682,
+      "learner_rendered_head": "makro/fag/o⟦宏ᴹ/吞ᶠᴳ/o⟧",
+      "academic_rendered_head": "makrofag/o⟦宏ᴹ吞ᶠᴳ/o⟧"
+    },
+    {
+      "line": 52101,
+      "learner_rendered_head": "mirmekofag/ed/oj⟦蚁吞ᶠᴳ/科ᴱ/oj⟧",
+      "academic_rendered_head": "mirmekofag/ed/oj⟦蚁吞ᶠᴳ/科ᴱ/oj⟧"
+    },
+    {
+      "line": 55535,
+      "learner_rendered_head": "strofari/o⟦茸ˢ/o⟧",
+      "academic_rendered_head": "strofari/o⟦茸ˢ/o⟧"
+    },
+    {
+      "line": 56975,
+      "learner_rendered_head": "volvariel/o⟦茸ⱽ/o⟧",
+      "academic_rendered_head": "volvariel/o⟦茸ⱽ/o⟧"
+    },
+    {
+      "line": 58783,
+      "learner_rendered_head": "hemoglobin/uri/o⟦hemoglobin/尿ᵁᴿ/o⟧",
+      "academic_rendered_head": "hemoglobinuri/o"
+    },
+    {
+      "line": 62121,
+      "learner_rendered_head": "micen/o⟦茸ᴹ/o⟧",
+      "academic_rendered_head": "micen/o⟦茸ᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "arkiteu^t": "ダイオウイカ。現役の魚の割り当てで空いた 鱼ᴬᴷ を使用する。旧版の akantias の読みは固定旧版に残す。新しい akantias は鲨ᴬ。",
+    "micen": "茸の共用を保ち、現役の同字群で空いている頭文字 ᴹ に短縮する。旧識別子の永久欠番は設けない。",
+    "foliot": "茸の共用を保ち、現役の同字群で空いている頭文字 ᶠ に短縮する。旧識別子の永久欠番は設けない。",
+    "entolom": "茸の共用を保ち、現役の同字群で空いている頭文字 ᴱ に短縮する。旧識別子の永久欠番は設けない。",
+    "strofari": "茸の共用を保ち、現役の同字群で空いている頭文字 ˢ に短縮する。旧識別子の永久欠番は設けない。",
+    "volvariel": "茸の共用を保ち、現役の同字群で空いている頭文字 ⱽ に短縮する。旧識別子の永久欠番は設けない。",
+    "bakteriofag": "細菌を侵すファージ。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "fagocit": "食細胞。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "antropofag": "人を食べるもの。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "makrofag": "大食細胞。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。ブナの fag＝树ᶠ、異綴り faĝ＝吞ᶠ と区別する。",
+    "mirmekofag": "オオアリクイ。「食べる」を示す結合形 fag の吞ᶠᴳを継承する。12月19日決定の蚁と吞の順を保ち、科名にも適用する。語根は一つのまま。",
+    "fototipi": "fototip の表記 拍型 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "elektrotipi": "elektrotip の表記 电型 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "anuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "albuminuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "azoturi": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "fosfaturi": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "glukuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "glukozuri": "語末の uri 全体が尿に関する結合形。ur と同じ尿ᵁᴿを継承し、すでに含まれる i を重ねない。鳥の uri＝鸟ᵁᴿ は維持。",
+    "anatomi": "anatom の表記 剖 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "demagogi": "demagog の表記 煽动 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "difeomorfi": "difeomorf の表記 微分同胚 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "filozofi": "filozof の表記 哲 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "homoteti": "homotet の表記 位似 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "homotopi": "homotop の表記 同伦 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "kirurgi": "kirurg の表記 外科 を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "pedagogi": "pedagog の表記 教ᴾ を識別子も含めて保ち、末尾の i をラテン文字で添える。語全体に付けた識別子は外す。",
+    "neu^rokirurgi": "脳神経外科。神经ᴺᵁ̆ に、今回の kirurgi＝外科i を組み合わせる。連結母音を含む学習者版の分け方も保つ。",
+    "hektar": "ヘクタール。百倍を表す hekto の百ᴴを継承し、面積単位 ar の亩と合わせる。"
+  },
+  "references": {
+    "直前の決定": "_photo3_20261229.json",
+    "オオアリクイの決定": "_grasses_and_animals_followup_20261219.json",
+    "結合形の識別子": "_context_identifier_sidecar.tsv"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_photo3_20261229.json": "85dbedbdbfc1bde2f3f0eb5c93736e9a4df94e067b648b78fe4e8a38c13e043c"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [
+    {
+      "root": "fag",
+      "sense": "fag.phago",
+      "old_disp": "吞",
+      "new_disp": "吞ᶠᴳ",
+      "learner_lines": [
+        3063,
+        10257,
+        10258,
+        10259,
+        10260,
+        45134,
+        45135,
+        51682
+      ]
+    },
+    {
+      "root": "uri",
+      "sense": "uri.uria",
+      "old_disp": "尿",
+      "new_disp": "尿ᵁᴿ",
+      "learner_lines": [
+        1035,
+        11860,
+        44478,
+        45142,
+        45562,
+        48422,
+        48427,
+        58783
+      ]
+    }
+  ]
+}

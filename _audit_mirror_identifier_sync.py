@@ -22,6 +22,48 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_fag29():
+    raw=(ROOT/'_fag29_20261229.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='cf512b1fe43e3e6c419440019df6091c26ce158f782053208c49727291d9b2e3', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+fag29=load_fag29()
+fag_changes={e['root']:e for e in fag29['changes']}
+
+def check_fag29(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in fag_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(fag_changes)==29 and len(p)==10470
+    for k,v in fag_changes.items():
+        assert master[k][:3]==[fag29['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==fag29['expected_priority_rows'][k],k
+    for name,sha in fag29['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in fag_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in fag29['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    assert sc['akantias']['disp']=='鲨ᴬ' and sc['arkiteu^t']['disp']=='鱼ᴬᴷ'
+    assert len(fag29['literal_i_roots'])==11
+    for k in fag29['literal_i_roots']:
+        expected=sc[k[:-1]]['disp']+'i' if k!='neu^rokirurgi' else '神经ᴺᵁ̆'+sc['kirurgi']['disp']
+        assert sc[k]['disp']==expected,k
+    assert sc['mirmekofag']['disp']=='蚁吞ᶠᴳ'
+    assert sc['hektar']['disp']==sc['hekto']['disp']+'亩'
+    print('[MIRROR] PASS fag, uri, inherited i, hectare and 6 shortened identifiers')
+
 def load_photo3():
     raw=(ROOT/'_photo3_20261229.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='85dbedbdbfc1bde2f3f0eb5c93736e9a4df94e067b648b78fe4e8a38c13e043c', 'Unapproved inheritance migration'
@@ -51,6 +93,9 @@ def check_photo3(inputs_only):
     for k,v in photo_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],''),k
     for k,v in photo3['verification_controls'].items():
+        if k in fag_changes:
+            assert fag_changes[k]['old_disp']==v and sc[k]==fag_changes[k]['new_row'],k
+            continue
         assert sc[k]['disp']==v,k
     assert len({r['disp'] for r in sc.values()})==len(sc)
     owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
@@ -89,6 +134,9 @@ def check_hipo9(inputs_only):
     for k,v in primary9.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],''),k
     for k,v in hipo9['verification_controls'].items():
+        if k in fag_changes:
+            assert fag_changes[k]['old_disp']==v and sc[k]==fag_changes[k]['new_row'],k
+            continue
         if k in photo_changes:
             assert photo_changes[k]['old_disp']==v and sc[k]==photo_changes[k]['new_row'],k
             continue
@@ -129,6 +177,9 @@ def check_arke8(inputs_only):
     for k,v in primary8.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],''),k
     for k,v in arke8['verification_controls'].items():
+        if k in fag_changes:
+            assert fag_changes[k]['old_disp']==v and sc[k]==fag_changes[k]['new_row'],k
+            continue
         if k in photo_changes:
             assert photo_changes[k]['old_disp']==v and sc[k]==photo_changes[k]['new_row'],k
             continue
@@ -154,7 +205,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root'])
+        v=fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -167,6 +218,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in fag_changes:
+            x[2]=fag_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in photo_changes:
             x[2]=photo_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in primary9:
@@ -178,6 +231,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(fag29['prior_edition_proofs'],fag29['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(photo3['prior_edition_proofs'],photo3['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -230,6 +288,9 @@ def check_current114(inputs_only):
         assert (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
         assert v['new_disp']==v['new_k']+sc[k]['id_super'] and not re.search(r'\d',sc[k]['id']),k
     for k,disp in current114['verification_controls'].items():
+        if k in fag_changes:
+            assert fag_changes[k]['old_disp']==disp and sc[k]==fag_changes[k]['new_row'],k
+            continue
         assert sc[k]['disp']==disp,k
     print('[MIRROR] PASS 113 approved identifier updates and explicit mineral sense')
 
@@ -1152,6 +1213,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_fag29(inputs_only)
     check_photo3(inputs_only)
     check_hipo9(inputs_only)
     check_arke8(inputs_only)

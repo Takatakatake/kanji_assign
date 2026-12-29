@@ -35,7 +35,7 @@
 学習者版	817	別の字になる	a/kromat/a prism/o	无ᴬ/色ᴷᴿ/a 棱镜/o	a/色ᴷᴿ/a 棱镜/o	【理】色消しプリズム##偽分解
 学習者版	891	別の字になる	akut/a apendic/it/o	锐ᴬᵀ/a 虫垂/炎ᵀ/o	锐ᴬᵀ/a 虫垂/受/o	【病】急性盲腸炎,>>cekumo##偽分解
 学習者版	892	別の字になる	akut/a laring/it/o	锐ᴬᵀ/a 喉ᴸ/炎ᵀ/o	锐ᴬᵀ/a 喉ᴸ/受/o	【病】急性喉頭炎##偽分解
-学習者版	1035	別の字になる	albumin/uri/o	白蛋白/尿/o	白蛋白/鸟ᵁᴿ/o	【病】たん白尿症##偽分解(PIV正式分解)
+学習者版	1035	別の字になる	albumin/uri/o	白蛋白/尿ᵁᴿ/o	白蛋白/鸟ᵁᴿ/o	【病】たん白尿症##偽分解(PIV正式分解)
 学習者版	1087	別の字になる	al/et/o	翼ᴬ/小/o	向/小/o	【機】（蝶ナットの）つまみ
 学習者版	1097	別の字になる	alfa-dis/er/ig^/o	alfa-散/粒/成/o	alfa-dis/粒/成/o	【理】α崩壊
 学習者版	1098	取りこぼし(注入は漢字だが素朴置換は引けない)	alfa-korpuskl/oj	alfa-粒ᴷ/oj	alfa-korpuskl/oj	《古》【理】=alfa-partikloj（α粒子）
@@ -152,7 +152,7 @@
 学習者版	2978	取りこぼし(注入は漢字だが素朴置換は引けない)	azi/an/o	azi/员/o	azi/an/o	アジア人
 学習者版	3009	別の字になる	babord/an/o	船左/员/o	船左/an/o	【海】左舷当直
 学習者版	3027	取りこぼし(注入は漢字だが素朴置換は引けない)	baha/an/o	baha/员/o	baha/an/o	【宗】バハイ教徒
-学習者版	3063	別の字になる	bakteri/o/fag/o	菌ᴮ/o/吞/o	菌ᴮ/o/树ᶠ/o	【医】バクテリオファージ,細菌ウイルス,=bakteria viruso##偽分解##過細分解 bakteri/o/f/
+学習者版	3063	別の字になる	bakteri/o/fag/o	菌ᴮ/o/吞ᶠᴳ/o	菌ᴮ/o/树ᶠ/o	【医】バクテリオファージ,細菌ウイルス,=bakteria viruso##偽分解##過細分解 bakteri/o/f/
 学習者版	3197	別の字になる	banked/an/o	宴ᴮ/员/o	宴ᴮ/an/o	会食者
 学習者版	3234	別の字になる	bapt/an/o	洗ᴮ/员/o	洗ᴮ/an/o	洗礼立会人
 学習者版	3290	別の字になる	bari/a sulf/at/o	金ᴮᴬ/a 硫/盐ᴬ/o	金ᴮᴬ/a 硫/被/o	【化】硫酸バリウム##偽分解(PIV正式分解)
@@ -731,10 +731,10 @@
 学習者版	10145	別の字になる	event/o-entrepren/o	事ᴱ/o-办ᴱ/o	事ᴱ/o-entrepren/o	イベントビジネス
 学習者版	10185	取りこぼし(注入は漢字だが素朴置換は引けない)	e-vort/o	e-词/o	e-vort/o	【Ｅ】副詞（語尾-eを持つ単語）,>>adverbo
 学習者版	10186	別の字になる	ezofag/it/o	食管/炎ᵀ/o	食管/受/o	【病】食道炎##偽分解
-学習者版	10257	別の字になる	fag/o/cit/ad/o	吞/o/胞ᶜᴵ/行/o	树ᶠ/o/引/行/o	【生】食細胞活動##偽分解##過細分解 f/a/g/o/c/i/t/ad/o
-学習者版	10258	別の字になる	fag/o/cit/i	吞/o/胞ᶜᴵ/i	树ᶠ/o/引/i	［他］【生】食菌する,捕食する##偽分解##過細分解 f/a/g/o/c/i/t/i
-学習者版	10259	別の字になる	fag/o/cit/o	吞/o/胞ᶜᴵ/o	树ᶠ/o/引/o	【生】食細胞##偽分解##過細分解 f/a/g/o/c/i/t/o
-学習者版	10260	別の字になる	fag/o/cit/oz/o	吞/o/胞ᶜᴵ/症ᴼ/o	树ᶠ/o/引/富ᴼ/o	【生】食作用,食菌作用##偽分解##過細分解 f/a/g/o/c/i/t/oz/o
+学習者版	10257	別の字になる	fag/o/cit/ad/o	吞ᶠᴳ/o/胞ᶜᴵ/行/o	树ᶠ/o/引/行/o	【生】食細胞活動##偽分解##過細分解 f/a/g/o/c/i/t/ad/o
+学習者版	10258	別の字になる	fag/o/cit/i	吞ᶠᴳ/o/胞ᶜᴵ/i	树ᶠ/o/引/i	［他］【生】食菌する,捕食する##偽分解##過細分解 f/a/g/o/c/i/t/i
+学習者版	10259	別の字になる	fag/o/cit/o	吞ᶠᴳ/o/胞ᶜᴵ/o	树ᶠ/o/引/o	【生】食細胞##偽分解##過細分解 f/a/g/o/c/i/t/o
+学習者版	10260	別の字になる	fag/o/cit/oz/o	吞ᶠᴳ/o/胞ᶜᴵ/症ᴼ/o	树ᶠ/o/引/富ᴼ/o	【生】食作用,食菌作用##偽分解##過細分解 f/a/g/o/c/i/t/oz/o
 学習者版	10307	別の字になる	fajr/o/brigad/an/o	火/o/旅ᴮ/员/o	火/o/旅ᴮ/an/o	消防隊員,消防士,=fajrobrigadisto
 学習者版	10369	別の字になる	fald/c^ar/o	折/车ᶜ̂/o	折/因/o	バギー（折りたたみ式の小型乳母車）
 学習者版	10437	別の字になる	famili/an/o	家ᶠ/员/o	家ᶠ/an/o	家族（の一員）
@@ -775,7 +775,7 @@
 学習者版	11700	取りこぼし(注入は漢字だが素朴置換は引けない)	-form/a	形/a	-form/a	〜形の
 学習者版	11858	別の字になる	fosf/at/a acid/o	磷/盐ᴬ/a 酸/o	磷/被/a 酸/o	【化】リン酸##偽分解(PIV正式分解)
 学習者版	11859	別の字になる	fosf/at/o	磷/盐ᴬ/o	磷/被/o	【化】リン酸塩##偽分解(PIV正式分解)
-学習者版	11860	別の字になる	fosf/at/uri/o	磷/盐ᴬ/尿/o	磷/被/鸟ᵁᴿ/o	【病】リン酸塩尿症##偽分解(PIV正式分解)
+学習者版	11860	別の字になる	fosf/at/uri/o	磷/盐ᴬ/尿ᵁᴿ/o	磷/被/鸟ᵁᴿ/o	【病】リン酸塩尿症##偽分解(PIV正式分解)
 学習者版	11861	別の字になる	fosf/it/a acid/o	磷/盐ᴵ/a 酸/o	磷/受/a 酸/o	【化】亜リン酸##偽分解(PIV正式分解)
 学習者版	11862	別の字になる	fosf/it/o	磷/盐ᴵ/o	磷/受/o	【化】亜リン酸塩##偽分解(PIV正式分解)
 学習者版	11892	別の字になる	fot/o/c^el/o	光ᶠ/o/胞/o	拍/o/胞/o	【理】光電池,=lumelektra c^elo##偽分解
@@ -1777,7 +1777,7 @@
 学習者版	44435	取りこぼし(注入は漢字だが素朴置換は引けない)	veneci/an/o	veneci/员/o	veneci/an/o	{Ｏ}ベネチア人,ベネチア市民
 学習者版	44453	別の字になる	a/bio/genez/o	无ᴬ/生ᴮᴼ/源ᴳ/o	a/生ᴮᴼ/源ᴳ/o	【生】【PIV】(ark. (arkaismo, arkaisme)) Spontana generado; estig
 学習者版	44477	別の字になる	aceton/il/o	aceton/基ᴵ/o	aceton/具/o	【化】【PIV】Radiko de acetono, CH 3 COCH 2 -.##偽分解(PIV正式分解)
-学習者版	44478	別の字になる	aceton/uri/o	aceton/尿/o	aceton/鸟ᵁᴿ/o	【医】【PIV】Enesto de acetono en la urino.##偽分解(PIV正式分解)
+学習者版	44478	別の字になる	aceton/uri/o	aceton/尿ᵁᴿ/o	aceton/鸟ᵁᴿ/o	【医】【PIV】Enesto de acetono en la urino.##偽分解(PIV正式分解)
 学習者版	44479	別の字になる	acid/oz/o	酸/症ᴼ/o	酸/富ᴼ/o	【医】【PIV】Hista acideco, renkontebla en iuj malsanoj, c^efe en
 学習者版	44480	別の字になる	acid/i/metr/o	酸/i/计ᴹ/o	酸/i/米/o	【PIV】= acidometro.##偽分解
 学習者版	44488	別の字になる	aden/it/o	腺ᴬ/炎ᵀ/o	腺ᴬ/受/o	【PIV】Kn (Kolektiva nomo) de la glandaj inflamoj.##偽分解(PIV正式分
@@ -1854,9 +1854,9 @@
 学習者版	45082	別の字になる	an/onim/ec/o	无ᴬ/名ᴼ/性/o	an/名ᴼ/性/o	【PIV】Stato de io, iu anonima: sin kas^i sub anonimeco.##偽分解#
 学習者版	45104	別の字になる	ant/heli/o	反ᴬ/日ᴴᴱ/o	在/气ᴴ/o	【PIV】Optika aperaj^o, difuza bildo de Suno en la kontrau^a d
 学習者版	45114	別の字になる	anti/nomi/a	反ᴬᴺ/律ᴺ/a	反ᴬᴺ/学ᴺ/a	【PIV】Formanta antinomion: antinomiaj konceptoj.##偽分解
-学習者版	45134	別の字になる	antrop/o/fag/o	人ᴬ/o/吞/o	人ᴬ/o/树ᶠ/o	【PIV】Homo, kiu en difinitaj okazoj mang^as la karnon de alia
-学習者版	45135	別の字になる	antrop/o/fag/ism/o	人ᴬ/o/吞/主义/o	人ᴬ/o/树ᶠ/主义/o	【PIV】Tiu aparta kutimo de la antropofagoj: la antropofagismo
-学習者版	45142	別の字になる	an/uri/o	无ᴬ/尿/o	an/鸟ᵁᴿ/o	【医】【PIV】Halto de la urina sekrecio.##偽分解##過細分解 a/n/uri/o
+学習者版	45134	別の字になる	antrop/o/fag/o	人ᴬ/o/吞ᶠᴳ/o	人ᴬ/o/树ᶠ/o	【PIV】Homo, kiu en difinitaj okazoj mang^as la karnon de alia
+学習者版	45135	別の字になる	antrop/o/fag/ism/o	人ᴬ/o/吞ᶠᴳ/主义/o	人ᴬ/o/树ᶠ/主义/o	【PIV】Tiu aparta kutimo de la antropofagoj: la antropofagismo
+学習者版	45142	別の字になる	an/uri/o	无ᴬ/尿ᵁᴿ/o	an/鸟ᵁᴿ/o	【医】【PIV】Halto de la urina sekrecio.##偽分解##過細分解 a/n/uri/o
 学習者版	45148	別の字になる	aort/it/o	主脉/炎ᵀ/o	主脉/受/o	【医】【PIV】Inflamo de la aortaj tunikoj.##偽分解
 学習者版	45169	別の字になる	a/petal/oj	无ᴬ/瓣ᴾ/oj	a/瓣ᴾ/oj	【植】【PIV】Senpetaluloj. Vd dialipetaloj, gamopetaloj.##偽分解
 学習者版	45171	別の字になる	api/ol/o	芹ᴬ/ol/o	芹ᴬ/比/o	【化】【PIV】Etero, dimetoksi-metilendioksi-alilbenzeno, C 12 H 1
@@ -1895,7 +1895,7 @@
 学習者版	45515	別の字になる	au^t/o/mobil/a	车/o/动ᴹᴮ/a	车/o/挂饰/a	【PIV】Rilata al au^tomobilo(j): au^tomobilaj akcesoraj^oj; au
 学習者版	45516	別の字になる	au^t/o/morfi/o	自ᴬ/o/形ᴹᴵ/o	车/o/形ᴹᴵ/o	【数】【PIV】Izomorfio de objekto sur g^in mem.##偽分解##過細分解 a/u^/t
 学習者版	45546	別の字になる	a/vitamin/oz/o	无ᴬ/vitamin/症ᴼ/o	a/vitamin/富ᴼ/o	【PIV】(evi (evitinda)) = senvitaminozo.##偽分解
-学習者版	45562	別の字になる	azot/uri/o	氮ᴬ/尿/o	氮ᴬ/鸟ᵁᴿ/o	【生】【医】【PIV】Kvanto de azotaj ekskreciaj substancoj (ureo, ura
+学習者版	45562	別の字になる	azot/uri/o	氮ᴬ/尿ᵁᴿ/o	氮ᴬ/鸟ᵁᴿ/o	【生】【医】【PIV】Kvanto de azotaj ekskreciaj substancoj (ureo, ura
 学習者版	45570	別の字になる	babord/an/oj	船左/员/oj	船左/an/oj	【PIV】S^ipanoj, kiuj apartenas al la baborda dej^oro.
 学習者版	45573	別の字になる	bac/o	币ᴮ/o	响ᴮ/o	【PIV】Iama germana monero (= 4 krejceroj).
 学習者版	45607	別の字になる	balan/it/o	藤壶/炎ᵀ/o	藤壶/受/o	【医】【PIV】Inflamo de la balana mukozo.##偽分解(PIV正式分解)
@@ -2101,8 +2101,8 @@
 学習者版	48406	別の字になる	glos/it/o	舌ᴳ/炎ᵀ/o	注ᴳ/受/o	【医】【PIV】Inflamo de la lango.##偽分解(PIV正式分解)
 学習者版	48407	別の字になる	glos/o/faring/a	舌ᴳ/o/咽/a	注ᴳ/o/咽/a	【解】【PIV】(N. glossopharyngeus) Nomepiteto de la 9a krania ner
 学習者版	48418	取りこぼし(注入は漢字だが素朴置換は引けない)	glu-glu-glu	胶-胶-胶	glu-glu-glu	【PIV】Onomatopeo por la bleko de meleagro.
-学習者版	48422	別の字になる	gluk/uri/o	糖ᴳᴸ/尿/o	糖ᴳᴸ/鸟ᵁᴿ/o	【医】【PIV】Glukozurio.##偽分解(PIV正式分解)
-学習者版	48427	別の字になる	glukoz/uri/o	糖ᴳ/尿/o	糖ᴳ/鸟ᵁᴿ/o	【医】【PIV】C^eesto au^ kvanto de glukozo en urino, pro perturbo
+学習者版	48422	別の字になる	gluk/uri/o	糖ᴳᴸ/尿ᵁᴿ/o	糖ᴳᴸ/鸟ᵁᴿ/o	【医】【PIV】Glukozurio.##偽分解(PIV正式分解)
+学習者版	48427	別の字になる	glukoz/uri/o	糖ᴳ/尿ᵁᴿ/o	糖ᴳ/鸟ᵁᴿ/o	【医】【PIV】C^eesto au^ kvanto de glukozo en urino, pro perturbo
 学習者版	48432	別の字になる	glutam/at/o	谷氨/盐ᴬ/o	谷氨/被/o	【化】【PIV】Salo de glutamata acido nutraj^industrie k kuirarte 
 学習者版	48433	別の字になる	glutam/in/o	谷氨/in/o	谷氨/女/o	【化】【PIV】Aminacido, CO(NH 2)-CH 2-CH 2-CH(NH 2)-COOH, unu el 
 学習者版	48437	別の字になる	gluten/in/o	面筋/in/o	面筋/女/o	【PIV】(kn (kolektiva nomo)) Proteino trovig^anta en la gluten
@@ -2293,7 +2293,7 @@
 学習者版	51619	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	lute/in/o	lute/in/o	lute/女/o	【化】【PIV】Flava pigmento de luteo.##偽分解(PIV正式分解)
 学習者版	51675	取りこぼし(注入は漢字だが素朴置換は引けない)	makedon/i/an/o	makedon/i/员/o	makedon/i/an/o	【PIV】Civitano de Makedonio 2.
 学習者版	51678	別の字になる	makis/an/o	丛ᴹ/员/o	丛ᴹ/an/o	【PIV】Partizano, aganta en makiso 3.
-学習者版	51682	別の字になる	makro/fag/o	宏ᴹ/吞/o	宏ᴹ/树ᶠ/o	【解】【PIV】C^elo de la imuna sistemo, abunda en la kunigaj hist
+学習者版	51682	別の字になる	makro/fag/o	宏ᴹ/吞ᶠᴳ/o	宏ᴹ/树ᶠ/o	【解】【PIV】C^elo de la imuna sistemo, abunda en la kunigaj hist
 学習者版	51684	別の字になる	makro/metr/a	宏ᴹ/计ᴹ/a	宏ᴹ/米/a	【PIV】= makromova.##偽分解
 学習者版	51806	別の字になる	mastoid/it/o	乳突/炎ᵀ/o	乳突/受/o	【医】【PIV】Inflamo de mastoido(j).##偽分解(PIV正式分解)
 学習者版	51841	別の字になる	mediastin/it/o	纵隔/炎ᵀ/o	纵隔/受/o	【医】【PIV】Inflamo de mediastina konektivo.##偽分解(PIV正式分解)
@@ -2855,7 +2855,7 @@
 学習者版	58772	別の字になる	penta/metilen/glik/ol/o	五ᴾ/亚甲/糖ᴳᴵ/ol/o	五ᴾ/亚甲/糖ᴳᴵ/比/o	【化】【PIV】HO-(CH 2) 5-OH, viskeca, oleeca likvo uzata en brems
 学習者版	58776	別の字になる	en/glit/ig^/i	内/滑/成/i	en/滑/成/i	【PIV】Enig^i facile, kvazau^ nerimarkite: via palato (estas) 
 学習者版	58781	別の字になる	hetero/glob/in/o	异ᴴ/球ᴳ/in/o	异ᴴ/球ᴳ/女/o	【化】【生】【PIV】Heteroproteino, konsistanta el hemo k globino, ki
-学習者版	58783	別の字になる	hemoglobin/uri/o	hemoglobin/尿/o	hemoglobin/鸟ᵁᴿ/o	【医】【PIV】C^eesto de hemo globino en la sangoplasmo au^ resp. 
+学習者版	58783	別の字になる	hemoglobin/uri/o	hemoglobin/尿ᵁᴿ/o	hemoglobin/鸟ᵁᴿ/o	【医】【PIV】C^eesto de hemo globino en la sangoplasmo au^ resp. 
 学習者版	58785	別の字になる	mi/o/glob/in/o	肌/o/球ᴳ/in/o	我/o/球ᴳ/女/o	【化】【生】【PIV】Muskol globino.##偽分解(PIV正式分解)
 学習者版	58786	別の字になる	muskol/glob/in/o	筋/球ᴳ/in/o	筋/球ᴳ/女/o	【PIV】Hetero globino de la striitaj k kora muskoloj, kiu stap
 学習者版	58789	別の字になる	sang/o/glob/in/o	血/o/球ᴳ/in/o	血/o/球ᴳ/女/o	【化】【生】【PIV】Hemo globino 1.##偽分解(PIV正式分解)
@@ -3626,7 +3626,7 @@
 学術版	10139	別の字になる	evangeli/an/o	福音/员/o	福音/an/o	【キ】福音派（信者）
 学術版	10145	別の字になる	event/o-entrepren/o	事ᴱ/o-办ᴱ/o	事ᴱ/o-entrepren/o	イベントビジネス
 学術版	10185	取りこぼし(注入は漢字だが素朴置換は引けない)	e-vort/o	e-词/o	e-vort/o	【Ｅ】副詞（語尾-eを持つ単語）,>>adverbo
-学術版	10260	別の字になる	fagocit/oz/o	吞胞ᶜᴵ/症ᴼ/o	吞胞ᶜᴵ/富ᴼ/o	【生】食作用,食菌作用
+学術版	10260	別の字になる	fagocit/oz/o	吞ᶠᴳ胞ᶜᴵ/症ᴼ/o	吞ᶠᴳ胞ᶜᴵ/富ᴼ/o	【生】食作用,食菌作用
 学術版	10307	別の字になる	fajr/o/brigad/an/o	火/o/旅ᴮ/员/o	火/o/旅ᴮ/an/o	消防隊員,消防士,=fajrobrigadisto
 学術版	10369	別の字になる	fald/c^ar/o	折/车ᶜ̂/o	折/因/o	バギー（折りたたみ式の小型乳母車）
 学術版	10437	別の字になる	famili/an/o	家ᶠ/员/o	家ᶠ/an/o	家族（の一員）

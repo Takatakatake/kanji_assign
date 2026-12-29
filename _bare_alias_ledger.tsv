@@ -17,9 +17,7 @@ om	瘤	339	word-scoped	($s -eq 'om') -and $idx -gt 0 -and ($rest -match 'Tumor|�
 sial	唾	340	word-scoped	($s -eq 'sial') -and ($nseg -ge 3) -and ($rest -match 'saliv')
 citr	柑	341	word-scoped	($s -eq 'citr') -and ($rest -match '【化】')
 tuj	侧柏	342	word-scoped	($s -eq 'tuj') -and (($rest -match '【植】') -or ($w -eq 'tuj/an/o' -or $…
-uri	尿	343	word-scoped	($s -eq 'uri') -and ($idx -gt 0)
 lip	脂	344	word-scoped	($s -eq 'lip') -and ((($idx -eq 0) -and ($nseg -ge 3) -and ($segs[1] -…
-fag	吞	345	word-scoped	($s -eq 'fag') -and $fagEat
 dur	币	353	word-scoped	($s -eq 'dur') -and ($rest -match '銀貨|ドゥーロ')
 metr	米	360	word-scoped	($s -eq 'metr') -and ($rest -match 'メートル（')
 kat	股	362	word-scoped	($s -eq 'kat') -and $idx -eq 0 -and ($rest -match 'latero.*triangul|C\…
