@@ -11,7 +11,6 @@ mes	中	323	word-scoped	($s -eq 'mes') -and $idx -eq 0 -and $nseg -ge 2 -and $se
 himen	膜	330	word-scoped	($s -eq 'himen') -and $idx -eq 0 -and (($segs -contains 'pter') -or ($…
 kastan	栗	331	word-scoped	$s -eq 'kastan'
 cer	角	332	word-scoped	($s -eq 'cer') -and ($segs -contains 'rin')
-ne	新	333	word-scoped	($s -eq 'ne') -and ($idx -eq 0) -and ($segs -contains 'ornit')
 ort	直	335	word-scoped	($s -eq 'ort') -and ($idx -eq 0) -and ($segs -contains 'gnat')
 rink	嘴	336	word-scoped	($s -eq 'rink') -and (($segs -contains 'ornit') -or ($segs -contains '…
 om	瘤	339	word-scoped	($s -eq 'om') -and $idx -gt 0 -and ($rest -match 'Tumor|腫|瘤|Neoplasm')

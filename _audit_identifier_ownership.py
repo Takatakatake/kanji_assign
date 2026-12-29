@@ -45,7 +45,7 @@ KNOWN = set([
     #   無印の航は所有者 aviad(CSV2890・F=30)に戻り、§9 の逆復号が正しく着地する。
     ('uri','尿'), ('fag','吞'), ('dur','币'), ('end','内'),
     ('om','瘤'), ('himen','膜'), ('rink','嘴'), ('cer','角'),
-    ('kat','股'), ('lip','脂'), ('mes','中'), ('ne','新'), ('ort','直'),
+    ('kat','股'), ('lip','脂'), ('mes','中'), ('ort','直'),
     ('po','草'), ('sial','唾'), ('torn','旋'), ('lizin','解'),
 ])
 
@@ -102,6 +102,10 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                     continue
                 owners = disp2root.get(k)
                 if not owners or s in owners:
+                    continue
+                # The initial ne of Neornithes corresponds to neo, retaining the original split.
+                if (ed=='学習者版' and (s,k)==('ne','新ᴺᴱ') and owners=={'neo'}
+                        and (head,kanji)==('ne/ornit/oj','新ᴺᴱ/鸟ᴼ/oj')):
                     continue
                 # The triangle shape belongs to the letter delta in this learner head.
                 if (ed=='学習者版' and (s,k)==('delt','三角') and owners=={'trigon'}

@@ -11892,16 +11892,16 @@ fot/o/album/o⟦拍/o/册ᴬ/o⟧:アルバム,写真帳;写真集
 fotoc^el/o⟦光ᶠ胞/o⟧:【理】光電池,=lumelektra c^elo
 fot/o/ekspozici/o⟦拍/o/展ᴱᴷ/o⟧:写真展
 fotogliptik/o⟦拍玉雕/o⟧:写真彫刻版法
-fotograf/a dens/ec/o⟦照/a 密/性/o⟧:【写】写真濃度
-fotograf/ad/o⟦照/行/o⟧:=fotado（写真撮影）
-fotograf/aj^/o⟦照/物/o⟧:=foto（写真）
-fotograf/a plak/o⟦照/a 板ᴾᴷ/o⟧:【写】写真乾板
-fotograf/art/o⟦照/艺/o⟧:写真撮影技術
-fotograf/i⟦照/i⟧:{Ｂ}［他］写真にとる,撮影する,=foti
-fotograf/il/o⟦照/具/o⟧:=fotilo（写真機）
+fotograf/a dens/ec/o⟦拍记ᴳ/a 密/性/o⟧:【写】写真濃度
+fotograf/ad/o⟦拍记ᴳ/行/o⟧:=fotado（写真撮影）
+fotograf/aj^/o⟦拍记ᴳ/物/o⟧:=foto（写真）
+fotograf/a plak/o⟦拍记ᴳ/a 板ᴾᴷ/o⟧:【写】写真乾板
+fotograf/art/o⟦拍记ᴳ/艺/o⟧:写真撮影技術
+fotograf/i⟦拍记ᴳ/i⟧:{Ｂ}［他］写真にとる,撮影する,=foti
+fotograf/il/o⟦拍记ᴳ/具/o⟧:=fotilo（写真機）
 fotografi/o⟦拍志ᴳ/o⟧:{Ｏ}写真術（撮影・現像・焼付けなど）
-fotograf/ist/o⟦照/家/o⟧:写真家,=fotisto
-fotograf/o⟦照/o⟧:=fotografado,=fotado（写真撮影）
+fotograf/ist/o⟦拍记ᴳ/家/o⟧:写真家,=fotisto
+fotograf/o⟦拍记ᴳ/o⟧:=fotografado,=fotado（写真撮影）
 fotogravur/i⟦拍刻ᴳ/i⟧:［他］【印】写真製版する,グラビア印刷にする
 fotogravur/o⟦拍刻ᴳ/o⟧:【印】写真製版術,写真凹版術,グラビア印刷
 fotokemi/a fum/nebul/o⟦光ᶠ化学/a 烟/雾/o⟧:【環】光化学スモッグ
@@ -14958,15 +14958,15 @@ il/kest/o⟦具/箱/o⟧:道具箱
 il/o⟦具/o⟧:道具,用具,ツール;手段
 il/o/bret/o⟦具/o/板ᴮ/o⟧:【情】ツールバー
 il/program/o⟦具/程/o⟧:【情】ツール,システムソフトウェア
-ilumin/ad/o⟦照ᴵ/行/o⟧:照明;【宗】啓示,>>revelacio
-ilumin/aj^/o⟦照ᴵ/物/o⟧:イルミネーション,電飾
-ilumin/at/o⟦照ᴵ/被/o⟧:【宗】天啓を受けた人;《転》（宗教上の）幻想家
-ilumin/i⟦照ᴵ/i⟧:{Ｏ}［他］照明する,イルミネーションで飾る;【宗】天啓を与える
-ilumin/ig^/i⟦照ᴵ/成/i⟧:［自］照明される;【宗】天啓を受ける;【仏】悟りを開く
-ilumin/ig^/int/o⟦照ᴵ/成/过/o⟧:【仏】悟りを開いた人
-ilumin/ig^/o⟦照ᴵ/成/o⟧:【仏】悟り,開悟
-ilumin/il/o⟦照ᴵ/具/o⟧:照明器具
-ilumin/ism/o⟦照ᴵ/主义/o⟧:【キ】天啓説
+ilumin/ad/o⟦照/行/o⟧:照明;【宗】啓示,>>revelacio
+ilumin/aj^/o⟦照/物/o⟧:イルミネーション,電飾
+ilumin/at/o⟦照/被/o⟧:【宗】天啓を受けた人;《転》（宗教上の）幻想家
+ilumin/i⟦照/i⟧:{Ｏ}［他］照明する,イルミネーションで飾る;【宗】天啓を与える
+ilumin/ig^/i⟦照/成/i⟧:［自］照明される;【宗】天啓を受ける;【仏】悟りを開く
+ilumin/ig^/int/o⟦照/成/过/o⟧:【仏】悟りを開いた人
+ilumin/ig^/o⟦照/成/o⟧:【仏】悟り,開悟
+ilumin/il/o⟦照/具/o⟧:照明器具
+ilumin/ism/o⟦照/主义/o⟧:【キ】天啓説
 ilustr/ad/o⟦图ᴵ/行/o⟧:図解;例解
 ilustr/aj^/o⟦图ᴵ/物/o⟧:挿絵,図,イラスト;例証,例示
 ilustr/i⟦图ᴵ/i⟧:{Ｂ}［他］挿絵を入れる,図解する;（例をあげて）説明する
@@ -47977,8 +47977,8 @@ fosforil/o⟦磷ᶠᴿ基ᴵ/o⟧:【化】【PIV】Radiko trivalenta, O=P:, de 
 fosforil/i⟦磷ᶠᴿ基ᴵ/i⟧:【化】【PIV】(tr (transitiva)) Aldoni fosforilon au^ fosfaton al organika molekulo: mitokondrio k kloroplasto fosforilas ADP al ATP.
 fosforil/ad/o⟦磷ᶠᴿ基ᴵ/行/o⟧:【生】【PIV】Ago fosforili: oksida fosforilado (fare de mitokondrioj); foto fosforilado (fare de kloroplastoj).
 fosgen/o:【化】【PIV】Karbonila diklorido, COCl 2, venena, sufoka gaso.
-fotograf/a⟦照/a⟧:【PIV】Rilata al fotografado: fotografa ateliero, filmo, papero.
-iks/fotograf/aj^/o⟦iks/照/物/o⟧:【PIV】Fotografaj^o de la interno de korpo, precipe de la homa korpo, farita per iks-radioj anst. (anstatau^) lumradioj.
+fotograf/a⟦拍记ᴳ/a⟧:【PIV】Rilata al fotografado: fotografa ateliero, filmo, papero.
+iks/fotograf/aj^/o⟦iks/拍记ᴳ/物/o⟧:【PIV】Fotografaj^o de la interno de korpo, precipe de la homa korpo, farita per iks-radioj anst. (anstatau^) lumradioj.
 fotogrametri/o:【PIV】1 Tekniko por akiri horizontalajn k vertikalajn projekciojn de objektoj el iliaj fotoj. 2 Tekniko por akiri map-desegnojn el fotoj de la koncerna regiono.
 fototerapi/o⟦光ᶠ疗/o⟧:【PIV】Vd (vidu) terapio.
 fototip/o⟦拍型/o⟧:【PIV】Klis^o, sur kiu la koloroj estas anstatau^igitaj per punktoj k linioj, k kiun oni uzas por reprodukti fotografaj^on en gazeto, libro ktp (kaj tiel plu).
@@ -49320,7 +49320,7 @@ iliak/o⟦盆骨/o⟧:【解】【PIV】Koksosto.
 iliak/a⟦盆骨/a⟧:【PIV】Rilata al la iliako au^ najbara al g^i.
 Ilion/o:【PIV】Pranomo de Trojo.
 ilmenit/o:【地質】【PIV】Mineralo el sesangula fera k titana oksido (FeTiO 3), grava fonto de titano: ilmenita sablo.
-ilumin/ist/o⟦照ᴵ/家/o⟧:【PIV】Tiu, kiu profesie iluminas 1 k 2.
+ilumin/ist/o⟦照/家/o⟧:【PIV】Tiu, kiu profesie iluminas 1 k 2.
 iluminaci/o⟦照ᴵᶜ/o⟧:【PIV】Iluminado, iluminaj^o.
 Ilz/o:【PIV】Virina nomo.
 imam/uj/o⟦imam/器/o⟧:【PIV】Regiono regata de imamo.
@@ -52413,7 +52413,7 @@ neologism/em/ul/o⟦新ᴺᴱ话ᴸ主义/倾/者/o⟧:【PIV】Homo, kiu emas u
 neoplasm/o⟦新ᴺᴱ浆/o⟧:【医】【PIV】Malsaneca histo, rezultanta el neoplazio. Vd kancero.
 neoplazi/o⟦新ᴺᴱ生ᴾᴸ/o⟧:【医】【PIV】Formig^o de nova histo per pli-malpli senbrida multoblig^o de nenormalaj c^eloj, kiu kondukas al benigna au^ maligna tumoro: la enkondra histoformig^o estas neoplazio. Vd kancero.
 neopren/o:【化】【PIV】Arta kau^c^uko, polimero -(CH2-CCl=CH-CH2)n-de klor-butadieno, CH 2 =CCl-CH=CH 2.
-neornit/oj⟦新鸟ᴼ/oj⟧:【動】【PIV】Subklaso (Neornithes) de birdoj kun reduktig^inta vosto k parte kunig^intaj fingroj.
+neornit/oj⟦新ᴺᴱ鸟ᴼ/oj⟧:【動】【PIV】Subklaso (Neornithes) de birdoj kun reduktig^inta vosto k parte kunig^intaj fingroj.
 neoten/a⟦幼ᴺ/a⟧:【生】【PIV】Konservanta larvajn au^ junecajn karakterojn, kvankam kapabla sin reprodukti: aksoloto estas neotena formo de la Meksika ambistomo.
 neoten/ec/o⟦幼ᴺ/性/o⟧:【PIV】Eco de neotena vivulo.
 neoti/o⟦鸟巢兰/o⟧:【植】【PIV】G. (Genro) (Neottia el orkidacoj) de 9 sp-oj (specioj) de herboj el mezvarmaj Eu^ropo k Azio.
@@ -58617,7 +58617,7 @@ lim/fost/o⟦界/柱ᶠ/o⟧:【PIV】Fosto, signanta limon de grundo. Vd lims^t
 staj/fost/o⟦索ˢ/柱ᶠ/o⟧:【PIV】Stajita fosto, subtenanta radiotelegrafian antenon.
 start/o/fost/o⟦起/o/柱ᶠ/o⟧:【PIV】Fosto, montranta al vetkurantoj la deiran linion.
 trus/fost/o⟦架ᵀ/柱ᶠ/o⟧:【PIV】Vertikala trabo de c^arpenta truso.
-radi/o/fotograf/o⟦射ᴿ/o/照/o⟧:【PIV】Transsendo de fotografaj^oj, faksimilaj desegnaj^oj, skriboj ktp (kaj tiel plu) pere de elektromagnetaj ondoj.
+radi/o/fotograf/o⟦射ᴿ/o/拍记ᴳ/o⟧:【PIV】Transsendo de fotografaj^oj, faksimilaj desegnaj^oj, skriboj ktp (kaj tiel plu) pere de elektromagnetaj ondoj.
 flagr/o/fotometr/o⟦闪ᶠᴳ/o/光ᶠ计ᴹ/o⟧:【PIV】Speco de fotometro, c^e kiu flagranta lumo estas uzata por mezurado de lumigo.
 c^en/frakci/o⟦链/分ᶠ/o⟧:【数】【PIV】Frakcio, kies denominatoro estas entjero plus frakcio; tiu lasta povas esti kunmetita en la sama maniero ktp (kaj tiel plu).
 distribu/fram/o⟦配/框ᶠ/o⟧:【PIV】Metala framo, c^e kiu la ekstremaj^oj de la eksteraj au^ internaj lineoj de telefoncentralo estas arang^itaj k kiu ebligas lau^bezonajn konektojn.
