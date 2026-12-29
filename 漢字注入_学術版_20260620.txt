@@ -1032,7 +1032,7 @@ al/bord/ig^/i⟦向/岸/成/i⟧:［自］接岸する
 al/bord/ig^/o⟦向/岸/成/o⟧:接岸
 albumen/o⟦乳ᴬ/o⟧:【植】胚乳（はいにゅう）
 albumin/o⟦白蛋白/o⟧:【化】アルブミン
-albuminuri/o⟦白蛋白尿/o⟧:【病】たん白尿症
+albuminuri/o⟦白蛋白尿ᵁᴿ/o⟧:【病】たん白尿症
 album/o⟦册ᴬ/o⟧:{Ｂ}（写真・切手の）アルバム,写生帳,サイン帳;（音楽ＣＤの）アルバム,曲集
 alburn/o⟦白鱼/o⟧:【魚】ブリーク（ヨーロッパ産のコイ科の淡水魚）
 alburn/o⟦白鱼/o⟧:【植】白太（しらた）,辺材
@@ -3060,7 +3060,7 @@ bak/pulvor/o⟦烤/粉ᴾ/o⟧:【料】ふくらし粉,ベーキングパウダ
 bak/sod/o⟦烤/碱ˢ/o⟧:【料】ベーキングソーダ,重曹
 bakteri/a virus/o⟦菌ᴮ/a 毒ⱽᴿ/o⟧:【生】細菌ウイルス,=bakteriofago
 bakteri/o⟦菌ᴮ/o⟧:{Ｂ}【生】バクテリア,細菌
-bakteriofag/o⟦菌ᴮ吞/o⟧:【医】バクテリオファージ,細菌ウイルス,=bakteria viruso
+bakteriofag/o⟦菌ᴮ吞ᶠᴳ/o⟧:【医】バクテリオファージ,細菌ウイルス,=bakteria viruso
 bakteriologi/o⟦菌ᴮ学ᴸᴳ/o⟧:【医】細菌学
 baktri/a kamel/o⟦双驼/a 驼/o⟧:【動】フタコブラクダ,=dug^iba kamelo
 Baktri/o:【史】バクトリア
@@ -10254,10 +10254,10 @@ faeton/o⟦马车ᶠᵀ/o⟧:フェートン（無蓋 の軽四輪馬車）;【�
 fag/ar/o⟦树ᶠ/群/o⟧:ブナ林,=fagejo
 fag/ej/o⟦树ᶠ/所/o⟧:ブナ林,=fagaro
 fag/o⟦树ᶠ/o⟧:{Ｂ}【植】ブナ（属）
-fagocit/ad/o⟦吞胞ᶜᴵ/行/o⟧:【生】食細胞活動
-fagocit/i⟦吞胞ᶜᴵ/i⟧:［他］【生】食菌する,捕食する
-fagocit/o⟦吞胞ᶜᴵ/o⟧:【生】食細胞
-fagocit/oz/o⟦吞胞ᶜᴵ/症ᴼ/o⟧:【生】食作用,食菌作用
+fagocit/ad/o⟦吞ᶠᴳ胞ᶜᴵ/行/o⟧:【生】食細胞活動
+fagocit/i⟦吞ᶠᴳ胞ᶜᴵ/i⟧:［他］【生】食菌する,捕食する
+fagocit/o⟦吞ᶠᴳ胞ᶜᴵ/o⟧:【生】食細胞
+fagocit/oz/o⟦吞ᶠᴳ胞ᶜᴵ/症ᴼ/o⟧:【生】食作用,食菌作用
 fag/o/frukt/o⟦树ᶠ/o/果/o⟧:【果】ブナの実
 fag/o/nuks/o⟦树ᶠ/o/果ᴺ/o⟧:【果】ブナの実
 fagopir/a farun/o⟦麦ᶠ/a 粉/o⟧:【料】蕎麦粉
@@ -11857,7 +11857,7 @@ fos/aj^/o⟦掘/物/o⟧:溝,堀,穴
 fos/ej/o⟦掘/所/o⟧:採掘場
 fosfat/a acid/o⟦磷盐ᴬ/a 酸/o⟧:【化】リン酸
 fosfat/o⟦磷盐ᴬ/o⟧:【化】リン酸塩
-fosfaturi/o⟦磷盐ᴬ尿/o⟧:【病】リン酸塩尿症
+fosfaturi/o⟦磷盐ᴬ尿ᵁᴿ/o⟧:【病】リン酸塩尿症
 fosfit/a acid/o⟦磷盐ᴵ/a 酸/o⟧:【化】亜リン酸
 fosfit/o⟦磷盐ᴵ/o⟧:【化】亜リン酸塩
 fosf/o⟦磷/o⟧:【化】（リンを意味する造語要素）
@@ -14086,7 +14086,7 @@ hekatomb/o:{Ｏ}【史】雄牛百頭のいけにえ;《転》大虐殺
 Hekl/o:【地名】ヘクラ山（アイスランド）
 heksaedr/o⟦六ᴴᴬ面ᴱ/o⟧:【数】六面体,=sesedro
 heksametr/o⟦六ᴴ米/o⟧:{Ｏ}【文】六歩格（の詩）
-hektar/o⟦百亩/o⟧:{Ｂ}【単】ヘクタール,=cent aroj
+hektar/o⟦百ᴴ亩/o⟧:{Ｂ}【単】ヘクタール,=cent aroj
 hekto-⟦百ᴴ⟧:［接頭辞］【学】ヘクト〜（補助単位，＝１００倍）
 hektograf/i⟦百ᴴ记ᴳ/i⟧:［他］【機】こんにゃく版で刷る
 hektograf/o⟦百ᴴ记ᴳ/o⟧:【機】こんにゃく版複写機
@@ -25654,7 +25654,7 @@ mir/ind/e⟦惊/值/e⟧:驚くほど,すばらしく
 mir/infan/o⟦惊/童/o⟧:神童
 mir/labor/o⟦惊/劳/o⟧:驚異のわざ,神業（かみわざ）,すばらしい仕事
 mir/land/o⟦惊/国/o⟧:不思議の国
-mirmekofag/o⟦蚁吞/o⟧:【動】オオアリクイ（大蟻喰）,=formikurso
+mirmekofag/o⟦蚁吞ᶠᴳ/o⟧:【動】オオアリクイ（大蟻喰）,=formikurso
 mirmeleon/o⟦蚁狮/o⟧:【虫】ウスバカゲロウ（薄翅蜻蛉）（属）,>>formikleono
 mir/o⟦惊/o⟧:驚き,驚嘆
 mir/rakont/o⟦惊/述/o⟧:おとぎ話,>>fabelo
@@ -27425,7 +27425,7 @@ ne/util/ig/ebl/a⟦不/益/使/可/a⟧:利用できない,使えない
 ne/uz/ebl/a⟦不/用/可/a⟧:使用できない
 neu^ralgi/o⟦神经ᴺᵁ̆痛ᴬ/o⟧:【病】神経痛,=nervodoloro
 neu^rasteni/o⟦神经ᴺᵁ̆弱ᴬ/o⟧:【病】神経衰弱
-neu^rokirurgi/o⟦神经ᴺᵁ̆外科/o⟧:【医】脳外科
+neu^rokirurgi/o⟦神经ᴺᵁ̆外科i/o⟧:【医】脳外科
 neu^rologi/o⟦神经ᴺᵁ̆学ᴸᴳ/o⟧:神経学,神経内科（学）
 neu^ropter/oj⟦神经ᴺᵁ̆翅/oj⟧:【虫】脈翅類（みゃくしるい）
 neu^roz/a⟦神经ᴺᵁ̆症ᴼ/a⟧:ノイローゼの,神経症の
@@ -45131,15 +45131,15 @@ antrisk/o⟦伞ᴬᴿ/o⟧:【植】【PIV】G. (Genro) (Anthriscus el apiacoj) 
 antrop/o⟦人ᴬ/o⟧:【PIV】Homo.
 antropomorf/oj⟦人ᴬ形ᴹ/oj⟧:【動】【PIV】Grupo de senvostaj, homsimilaj simioj. Vd c^impanzo, gorilo, orangutano.
 antropocentr/a⟦人ᴬ央/a⟧:【PIV】Havanta la homon kiel centron de intereso au^ studo: la antropocentra teorio longatempe regis en astronomio.
-antropofag/o⟦人ᴬ吞/o⟧:【PIV】Homo, kiu en difinitaj okazoj mang^as la karnon de alia homo Vd kanibalo.
-antropofag/ism/o⟦人ᴬ吞/主义/o⟧:【PIV】Tiu aparta kutimo de la antropofagoj: la antropofagismo havas samtempe ekonomiajn k magiajn kau^zojn.
+antropofag/o⟦人ᴬ吞ᶠᴳ/o⟧:【PIV】Homo, kiu en difinitaj okazoj mang^as la karnon de alia homo Vd kanibalo.
+antropofag/ism/o⟦人ᴬ吞ᶠᴳ/主义/o⟧:【PIV】Tiu aparta kutimo de la antropofagoj: la antropofagismo havas samtempe ekonomiajn k magiajn kau^zojn.
 antropomorf/a⟦人ᴬ形ᴹ/a⟧:【PIV】Homaspekta.
 antropomorf/o⟦人ᴬ形ᴹ/o⟧:【PIV】Paleolitika homfiguro.
 anturi/o⟦草ᴬᴺᵀ/o⟧:【植】【PIV】G. (Genro) (Anthurium el arumacoj) de plurjaraj herboj kun simplaj au^ mane kunmetaj folioj, kies petiolo genuforme s^velas c^e la limbo; pli ol 700 sp-oj (specioj) el tropika Ameriko, multaj kultivataj en varmaj forcejoj, kelkaj por la grandaj, ofte helripaj, kor-au^ sag-formaj folioj, aliaj - precipe flamengofloro (A. scherzerianum) - por la kuriozaj k ornamaj infloreskoj havantaj intense rug^ajn spatojn po unu.
 antus/o⟦鸟ᴬᴺ/o⟧:【PIV】= pipio.
 anuitat/o:【PIV】Difinita monsumo, c^iujare pagenda, per kiu s^uldanto iom post iom kvitigas sin je s^uldo k je ties interezoj: la prezo de la domo estas amortizebla en 15 anuitatoj.
 anur/oj:【動】【PIV】Ordo (Anura) de senvostaj amfibioj: bufo, hilo, rano estas anuroj. Vd gimnofionoj, urodeloj.
-anuri/o⟦无ᴬ尿/o⟧:【医】【PIV】Halto de la urina sekrecio.
+anuri/o⟦无ᴬ尿ᵁᴿ/o⟧:【医】【PIV】Halto de la urina sekrecio.
 anzu/o⟦杏ᴬᴺ/o⟧:【植】【PIV】1 Var. (Vari(aj^)o) de abrikotarbo (Prunus armeniaca var. (vari(aj^)o) ansu) el E marborda Azio, malgranda ornama arbo kun rug^a drupo analoga al abrikoto. 2 Frukto de anzuo 1.
 anzu/uj/o⟦杏ᴬᴺ/器/o⟧:【PIV】Anzuo 1.
 anzu/arb/o⟦杏ᴬᴺ/树/o⟧:【PIV】Anzuo 1.
@@ -45292,7 +45292,7 @@ Arkilok/o:【PIV】Helena satiristo de la 7a jc (jarcento) a.K. (antau^ Kristo).
 arkimandrit/o:【キ】【PIV】Estro de monah^ejo en la ortodoksa eklezio.
 arkipter/oj:【動】【PIV】(ark. (arkaismo, arkaisme)) Grupo (eksa ordo Archiptera) de insektoj, kiu ampleksas i.a. (interalie, inter aliaj) la efemerojn, odonatojn, pedikojn, termitojn.
 arkitektur/a⟦建筑ᴬᴿ/a⟧:【PIV】Rilata al la arkitekturo: grandiozo arkitektura.
-arkiteu^t/o⟦鱼ᴬᴿᴷ/o⟧:【動】【PIV】G. (Genro) (Architeuthis) de grandegaj, dekbrakaj cefalopodoj, kies brakoj povas atingi la longon de pluraj metroj. Vd kalmarego.
+arkiteu^t/o⟦鱼ᴬᴷ/o⟧:【動】【PIV】G. (Genro) (Architeuthis) de grandegaj, dekbrakaj cefalopodoj, kies brakoj povas atingi la longon de pluraj metroj. Vd kalmarego.
 arkivolt/o:【建】【PIV】Modluro, ornamanta la konturon de arko.
 arkont/o:【史】【PIV】C^iu el la 9 estraranoj, kiuj regadis Atenon.
 arkosau^r/oj:【動】【PIV】Subklaso (Archosauria) de reptilioj, al kiu apartenas la krokodiluloj k la diversaj dinosau^raj ordoj.
@@ -45559,7 +45559,7 @@ azoik/o:【PIV】(ark. (arkaismo, arkaisme)) 1 = proks. (proksimume) arkeano. 2 
 azoksi/o:【化】【PIV】Radiko-N(O)=N- (en kunmetaj^oj de g^enerala formulo R'-N(O)=N-R''). Vd azoo.
 azol/o⟦羊齿ᴬ/o⟧:【植】【PIV】G. (Genro) (Azolla el azolacoj) de 6 sp-oj (specioj) de tre etaj, flosantaj akvofilikoj el la tropikaj k varmaj regionoj; uzataj kiel verda sterkaj^o en rizkampoj.
 azotemi/o⟦氮ᴬ血ᴱ/o⟧:【生】【医】【PIV】Kvanto de azotaj ekskreciaj substancoj (ureo, uratoj ktp (kaj tiel plu)) en la sango: hiper azotemio.
-azoturi/o⟦氮ᴬ尿/o⟧:【生】【医】【PIV】Kvanto de azotaj ekskreciaj substancoj (ureo, uratoj ktp (kaj tiel plu)) en la urino: hiper azoturio.
+azoturi/o⟦氮ᴬ尿ᵁᴿ/o⟧:【生】【医】【PIV】Kvanto de azotaj ekskreciaj substancoj (ureo, uratoj ktp (kaj tiel plu)) en la urino: hiper azoturio.
 azotobakter/o:【生】【PIV】G. (Genro) (Azotobacter) de aerbezonaj eu^bakterioj, kiuj fiksas la aeran nitrogenon, tre abundaj en la kultivataj grundoj. Vd rizobio.
 AZT:【PIV】Mll de azidotimidino.
 azuleh^/o:【PIV】Kahelo, emajlita k ornamita per bildoj, kiuj origine estis nur bluaj, uzata en Hispanio k Portugalio, precipe por kovri murojn. Vd klinkero.
@@ -47271,7 +47271,7 @@ enteropneu^st/oj:【動】【PIV】Klaso (Enteropneusta) de hemih^orduloj, vermo
 entimem/o:【哲】【PIV】Silogismo, en kiu unu el la premisoj estas subkomprenita.
 entjer/a⟦整ᴱ/a⟧:【PIV】= cifereca.
 entjer/ec/a⟦整ᴱ/性/a⟧:【PIV】= cifereca.
-entolom/o⟦茸ᴱᴺ/o⟧:【植】【PIV】G. (Genro) (Entoloma el entolomacoj) de lamenohavaj ombrelfungoj, sen stipingo k sen ringo, kun roza sporaro; precipe tropika g. (genro) de c^. (c^irkau^) 1000 sp-oj (specioj)
+entolom/o⟦茸ᴱ/o⟧:【植】【PIV】G. (Genro) (Entoloma el entolomacoj) de lamenohavaj ombrelfungoj, sen stipingo k sen ringo, kun roza sporaro; precipe tropika g. (genro) de c^. (c^irkau^) 1000 sp-oj (specioj)
 entomostrak/oj:【動】【PIV】(ark. (arkaismo, arkaisme)) Kn (Kolektiva nomo) (Entomostraca) de pluraj subklasoj de precipe malgrandaj krustacoj. Vd malakostrakoj.
 entre/o:【PIV】Plado dum Eu^ropeca mang^o, antau^metata post la supo au^ la antau^mang^aj^oj, eventuale post fis^aj^o, k antau^ la c^efplado. Vd deserto, almang^aj^oj.
 entrepren/ej/o⟦办ᴱ/所/o⟧:【PIV】Loko, kie funkcias entrepreno.
@@ -47922,7 +47922,7 @@ foliant/o:【PIV】1 Foliego, kiun oni faldas unufoje, por fari kvar presitajn p
 foliklin/o:【生】【PIV】Oestrono.
 foliklit/o⟦囊ᶠ炎ᵀ/o⟧:【医】【PIV】Inflamo de foliklo.
 folikulin/o:【PIV】= oestrono.
-foliot/o⟦茸ᶠᴸ/o⟧:【植】【PIV】G. (Genro) (Pholiota el strofariacoj) de bazidifungoj kun lamenohava, skvama c^apelo k kun skvama k/au^ ringohava stipo; c^. (c^irkau^) 50 sp-oj (specioj), precipe el la mezvarmaj regionoj; multaj sp-oj (specioj) lignolog^aj.
+foliot/o⟦茸ᶠ/o⟧:【植】【PIV】G. (Genro) (Pholiota el strofariacoj) de bazidifungoj kun lamenohava, skvama c^apelo k kun skvama k/au^ ringohava stipo; c^. (c^irkau^) 50 sp-oj (specioj), precipe el la mezvarmaj regionoj; multaj sp-oj (specioj) lignolog^aj.
 folklor/a⟦民俗/a⟧:【PIV】Rilata al folkloro 1, 2: folkloraj studoj, folklora spektaklo; au^ 3 (ne tre serioze pitoreska).
 foment/ad/o⟦敷ᶠ/行/o⟧:【PIV】Kuraca apliko de varmo seka (varma akvobulo, sablosako ks (kaj simile, kaj similaj)) au^ malseka (kataplasmo, kompreso ks (kaj simile, kaj similaj)).
 fond/ad/o⟦建ᶠ/行/o⟧:【PIV】Ag(ad)o de fondanto: la fondo de tiu klubo alportis grandan helpon al nia movado; detempe de la fondado de la tero .
@@ -48419,12 +48419,12 @@ glu-glu-glu⟦胶-胶-胶⟧:【PIV】Onomatopeo por la bleko de meleagro.
 gluk/o⟦糖ᴳᴸ/o⟧:【化】【PIV】Glukozo (en kunmetaj^oj).
 glukemi/o⟦糖ᴳᴸ血ᴱ/o⟧:【生】【医】【PIV】Glukozemio.
 glukoliz/o⟦糖ᴳᴸ解ᴸ/o⟧:【生】【化】【PIV】Malkomponado de glukozo al piruvata acido dum la metabolo. -> glikogenolizo.
-glukuri/o⟦糖ᴳᴸ尿/o⟧:【医】【PIV】Glukozurio.
+glukuri/o⟦糖ᴳᴸ尿ᵁᴿ/o⟧:【医】【PIV】Glukozurio.
 glukagon/o:【生】【PIV】Hormono, sekreciata de la pankreataj insuletoj, hiperglukemiiga, kontrau^efika al insulino.
 glukozamin/o:【化】【PIV】C 6 H 11 O 5-NH 2: n-acetil glukozamino estas monomero de kitino.
 glukozemi/o⟦糖ᴳ血ᴱ/o⟧:【生】【医】【PIV】Kvanto de glukozo en la sango: normala glukozemio varias c^e homo inter 0,90 k 1,10 g/l; reguligo de la glukozemio; hiperglukozemiigaj hormonoj (adrenalino, kortikosterono, tiroksino, glukagono, antau^hipofizaj hormonoj), hipoglukozemiiga hormono (insulino). Sin. (sinonimo) glukemio.
 glukozid/o⟦糖ᴳ子/o⟧:【PIV】Heterozido, kies sakarida parto estas glukozo.
-glukozuri/o⟦糖ᴳ尿/o⟧:【医】【PIV】C^eesto au^ kvanto de glukozo en urino, pro perturbo de la sukera metabolo, ordinare okaze de diabeto. Sin. (sinonimo) glukurio.
+glukozuri/o⟦糖ᴳ尿ᵁᴿ/o⟧:【医】【PIV】C^eesto au^ kvanto de glukozo en urino, pro perturbo de la sukera metabolo, ordinare okaze de diabeto. Sin. (sinonimo) glukurio.
 glum/et/o⟦颖/小/o⟧:【PIV】C^iu el la du brakteoj c^e la bazo de c^iu floro de la spiketo de poacoj: malsupra, supra glumeto. Sin. (sinonimo) glumelo. Vd lodiklo.
 glumel/o:【植】【PIV】Glumeto.
 gluon/o:【理】【PIV】Elementa partiklo, peranta la fortan nuklean forton.
@@ -51679,7 +51679,7 @@ makis/an/o⟦丛ᴹ/员/o⟧:【PIV】Partizano, aganta en makiso 3.
 makram/o:【服】【PIV】Ornama punto el noditaj s^nuroj.
 makro/⟦宏ᴹ/⟧:【PIV】Pref. (Prefikso), montranta: 1 grandegecon au^ grandskalecon: makromolekulo, makrokosmo, makroanalizo, makrofotado. 2【生】【地質】 (precipe ) ion nudokule videblan (makroskopan): makrofau^no, makroorganismo. Vd mikro/.
 makrobiotik/o:【PIV】Azidevena, speciala vivomaniero k dietsistemo, precipe bazita sur legomoj k grenoj, sen kemiaj aldonaj^oj, k klasifikanta nutraj^ojn lau^ la principoj de jino k jango.
-makrofag/o⟦宏ᴹ吞/o⟧:【解】【PIV】C^elo de la imuna sistemo, abunda en la kunigaj histoj: makrofagoj fagocitas bakteriojn k c^elajn rubojn, k prezentas antigenojn al limfocitoj.
+makrofag/o⟦宏ᴹ吞ᶠᴳ/o⟧:【解】【PIV】C^elo de la imuna sistemo, abunda en la kunigaj histoj: makrofagoj fagocitas bakteriojn k c^elajn rubojn, k prezentas antigenojn al limfocitoj.
 makrolid/o:【生】【PIV】(kn (kolektiva nomo)) Antibiotiko, inhibanta la funkciadon de la bakteriaj ribosomoj, uzata i.a. (interalie, inter aliaj) kontrau^ infektaj malsanoj de la spirvojoj.
 makrometr/a⟦宏ᴹ计ᴹ/a⟧:【PIV】= makromova.
 Maks/o:【PIV】Vira nomo: kara Makso! Kiam venos la klimakso? z.
@@ -52098,7 +52098,7 @@ miringit/o⟦鼓膜炎ᵀ/o⟧:【医】【PIV】Inflamo de unu au^ ambau^ mirin
 miringotomi/o⟦鼓膜切ᵀᴹ/o⟧:【医】【PIV】Incizo de miringo.
 miristik/o⟦木ᴹᵀ/o⟧:【植】【PIV】G. (Genro) (Myristica el miristikacoj) de dioikaj arboj kun ledecaj, dau^raj folioj k kun malgrandaj floroj; c^. (c^irkau^) 70 sp-oj (specioj) hejmaj de tropika Azio g^is Au^stralio.
 mirliton/o:【PIV】Infana fluto, konsistanta el kava kano kun, c^e c^iu ekstremo, bau^druc^a au^ papera membrano.
-mirmekofag/ed/oj⟦蚁吞/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Myrmecophagidae) de ksenartroj, al kiu apartenas mirmekofago k tamanduo.
+mirmekofag/ed/oj⟦蚁吞ᶠᴳ/科ᴱ/oj⟧:【動】【PIV】Fam. (Familio) (Myrmecophagidae) de ksenartroj, al kiu apartenas mirmekofago k tamanduo.
 mirmidon/o:【PIV】Ano de helena popolo, kies reg^o estis Peleo.
 mirobolan/o:【植】【PIV】Frukto (myrobolanus) de iuj sp-oj (specioj) de terminalio (precipe Terminalia chebula), uzata por medicino k tanado. -> mirobolan-prunuso.
 miroksil/o⟦木ᴹᴵ/o⟧:【植】【PIV】G. (Genro) (Myroxylon el fabacoj) de 2−3 sp-oj (specioj) de tropik-Amerikaj arboj kun dau^raj folioj plume kunmetaj; M. balsamum estas ekspluatata por ligno (simila al tiu de mahagono) k balzamoj: var. (vari(aj^)o) balsamum (sin. (sinonimo (de latinscienca nomo)) M. toluiferum) liveras la Toluan balzamon, dum var. (vari(aj^)o) pereirae liveras la Peruan balzamon. see balzamarbo.
@@ -55532,7 +55532,7 @@ stroboskopi/o⟦闪ˢ镜ˢᴷi/o⟧:【PIV】Metodo de observado per stroboskopo
 strof/a⟦节ˢᵀ/a⟧:【PIV】Rilata al strofo: strofa strukturo.
 strofant/o⟦木ˢᴼ/o⟧:【植】【PIV】G. (Genro) (Strophantus el apocinacoj) de lignecaj lianoj au^ arbustoj; c^. (c^irkau^) 40 sp-oj (specioj) el la tropika Malnova Mondo, kelkaj pororname kultivataj, pluraj uzataj por veneni sagojn k en medicino pro enhavo de strofantino.
 strofantin/o:【化】【PIV】Kortonika glukozido, ekstraktata el kelkaj sp-oj (specioj) de strofanto (precipe S. gratus, S. kombe k S. sarmentosus).
-strofari/o⟦茸ˢᵀ/o⟧:【植】【PIV】G. (Genro) (Stropharia el strofariacoj) de ombrelfungoj kun ringo k brunvioletaj lamenoj; c^. (c^irkau^) 15 sp-oj (specioj), tre disvastig^intaj. Vd folioto, hifolomo.
+strofari/o⟦茸ˢ/o⟧:【植】【PIV】G. (Genro) (Stropharia el strofariacoj) de ombrelfungoj kun ringo k brunvioletaj lamenoj; c^. (c^irkau^) 15 sp-oj (specioj), tre disvastig^intaj. Vd folioto, hifolomo.
 strom/o:【解】【PIV】1 Fundamenta parto de histo, g^enerale konsistanta el konektivo, kies mas^oj subtenas la c^elojn k aliajn funkciajn elementojn de la koncerna histo. 2【植】 (pp (se paroli pri) fungoj) Densa amaso de vegetaj hifoj, en au^ sur kiu formig^as sporoj.
 stromatolit/o:【地質】【PIV】Kalkopetra konstruaj^o, devenanta el biokemia aktivado de cianobakterioj, konata de antau^kambrio g^is nuno.
 stroncianit/o:【地質】【PIV】Mineralo el ortoromba stroncia karbonato, SrCO 3, fonto de stroncio.
@@ -56972,7 +56972,7 @@ volter/an/ism/o⟦volter/员/主义/o⟧:【PIV】Sprita, ofte supraj^a kritiko 
 volupt/ig/i⟦色ⱽ/使/i⟧:【PIV】Havigi volupton: min voluptigos vice inar' senstrika B.
 volupt/avid/a⟦色ⱽ/贪/a⟧:【PIV】Amanta la volupton: voluptama temperamento; via voluptavida brusto .
 volv/a⟦卷/a⟧:【PIV】Rilata al volvo(j): volva movo, linio.
-volvariel/o⟦茸ⱽᴸ/o⟧:【植】【PIV】G. (Genro) (Volvariella el pluteacoj), tre disvastig^inta, de c^. (c^irkau^) 25 sp-oj (specioj) de ombrelfungoj lamenohavaj, kun stipingo, sen ringo.
+volvariel/o⟦茸ⱽ/o⟧:【植】【PIV】G. (Genro) (Volvariella el pluteacoj), tre disvastig^inta, de c^. (c^irkau^) 25 sp-oj (specioj) de ombrelfungoj lamenohavaj, kun stipingo, sen ringo.
 volvok/o⟦藻ⱽᴸ/o⟧:【植】【動】【PIV】G. (Genro) (Volvox) de dolc^akvaj duflagelaj protozooj klorofilohavaj, kiuj formas grandajn (c^. (c^irkau^) 1 mm (milimetro(j))), globajn koloniojn.
 volvul/o:【医】【PIV】Tordig^o de intesta anso c^irkau^ sia mesentero.
 vom/it/aj^/o⟦吐/受/物/o⟧:【PIV】Tio, kion oni vomis: c^iuj tabloj estas plenaj de vomaj^o k malpuraj^o ; kiel hundo revenas al sia vomitaj^o, tiel malsag^ulo ripetas sian malsag^aj^on .
@@ -62118,7 +62118,7 @@ Meleagr/o:【PIV】Helena vira nomo, i.a. (interalie, inter aliaj) de poeto, pub
 Mentor/o:【PIV】Amiko de Odiseo, kies filon Telemah^o li edukis.
 ##重複語Mesi/an/ism/o:【PIV】Kredo k atendado pri la Mesio.
 met/⟦甲ᴹᴱ/⟧:【化】【PIV】Pref. (Prefikso), montranta 1-karbonan c^enon en la nomoj de hidrokarbonoj.
-micen/o⟦茸ᴹᴺ/o⟧:【植】【PIV】G. (Genro) (Mycena el marasmiacoj) de ombrelfungoj kun bazidiujo g^enerale malgranda, sen ringo k sen stipingo k kun c^apelo duongloba au^ konusa, lau^radie stria; kosmopolita g. (genro) de c^. (c^irkau^) 200 sp-oj (specioj).
+micen/o⟦茸ᴹ/o⟧:【植】【PIV】G. (Genro) (Mycena el marasmiacoj) de ombrelfungoj kun bazidiujo g^enerale malgranda, sen ringo k sen stipingo k kun c^apelo duongloba au^ konusa, lau^radie stria; kosmopolita g. (genro) de c^. (c^irkau^) 200 sp-oj (specioj).
 ##重複語Mic^igan-Lag/o:【PIV】Unu el la kvin grandaj lagoj en N-Usono (87°U, 44°N).
 Mirt/o:【PIV】Helena virina nomo.
 Mistral/o:【PIV】Provencalingva verkisto (F. Mistral, 1830−1914).

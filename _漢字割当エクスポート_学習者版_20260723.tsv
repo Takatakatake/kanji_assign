@@ -1035,7 +1035,7 @@ al/bord/ig^/i	向/岸/成/i	albordig^i	向岸成i
 al/bord/ig^/o	向/岸/成/o	albordig^o	向岸成o
 albumen/o	乳ᴬ/o	albumeno	乳ᴬo
 albumin/o	白蛋白/o	albumino	白蛋白o
-albumin/uri/o	白蛋白/尿/o	albuminurio	白蛋白尿o
+albumin/uri/o	白蛋白/尿ᵁᴿ/o	albuminurio	白蛋白尿ᵁᴿo
 album/o	册ᴬ/o	albumo	册ᴬo
 alburn/o	白鱼/o	alburno	白鱼o
 alburn/o	白鱼/o	alburno	白鱼o
@@ -3063,7 +3063,7 @@ bak/pulvor/o	烤/粉ᴾ/o	bakpulvoro	烤粉ᴾo
 bak/sod/o	烤/碱ˢ/o	baksodo	烤碱ˢo
 bakteri/a virus/o	菌ᴮ/a 毒ⱽᴿ/o	bakteria viruso	菌ᴮa 毒ⱽᴿo
 bakteri/o	菌ᴮ/o	bakterio	菌ᴮo
-bakteri/o/fag/o	菌ᴮ/o/吞/o	bakteriofago	菌ᴮo吞o
+bakteri/o/fag/o	菌ᴮ/o/吞ᶠᴳ/o	bakteriofago	菌ᴮo吞ᶠᴳo
 bakteri/o/logi/o	菌ᴮ/o/学ᴸᴳ/o	bakteriologio	菌ᴮo学ᴸᴳo
 baktri/a kamel/o	双驼/a 驼/o	baktria kamelo	双驼a 驼o
 Baktri/o	Baktri/o	Baktrio	Baktrio
@@ -10257,10 +10257,10 @@ faeton/o	马车ᶠᵀ/o	faetono	马车ᶠᵀo
 fag/ar/o	树ᶠ/群/o	fagaro	树ᶠ群o
 fag/ej/o	树ᶠ/所/o	fagejo	树ᶠ所o
 fag/o	树ᶠ/o	fago	树ᶠo
-fag/o/cit/ad/o	吞/o/胞ᶜᴵ/行/o	fagocitado	吞o胞ᶜᴵ行o
-fag/o/cit/i	吞/o/胞ᶜᴵ/i	fagociti	吞o胞ᶜᴵi
-fag/o/cit/o	吞/o/胞ᶜᴵ/o	fagocito	吞o胞ᶜᴵo
-fag/o/cit/oz/o	吞/o/胞ᶜᴵ/症ᴼ/o	fagocitozo	吞o胞ᶜᴵ症ᴼo
+fag/o/cit/ad/o	吞ᶠᴳ/o/胞ᶜᴵ/行/o	fagocitado	吞ᶠᴳo胞ᶜᴵ行o
+fag/o/cit/i	吞ᶠᴳ/o/胞ᶜᴵ/i	fagociti	吞ᶠᴳo胞ᶜᴵi
+fag/o/cit/o	吞ᶠᴳ/o/胞ᶜᴵ/o	fagocito	吞ᶠᴳo胞ᶜᴵo
+fag/o/cit/oz/o	吞ᶠᴳ/o/胞ᶜᴵ/症ᴼ/o	fagocitozo	吞ᶠᴳo胞ᶜᴵ症ᴼo
 fag/o/frukt/o	树ᶠ/o/果/o	fagofrukto	树ᶠo果o
 fag/o/nuks/o	树ᶠ/o/果ᴺ/o	fagonukso	树ᶠo果ᴺo
 fagopir/a farun/o	麦ᶠ/a 粉/o	fagopira faruno	麦ᶠa 粉o
@@ -11860,7 +11860,7 @@ fos/aj^/o	掘/物/o	fosaj^o	掘物o
 fos/ej/o	掘/所/o	fosejo	掘所o
 fosf/at/a acid/o	磷/盐ᴬ/a 酸/o	fosfata acido	磷盐ᴬa 酸o
 fosf/at/o	磷/盐ᴬ/o	fosfato	磷盐ᴬo
-fosf/at/uri/o	磷/盐ᴬ/尿/o	fosfaturio	磷盐ᴬ尿o
+fosf/at/uri/o	磷/盐ᴬ/尿ᵁᴿ/o	fosfaturio	磷盐ᴬ尿ᵁᴿo
 fosf/it/a acid/o	磷/盐ᴵ/a 酸/o	fosfita acido	磷盐ᴵa 酸o
 fosf/it/o	磷/盐ᴵ/o	fosfito	磷盐ᴵo
 fosf/o	磷/o	fosfo	磷o
@@ -14089,7 +14089,7 @@ hekatomb/o	hekatomb/o	hekatombo	hekatombo
 Hekl/o	Hekl/o	Heklo	Heklo
 heksa/edr/o	六ᴴᴬ/面ᴱ/o	heksaedro	六ᴴᴬ面ᴱo
 heks/a/metr/o	六ᴴ/a/米/o	heksametro	六ᴴa米o
-hektar/o	百亩/o	hektaro	百亩o
+hektar/o	百ᴴ亩/o	hektaro	百ᴴ亩o
 hekto-	百ᴴ	hekto-	百ᴴ
 hekto/graf/i	百ᴴ/记ᴳ/i	hektografi	百ᴴ记ᴳi
 hekto/graf/o	百ᴴ/记ᴳ/o	hektografo	百ᴴ记ᴳo
@@ -25657,7 +25657,7 @@ mir/ind/e	惊/值/e	mirinde	惊值e
 mir/infan/o	惊/童/o	mirinfano	惊童o
 mir/labor/o	惊/劳/o	mirlaboro	惊劳o
 mir/land/o	惊/国/o	mirlando	惊国o
-mirmekofag/o	蚁吞/o	mirmekofago	蚁吞o
+mirmekofag/o	蚁吞ᶠᴳ/o	mirmekofago	蚁吞ᶠᴳo
 mirmeleon/o	蚁狮/o	mirmeleono	蚁狮o
 mir/o	惊/o	miro	惊o
 mir/rakont/o	惊/述/o	mirrakonto	惊述o
@@ -44477,7 +44477,7 @@ acetil/i	acetil/i	acetili	acetili
 acetabul/o	acetabul/o	acetabulo	acetabulo
 aceton/emi/o	aceton/血ᴱ/o	acetonemio	aceton血ᴱo
 aceton/il/o	aceton/基ᴵ/o	acetonilo	aceton基ᴵo
-aceton/uri/o	aceton/尿/o	acetonurio	aceton尿o
+aceton/uri/o	aceton/尿ᵁᴿ/o	acetonurio	aceton尿ᵁᴿo
 acid/oz/o	酸/症ᴼ/o	acidozo	酸症ᴼo
 acid/i/metr/o	酸/i/计ᴹ/o	acidimetro	酸i计ᴹo
 acin/o	acin/o	acino	acino
@@ -45133,15 +45133,15 @@ antrisk/o	伞ᴬᴿ/o	antrisko	伞ᴬᴿo
 antrop/o	人ᴬ/o	antropo	人ᴬo
 antrop/o/morf/oj	人ᴬ/o/形ᴹ/oj	antropomorfoj	人ᴬo形ᴹoj
 antrop/o/centr/a	人ᴬ/o/央/a	antropocentra	人ᴬo央a
-antrop/o/fag/o	人ᴬ/o/吞/o	antropofago	人ᴬo吞o
-antrop/o/fag/ism/o	人ᴬ/o/吞/主义/o	antropofagismo	人ᴬo吞主义o
+antrop/o/fag/o	人ᴬ/o/吞ᶠᴳ/o	antropofago	人ᴬo吞ᶠᴳo
+antrop/o/fag/ism/o	人ᴬ/o/吞ᶠᴳ/主义/o	antropofagismo	人ᴬo吞ᶠᴳ主义o
 antrop/o/morf/a	人ᴬ/o/形ᴹ/a	antropomorfa	人ᴬo形ᴹa
 antrop/o/morf/o	人ᴬ/o/形ᴹ/o	antropomorfo	人ᴬo形ᴹo
 anturi/o	草ᴬᴺᵀ/o	anturio	草ᴬᴺᵀo
 antus/o	鸟ᴬᴺ/o	antuso	鸟ᴬᴺo
 anuitat/o	anuitat/o	anuitato	anuitato
 anur/oj	anur/oj	anuroj	anuroj
-an/uri/o	无ᴬ/尿/o	anurio	无ᴬ尿o
+an/uri/o	无ᴬ/尿ᵁᴿ/o	anurio	无ᴬ尿ᵁᴿo
 anzu/o	杏ᴬᴺ/o	anzuo	杏ᴬᴺo
 anzu/uj/o	杏ᴬᴺ/器/o	anzuujo	杏ᴬᴺ器o
 anzu/arb/o	杏ᴬᴺ/树/o	anzuarbo	杏ᴬᴺ树o
@@ -45294,7 +45294,7 @@ Arkilok/o	Arkilok/o	Arkiloko	Arkiloko
 arkimandrit/o	arkimandrit/o	arkimandrito	arkimandrito
 arki/pter/oj	首ᴬ/翅/oj	arkipteroj	首ᴬ翅oj
 arkitektur/a	建筑ᴬᴿ/a	arkitektura	建筑ᴬᴿa
-arkiteu^t/o	鱼ᴬᴿᴷ/o	arkiteu^to	鱼ᴬᴿᴷo
+arkiteu^t/o	鱼ᴬᴷ/o	arkiteu^to	鱼ᴬᴷo
 arkivolt/o	arkivolt/o	arkivolto	arkivolto
 arkont/o	arkont/o	arkonto	arkonto
 arkosau^r/oj	arkosau^r/oj	arkosau^roj	arkosau^roj
@@ -45561,7 +45561,7 @@ azoik/o	azoik/o	azoiko	azoiko
 azoksi/o	azoksi/o	azoksio	azoksio
 azol/o	羊齿ᴬ/o	azolo	羊齿ᴬo
 azot/emi/o	氮ᴬ/血ᴱ/o	azotemio	氮ᴬ血ᴱo
-azot/uri/o	氮ᴬ/尿/o	azoturio	氮ᴬ尿o
+azot/uri/o	氮ᴬ/尿ᵁᴿ/o	azoturio	氮ᴬ尿ᵁᴿo
 azotobakter/o	azotobakter/o	azotobaktero	azotobaktero
 AZT	AZT	AZT	AZT
 azuleh^/o	azuleh^/o	azuleh^o	azuleh^o
@@ -47272,7 +47272,7 @@ enteropneu^st/oj	enteropneu^st/oj	enteropneu^stoj	enteropneu^stoj
 entimem/o	entimem/o	entimemo	entimemo
 entjer/a	整ᴱ/a	entjera	整ᴱa
 entjer/ec/a	整ᴱ/性/a	entjereca	整ᴱ性a
-entolom/o	茸ᴱᴺ/o	entolomo	茸ᴱᴺo
+entolom/o	茸ᴱ/o	entolomo	茸ᴱo
 entomostrak/oj	entomostrak/oj	entomostrakoj	entomostrakoj
 entre/o	entre/o	entreo	entreo
 entrepren/ej/o	办ᴱ/所/o	entreprenejo	办ᴱ所o
@@ -47923,7 +47923,7 @@ foliant/o	foliant/o	folianto	folianto
 folikl/in/o	囊ᶠ/in/o	foliklino	囊ᶠino
 folikl/it/o	囊ᶠ/炎ᵀ/o	foliklito	囊ᶠ炎ᵀo
 folikulin/o	folikulin/o	folikulino	folikulino
-foliot/o	茸ᶠᴸ/o	folioto	茸ᶠᴸo
+foliot/o	茸ᶠ/o	folioto	茸ᶠo
 folklor/a	民俗/a	folklora	民俗a
 foment/ad/o	敷ᶠ/行/o	fomentado	敷ᶠ行o
 fond/ad/o	建ᶠ/行/o	fondado	建ᶠ行o
@@ -48418,12 +48418,12 @@ glu-glu-glu	胶-胶-胶	glu-glu-glu	胶-胶-胶
 gluk/o	糖ᴳᴸ/o	gluko	糖ᴳᴸo
 gluk/emi/o	糖ᴳᴸ/血ᴱ/o	glukemio	糖ᴳᴸ血ᴱo
 gluk/o/liz/o	糖ᴳᴸ/o/解ᴸ/o	glukolizo	糖ᴳᴸo解ᴸo
-gluk/uri/o	糖ᴳᴸ/尿/o	glukurio	糖ᴳᴸ尿o
+gluk/uri/o	糖ᴳᴸ/尿ᵁᴿ/o	glukurio	糖ᴳᴸ尿ᵁᴿo
 glukagon/o	glukagon/o	glukagono	glukagono
 glukoz/amin/o	糖ᴳ/amin/o	glukozamino	糖ᴳamino
 glukoz/emi/o	糖ᴳ/血ᴱ/o	glukozemio	糖ᴳ血ᴱo
 glukoz/id/o	糖ᴳ/子/o	glukozido	糖ᴳ子o
-glukoz/uri/o	糖ᴳ/尿/o	glukozurio	糖ᴳ尿o
+glukoz/uri/o	糖ᴳ/尿ᵁᴿ/o	glukozurio	糖ᴳ尿ᵁᴿo
 glum/et/o	颖/小/o	glumeto	颖小o
 glumel/o	glumel/o	glumelo	glumelo
 gluon/o	gluon/o	gluono	gluono
@@ -51678,7 +51678,7 @@ makis/an/o	丛ᴹ/员/o	makisano	丛ᴹ员o
 makram/o	makram/o	makramo	makramo
 makro/	宏ᴹ/	makro	宏ᴹ
 makrobiotik/o	makrobiotik/o	makrobiotiko	makrobiotiko
-makro/fag/o	宏ᴹ/吞/o	makrofago	宏ᴹ吞o
+makro/fag/o	宏ᴹ/吞ᶠᴳ/o	makrofago	宏ᴹ吞ᶠᴳo
 makrolid/o	makrolid/o	makrolido	makrolido
 makro/metr/a	宏ᴹ/计ᴹ/a	makrometra	宏ᴹ计ᴹa
 Maks/o	Maks/o	Makso	Makso
@@ -52096,7 +52096,7 @@ miring/it/o	鼓膜/炎ᵀ/o	miringito	鼓膜炎ᵀo
 miring/o/tomi/o	鼓膜/o/切ᵀᴹ/o	miringotomio	鼓膜o切ᵀᴹo
 miristik/o	木ᴹᵀ/o	miristiko	木ᴹᵀo
 mirliton/o	mirliton/o	mirlitono	mirlitono
-mirmekofag/ed/oj	蚁吞/科ᴱ/oj	mirmekofagedoj	蚁吞科ᴱoj
+mirmekofag/ed/oj	蚁吞ᶠᴳ/科ᴱ/oj	mirmekofagedoj	蚁吞ᶠᴳ科ᴱoj
 mirmidon/o	mirmidon/o	mirmidono	mirmidono
 mirobolan/o	mirobolan/o	mirobolano	mirobolano
 miroksil/o	木ᴹᴵ/o	miroksilo	木ᴹᴵo
@@ -55530,7 +55530,7 @@ strobo/skop/i/o	闪ˢ/镜ˢᴷ/i/o	stroboskopio	闪ˢ镜ˢᴷio
 strof/a	节ˢᵀ/a	strofa	节ˢᵀa
 strofant/o	木ˢᴼ/o	strofanto	木ˢᴼo
 strofant/in/o	木ˢᴼ/in/o	strofantino	木ˢᴼino
-strofari/o	茸ˢᵀ/o	strofario	茸ˢᵀo
+strofari/o	茸ˢ/o	strofario	茸ˢo
 strom/o	strom/o	stromo	stromo
 stromatolit/o	stromatolit/o	stromatolito	stromatolito
 stroncianit/o	stroncianit/o	stroncianito	stroncianito
@@ -56970,7 +56970,7 @@ volter/an/ism/o	volter/员/主义/o	volteranismo	volter员主义o
 volupt/ig/i	色ⱽ/使/i	voluptigi	色ⱽ使i
 volupt/avid/a	色ⱽ/贪/a	voluptavida	色ⱽ贪a
 volv/a	卷/a	volva	卷a
-volvariel/o	茸ⱽᴸ/o	volvarielo	茸ⱽᴸo
+volvariel/o	茸ⱽ/o	volvarielo	茸ⱽo
 volvok/o	藻ⱽᴸ/o	volvoko	藻ⱽᴸo
 volvul/o	volvul/o	volvulo	volvulo
 vom/it/aj^/o	吐/受/物/o	vomitaj^o	吐受物o
@@ -58745,7 +58745,7 @@ vost/o/glit/ad/o	尾/o/滑/行/o	vostoglitado	尾o滑行o
 cel/glob/o	标/球ᴳ/o	celglobo	标球ᴳo
 hetero/glob/in/o	异ᴴ/球ᴳ/in/o	heteroglobino	异ᴴ球ᴳino
 hemoglobin/emi/o	hemoglobin/血ᴱ/o	hemoglobinemio	hemoglobin血ᴱo
-hemoglobin/uri/o	hemoglobin/尿/o	hemoglobinurio	hemoglobin尿o
+hemoglobin/uri/o	hemoglobin/尿ᵁᴿ/o	hemoglobinurio	hemoglobin尿ᵁᴿo
 mam/glob/oj	乳ᴹ/球ᴳ/oj	mamgloboj	乳ᴹ球ᴳoj
 mi/o/glob/in/o	肌/o/球ᴳ/in/o	mioglobino	肌o球ᴳino
 muskol/glob/in/o	筋/球ᴳ/in/o	muskolglobino	筋球ᴳino
@@ -61989,7 +61989,7 @@ Marki/o	Marki/o	Markio	Markio
 Meleagr/o	Meleagr/o	Meleagro	Meleagro
 Mentor/o	Mentor/o	Mentoro	Mentoro
 met/	甲ᴹᴱ/	met	甲ᴹᴱ
-micen/o	茸ᴹᴺ/o	miceno	茸ᴹᴺo
+micen/o	茸ᴹ/o	miceno	茸ᴹo
 Mirt/o	Mirt/o	Mirto	Mirto
 Mistral/o	Mistral/o	Mistralo	Mistralo
 moloh^/o	龙ᴹᴴ̂/o	moloh^o	龙ᴹᴴ̂o

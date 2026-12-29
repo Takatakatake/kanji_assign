@@ -1796,7 +1796,7 @@ content	festival	庆
 content	fiask	败
 content	filatel	集邮
 content	fili	支
-content	filozofi	哲
+content	filozofi	哲i
 content	filtr	滤
 content	firma	商
 content	fon	底
@@ -2408,7 +2408,7 @@ content	katalog	录
 content	kategori	类
 content	kaz	例
 content	kern	核
-content	kirurgi	外科
+content	kirurgi	外科i
 content	klimat	气候
 content	koket	媚
 content	kolegi	院
@@ -2503,7 +2503,7 @@ content	gudr	焦油
 content	gvardi	卫
 content	hangar	棚库
 content	heĝ	篱
-content	hektar	百亩
+content	hektar	百ᴴ亩
 content	impet	突
 content	impuls	冲
 content	insid	陷
@@ -3865,7 +3865,7 @@ pejvo	matrikul	籍
 pejvo	miria	万
 pejvo	notari	公证
 pejvo	kremaci	火葬
-pejvo	anatomi	剖
+pejvo	anatomi	剖i
 pejvo	amalgam	汞齐
 pejvo	klitor	阴蒂
 pejvo	efluv	辉
@@ -4562,7 +4562,7 @@ content	frok	袍
 content	retort	锅
 content	blaz	泡
 content	konjunktiv	结膜
-content	pedagogi	教
+content	pedagogi	教ᴾi
 content	aort	主脉
 content	elize	福
 content	kupel	炼
@@ -5089,7 +5089,7 @@ content	stomi	漏
 content	kolimat	准直
 content	polem	战
 content	propil	丙
-content	demagogi	煽动
+content	demagogi	煽动i
 content	iktiosau^r	鱼ᴵᴷ龙
 content	investitur	任
 content	pumik	浮石
@@ -5212,7 +5212,7 @@ content	kompozit	菊
 content	neritik	浅海
 content	konklav	秘会
 content	fag^	吞
-content	homoteti	位似
+content	homoteti	位似i
 content	drapir	帷
 content	dromedar	单峰驼
 content	hidatid	包虫
@@ -5516,7 +5516,7 @@ content	robot	机器人
 content	kokcidi	球虫
 content	korm	茎叶体
 content	cejan	蓝菊
-content	homotopi	同伦
+content	homotopi	同伦i
 content	diospir	柿
 content	reprezali	报复
 content	tranc^e	沟
@@ -6228,7 +6228,7 @@ content	polikromi	多ᴾ色ᴷᴵ
 content	kolofon	松香
 content	siest	午睡
 content	besti	兽
-content	difeomorfi	微分同胚
+content	difeomorfi	微分同胚i
 content	pjel	肾盆
 content	hipokondri	疑病
 content	era	代
@@ -6521,7 +6521,7 @@ pejvo	rinocer	犀
 piv	filostom	蝠
 piv	vespertilion	蝠
 piv	dazipod	兽
-pejvo	mirmekofag	蚁吞
+pejvo	mirmekofag	蚁吞ᶠᴳ
 piv	falanger	袋
 pejvo	lutr	兽
 piv	viver	兽
@@ -8358,7 +8358,7 @@ piv	aktinometr	射ᴬ计ᴹ
 piv	aktinoterapi	射ᴬ疗
 piv	akus^ologi	产ᴬ学ᴸᴳ
 piv	albugineit	白膜炎ᵀ
-piv	albuminuri	白蛋白尿
+piv	albuminuri	白蛋白尿ᵁᴿ
 piv	algiolog	痛ᴬ学家
 piv	algiologi	痛ᴬ学ᴸᴳ
 piv	algolog	藻学家
@@ -8418,7 +8418,7 @@ piv	antropologi	人ᴬ学ᴸᴳ
 piv	antropometri	人ᴬ计ᴹᵀ
 piv	antropomorf	人ᴬ形ᴹ
 piv	antropomorfism	人ᴬ形ᴹ主义
-piv	anuri	无ᴬ尿
+piv	anuri	无ᴬ尿ᵁᴿ
 piv	aortit	主脉炎ᵀ
 piv	apendicektomi	虫垂除ᴱᴷ
 piv	apendicit	虫垂炎ᵀ
@@ -8465,9 +8465,9 @@ piv	au^tografi	自ᴬ志ᴳ
 piv	au^tokrati	专制
 piv	au^toliz	自ᴬ解ᴸ
 piv	azotemi	氮ᴬ血ᴱ
-piv	azoturi	氮ᴬ尿
+piv	azoturi	氮ᴬ尿ᵁᴿ
 piv	baktericid	菌ᴮᴬ杀
-piv	bakteriofag	菌ᴮ吞
+piv	bakteriofag	菌ᴮ吞ᶠᴳ
 piv	bakteriofag^	菌ᴮ吞ᶠ
 piv	bakteriolog	菌ᴮ学家
 piv	bakteriologi	菌ᴮ学ᴸᴳ
@@ -8631,7 +8631,7 @@ piv	elektrolit	电解ᴸᵀ
 piv	elektrometr	电计ᴹ
 piv	elektroskop	电镜ˢᴷ
 piv	elektrotip	电型
-piv	elektrotipi	电型
+piv	elektrotipi	电型i
 piv	elektrovalent	电价ⱽ
 piv	emboloz	栓ᴱ症ᴼ
 piv	embrifit	胚植ᶠ
@@ -8740,7 +8740,7 @@ piv	fonoskop	声ᶠᴼ镜ˢᴷ
 piv	formiat	蚁盐ᴬ
 piv	formiil	蚁基ᴵ
 piv	fosfatemi	磷盐ᴬ血ᴱ
-piv	fosfaturi	磷盐ᴬ尿
+piv	fosfaturi	磷盐ᴬ尿ᵁᴿ
 piv	fosfid	磷化ᴵᴰ
 piv	fotoc^el	光ᶠ胞
 piv	fotogliptik	拍玉雕
@@ -8756,7 +8756,7 @@ piv	fotostat	拍态
 piv	fototelegraf	拍远记ᴳ
 piv	fototerapi	光ᶠ疗
 piv	fototip	拍型
-piv	fototipi	拍型
+piv	fototipi	拍型i
 piv	fototropism	光ᶠ向ᵀ主义
 piv	frekvencometr	频计ᴹ
 piv	fridoterapi	冷ᶠ疗
@@ -8830,8 +8830,8 @@ piv	glosit	舌ᴳ炎ᵀ
 piv	glosofaring	舌ᴳ咽
 piv	glukemi	糖ᴳᴸ血ᴱ
 piv	glukozemi	糖ᴳ血ᴱ
-piv	glukozuri	糖ᴳ尿
-piv	glukuri	糖ᴳᴸ尿
+piv	glukozuri	糖ᴳ尿ᵁᴿ
+piv	glukuri	糖ᴳᴸ尿ᵁᴿ
 piv	glutamat	谷氨盐ᴬ
 piv	goniometri	角ᴳ计ᴹᵀ
 piv	gonokokemi	淋菌血ᴱ
@@ -9157,7 +9157,7 @@ piv	magnetostring	磁勒ˢ
 piv	magnolifit	木ᴹᴳ植ᶠ
 piv	magnoliofit	木ᴹᴳ植ᶠ
 piv	makrocefal	宏ᴹ头ᶜ
-piv	makrofag	宏ᴹ吞
+piv	makrofag	宏ᴹ吞ᶠᴳ
 piv	makrokosm	宏ᴹ宇
 piv	makrometr	宏ᴹ计ᴹ
 piv	makropod	宏ᴹ足ᴾᴼ
@@ -9292,7 +9292,7 @@ piv	neoplazi	新ᴺᴱ生ᴾᴸ
 piv	nervologi	神经学ᴸᴳ
 piv	neu^ralgi	神经ᴺᵁ̆痛ᴬ
 piv	neu^rasteni	神经ᴺᵁ̆弱ᴬ
-piv	neu^rokirurgi	神经ᴺᵁ̆外科
+piv	neu^rokirurgi	神经ᴺᵁ̆外科i
 piv	neu^rolog	神经ᴺᵁ̆学家
 piv	neu^rologi	神经ᴺᵁ̆学ᴸᴳ
 piv	neu^rom	神经ᴺᵁ̆瘤
@@ -9843,7 +9843,7 @@ piv	angiit	脉ᴬᴺ炎ᵀ
 piv	anonim	无ᴬ名ᴼ
 piv	antipod	反ᴬᴺ足ᴾᴼ
 piv	antiseps	反ᴬᴺ腐ˢ
-piv	antropofag	人ᴬ吞
+piv	antropofag	人ᴬ吞ᶠᴳ
 piv	apati	无ᴬ情
 piv	apod	无ᴬ足ᴾᴼ
 piv	arkeopterig	古ᴬᴼ翅ᴾᴳ
@@ -9876,7 +9876,7 @@ piv	enterit	肠ᴱ炎ᵀ
 piv	epigraf	表ᴱ记ᴳ
 piv	epigrafik	表ᴱ记ᴳ学ᴵ
 piv	epigram	表ᴱ字ᴳᴹ
-piv	fagocit	吞胞ᶜᴵ
+piv	fagocit	吞ᶠᴳ胞ᶜᴵ
 piv	ferat	铁盐ᴬ
 piv	fizioterapi	物理ᶠᴵ疗
 piv	fosfat	磷盐ᴬ

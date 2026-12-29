@@ -207,6 +207,18 @@ foreach($r in $history){
 }
 if($applied -ne $renumber.Count){throw 'Missing approved active owner'}
 $out=$history
+# Only six suffixes were shortened in this release. Preserve all other active owners.
+$shortWave=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_fag29_20261229.json') | ConvertFrom-Json
+$shortened=0
+foreach($change in $shortWave.changes){
+  if($change.root -cnotin $shortWave.identifier_only_roots){continue}
+  $owner=@($out | Where-Object {$_.root -ceq $change.root})
+  if($owner.Count -ne 1 -or $owner[0].k -cne $change.new_k -or $owner[0].id -cnotin @($change.old_row.id,$change.new_id)){ throw "Recheck owner: $($change.root)" }
+  if(@($out | Where-Object { $_.k -ceq $change.new_k -and $_.id -ceq $change.new_id -and $_.root -cne $change.root }).Count){ throw "Occupied identifier: $($change.root)" }
+  $owner[0].id=$change.new_id
+  $shortened++
+}
+if($shortened -ne 6){throw 'Unexpected shortening scope'}
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){

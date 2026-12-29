@@ -324,7 +324,7 @@ kuri疗	kuriterapi	語根表
 人	hom	語根表	
 人ᴬ	antrop	語根表	
 人ᴬ似ᴼ	antropoid	語根表	
-人ᴬ吞	antropofag	語根表	
+人ᴬ吞ᶠᴳ	antropofag	語根表	
 人ᴬ央	antropocentr	語根表	
 人ᴬ学ᴸᴳ	antropologi	語根表	
 人ᴬ学家	antropolog	語根表	
@@ -490,7 +490,7 @@ kuri疗	kuriterapi	語根表
 位ᴸ	lokaliz	語根表	
 位ᴾ	pozici	語根表	
 位似	homotet	語根表	
-位似ᴴᴵ	homoteti	語根表	
+位似i	homoteti	語根表	
 低	bas	語根表	
 低ᴰ	depresi	語根表	
 低音	bordun	語根表	
@@ -1147,7 +1147,7 @@ kuri疗	kuriterapi	語根表
 剑ˢ	spad	語根表	
 剑ᴿ	rapir	語根表	
 剖	anatom	語根表	
-剖ᴬᴵ	anatomi	語根表	
+剖i	anatomi	語根表	
 剧	teatr	語根表	
 剧ˢ	skec^	語根表	
 剧ᴰ	dram	語根表	
@@ -1666,7 +1666,7 @@ kuri疗	kuriterapi	語根表
 同ᴴ色ᴷᴵ	homokromi	語根表	
 同ᴵ	ident	語根表	
 同伦	homotop	語根表	
-同伦ᴴᴵ	homotopi	語根表	
+同伦i	homotopi	語根表	
 同位素	izotop	語根表	
 同声	unison	語根表	
 同性	gej	語根表	
@@ -1710,12 +1710,11 @@ kuri疗	kuriterapi	語根表
 君主ᴹᴵ	monarki	語根表	
 君主ᴹᴼ	monarh^i	語根表	
 吝	avar	語根表	
-吞	fag	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-吞	glut	語根表	曖昧(候補複数)
+吞	glut	語根表	
 吞ᴵ	ingest	語根表	
 吞ᶠ	fag^	語根表	
 吞ᶠᴳ	fag	同綴異義台帳(sep)	
-吞胞ᶜᴵ	fagocit	語根表	
+吞ᶠᴳ胞ᶜᴵ	fagocit	語根表	
 吠	boj	語根表	
 否	negativ	語根表	
 否ᴰ	dement	語根表	
@@ -1817,7 +1816,7 @@ kuri疗	kuriterapi	語根表
 哑铃	halter	語根表	
 哭	plor	語根表	
 哲	filozof	語根表	
-哲ᶠᴵ	filozofi	語根表	
+哲i	filozofi	語根表	
 哼	ronk	語根表	
 哼ᴳ	grunt	語根表	
 唇	lip	語根表	
@@ -2242,8 +2241,8 @@ kuri疗	kuriterapi	語根表
 外差	heterodin	語根表	
 外推	ekstrapol	語根表	
 外科	kirurg	語根表	
+外科i	kirurgi	語根表	
 外科ᴴ̂	h^irurg	語根表	
-外科ᴷᴵ	kirurgi	語根表	
 外阴	vulv	語根表	
 外阴炎ᵀ	vulvit	語根表	
 多	mult	語根表	
@@ -2486,7 +2485,7 @@ kuri疗	kuriterapi	語根表
 完	perfekt	語根表	
 宏	grandioz	語根表	
 宏ᴹ	makro	語根表	
-宏ᴹ吞	makrofag	語根表	
+宏ᴹ吞ᶠᴳ	makrofag	語根表	
 宏ᴹ头ᶜ	makrocefal	語根表	
 宏ᴹ宇	makrokosm	語根表	
 宏ᴹ计ᴹ	makrometr	語根表	
@@ -2672,15 +2671,15 @@ kuri疗	kuriterapi	語根表
 尾	vost	語根表	
 尾ᴱ	empen	語根表	
 尾ᴷ	kulas	語根表	
-尿	uri	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-尿	urin	語根表	曖昧(候補複数)
+尿	urin	語根表	
 尿ᴾ	pis	語根表	
 尿ᵁᴼ	uro	語根表	
 尿ᵁᴼ学ᴸᴳ	urologi	語根表	
 尿ᵁᴼ学家	urolog	語根表	
 尿ᵁᴼ志ᴳ	urografi	語根表	
 尿ᵁᴼ生ᴳᴿ	urogener	語根表	
-尿ᵁᴿ	ur	同綴異義台帳(sep)	
+尿ᵁᴿ	ur	同綴異義台帳(sep)	曖昧(候補複数)
+尿ᵁᴿ	uri	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 尿ᵁᴿ生ᴳᴿ	urgener	語根表	
 尿学ᴸᴳ	urinologi	語根表	
 尿素	ure	語根表	
@@ -3084,7 +3083,7 @@ kuri疗	kuriterapi	語根表
 微ᴺ	nuanc	語根表	
 微信受	mikrokredit	語根表	
 微分同胚	difeomorf	語根表	
-微分同胚ᴰᴵ	difeomorfi	語根表	
+微分同胚i	difeomorfi	語根表	
 微切ᵀᴼ	mikrotom	語根表	
 微动	mikromov	語根表	
 微器ᴼ主义	mikroorganism	語根表	
@@ -3450,7 +3449,7 @@ kuri疗	kuriterapi	語根表
 拍刻ᴳ	fotogravur	語根表	
 拍卖	au^kci	語根表	
 拍型	fototip	語根表	
-拍型ᶠᴵ	fototipi	語根表	
+拍型i	fototipi	語根表	
 拍志ᴳ	fotografi	語根表	
 拍态	fotostat	語根表	
 拍手	aplau^d	語根表	
@@ -3663,7 +3662,7 @@ kuri疗	kuriterapi	語根表
 教	instru	語根表	
 教ᴰ	didaktik	語根表	
 教ᴾ	pedagog	語根表	
-教ᴾᴵ	pedagogi	語根表	
+教ᴾi	pedagogi	語根表	
 教ᶜ	civiliz	語根表	
 教义	doktrin	語根表	
 教会	eklezi	語根表	
@@ -3810,7 +3809,7 @@ kuri疗	kuriterapi	語根表
 无ᴬ名ᴼ	anonim	語根表	
 无ᴬ声ᶠᴼ	afoni	語根表	
 无ᴬ字ᴬ	analfabet	語根表	
-无ᴬ尿	anuri	語根表	
+无ᴬ尿ᵁᴿ	anuri	語根表	
 无ᴬ张	atoni	語根表	
 无ᴬ形ᴹ	amorf	語根表	
 无ᴬ志ᴳ	agrafi	語根表	
@@ -4889,7 +4888,7 @@ kuri疗	kuriterapi	語根表
 氨硫盐ᴬ	sulfamat	語根表	
 氮	nitr	語根表	
 氮ᴬ	azot	語根表	
-氮ᴬ尿	azoturi	語根表	
+氮ᴬ尿ᵁᴿ	azoturi	語根表	
 氮ᴬ血ᴱ	azotemi	語根表	
 氮化ᴵᴰ	nitrid	語根表	
 氮生ᴳ	nitrogen	語根表	
@@ -5475,7 +5474,7 @@ kuri疗	kuriterapi	語根表
 煮ᶠ	frikas	語根表	
 煮牛	gulas^	語根表	
 煽动	demagog	語根表	
-煽动ᴰᴵ	demagogi	語根表	
+煽动i	demagogi	語根表	
 熊	urs	語根表	
 熊猫	pand	語根表	
 熏	bukan	語根表	
@@ -5874,7 +5873,7 @@ kuri疗	kuriterapi	語根表
 电传	teleks	語根表	
 电力ᴰᴵ主义	elektrodinamism	語根表	
 电型	elektrotip	語根表	
-电型ᴱᴵ	elektrotipi	語根表	
+电型i	elektrotipi	語根表	
 电声ᶠᴼ	elektrofon	語根表	
 电子ᴼ	elektron	語根表	
 电感	induktanc	語根表	
@@ -5998,13 +5997,14 @@ kuri疗	kuriterapi	語根表
 白菜	pecaj	語根表	
 白蚁	termit	語根表	
 白蛋白	albumin	語根表	
-白蛋白尿	albuminuri	語根表	
+白蛋白尿ᵁᴿ	albuminuri	語根表	
 白袍	alb	語根表	
 白金	platen	語根表	
 白金盐ᴬ	platenat	語根表	
 白鱼	alburn	語根表	
 百	cent	語根表	
 百ᴴ	hekto	語根表	
+百ᴴ亩	hektar	語根表	
 百ᴴ克	hektogram	語根表	
 百ᴴ升	hektolitr	語根表	
 百ᴴ米	hektometr	語根表	
@@ -6013,7 +6013,6 @@ kuri疗	kuriterapi	語根表
 百万	milion	語根表	
 百万ᴹᴳ	mega	語根表	
 百万ᴹᴳ瓦ⱽ	megavat	語根表	
-百亩	hektar	語根表	
 百叶	centifoli	語根表	
 百叶窗	s^utr	語根表	
 百合	lili	語根表	
@@ -6326,7 +6325,7 @@ kuri疗	kuriterapi	語根表
 磷光	fosforesk	語根表	
 磷化ᴵᴰ	fosfid	語根表	
 磷盐ᴬ	fosfat	語根表	
-磷盐ᴬ尿	fosfaturi	語根表	
+磷盐ᴬ尿ᵁᴿ	fosfaturi	語根表	
 磷盐ᴬ血ᴱ	fosfatemi	語根表	
 磷盐ᴵ	fosfit	語根表	
 磷虾	eu^fau^zi	語根表	
@@ -6371,7 +6370,7 @@ kuri疗	kuriterapi	語根表
 神经	nerv	語根表	
 神经ᴺᵁ̆	neu^r	語根表	
 神经ᴺᵁ̆向ᵀ	neu^rotrop	語根表	
-神经ᴺᵁ̆外科	neu^rokirurgi	語根表	
+神经ᴺᵁ̆外科i	neu^rokirurgi	語根表	
 神经ᴺᵁ̆学ᴸᴳ	neu^rologi	語根表	
 神经ᴺᵁ̆学家	neu^rolog	語根表	
 神经ᴺᵁ̆弱ᴬ	neu^rasteni	語根表	
@@ -6723,13 +6722,13 @@ kuri疗	kuriterapi	語根表
 糖ᴳ	glukoz	語根表	
 糖ᴳᴵ	glik	語根表	
 糖ᴳᴸ	gluk	語根表	
-糖ᴳᴸ尿	glukuri	語根表	
+糖ᴳᴸ尿ᵁᴿ	glukuri	語根表	
 糖ᴳᴸ源ᴳ	glukogenez	語根表	
 糖ᴳᴸ血ᴱ	glukemi	語根表	
 糖ᴳᴸ解ᴸ	glukoliz	語根表	
 糖ᴳᶜ	glucid	語根表	
 糖ᴳ子	glukozid	語根表	
-糖ᴳ尿	glukozuri	語根表	
+糖ᴳ尿ᵁᴿ	glukozuri	語根表	
 糖ᴳ血ᴱ	glukozemi	語根表	
 糖ᴷ	konfit	語根表	
 糖ᴷᴰ	kand	語根表	
@@ -7661,14 +7660,14 @@ kuri疗	kuriterapi	語根表
 茶ᴷ	kameli	語根表	
 茶ᴹ	mate	語根表	
 茸	agarik	語根表	
+茸ˢ	strofari	語根表	
 茸ˢ̂	s^itak	語根表	
-茸ˢᵀ	strofari	語根表	
 茸ᴬ	astre	語根表	
 茸ᴬᴹ	amanit	語根表	
 茸ᴬᴿ	armilari	語根表	
 茸ᴮ	bolet	語根表	
 茸ᴮⱽ	boviste	語根表	
-茸ᴱᴺ	entolom	語根表	
+茸ᴱ	entolom	語根表	
 茸ᴳ	geastr	語根表	
 茸ᴳᴿ	giromitr	語根表	
 茸ᴴ	hidn	語根表	
@@ -7691,10 +7690,10 @@ kuri疗	kuriterapi	語根表
 茸ᴸᴷ	likoperd	語根表	
 茸ᴸᴾ	lepiot	語根表	
 茸ᴸᴿ	laktari	語根表	
+茸ᴹ	micen	語根表	
 茸ᴹˢ	marasmi	語根表	
 茸ᴹᴷ	morkel	語根表	
 茸ᴹᴸ	meruli	語根表	
-茸ᴹᴺ	micen	語根表	
 茸ᴾ	peziz	語根表	
 茸ᴾᴷ	paksil	語根表	
 茸ᴾᴸ	plute	語根表	
@@ -7705,9 +7704,9 @@ kuri疗	kuriterapi	語根表
 茸ᵀᴷ	trikolom	語根表	
 茸ᵀᴹ	tremel	語根表	
 茸ᶜ̂	c^ampinjon	語根表	
-茸ᶠᴸ	foliot	語根表	
+茸ᶠ	foliot	語根表	
 茸ᶠᵀ	fistulin	語根表	
-茸ⱽᴸ	volvariel	語根表	
+茸ⱽ	volvariel	語根表	
 草	herb	語根表	曖昧(候補複数)
 草	po	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 草ˢ	skiz	語根表	
@@ -8171,8 +8170,8 @@ kuri疗	kuriterapi	語根表
 菌ᴮᴿ	botrit	語根表	
 菌ᴮᵀ	botul	語根表	
 菌ᴮᶜ	bacil	語根表	
-菌ᴮ吞	bakteriofag	語根表	
 菌ᴮ吞ᶠ	bakteriofag^	語根表	
+菌ᴮ吞ᶠᴳ	bakteriofag	語根表	
 菌ᴮ学ᴸᴳ	bakteriologi	語根表	
 菌ᴮ学家	bakteriolog	語根表	
 菌ᴱ	eci	語根表	
@@ -8454,7 +8453,7 @@ kuri疗	kuriterapi	語根表
 蚀变	alteraci	語根表	
 蚁	form	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
 蚁	formik	語根表	曖昧(候補複数)
-蚁吞	mirmekofag	語根表	
+蚁吞ᶠᴳ	mirmekofag	語根表	
 蚁基ᴵ	formiil	語根表	
 蚁狮	mirmeleon	語根表	
 蚁盐ᴬ	formiat	語根表	
@@ -10271,10 +10270,10 @@ kuri疗	kuriterapi	語根表
 鱼ˢⱽ	salvelen	語根表	
 鱼ᴬ	angil	語根表	
 鱼ᴬᴰ	aland	語根表	
+鱼ᴬᴷ	arkiteu^t	語根表	
 鱼ᴬᴸ	aloz	語根表	
 鱼ᴬᴾ	acipenser	語根表	
 鱼ᴬᴿ	anarik	語根表	
-鱼ᴬᴿᴷ	arkiteu^t	語根表	
 鱼ᴬᶜ	anchov	語根表	
 鱼ᴬᶜ̂	anc^ov	語根表	
 鱼ᴮ	bram	語根表	

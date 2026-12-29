@@ -610,8 +610,8 @@
   simbrank       鱼ˢᴬ        F=2     piv     【動】タウナギ属
   umbr           鱼ᵁ         F=2     piv     
   aland          鱼ᴬᴰ        F=1     piv     
+  arkiteu^t      鱼ᴬᴷ        F=1     piv     
   anarik         鱼ᴬᴿ        F=1     piv     
-  arkiteu^t      鱼ᴬᴿᴷ       F=1     piv     
   barbi          鱼ᴮᴮ        F=1     piv     
   blakbas        鱼ᴮᴸ        F=1     piv     
   brosm          鱼ᴮᴹ        F=1     piv     
@@ -973,13 +973,13 @@
   amanit         茸ᴬᴹ        F=2     pejvo   
   kantarel       茸ᴷᴺ        F=2     pejvo   
   helvel         茸ᴴᴸ        F=1     pejvo   
-  micen          茸ᴹᴺ        F=2     piv     【菌】クヌギタケ属。茸ᴹᴺは菌類義。大文字の Miceno 
+  micen          茸ᴹ         F=2     piv     【菌】クヌギタケ属。茸ᴹᴺは菌類義。大文字の Miceno 
   astre          茸ᴬ         F=1     piv     
   armilari       茸ᴬᴿ        F=1     piv     
   boviste        茸ᴮⱽ        F=1     piv     
   c^ampinjon     茸ᶜ̂        F=1     piv     
-  entolom        茸ᴱᴺ        F=1     piv     
-  foliot         茸ᶠᴸ        F=1     piv     
+  entolom        茸ᴱ         F=1     piv     
+  foliot         茸ᶠ         F=1     piv     
   fistulin       茸ᶠᵀ        F=1     piv     
   geastr         茸ᴳ         F=1     piv     
   giromitr       茸ᴳᴿ        F=1     piv     
@@ -1010,11 +1010,11 @@
   polipor        茸ᴾᴾ        F=1     piv     
   pleu^rot       茸ᴾᵁ̆       F=1     piv     
   rusul          茸ᴿ         F=1     piv     
+  strofari       茸ˢ         F=1     piv     
   ŝitak          茸ˢ̂        F=1     piv     
-  strofari       茸ˢᵀ        F=1     piv     
   trikolom       茸ᵀᴷ        F=1     piv     
   tremel         茸ᵀᴹ        F=1     piv     
-  volvariel      茸ⱽᴸ        F=1     piv     
+  volvariel      茸ⱽ         F=1     piv     
 
 【豆】 48件
   fab            豆          F=9     basic   
@@ -3059,13 +3059,6 @@
   fiktiv         虚ᶠᵀ        F=4     pejvo   
   imaginar       虚ᴵ         F=2     pejvo   
 
-【教】 5件
-  instru         教          F=40    basic   
-  civiliz        教ᶜ         F=0     basic   
-  pedagogi       教ᴾᴵ        F=3     pejvo   
-  didaktik       教ᴰ         F=2     pejvo   
-  pedagog        教ᴾ         F=2     pejvo   
-
 【玉】 5件
   gem            玉          F=2     pejvo   
   jasp           玉ᴶˢ        F=4     pejvo   
@@ -3825,6 +3818,12 @@
   pasaĝer        客ᴾ         F=9     basic   
   klient         客ᴷ         F=3     basic   
   objektiv       客ᴼ         F=0     basic   
+
+【教】 4件
+  instru         教          F=40    basic   
+  civiliz        教ᶜ         F=0     basic   
+  didaktik       教ᴰ         F=2     pejvo   
+  pedagog        教ᴾ         F=2     pejvo   
 
 【胸】 4件
   brust          胸          F=30    basic   
@@ -5000,11 +4999,6 @@
   lim            界          F=68    basic   
   mond           界ᴹ         F=63    basic   
   horizont       界ᴴ         F=4     basic   
-
-【外科】 3件
-  kirurg         外科         F=2     basic   
-  kirurgi        外科ᴷᴵ       F=6     basic   
-  h^irurg        外科ᴴ̂       F=1     pejvo   
 
 【柿】 3件
   persimon       柿          F=2     pejvo   
@@ -6573,10 +6567,6 @@
   abrikot        杏          F=5     basic   
   anzu           杏ᴬᴺ        F=3     piv     【植】アンズ
 
-【位似】 2件
-  homotet        位似         F=2     piv     【数】相似拡大であること
-  homoteti       位似ᴴᴵ       F=2     piv     【数】相似拡大
-
 【衣】 2件
   vest           衣          F=70    basic   
   veŝt           衣ⱽˢ̂       F=4     basic   
@@ -6708,6 +6698,10 @@
 【芥】 2件
   mustard        芥          F=4     basic   
   sinap          芥ˢ         F=3     pejvo   
+
+【外科】 2件
+  kirurg         外科         F=2     basic   
+  h^irurg        外科ᴴ̂       F=1     pejvo   
 
 【害】 2件
   noc            害          F=6     pejvo   
@@ -7453,10 +7447,6 @@
   plonĝ          潜          F=7     basic   
   latent         潜ᴸ         F=6     pejvo   
 
-【煽动】 2件
-  demagog        煽动         F=2     pejvo   
-  demagogi       煽动ᴰᴵ       F=2     pejvo   
-
 【旋花】 2件
   kalistegi      旋花         F=3     pejvo   
   konvolvul      旋花ᴷᴺ       F=1     pejvo   
@@ -7665,10 +7655,6 @@
   pluk           摘          F=5     pejvo   
   enukle         摘ᴱ         F=2     pejvo   
 
-【哲】 2件
-  filozof        哲          F=2     pejvo   
-  filozofi       哲ᶠᴵ        F=4     basic   
-
 【天使】 2件
   anĝel          天使         F=9     basic   
   seraf          天使ˢ        F=2     pejvo   
@@ -7729,10 +7715,6 @@
   akn            痘          F=2     basic   
   variol         痘ⱽ         F=7     pejvo   
 
-【同伦】 2件
-  homotop        同伦         F=2     piv     【数】ホモトピー的
-  homotopi       同伦ᴴᴵ       F=2     piv     【数】ホモトピー
-
 【堂区】 2件
   parok          堂区         F=7     pejvo   
   paroh^         堂区ᴾᴴ̂      F=6     pejvo   
@@ -7792,10 +7774,6 @@
 【梅】 2件
   ume            梅          F=5     pejvo   
   mume           梅ᴹ         F=1     piv     
-
-【拍型】 2件
-  fototip        拍型         F=1     piv     
-  fototipi       拍型ᶠᴵ       F=1     piv     
 
 【白喉】 2件
   difteri        白喉         F=2     pejvo   
@@ -7864,10 +7842,6 @@
 【避】 2件
   evit           避          F=14    basic   
   rifuĝ          避ᴿ         F=7     basic   
-
-【微分同胚】 2件
-  difeomorf      微分同胚       F=2     piv     【数】微分同相性
-  difeomorfi     微分同胚ᴰᴵ     F=2     piv     【数】微分同相写像
 
 【微风】 2件
   briz           微风         F=2     pejvo   
@@ -7988,10 +7962,6 @@
 【蓬】 2件
   vil            蓬          F=3     pejvo   
   hirt           蓬ᴴ         F=8     pejvo   
-
-【剖】 2件
-  anatom         剖          F=1     pejvo   
-  anatomi        剖ᴬᴵ        F=4     pejvo   
 
 【忘】 2件
   forges         忘          F=13    basic   
@@ -8856,10 +8826,6 @@
 【玫】 2件
   roz            玫          F=35    basic   
   eglanteri      玫ᴱ         F=1     piv     
-
-【电型】 2件
-  elektrotip     电型         F=1     piv     
-  elektrotipi    电型ᴱᴵ       F=1     piv     
 
 【疗】 2件
   terapi         疗          F=55    sci     
