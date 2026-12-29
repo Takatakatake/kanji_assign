@@ -31,11 +31,11 @@ kuri疗	kuriterapi	語根表
 三硝	trinitr	語根表	
 三色ᴷᴵ	trikromi	語根表	
 三蔗子	trisakarid	語根表	
-三角	delt	文脈共有(この字の表上の所有者は別語根)	
-三角ᵀᴿ	trigon	語根表	
-三角ᵀᴿ计ᴹᵀ	trigonometri	語根表	
+三角	delt	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+三角	trigon	語根表	曖昧(候補複数)
 三角似ᴼ	deltoid	語根表	
 三角洲	delt	語根表	
+三角计ᴹᵀ	trigonometri	語根表	
 三角龙	triceratop	語根表	
 三链节	trimer	語根表	
 上	sur	語根表	
@@ -246,6 +246,7 @@ kuri疗	kuriterapi	語根表
 二ᴰᴵ氮ᴬ盐ᴬ	diazotat	語根表	
 二ᴰᴵ氯化ᴵᴰ	diklorid	語根表	
 二ᴰᴵ甲ᴹᴱ氧	dimetoksi	語根表	
+二ᴰᴵ硫ᵀ	ditionat	語根表	
 二ᴰᴵ硫化ᴵᴰ	disulfid	語根表	
 二ᴰᴵ翅	dipter	語根表	
 二ᴰᴵ翅果	dipterokarp	語根表	
@@ -257,7 +258,6 @@ kuri疗	kuriterapi	語根表
 二ᴰᴷ切ᵀᴼ	dikotom	語根表	
 二度	dut	語根表	
 二月	februar	語根表	
-二硫	ditionat	語根表	
 二进	binar	語根表	
 二重	duet	語根表	
 二项	binom	語根表	
@@ -1918,9 +1918,9 @@ kuri疗	kuriterapi	語根表
 四ᵀ	tetr	同綴異義台帳(sep)	
 四ᵀᴬ	tetra	同綴異義台帳(sep)	
 四ᵀᴬ字ᴳᴹ	tetragram	語根表	
+四ᵀᴬ硫ᵀ	tetrationat	語根表	
 四ᵀᴬ链节	tetramer	語根表	
 四月	april	語根表	
-四硫	tetrationat	語根表	
 四重	kvartet	語根表	
 回	eh^	語根表	
 回合	rau^nd	語根表	
@@ -3820,6 +3820,7 @@ kuri疗	kuriterapi	語根表
 无ᴬ氧	anoksi	語根表	
 无ᴬ氧ᴼᴷ血ᴱ	anoksemi	語根表	
 无ᴬ水ᴴ	anhidr	語根表	
+无ᴬ液	aneroid	語根表	
 无ᴬ瓣ᴾ	apetal	語根表	
 无ᴬ生ᴮᴼ源ᴳ	abiogenez	語根表	
 无ᴬ神ᵀ主义	ateism	語根表	
@@ -3849,7 +3850,6 @@ kuri疗	kuriterapi	語根表
 无政家	anarkist	語根表	
 无时	neniam	語根表	
 无样	neniel	語根表	
-无液	aneroid	語根表	
 无生	azo	語根表	
 无礼	impertinent	語根表	
 无罪	inocent	語根表	
@@ -10139,20 +10139,20 @@ kuri疗	kuriterapi	語根表
 香草ᴾ	pac^ul	語根表	
 香草ᴿ	rosmaren	語根表	
 香菜	koriandr	語根表	
-马	c^eval	語根表	曖昧(候補複数)
-马	hipo	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+马	c^eval	語根表	
 马ᴱ	ekv	語根表	
 马ᴱ尾	ekvizet	語根表	
+马ᴴ	hipo	文脈トークン表	
+马ᴴ栗	hipokas^tan	語根表	
+马ᴴ河ᴾ	hipopotam	語根表	
+马ᴴ狮鹰	hipogrif	語根表	
+马ᴴ道ᴰ	hipodrom	語根表	
 马ᴹ	mul	語根表	
 马ᴼ	onagr	語根表	
 马枪	karaben	語根表	
-马栗	hipokas^tan	語根表	
-马河ᴾ	hipopotam	語根表	
-马狮鹰	hipogrif	語根表	
 马球	polo	語根表	
 马车	fiakr	語根表	
 马车ᶠᵀ	faeton	語根表	
-马道ᴰ	hipodrom	語根表	
 驮	ferut	語根表	
 驯	dres	語根表	
 驯马	maneg^	語根表	

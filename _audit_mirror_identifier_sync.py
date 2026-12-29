@@ -20,6 +20,45 @@ def read_rows(name,delimiter='\t'):
 
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+# The current assertions are checked against the released tables first.
+# Older approvals below use their own historical spellings in memory.
+def load_hipo9():
+    raw=(ROOT/'_hipo9_20261229.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='ec085d9da1e7d31cde6ad8018b15fde8082ee4303aea1dab03e6a14dec47187b', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+hipo9=load_hipo9()
+primary9={e['root']:e for e in hipo9['changes']}
+
+def check_hipo9(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in primary9:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(primary9)==9 and len(p)==10470
+    for k,v in primary9.items():
+        assert master[k][:3]==[hipo9['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==hipo9['expected_priority_rows'][k],k
+    for name,sha in hipo9['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in primary9.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],''),k
+    for k,v in hipo9['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    assert not any(r['disp']=='马ᴴ' for r in sc.values())
+    assert [(r['token'],r['segment']) for r in csv.DictReader((l for l in (ROOT/'_inline_tokens.tsv').read_text(encoding='utf-8-sig').splitlines() if l and not l.startswith('#')),delimiter='\t') if r.get('token')=='马ᴴ']==[('马ᴴ','hipo')]
+    print('[MIRROR] PASS 9 approved forms with exactly one unmarked root per group')
+
 def load_arke8():
     raw=(ROOT/'_arke8_20261229.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='90d3852a4709edb70a70bfce8d7cd7565928da9a278501476376ef615b53d1ec', 'Unapproved Archaea migration'
@@ -71,7 +110,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=primary8.get(row['root']) or changed114.get(row['root'])
+        v=primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -84,6 +123,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in primary9:
+            x[2]=primary9[x[1]]['old_master']
         if len(x)>=3 and x[1] in changed114:
             x[2]=changed114[x[1]]['old_k']
         if len(x)>=3 and x[1] in primary8:
@@ -91,6 +132,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(hipo9['prior_edition_proofs'],hipo9['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(arke8['prior_edition_proofs'],arke8['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1055,6 +1101,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_hipo9(inputs_only)
     check_arke8(inputs_only)
     check_current114(inputs_only)
     m=json.loads((ROOT/MANIFEST).read_text(encoding='utf-8'))
@@ -1817,7 +1864,7 @@ def audit(inputs_only=False,core_only=False):
     assert all(len(v)==1 for v in disps.values()),'Duplicate whole-root display'
     for k,rs in groups.items():
         if k == '三角':
-            # Preserve the existing trigon identifier after trigonometri moved to its own display.
+            # Only the reconstructed December 14 table had this exception. Current groups pass check_hipo9.
             assert [(r['root'],r['id'],r['disp']) for r in rs] == [('trigon','tr','三角ᵀᴿ')]
         else:
             assert sum(not r['id'] for r in rs)==1,f'Unexpected bare group membership: {k}'

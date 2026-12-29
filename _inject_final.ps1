@@ -326,7 +326,7 @@ foreach($pair in $pairs){
         #   §9 の逆復号が aviad に着地する所有者違反だった(_audit_identifier_ownership.py の既知リストに ('nau^t','航') として計上)。
         #   語根登録により識別子が自動で払い出され、契約が回復する(astr/o/nau^t → 星ᴬ/o/航ᴺᵁ̆ 等)。
         #   同綴別語の 9音程 nau^t/o(【楽】naŭ=9由来・学術版L52341)は下の $segLat 'nau^t/o' で latin 保持。
-        elseif(($s -eq 'hipo') -and $idx -eq 0 -and (($segs -contains 'drom') -or ($segs -contains 'kas^tan') -or ($segs -contains 'kastan') -or ($segs -contains 'potam') -or ($segs -contains 'grif'))){ $tok='马'; $thisMapped=$true }   # hippo-(馬): hipo/drom競馬場・hipo/potam河馬・hipo/kas^tanマロニエ・hipo/grifヒッポグリフ → 马(ĉeval=马)。接頭hypo-(下/亜)=hipo/tez仮説・hipo/derm皮下 等は馬語幹(drom/potam/kas^tan/kastan/grif)を含まずidx0で不発火→亚(disp)維持(2026-06-29)
+        elseif(($s -eq 'hipo') -and $idx -eq 0 -and (($segs -contains 'drom') -or ($segs -contains 'kas^tan') -or ($segs -contains 'kastan') -or ($segs -contains 'potam') -or ($segs -contains 'grif'))){ $tok='马ᴴ'; $thisMapped=$true }   # hippo- 馬の意味だけ马ᴴ。ĉeval＝马、hypo-＝亚を保つ。
         elseif(($s -eq 'himen') -and $idx -eq 0 -and (($segs -contains 'pter') -or ($segs -contains 'micet'))){ $tok='膜'; $thisMapped=$true }   # himen/o/pter(膜翅類Hymenoptera): himen=膜(hymen=membrane)→膜(membran=膜)。標準himen/o(処女膜hymen)はpter無で处女膜(disp)維持。膜/翅=膜翅と一致(2026-06-29)
         elseif($s -eq 'kastan'){ $tok='栗'; $thisMapped=$true }   # PIV変種hipo/kastan(s^無し綴り Hippocastanum)=栗。学習版kas^tan(=栗 disp)と別綴のため明示(2026-06-29)
         elseif(($s -eq 'cer') -and ($segs -contains 'rin')){ $tok='角'; $thisMapped=$true }   # rin/o/cer(犀Rhinoceros=鼻角): cer=角(keras=horn)。rin(=鼻)文脈限定でcerebr/cert/cerv等の同綴誤友回避。鼻/角=サイ(2026-06-29)
