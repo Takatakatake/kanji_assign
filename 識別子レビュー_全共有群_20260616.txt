@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 329件
+【草】 327件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -65,7 +65,7 @@
   kvino          草ᴷⱽ        F=1     pejvo   
   lobeli         草ᴸᴸ        F=1     pejvo   
   miozot         草ᴹᴵ        F=1     pejvo   
-  melampir       草ᴹᴹ        F=1     pejvo   
+  melampir       草ᴹᴾ        F=1     pejvo   
   merkurial      草ᴹᵁ        F=1     pejvo   
   nigel          草ᴺᴳ        F=1     pejvo   
   oksalid        草ᴼᴷ        F=1     pejvo   
@@ -125,10 +125,10 @@
   ceratofil      草ᶜᶠ        F=1     piv     
   cinoglos       草ᶜᴳ        F=1     piv     
   cimbalari      草ᶜᴹ        F=1     piv     
+  centau^ri      草ᶜᴺ        F=1     piv     
   circe          草ᶜᴿ        F=1     piv     
   cerasti        草ᶜˢ        F=1     piv     
   citin          草ᶜᵀ        F=1     piv     
-  centau^ri      草ᶜᵁ̆       F=1     piv     
   drab           草ᴰ         F=1     piv     
   difenbaki      草ᴰᴮ        F=1     piv     
   digital        草ᴰᴵ        F=1     piv     
@@ -215,7 +215,6 @@
   linari         草ᴸᴺ        F=1     piv     
   limoni         草ᴸᴼ        F=1     piv     
   lepidi         草ᴸᴾ        F=1     piv     
-  litosperm      草ᴸᴿ        F=1     piv     
   latre          草ᴸᵀ        F=1     piv     
   leu^koj        草ᴸᵁ̆       F=1     piv     
   lavandul       草ᴸⱽ        F=1     piv     
@@ -227,7 +226,6 @@
   mirabil        草ᴹᴸ        F=1     piv     
   monard         草ᴹᴺ        F=1     piv     
   monster        草ᴹᴼ        F=1     piv     
-  menisperm      草ᴹᴾ        F=1     piv     
   marant         草ᴹᴿ        F=1     piv     
   matiol         草ᴹᵀ        F=1     piv     
   mezembriant    草ᴹᶻ        F=1     piv     
@@ -3188,13 +3186,6 @@
   embol          栓ᴱ         F=3     pejvo   
   dubel          栓ᴰ         F=2     piv     【技】アンカープラグ、栓
 
-【穿】 5件
-  tra            穿          F=139   prep    
-  penetr         穿ᴾ         F=20    basic   
-  permeabl       穿ᴾᴿ        F=6     pejvo   
-  tred           穿ᵀᴰ        F=2     pejvo   
-  perfor         穿ᴾᶠ        F=2     piv     穿孔する
-
 【前】 5件
   antaŭ          前          F=174   prep    
   front          前ᶠ         F=27    basic   
@@ -4042,6 +4033,12 @@
   greb           潜鸟ᴳᴿ       F=2     piv     【鳥】カイツブリ類
   podicip        潜鸟ᴾ        F=2     piv     【動】カイツブリ属
 
+【穿】 4件
+  tra            穿          F=139   prep    
+  penetr         穿ᴾ         F=20    basic   
+  tred           穿ᵀᴰ        F=2     pejvo   
+  perfor         穿ᴾᴿ        F=2     piv     穿孔する
+
 【塑】 4件
   plast          塑          F=14    basic   
   plastik        塑ᴾᴷ        F=4     basic   
@@ -4648,12 +4645,6 @@
   topor          砍ᵀ         F=1     pejvo   
   tomahok        砍ᵀᴹ        F=1     pejvo   
 
-【视】 4件
-  televid        视          F=20    basic   
-  vide           视ⱽ         F=13    pejvo   
-  televizi       视ᵀᶻ        F=2     pejvo   
-  opt            视ᴼ         F=4     piv     【医】視力
-
 【签】 4件
   lot            签          F=13    basic   
   paraf          签ᴾ         F=2     pejvo   
@@ -4725,6 +4716,12 @@
   cirkel         规ᶜ         F=7     basic   
   preskrib       规ᴾ         F=2     basic   
   reglament      规ᴿᴹ        F=2     pejvo   
+
+【视】 4件
+  televid        视          F=20    basic   
+  vide           视ⱽ         F=13    pejvo   
+  televizi       视ᵀᶻ        F=2     pejvo   
+  opt            视ᴼ         F=4     piv     【医】視力
 
 【觉】 4件
   konsci         觉          F=27    basic   
@@ -6044,6 +6041,11 @@
   ebri           醉ᴱ         F=11    basic   
   ekstaz         醉ᴱᴷ        F=5     pejvo   
 
+【黑】 3件
+  nigr           黑          F=60    basic   
+  negr           黑ᴺᴱ        F=7     pejvo   
+  melan          黑ᴹ         F=4     piv     黒・メラニン
+
 【专制】 3件
   despot         专制         F=4     pejvo   
   au^tokrat      专制ᴬ        F=1     piv     
@@ -6528,11 +6530,6 @@
   kok            鸡          F=28    basic   
   galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
   bantam         鸡ᴮ         F=1     piv     
-
-【黑】 3件
-  nigr           黑          F=60    basic   
-  negr           黑ᴺᴱ        F=7     pejvo   
-  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -7704,6 +7701,10 @@
   akn            痘          F=2     basic   
   variol         痘ⱽ         F=7     pejvo   
 
+【透】 2件
+  diafan         透          F=7     pejvo   
+  permeabl       透ᴾ         F=6     pejvo   
+
 【堂区】 2件
   parok          堂区         F=7     pejvo   
   paroh^         堂区ᴾᴴ̂      F=6     pejvo   
@@ -8432,6 +8433,14 @@
   medolpati      髓ᴹᴰ病ᴾ      F=1     piv     
   medolopati     髓ᴹᴰ病ᴾᴹᴼ    F=1     piv     
 
+【德】 2件
+  virt           德          F=11    basic   
+  moral          德ᴹ         F=22    basic   
+
+【炫】 2件
+  parad          炫          F=8     pejvo   
+  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
+
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
@@ -8440,13 +8449,13 @@
   mitoz          丝分         F=2     piv     【生】有糸分裂
   kariokinez     丝分ᴷ        F=1     piv     
 
-【义】 2件
-  justic         义          F=9     pejvo   
-  deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
-
 【举】 2件
   lev            举          F=44    basic   
   kondut         举ᴷ         F=9     basic   
+
+【义】 2件
+  justic         义          F=9     pejvo   
+  deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
 
 【书】 2件
   libr           书          F=93    basic   
@@ -8624,10 +8633,6 @@
   atribu         归          F=3     pejvo   
   atribut        归ᴬᵀ        F=1     pejvo   
 
-【德】 2件
-  virt           德          F=11    basic   
-  moral          德ᴹ         F=22    basic   
-
 【忧】 2件
   angor          忧          F=5     pejvo   
   anksi          忧ᴬᴷ        F=2     piv     【医】不安
@@ -8783,10 +8788,6 @@
 【灵】 2件
   spirit         灵          F=23    basic   
   spiritual      灵ˢᴸ        F=2     pejvo   
-
-【炫】 2件
-  parad          炫          F=8     pejvo   
-  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
 
 【炼】 2件
   kupel          炼          F=3     piv     【化】灰吹きする
