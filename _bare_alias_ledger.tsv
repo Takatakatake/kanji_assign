@@ -1,29 +1,28 @@
 root	token	line	kind	gate
-but	丁	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-pent	戊	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-hept	庚	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-okt	辛	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-non	壬	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-dek	癸	192	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
-end	内	321	word-scoped	($s -eq 'end') -and $idx -eq 0 -and $nseg -ge 2 -and $segs[1] -eq 'osm…
-meso	中	322	word-scoped	($s -eq 'meso') -and $idx -eq 0
-mes	中	323	word-scoped	($s -eq 'mes') -and $idx -eq 0 -and $nseg -ge 2 -and $segs[1] -eq 'ent…
-himen	膜	330	word-scoped	($s -eq 'himen') -and $idx -eq 0 -and (($segs -contains 'pter') -or ($…
-kastan	栗	331	word-scoped	$s -eq 'kastan'
-cer	角	332	word-scoped	($s -eq 'cer') -and ($segs -contains 'rin')
-ort	直	335	word-scoped	($s -eq 'ort') -and ($idx -eq 0) -and ($segs -contains 'gnat')
-rink	嘴	336	word-scoped	($s -eq 'rink') -and (($segs -contains 'ornit') -or ($segs -contains '…
-om	瘤	339	word-scoped	($s -eq 'om') -and $idx -gt 0 -and ($rest -match 'Tumor|腫|瘤|Neoplasm')
-sial	唾	340	word-scoped	($s -eq 'sial') -and ($nseg -ge 3) -and ($rest -match 'saliv')
-citr	柑	341	word-scoped	($s -eq 'citr') -and ($rest -match '【化】')
-tuj	侧柏	342	word-scoped	($s -eq 'tuj') -and (($rest -match '【植】') -or ($w -eq 'tuj/an/o' -or $…
-lip	脂	344	word-scoped	($s -eq 'lip') -and ((($idx -eq 0) -and ($nseg -ge 3) -and ($segs[1] -…
-dur	币	353	word-scoped	($s -eq 'dur') -and ($rest -match '銀貨|ドゥーロ')
-metr	米	360	word-scoped	($s -eq 'metr') -and ($rest -match 'メートル（')
-kat	股	362	word-scoped	($s -eq 'kat') -and $idx -eq 0 -and ($rest -match 'latero.*triangul|C\…
-torn	旋	363	word-scoped	($s -eq 'torn') -and ($rest -match 'rotacianta')
-te	茶	365	word-scoped	($s -eq 'te') -and ($rest -match 'Toksig\^o per teo')
-po	草	368	word-scoped	($s -eq 'po') -and $idx -eq 0 -and ($rest -match 'Poa el|poacoj|Poace'…
-lizin	解	372	word-scoped	($s -eq 'lizin') -and ($rest -match 'estiganta hemo lizon')
-at	馏	374	word-scoped	($s -eq 'at') -and ($rest -match 'Distilaj\^o de alkoholaturo')
-alkoholat	醇馏	375	word-scoped	($s -eq 'alkoholat') -and ($rest -match 'Distilaj\^o de alkoholaturo')
+but	丁	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+pent	戊	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+hept	庚	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+okt	辛	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+non	壬	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+dek	癸	196	alkyl	\+アルキル語幹隣接(甲乙丙基システム)
+end	内	325	word-scoped	($s -eq 'end') -and $idx -eq 0 -and $nseg -ge 2 -and $segs[1] -eq 'osm…
+meso	中	326	word-scoped	($s -eq 'meso') -and $idx -eq 0
+mes	中	327	word-scoped	($s -eq 'mes') -and $idx -eq 0 -and $nseg -ge 2 -and $segs[1] -eq 'ent…
+himen	膜	334	word-scoped	($s -eq 'himen') -and $idx -eq 0 -and (($segs -contains 'pter') -or ($…
+kastan	栗	335	word-scoped	$s -eq 'kastan'
+cer	角	336	word-scoped	($s -eq 'cer') -and ($segs -contains 'rin')
+ort	直	339	word-scoped	($s -eq 'ort') -and ($idx -eq 0) -and ($segs -contains 'gnat')
+rink	嘴	340	word-scoped	($s -eq 'rink') -and (($segs -contains 'ornit') -or ($segs -contains '…
+om	瘤	343	word-scoped	($s -eq 'om') -and $idx -gt 0 -and ($rest -match 'Tumor|腫|瘤|Neoplasm')
+sial	唾	344	word-scoped	($s -eq 'sial') -and ($nseg -ge 3) -and ($rest -match 'saliv')
+citr	柑	345	word-scoped	($s -eq 'citr') -and ($rest -match '【化】')
+tuj	侧柏	346	word-scoped	($s -eq 'tuj') -and (($rest -match '【植】') -or ($w -eq 'tuj/an/o' -or $…
+dur	币	357	word-scoped	($s -eq 'dur') -and ($rest -match '銀貨|ドゥーロ')
+metr	米	364	word-scoped	($s -eq 'metr') -and ($rest -match 'メートル（')
+kat	股	366	word-scoped	($s -eq 'kat') -and $idx -eq 0 -and ($rest -match 'latero.*triangul|C\…
+torn	旋	367	word-scoped	($s -eq 'torn') -and ($rest -match 'rotacianta')
+te	茶	369	word-scoped	($s -eq 'te') -and ($rest -match 'Toksig\^o per teo')
+po	草	372	word-scoped	($s -eq 'po') -and $idx -eq 0 -and ($rest -match 'Poa el|poacoj|Poace'…
+lizin	解	376	word-scoped	($s -eq 'lizin') -and ($rest -match 'estiganta hemo lizon')
+at	馏	378	word-scoped	($s -eq 'at') -and ($rest -match 'Distilaj\^o de alkoholaturo')
+alkoholat	醇馏	379	word-scoped	($s -eq 'alkoholat') -and ($rest -match 'Distilaj\^o de alkoholaturo')

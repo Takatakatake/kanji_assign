@@ -1,0 +1,803 @@
+{
+  "release": "lip8-20261230",
+  "approval": "植物名と、脂肪・心臓の記録・言語学を表す八語根",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-30",
+  "changes": [
+    {
+      "root": "hipurid",
+      "old_k": "草",
+      "new_k": "马ᴴ尾",
+      "old_disp": "草ᴴᴾ",
+      "new_disp": "马ᴴ尾",
+      "old_row": {
+        "root": "hipurid",
+        "kanji": "草",
+        "id": "hp",
+        "id_super": "ᴴᴾ",
+        "disp": "草ᴴᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hipurid",
+        "kanji": "马ᴴ尾",
+        "id": "",
+        "id_super": "",
+        "disp": "马ᴴ尾",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "马ᴴ尾"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "草"
+    },
+    {
+      "root": "pirakant",
+      "old_k": "木",
+      "new_k": "火ᴾ刺ᴬ",
+      "old_disp": "木ᴾᴷ",
+      "new_disp": "火ᴾ刺ᴬ",
+      "old_row": {
+        "root": "pirakant",
+        "kanji": "木",
+        "id": "pk",
+        "id_super": "ᴾᴷ",
+        "disp": "木ᴾᴷ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "pirakant",
+        "kanji": "火ᴾ刺ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "火ᴾ刺ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "火ᴾ刺ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "木"
+    },
+    {
+      "root": "lipoliz",
+      "old_k": "脂解ᴸ",
+      "new_k": "脂ᴸᴵ解ᴸ",
+      "old_disp": "脂解ᴸ",
+      "new_disp": "脂ᴸᴵ解ᴸ",
+      "old_row": {
+        "root": "lipoliz",
+        "kanji": "脂解ᴸ",
+        "id": "",
+        "id_super": "",
+        "disp": "脂解ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂解ᴸ"
+      },
+      "new_row": {
+        "root": "lipoliz",
+        "kanji": "脂ᴸᴵ解ᴸ",
+        "id": "",
+        "id_super": "",
+        "disp": "脂ᴸᴵ解ᴸ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂ᴸᴵ解ᴸ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "脂解ᴸ"
+    },
+    {
+      "root": "lipoprotein",
+      "old_k": "脂蛋白",
+      "new_k": "脂ᴸᴵ蛋白",
+      "old_disp": "脂蛋白",
+      "new_disp": "脂ᴸᴵ蛋白",
+      "old_row": {
+        "root": "lipoprotein",
+        "kanji": "脂蛋白",
+        "id": "",
+        "id_super": "",
+        "disp": "脂蛋白",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂蛋白"
+      },
+      "new_row": {
+        "root": "lipoprotein",
+        "kanji": "脂ᴸᴵ蛋白",
+        "id": "",
+        "id_super": "",
+        "disp": "脂ᴸᴵ蛋白",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂ᴸᴵ蛋白"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "脂蛋白"
+    },
+    {
+      "root": "lipom",
+      "old_k": "脂瘤",
+      "new_k": "脂ᴸᴵ瘤",
+      "old_disp": "脂瘤",
+      "new_disp": "脂ᴸᴵ瘤",
+      "old_row": {
+        "root": "lipom",
+        "kanji": "脂瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "脂瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂瘤"
+      },
+      "new_row": {
+        "root": "lipom",
+        "kanji": "脂ᴸᴵ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "脂ᴸᴵ瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂ᴸᴵ瘤"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "脂瘤"
+    },
+    {
+      "root": "kardiografi",
+      "old_k": "心记",
+      "new_k": "心ᴷᴰ记ᴳi",
+      "old_disp": "心记",
+      "new_disp": "心ᴷᴰ记ᴳi",
+      "old_row": {
+        "root": "kardiografi",
+        "kanji": "心记",
+        "id": "",
+        "id_super": "",
+        "disp": "心记",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心记"
+      },
+      "new_row": {
+        "root": "kardiografi",
+        "kanji": "心ᴷᴰ记ᴳi",
+        "id": "",
+        "id_super": "",
+        "disp": "心ᴷᴰ记ᴳi",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "心ᴷᴰ记ᴳi"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "心记"
+    },
+    {
+      "root": "lingvistik",
+      "old_k": "学",
+      "new_k": "语学ᴵ",
+      "old_disp": "学ᴸᴺ",
+      "new_disp": "语学ᴵ",
+      "old_row": {
+        "root": "lingvistik",
+        "kanji": "学",
+        "id": "ln",
+        "id_super": "ᴸᴺ",
+        "disp": "学ᴸᴺ",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "学"
+      },
+      "new_row": {
+        "root": "lingvistik",
+        "kanji": "语学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "语学ᴵ",
+        "band": "basic",
+        "F": "8",
+        "groupkey": "语学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "学"
+    },
+    {
+      "root": "interlingvistik",
+      "old_k": "间学ᴸᴺ",
+      "new_k": "间语学ᴵ",
+      "old_disp": "间学ᴸᴺ",
+      "new_disp": "间语学ᴵ",
+      "old_row": {
+        "root": "interlingvistik",
+        "kanji": "间学ᴸᴺ",
+        "id": "",
+        "id_super": "",
+        "disp": "间学ᴸᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "间学ᴸᴺ"
+      },
+      "new_row": {
+        "root": "interlingvistik",
+        "kanji": "间语学ᴵ",
+        "id": "",
+        "id_super": "",
+        "disp": "间语学ᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "间语学ᴵ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "间学ᴸᴺ"
+    }
+  ],
+  "assignment_roots": [
+    "hipurid",
+    "pirakant",
+    "lipoliz",
+    "lipoprotein",
+    "lipom",
+    "kardiografi",
+    "lingvistik",
+    "interlingvistik"
+  ],
+  "identifier_only_roots": [],
+  "literal_i_roots": [
+    "kardiografi"
+  ],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "hipurid": {
+      "root": "hipurid",
+      "k": "马ᴴ尾",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "10",
+      "lat": "7",
+      "E": "0.7",
+      "D": "10",
+      "P": "0.097"
+    },
+    "pirakant": {
+      "root": "pirakant",
+      "k": "火ᴾ刺ᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "12",
+      "lat": "8",
+      "E": "0.6667",
+      "D": "12",
+      "P": "0.307"
+    },
+    "lipoliz": {
+      "root": "lipoliz",
+      "k": "脂ᴸᴵ解ᴸ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "lipoprotein": {
+      "root": "lipoprotein",
+      "k": "脂ᴸᴵ蛋白",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "11",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "lipom": {
+      "root": "lipom",
+      "k": "脂ᴸᴵ瘤",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "5",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "kardiografi": {
+      "root": "kardiografi",
+      "k": "心ᴷᴰ记ᴳi",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "11",
+      "E": "1.2222",
+      "D": "9",
+      "P": "5"
+    },
+    "lingvistik": {
+      "root": "lingvistik",
+      "k": "语学ᴵ",
+      "band": "basic",
+      "br": "0",
+      "F": "8",
+      "st": "17",
+      "lat": "10",
+      "E": "0.5882",
+      "D": "17",
+      "P": "-0.674"
+    },
+    "interlingvistik": {
+      "root": "interlingvistik",
+      "k": "间语学ᴵ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "15",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "hipurid": "piv",
+    "pirakant": "piv",
+    "lipoliz": "piv",
+    "lipoprotein": "piv",
+    "lipom": "piv",
+    "kardiografi": "piv",
+    "lingvistik": "content",
+    "interlingvistik": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "arkiteu^t": "鱼ᴬᴷ",
+    "micen": "茸ᴹ",
+    "foliot": "茸ᶠ",
+    "entolom": "茸ᴱ",
+    "strofari": "茸ˢ",
+    "volvariel": "茸ⱽ",
+    "bakteriofag": "菌ᴮ吞ᶠᴳ",
+    "fagocit": "吞ᶠᴳ胞ᶜᴵ",
+    "antropofag": "人ᴬ吞ᶠᴳ",
+    "makrofag": "宏ᴹ吞ᶠᴳ",
+    "fototipi": "拍型i",
+    "elektrotipi": "电型i",
+    "hektar": "百ᴴ亩",
+    "anuri": "无ᴬ尿ᵁᴿ",
+    "albuminuri": "白蛋白尿ᵁᴿ",
+    "azoturi": "氮ᴬ尿ᵁᴿ",
+    "fosfaturi": "磷盐ᴬ尿ᵁᴿ",
+    "glukuri": "糖ᴳᴸ尿ᵁᴿ",
+    "glukozuri": "糖ᴳ尿ᵁᴿ",
+    "mirmekofag": "蚁吞ᶠᴳ",
+    "anatomi": "剖i",
+    "demagogi": "煽动i",
+    "difeomorfi": "微分同胚i",
+    "filozofi": "哲i",
+    "homoteti": "位似i",
+    "homotopi": "同伦i",
+    "kirurgi": "外科i",
+    "pedagogi": "教ᴾi",
+    "neu^rokirurgi": "神经ᴺᵁ̆外科i",
+    "hematoksil": "血ᴴᵀ木ᴷ",
+    "eritroksil": "红ᴱ木ᴷ",
+    "podokarp": "足ᴾᴼ果",
+    "latimeri": "矛尾鱼ᴸ",
+    "artokarp": "面包果",
+    "hortensi": "木ᴴᵀ",
+    "eŭkalipt": "木ᴱᴷ",
+    "palisandr": "木ᴾᴰ",
+    "lip": "唇",
+    "liz": "解ᴸ",
+    "gras": "脂",
+    "lard": "脂ᴸ",
+    "lipid": "脂ᴸᴾ",
+    "protein": "蛋白",
+    "kardi": "心ᴷᴰ",
+    "kardiograf": "心ᴷᴰ记ᴳ",
+    "kardiogram": "心ᴷᴰ图ᴳᴹ",
+    "lingv": "语",
+    "ik": "学ᴵ",
+    "inter": "间",
+    "pir": "梨",
+    "akant": "草ᴬᴷ",
+    "notakant": "背刺ᴬ",
+    "akantocefal": "刺ᴬ头ᶜ",
+    "ekvizet": "马ᴱ尾"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "lingvistik": "学ᴸᴺ",
+    "kardiografi": "心记",
+    "interlingvistik": "间学ᴸᴺ"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 8912,
+      "learner_rendered_head": "elektr/o/kardi/o/grafi/o⟦电/o/心ᴷᴰ/o/志ᴳ/o⟧",
+      "academic_rendered_head": "elektr/o/kardiografi/o⟦电/o/心记/o⟧"
+    },
+    {
+      "line": 15742,
+      "learner_rendered_head": "inter/lingvistik/o⟦间/学ᴸᴺ/o⟧",
+      "academic_rendered_head": "interlingvistik/o⟦间学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 18754,
+      "learner_rendered_head": "komput/il/a lingvistik/o⟦算ᴷᴹ/具/a 学ᴸᴺ/o⟧",
+      "academic_rendered_head": "komput/il/a lingvistik/o⟦算ᴷᴹ/具/a 学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 19416,
+      "learner_rendered_head": "kontrast/a lingvistik/o⟦对ᴷˢ/a 学ᴸᴺ/o⟧",
+      "academic_rendered_head": "kontrast/a lingvistik/o⟦对ᴷˢ/a 学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 22264,
+      "learner_rendered_head": "lingvistik/a⟦学ᴸᴺ/a⟧",
+      "academic_rendered_head": "lingvistik/a⟦学ᴸᴺ/a⟧"
+    },
+    {
+      "line": 22265,
+      "learner_rendered_head": "lingvistik/o⟦学ᴸᴺ/o⟧",
+      "academic_rendered_head": "lingvistik/o⟦学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 37141,
+      "learner_rendered_head": "soci/lingvistik/o⟦社/学ᴸᴺ/o⟧",
+      "academic_rendered_head": "soci/lingvistik/o⟦社/学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 38148,
+      "learner_rendered_head": "struktur/a lingvistik/o⟦构/a 学ᴸᴺ/o⟧",
+      "academic_rendered_head": "struktur/a lingvistik/o⟦构/a 学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 49059,
+      "learner_rendered_head": "hipurid/o⟦草ᴴᴾ/o⟧",
+      "academic_rendered_head": "hipurid/o⟦草ᴴᴾ/o⟧"
+    },
+    {
+      "line": 51488,
+      "learner_rendered_head": "lip/az/o⟦脂/az/o⟧",
+      "academic_rendered_head": "lipaz/o"
+    },
+    {
+      "line": 51489,
+      "learner_rendered_head": "lip/o/liz/o⟦脂/o/解ᴸ/o⟧",
+      "academic_rendered_head": "lipoliz/o⟦脂解ᴸ/o⟧"
+    },
+    {
+      "line": 51490,
+      "learner_rendered_head": "lip/om/o⟦脂/瘤/o⟧",
+      "academic_rendered_head": "lipom/o⟦脂瘤/o⟧"
+    },
+    {
+      "line": 51491,
+      "learner_rendered_head": "lip/o/protein/o⟦脂/o/蛋白/o⟧",
+      "academic_rendered_head": "lipoprotein/o⟦脂蛋白/o⟧"
+    },
+    {
+      "line": 53432,
+      "learner_rendered_head": "pirakant/o⟦木ᴾᴷ/o⟧",
+      "academic_rendered_head": "pirakant/o⟦木ᴾᴷ/o⟧"
+    },
+    {
+      "line": 59681,
+      "learner_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/学ᴸᴺ/o⟧",
+      "academic_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/学ᴸᴺ/o⟧"
+    },
+    {
+      "line": 59692,
+      "learner_rendered_head": "fosfo/lip/az/o⟦磷ᶠᴼ/脂/az/o⟧",
+      "academic_rendered_head": "fosfo/lipaz/o⟦磷ᶠᴼ/lipaz/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "同じ意味の成分は識別子を含めて継承する。脂は gras、脂ᴸは lard、脂ᴸᴾは lipid。脂肪を表す科学用の lip は従来の結合形の台帳どおり脂ᴸᴵとし、唇の lip は唇のままにする。学習者版では lipazo、lipolizo、lipomo、lipoproteino、fosfolipazo の五つに限って適用する。",
+    "kardiografi は心记から心ᴷᴰ记ᴳiに改める。通常変換で kardi と graf の間に現れる o、名詞語尾の o を保つ。学習者版の elektrokardiografio でも grafi の位置を记ᴳiとし、独立の grafi＝志ᴳや動詞・機器名の語根分解は変えない。",
+    "lingvistiko と lingviko は语学ᴵoを共用する。元の綴りを逆変換で区別するためだけの識別子は加えない。変更対象は八語根と該当する辞書行に限り、他の語根の識別子は動かさない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "脂解ᴸ": "lipoliz",
+    "脂蛋白": "lipoprotein",
+    "脂瘤": "lipom",
+    "心记": "kardiografi",
+    "间学ᴸᴺ": "interlingvistik"
+  },
+  "reverse_compatibility": {
+    "草ᴴᴾ": "hipurid",
+    "木ᴾᴷ": "pirakant",
+    "脂解ᴸ": "lipoliz",
+    "脂蛋白": "lipoprotein",
+    "脂瘤": "lipom",
+    "心记": "kardiografi",
+    "学ᴸᴺ": "lingvistik",
+    "间学ᴸᴺ": "interlingvistik"
+  },
+  "edition_proofs": [
+    {
+      "line": 8912,
+      "learner_rendered_head": "elektr/o/kardi/o/grafi/o⟦电/o/心ᴷᴰ/o/记ᴳi/o⟧",
+      "academic_rendered_head": "elektr/o/kardiografi/o⟦电/o/心ᴷᴰ记ᴳi/o⟧"
+    },
+    {
+      "line": 15742,
+      "learner_rendered_head": "inter/lingvistik/o⟦间/语学ᴵ/o⟧",
+      "academic_rendered_head": "interlingvistik/o⟦间语学ᴵ/o⟧"
+    },
+    {
+      "line": 18754,
+      "learner_rendered_head": "komput/il/a lingvistik/o⟦算ᴷᴹ/具/a 语学ᴵ/o⟧",
+      "academic_rendered_head": "komput/il/a lingvistik/o⟦算ᴷᴹ/具/a 语学ᴵ/o⟧"
+    },
+    {
+      "line": 19416,
+      "learner_rendered_head": "kontrast/a lingvistik/o⟦对ᴷˢ/a 语学ᴵ/o⟧",
+      "academic_rendered_head": "kontrast/a lingvistik/o⟦对ᴷˢ/a 语学ᴵ/o⟧"
+    },
+    {
+      "line": 22264,
+      "learner_rendered_head": "lingvistik/a⟦语学ᴵ/a⟧",
+      "academic_rendered_head": "lingvistik/a⟦语学ᴵ/a⟧"
+    },
+    {
+      "line": 22265,
+      "learner_rendered_head": "lingvistik/o⟦语学ᴵ/o⟧",
+      "academic_rendered_head": "lingvistik/o⟦语学ᴵ/o⟧"
+    },
+    {
+      "line": 37141,
+      "learner_rendered_head": "soci/lingvistik/o⟦社/语学ᴵ/o⟧",
+      "academic_rendered_head": "soci/lingvistik/o⟦社/语学ᴵ/o⟧"
+    },
+    {
+      "line": 38148,
+      "learner_rendered_head": "struktur/a lingvistik/o⟦构/a 语学ᴵ/o⟧",
+      "academic_rendered_head": "struktur/a lingvistik/o⟦构/a 语学ᴵ/o⟧"
+    },
+    {
+      "line": 49059,
+      "learner_rendered_head": "hipurid/o⟦马ᴴ尾/o⟧",
+      "academic_rendered_head": "hipurid/o⟦马ᴴ尾/o⟧"
+    },
+    {
+      "line": 51488,
+      "learner_rendered_head": "lip/az/o⟦脂ᴸᴵ/az/o⟧",
+      "academic_rendered_head": "lipaz/o"
+    },
+    {
+      "line": 51489,
+      "learner_rendered_head": "lip/o/liz/o⟦脂ᴸᴵ/o/解ᴸ/o⟧",
+      "academic_rendered_head": "lipoliz/o⟦脂ᴸᴵ解ᴸ/o⟧"
+    },
+    {
+      "line": 51490,
+      "learner_rendered_head": "lip/om/o⟦脂ᴸᴵ/瘤/o⟧",
+      "academic_rendered_head": "lipom/o⟦脂ᴸᴵ瘤/o⟧"
+    },
+    {
+      "line": 51491,
+      "learner_rendered_head": "lip/o/protein/o⟦脂ᴸᴵ/o/蛋白/o⟧",
+      "academic_rendered_head": "lipoprotein/o⟦脂ᴸᴵ蛋白/o⟧"
+    },
+    {
+      "line": 53432,
+      "learner_rendered_head": "pirakant/o⟦火ᴾ刺ᴬ/o⟧",
+      "academic_rendered_head": "pirakant/o⟦火ᴾ刺ᴬ/o⟧"
+    },
+    {
+      "line": 59681,
+      "learner_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/语学ᴵ/o⟧",
+      "academic_rendered_head": "psik/o/lingvistik/o⟦心ᴾ/o/语学ᴵ/o⟧"
+    },
+    {
+      "line": 59692,
+      "learner_rendered_head": "fosfo/lip/az/o⟦磷ᶠᴼ/脂ᴸᴵ/az/o⟧",
+      "academic_rendered_head": "fosfo/lipaz/o⟦磷ᶠᴼ/lipaz/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "hipurid": "スギナモ属。Hippuris はギリシャ語の馬と尾に由来し、葉が茎を取り巻く姿は英名 mare’s-tail にも表れる。馬を意味する成分には hipopotam などと同じ马ᴴを使う。トクサ属の ekvizet＝马ᴱ尾 とは区別する。",
+    "pirakant": "トキワサンザシ属。Pyracantha の「火」と「とげ」は英名 firethorn や中国名の火棘属にも表れる。火ᴾと、akantocefal などの刺ᴬを組み合わせる。梨の pir と植物の akant とは意味を区別する。",
+    "lipoliz": "脂肪分解。脂肪を表す結合形 lip の脂ᴸᴵと、分解を示す liz の解ᴸを組み合わせる。",
+    "lipoprotein": "リポタンパク質。脂質を表す結合形 lip の脂ᴸᴵに protein の蛋白を続ける。lipid を使う lipidproteino の脂ᴸᴾとは区別する。",
+    "lipom": "脂肪腫。脂肪を表す lip の脂ᴸᴵに、腫瘍を表す瘤を続ける。",
+    "kardiografi": "心臓の活動を記録する方法。kardiograf の心ᴷᴰ记ᴳに語末の i を残し、記録する機器と記録法を区別する。「心志」が意志を連想させるという以前の懸念も避けられる。",
+    "lingvistik": "言語学。lingv の语で研究対象を、学問を表す ik の学ᴵで分野を示す。かつて重視した lingviko との書き分けより、言語学と読み取れる表記を優先する。",
+    "interlingvistik": "国際語学。inter の间と、今回の lingvistik の语学ᴵを組み合わせ、何についての学問かを明示する。"
+  },
+  "references": {
+    "直前の決定": "_xyl5_20261230.json",
+    "結合形の識別子": "_context_identifier_sidecar.tsv",
+    "スギナモ属": "https://www.botanischetuinen.nl/en/plant_en/686/mares-tail",
+    "トキワサンザシ属": "https://landscapeplants.oregonstate.edu/pyracantha",
+    "火棘属": "https://www.iplant.cn/z/frps/5062"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_xyl5_20261230.json": "6532ed1d041b02e95e427f8685377529b031216f26b59a17484f3c5659dffe77"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [
+    {
+      "line": 8912,
+      "segment": "grafi",
+      "old": "志ᴳ",
+      "new": "记ᴳi"
+    },
+    {
+      "line": 51488,
+      "segment": "lip",
+      "old": "脂",
+      "new": "脂ᴸᴵ"
+    },
+    {
+      "line": 51489,
+      "segment": "lip",
+      "old": "脂",
+      "new": "脂ᴸᴵ"
+    },
+    {
+      "line": 51490,
+      "segment": "lip",
+      "old": "脂",
+      "new": "脂ᴸᴵ"
+    },
+    {
+      "line": 51491,
+      "segment": "lip",
+      "old": "脂",
+      "new": "脂ᴸᴵ"
+    },
+    {
+      "line": 59692,
+      "segment": "lip",
+      "old": "脂",
+      "new": "脂ᴸᴵ"
+    }
+  ],
+  "reassigned_identifiers": {},
+  "historical_priority_inputs": {
+    "hipurid": {
+      "k": "草",
+      "id": "hp",
+      "band": "piv",
+      "F": 1,
+      "P": -0.026
+    },
+    "pirakant": {
+      "k": "木",
+      "id": "pk",
+      "band": "piv",
+      "F": 1,
+      "P": -0.893
+    },
+    "lingvistik": {
+      "k": "学",
+      "id": "ln",
+      "band": "basic",
+      "F": 8,
+      "P": -1.772
+    }
+  }
+}
