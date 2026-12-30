@@ -1,0 +1,780 @@
+{
+  "release": "om8-20261230",
+  "approval": "医学の瘤、キク科の菊、草の識別子とサボンソウ属の皂草",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-30",
+  "changes": [
+    {
+      "root": "sarkom",
+      "old_k": "肉瘤",
+      "new_k": "肉瘤ᴼᴹ",
+      "old_disp": "肉瘤",
+      "new_disp": "肉瘤ᴼᴹ",
+      "old_row": {
+        "root": "sarkom",
+        "kanji": "肉瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "肉瘤",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "肉瘤"
+      },
+      "new_row": {
+        "root": "sarkom",
+        "kanji": "肉瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "肉瘤ᴼᴹ",
+        "band": "piv",
+        "F": "3",
+        "groupkey": "肉瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "肉瘤"
+    },
+    {
+      "root": "ksantom",
+      "old_k": "黄瘤",
+      "new_k": "黄瘤ᴼᴹ",
+      "old_disp": "黄瘤",
+      "new_disp": "黄瘤ᴼᴹ",
+      "old_row": {
+        "root": "ksantom",
+        "kanji": "黄瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "黄瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "黄瘤"
+      },
+      "new_row": {
+        "root": "ksantom",
+        "kanji": "黄瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "黄瘤ᴼᴹ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "黄瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "黄瘤"
+    },
+    {
+      "root": "hesperid",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴰ",
+      "new_disp": "草ᴴᴾ",
+      "old_row": {
+        "root": "hesperid",
+        "kanji": "草",
+        "id": "hd",
+        "id_super": "ᴴᴰ",
+        "disp": "草ᴴᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hesperid",
+        "kanji": "草",
+        "id": "hp",
+        "id_super": "ᴴᴾ",
+        "disp": "草ᴴᴾ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "hp",
+      "k_changed": false,
+      "old_master": "草"
+    },
+    {
+      "root": "hidrastid",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴵ",
+      "new_disp": "草ᴴᴰ",
+      "old_row": {
+        "root": "hidrastid",
+        "kanji": "草",
+        "id": "hi",
+        "id_super": "ᴴᴵ",
+        "disp": "草ᴴᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hidrastid",
+        "kanji": "草",
+        "id": "hd",
+        "id_super": "ᴴᴰ",
+        "disp": "草ᴴᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "hd",
+      "k_changed": false,
+      "old_master": "草"
+    },
+    {
+      "root": "hidrokarit",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴼ",
+      "new_disp": "草ᴴᴵ",
+      "old_row": {
+        "root": "hidrokarit",
+        "kanji": "草",
+        "id": "ho",
+        "id_super": "ᴴᴼ",
+        "disp": "草ᴴᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hidrokarit",
+        "kanji": "草",
+        "id": "hi",
+        "id_super": "ᴴᴵ",
+        "disp": "草ᴴᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "hi",
+      "k_changed": false,
+      "old_master": "草"
+    },
+    {
+      "root": "hormin",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ᴴᴼᴿ",
+      "new_disp": "草ᴴᴼ",
+      "old_row": {
+        "root": "hormin",
+        "kanji": "草",
+        "id": "hor",
+        "id_super": "ᴴᴼᴿ",
+        "disp": "草ᴴᴼᴿ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "hormin",
+        "kanji": "草",
+        "id": "ho",
+        "id_super": "ᴴᴼ",
+        "disp": "草ᴴᴼ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "ho",
+      "k_changed": false,
+      "old_master": "草"
+    },
+    {
+      "root": "cinar",
+      "old_k": "草",
+      "new_k": "菊",
+      "old_disp": "草ᶜᴺ",
+      "new_disp": "菊ᶜᴵ",
+      "old_row": {
+        "root": "cinar",
+        "kanji": "草",
+        "id": "cn",
+        "id_super": "ᶜᴺ",
+        "disp": "草ᶜᴺ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "cinar",
+        "kanji": "菊",
+        "id": "ci",
+        "id_super": "ᶜᴵ",
+        "disp": "菊ᶜᴵ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "菊"
+      },
+      "new_id": "ci",
+      "k_changed": true,
+      "old_master": "草"
+    },
+    {
+      "root": "saponari",
+      "old_k": "草",
+      "new_k": "皂草",
+      "old_disp": "草ˢᴼ",
+      "new_disp": "皂草",
+      "old_row": {
+        "root": "saponari",
+        "kanji": "草",
+        "id": "so",
+        "id_super": "ˢᴼ",
+        "disp": "草ˢᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "saponari",
+        "kanji": "皂草",
+        "id": "",
+        "id_super": "",
+        "disp": "皂草",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "皂草"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "草"
+    }
+  ],
+  "assignment_roots": [
+    "sarkom",
+    "ksantom",
+    "cinar",
+    "saponari"
+  ],
+  "identifier_only_roots": [
+    "hormin",
+    "hesperid",
+    "hidrastid",
+    "hidrokarit"
+  ],
+  "literal_i_roots": [],
+  "linked_roots": [
+    "hesperid",
+    "hidrastid",
+    "hidrokarit"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "sarkom": {
+      "root": "sarkom",
+      "k": "肉瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "3",
+      "st": "21",
+      "lat": "6",
+      "E": "0.286",
+      "D": "21",
+      "P": "0.628"
+    },
+    "ksantom": {
+      "root": "ksantom",
+      "k": "黄瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "26",
+      "lat": "7",
+      "E": "0.269",
+      "D": "26",
+      "P": "1.421"
+    },
+    "hesperid": {
+      "root": "hesperid",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "hidrastid": {
+      "root": "hidrastid",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "9",
+      "E": "1",
+      "D": "9",
+      "P": "-0.093"
+    },
+    "hidrokarit": {
+      "root": "hidrokarit",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "10",
+      "E": "1.1111",
+      "D": "9",
+      "P": "-0.126"
+    },
+    "hormin": {
+      "root": "hormin",
+      "k": "草",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "9",
+      "lat": "6",
+      "E": "0.6667",
+      "D": "9",
+      "P": "5"
+    },
+    "cinar": {
+      "root": "cinar",
+      "k": "菊",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "11",
+      "lat": "5",
+      "E": "0.4545",
+      "D": "11",
+      "P": "0.270"
+    },
+    "saponari": {
+      "root": "saponari",
+      "k": "皂草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "8",
+      "E": "0.5",
+      "D": "16",
+      "P": "0.757"
+    }
+  },
+  "expected_master_classification": {
+    "sarkom": "content",
+    "ksantom": "content",
+    "hesperid": "piv",
+    "hidrastid": "piv",
+    "hidrokarit": "piv",
+    "hormin": "content",
+    "cinar": "piv",
+    "saponari": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "arkiteu^t": "鱼ᴬᴷ",
+    "micen": "茸ᴹ",
+    "foliot": "茸ᶠ",
+    "entolom": "茸ᴱ",
+    "strofari": "茸ˢ",
+    "volvariel": "茸ⱽ",
+    "bakteriofag": "菌ᴮ吞ᶠᴳ",
+    "fagocit": "吞ᶠᴳ胞ᶜᴵ",
+    "antropofag": "人ᴬ吞ᶠᴳ",
+    "makrofag": "宏ᴹ吞ᶠᴳ",
+    "fototipi": "拍型i",
+    "elektrotipi": "电型i",
+    "hektar": "百ᴴ亩",
+    "anuri": "无ᴬ尿ᵁᴿ",
+    "albuminuri": "白蛋白尿ᵁᴿ",
+    "azoturi": "氮ᴬ尿ᵁᴿ",
+    "fosfaturi": "磷盐ᴬ尿ᵁᴿ",
+    "glukuri": "糖ᴳᴸ尿ᵁᴿ",
+    "glukozuri": "糖ᴳ尿ᵁᴿ",
+    "mirmekofag": "蚁吞ᶠᴳ",
+    "anatomi": "剖i",
+    "demagogi": "煽动i",
+    "difeomorfi": "微分同胚i",
+    "filozofi": "哲i",
+    "homoteti": "位似i",
+    "homotopi": "同伦i",
+    "kirurgi": "外科i",
+    "pedagogi": "教ᴾi",
+    "neu^rokirurgi": "神经ᴺᵁ̆外科i",
+    "hematoksil": "血ᴴᵀ木ᴷ",
+    "eritroksil": "红ᴱ木ᴷ",
+    "podokarp": "足ᴾᴼ果",
+    "latimeri": "矛尾鱼ᴸ",
+    "artokarp": "面包果",
+    "hortensi": "木ᴴᵀ",
+    "eŭkalipt": "木ᴱᴷ",
+    "palisandr": "木ᴾᴰ",
+    "hipurid": "马ᴴ尾",
+    "pirakant": "火ᴾ刺ᴬ",
+    "lipoliz": "脂ᴸᴵ解ᴸ",
+    "lipoprotein": "脂ᴸᴵ蛋白",
+    "kardiografi": "心ᴷᴰ记ᴳi",
+    "lingvistik": "语学ᴵ",
+    "interlingvistik": "间语学ᴵ",
+    "ornitorink": "鸟ᴼ嘴ᴿ",
+    "sialogen": "唾ˢᴵ生ᴳ",
+    "endosmoz": "内ᴱᴰ渗",
+    "citrat": "柑ᶜᴵ盐ᴬ",
+    "eu^roparlament": "欧议会",
+    "adenom": "腺ᴬ瘤ᴼᴹ",
+    "angiom": "脉ᴬᴺ瘤ᴼᴹ",
+    "epiteliom": "上皮瘤ᴼᴹ",
+    "fibrom": "纤瘤ᴼᴹ",
+    "granulom": "粒ᴳᴺ瘤ᴼᴹ",
+    "kondrom": "软骨ᴷᴺ瘤ᴼᴹ",
+    "lipom": "脂ᴸᴵ瘤ᴼᴹ",
+    "melanom": "黑ᴹ瘤ᴼᴹ",
+    "miom": "肌瘤ᴼᴹ",
+    "neu^rom": "神经ᴺᵁ̆瘤ᴼᴹ",
+    "ostom": "骨瘤ᴼᴹ",
+    "papilom": "乳头瘤ᴼᴹ",
+    "teratom": "畸瘤ᴼᴹ",
+    "provincialism": "省ᴾ主义",
+    "stratiot": "草ˢᵀᴿ",
+    "strelici": "草ˢᵀᴿᴱ",
+    "sap": "皂",
+    "herb": "草",
+    "sapozid": "皂糖ᴼ子",
+    "veruk": "瘤",
+    "onk": "瘤ᴼ",
+    "tumor": "瘤ᵀ",
+    "viand": "肉",
+    "flav": "黄",
+    "krizantem": "菊",
+    "centau^re": "菊ᶜ",
+    "cinerari": "菊ᶜᴺ",
+    "cirsi": "菊ᶜᴿ",
+    "hidrast": "草ᴴᴵᴰ",
+    "hidrokarid": "草ᴴᴵᴰᴿ",
+    "hordelim": "禾ᴴᴿ"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 14670,
+      "learner_rendered_head": "hormin/o⟦草ᴴᴼᴿ/o⟧",
+      "academic_rendered_head": "hormin/o⟦草ᴴᴼᴿ/o⟧"
+    },
+    {
+      "line": 46333,
+      "learner_rendered_head": "cinar/o⟦草ᶜᴺ/o⟧",
+      "academic_rendered_head": "cinar/o⟦草ᶜᴺ/o⟧"
+    },
+    {
+      "line": 48908,
+      "learner_rendered_head": "hesperid/o⟦草ᴴᴰ/o⟧",
+      "academic_rendered_head": "hesperid/o⟦草ᴴᴰ/o⟧"
+    },
+    {
+      "line": 48942,
+      "learner_rendered_head": "hidrastid/o⟦草ᴴᴵ/o⟧",
+      "academic_rendered_head": "hidrastid/o⟦草ᴴᴵ/o⟧"
+    },
+    {
+      "line": 48957,
+      "learner_rendered_head": "hidrokarit/o⟦草ᴴᴼ/o⟧",
+      "academic_rendered_head": "hidrokarit/o⟦草ᴴᴼ/o⟧"
+    },
+    {
+      "line": 51031,
+      "learner_rendered_head": "ksantom/o⟦黄瘤/o⟧",
+      "academic_rendered_head": "ksantom/o⟦黄瘤/o⟧"
+    },
+    {
+      "line": 51032,
+      "learner_rendered_head": "ksantom/oz/o⟦黄瘤/症ᴼ/o⟧",
+      "academic_rendered_head": "ksantom/oz/o⟦黄瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 54683,
+      "learner_rendered_head": "saponari/o⟦草ˢᴼ/o⟧",
+      "academic_rendered_head": "saponari/o⟦草ˢᴼ/o⟧"
+    },
+    {
+      "line": 54711,
+      "learner_rendered_head": "sarkom/o⟦肉瘤/o⟧",
+      "academic_rendered_head": "sarkom/o⟦肉瘤/o⟧"
+    },
+    {
+      "line": 54712,
+      "learner_rendered_head": "sarkom/oz/o⟦肉瘤/症ᴼ/o⟧",
+      "academic_rendered_head": "sarkom/oz/o⟦肉瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 60862,
+      "learner_rendered_head": "mi/o/sarkom/o⟦肌/o/肉瘤/o⟧",
+      "academic_rendered_head": "mi/o/sarkom/o⟦肌/o/肉瘤/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "皂草o": {
+      "current": "saponario",
+      "legacy": "sapherbo"
+    },
+    "草ᴴᴾo": {
+      "current": "hesperido",
+      "legacy": "hipurido"
+    },
+    "草ᴴᴰo": {
+      "current": "hidrastido",
+      "legacy": "hesperido"
+    },
+    "草ᴴᴵo": {
+      "current": "hidrokarito",
+      "legacy": "hidrastido"
+    },
+    "草ᴴᴼo": {
+      "current": "hormino",
+      "legacy": "hordelimo"
+    }
+  },
+  "decision_history": [
+    "医学の om を瘤ᴼᴹとする13語根に、肉腫と黄色腫を加える。どちらも辞書上の一語根を保つ。無印の瘤は veruk、瘤ᴼは onk が使う。",
+    "草を使う4語根は同時に再採番する。hipurid の旧識別子を再利用して、hormin の上付きを3文字から2文字に短縮する。他の草の識別子は保つ。",
+    "草ᴴᴼo は新版で hormino、固定旧版で hordelimo。中間の版で使った hidrokarito の復元は補助辞書で選べる。",
+    "12月5日の検討では石けんとの混同を避けて草を残す案があった。皂草なら植物であることと石けんとの関係を示せる。既存の sapherbo と字面が重なっても識別子を足さない。皂草o は新版で saponario、固定旧版で sapherbo を優先する。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "肉瘤": "sarkom",
+    "黄瘤": "ksantom"
+  },
+  "reverse_compatibility": {
+    "肉瘤": "sarkom",
+    "黄瘤": "ksantom",
+    "草ᴴᴼᴿ": "hormin",
+    "草ᶜᴺ": "cinar",
+    "草ˢᴼ": "saponari"
+  },
+  "edition_proofs": [
+    {
+      "line": 14670,
+      "learner_rendered_head": "hormin/o⟦草ᴴᴼ/o⟧",
+      "academic_rendered_head": "hormin/o⟦草ᴴᴼ/o⟧"
+    },
+    {
+      "line": 46333,
+      "learner_rendered_head": "cinar/o⟦菊ᶜᴵ/o⟧",
+      "academic_rendered_head": "cinar/o⟦菊ᶜᴵ/o⟧"
+    },
+    {
+      "line": 48908,
+      "learner_rendered_head": "hesperid/o⟦草ᴴᴾ/o⟧",
+      "academic_rendered_head": "hesperid/o⟦草ᴴᴾ/o⟧"
+    },
+    {
+      "line": 48942,
+      "learner_rendered_head": "hidrastid/o⟦草ᴴᴰ/o⟧",
+      "academic_rendered_head": "hidrastid/o⟦草ᴴᴰ/o⟧"
+    },
+    {
+      "line": 48957,
+      "learner_rendered_head": "hidrokarit/o⟦草ᴴᴵ/o⟧",
+      "academic_rendered_head": "hidrokarit/o⟦草ᴴᴵ/o⟧"
+    },
+    {
+      "line": 51031,
+      "learner_rendered_head": "ksantom/o⟦黄瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "ksantom/o⟦黄瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 51032,
+      "learner_rendered_head": "ksantom/oz/o⟦黄瘤ᴼᴹ/症ᴼ/o⟧",
+      "academic_rendered_head": "ksantom/oz/o⟦黄瘤ᴼᴹ/症ᴼ/o⟧"
+    },
+    {
+      "line": 54683,
+      "learner_rendered_head": "saponari/o⟦皂草/o⟧",
+      "academic_rendered_head": "saponari/o⟦皂草/o⟧"
+    },
+    {
+      "line": 54711,
+      "learner_rendered_head": "sarkom/o⟦肉瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "sarkom/o⟦肉瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 54712,
+      "learner_rendered_head": "sarkom/oz/o⟦肉瘤ᴼᴹ/症ᴼ/o⟧",
+      "academic_rendered_head": "sarkom/oz/o⟦肉瘤ᴼᴹ/症ᴼ/o⟧"
+    },
+    {
+      "line": 60862,
+      "learner_rendered_head": "mi/o/sarkom/o⟦肌/o/肉瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "mi/o/sarkom/o⟦肌/o/肉瘤ᴼᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "sarkom": "肉腫。肉に、腫瘍を表す医学の om に共通の瘤ᴼᴹを続ける。sarkom は一語根のまま、miosarkomo にも同じ表記を使う。",
+    "ksantom": "黄色腫。黄色を表す黄に、腫瘤を示す医学の om の瘤ᴼᴹを続ける。ksantom は一語根のまま、従来の ksantom・oz・o を保つ。",
+    "hesperid": "Hesperis 属。hipurid が马ᴴ尾へ移って空いた草ᴴᴾを、綴りに h と p を含む hesperid に使う。",
+    "hidrastid": "Hydrastis 属。hesperid が空けた草ᴴᴰを、綴りに h と d を含む hidrastid に使う。異綴りの hidrast は草ᴴᴵᴰを保つ。",
+    "hidrokarit": "Hydrocharis 属。hidrastid が空けた草ᴴᴵを、先頭が hi の hidrokarit に使う。異綴りの hidrokarid は草ᴴᴵᴰᴿを保つ。",
+    "hormin": "ホルミヌム属。hidrokarit が草ᴴᴵに移るので、先頭の ho だけで区別できる。草ᴴᴼᴿから末尾のᴿを省く。",
+    "cinar": "チョウセンアザミ属。草より2画多い菊でキク科という手掛かりを加える。属には食用以外の種もあり、以前に見送った菜にはしない。菊ᶜ、菊ᶜᴺ、菊ᶜᴿを使う既存の語根を保って、綴りの先頭 ci を用いる。",
+    "saponari": "サボンソウ属。中国語の肥皂草属と、石けんを意味するラテン語 sapo に由来する属名を手掛かりに、既存の sap＝皂 と herb＝草 を無印のまま共用する。代表種の別名 sapherbo と同じ字面になり、独立語根と複合語の区別は分解と注釈に残す。"
+  },
+  "references": {
+    "サボンソウ属": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=129161",
+    "代表種の用途": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=220011957",
+    "直前の決定": "_om19_20261230.json",
+    "結合形の識別子": "_context_identifier_sidecar.tsv",
+    "腫瘍を表す語尾": "https://dicciomed.usal.es/sufijo/o-ma",
+    "hipurid の変更": "_lip8_20261230.json",
+    "草の識別子の履歴": "_free114_20261229.json"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_om19_20261230.json": "5dad08524addd90c584855967f737c134caf193827b8747c01b2812ad7828c45"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {
+    "草ᴴᴼo": "hidrokarito"
+  },
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [],
+  "related_forms": [
+    "miosarkomo",
+    "sarkomozo",
+    "ksantomozo"
+  ],
+  "reassigned_identifiers": {
+    "皂草o": {
+      "current": "saponario",
+      "legacy": "sapherbo"
+    },
+    "草ᴴᴾo": {
+      "current": "hesperido",
+      "legacy": "hipurido"
+    },
+    "草ᴴᴰo": {
+      "current": "hidrastido",
+      "legacy": "hesperido"
+    },
+    "草ᴴᴵo": {
+      "current": "hidrokarito",
+      "legacy": "hidrastido"
+    },
+    "草ᴴᴼo": {
+      "current": "hormino",
+      "legacy": "hordelimo"
+    }
+  },
+  "historical_priority_inputs": {
+    "cinar": {
+      "k": "草",
+      "id": "cn",
+      "band": "piv",
+      "F": 1,
+      "P": 0.04
+    },
+    "saponari": {
+      "k": "草",
+      "id": "so",
+      "band": "piv",
+      "F": 1,
+      "P": -0.06
+    }
+  }
+}

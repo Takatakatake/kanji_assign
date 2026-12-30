@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 331件
+【草】 329件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -52,7 +52,7 @@
   hemerokal      草ᴴᴱᴹ       F=1     pejvo   
   hemerokalid    草ᴴᴱᴹᴱ      F=1     pejvo   
   hotujni        草ᴴᴶ        F=1     pejvo   
-  hormin         草ᴴᴼᴿ       F=1     pejvo   
+  hormin         草ᴴᴼ        F=1     pejvo   
   junk           草ᴶᴺ        F=1     pejvo   
   kres           草ᴷ         F=1     pejvo   
   kampanul       草ᴷᴬᴹ       F=1     pejvo   
@@ -125,7 +125,6 @@
   ceratofil      草ᶜᶠ        F=1     piv     
   cinoglos       草ᶜᴳ        F=1     piv     
   cimbalari      草ᶜᴹ        F=1     piv     
-  cinar          草ᶜᴺ        F=1     piv     
   circe          草ᶜᴿ        F=1     piv     
   cerasti        草ᶜˢ        F=1     piv     
   citin          草ᶜᵀ        F=1     piv     
@@ -162,16 +161,16 @@
   gesneri        草ᴳᴿ        F=1     piv     
   gratiol        草ᴳᵀ        F=1     piv     
   glorioz        草ᴳᶻ        F=1     piv     
-  hesperid       草ᴴᴰ        F=1     piv     
+  hidrastid      草ᴴᴰ        F=1     piv     
   helode         草ᴴᴱᴸ       F=1     piv     
   harpagofit     草ᴴᴳ        F=1     piv     
-  hidrastid      草ᴴᴵ        F=1     piv     
+  hidrokarit     草ᴴᴵ        F=1     piv     
   hidrast        草ᴴᴵᴰ       F=1     piv     
   hidrokarid     草ᴴᴵᴰᴿ      F=1     piv     
   helikoni       草ᴴᴷ        F=1     piv     
   humul          草ᴴᴹ        F=1     piv     
   hemant         草ᴴᴺ        F=1     piv     
-  hidrokarit     草ᴴᴼ        F=1     piv     
+  hesperid       草ᴴᴾ        F=1     piv     
   herniari       草ᴴᴿ        F=1     piv     
   holost         草ᴴˢ        F=1     piv     
   hipeastr       草ᴴᵀ        F=1     piv     
@@ -297,7 +296,6 @@
   salsol         草ˢᴸ        F=1     piv     
   samol          草ˢᴹ        F=1     piv     
   sanpau^li      草ˢᴺ        F=1     piv     
-  saponari       草ˢᴼ        F=1     piv     
   spergul        草ˢᴾ        F=1     piv     
   spargani       草ˢᴾᴬ       F=1     piv     
   spergulari     草ˢᴾᴱ       F=1     piv     
@@ -759,7 +757,7 @@
   tring          鸟ᵀᴿ        F=1     piv     
   uri            鸟ᵁᴿ        F=1     piv     
 
-【菊】 69件
+【菊】 70件
   krizantem      菊          F=5     basic   
   kompozit       菊ᴷᴹ        F=2     pejvo   
   aster          菊ᴬ         F=1     pejvo   
@@ -789,6 +787,7 @@
   belis          菊ᴮ         F=1     piv     
   buftalm        菊ᴮᶠ        F=1     piv     
   balzamit       菊ᴮᶻ        F=1     piv     
+  cinar          菊ᶜᴵ        F=1     piv     
   cinerari       菊ᶜᴺ        F=1     piv     
   cirsi          菊ᶜᴿ        F=1     piv     
   dali           菊ᴰ         F=1     piv     
@@ -4651,6 +4650,12 @@
   topor          砍ᵀ         F=1     pejvo   
   tomahok        砍ᵀᴹ        F=1     pejvo   
 
+【视】 4件
+  televid        视          F=20    basic   
+  vide           视ⱽ         F=13    pejvo   
+  televizi       视ᵀᶻ        F=2     pejvo   
+  opt            视ᴼ         F=4     piv     【医】視力
+
 【签】 4件
   lot            签          F=13    basic   
   paraf          签ᴾ         F=2     pejvo   
@@ -4722,12 +4727,6 @@
   cirkel         规ᶜ         F=7     basic   
   preskrib       规ᴾ         F=2     basic   
   reglament      规ᴿᴹ        F=2     pejvo   
-
-【视】 4件
-  televid        视          F=20    basic   
-  vide           视ⱽ         F=13    pejvo   
-  televizi       视ᵀᶻ        F=2     pejvo   
-  opt            视ᴼ         F=4     piv     【医】視力
 
 【觉】 4件
   konsci         觉          F=27    basic   
@@ -6047,11 +6046,6 @@
   ebri           醉ᴱ         F=11    basic   
   ekstaz         醉ᴱᴷ        F=5     pejvo   
 
-【黑】 3件
-  nigr           黑          F=60    basic   
-  negr           黑ᴺᴱ        F=7     pejvo   
-  melan          黑ᴹ         F=4     piv     黒・メラニン
-
 【专制】 3件
   despot         专制         F=4     pejvo   
   au^tokrat      专制ᴬ        F=1     piv     
@@ -6536,6 +6530,11 @@
   kok            鸡          F=28    basic   
   galin          鸡ᴳ         F=2     piv     【動】ニワトリ属
   bantam         鸡ᴮ         F=1     piv     
+
+【黑】 3件
+  nigr           黑          F=60    basic   
+  negr           黑ᴺᴱ        F=7     pejvo   
+  melan          黑ᴹ         F=4     piv     黒・メラニン
 
 【龙舌兰】 3件
   agav           龙舌兰        F=5     pejvo   
@@ -8435,14 +8434,6 @@
   medolpati      髓ᴹᴰ病ᴾ      F=1     piv     
   medolopati     髓ᴹᴰ病ᴾᴹᴼ    F=1     piv     
 
-【德】 2件
-  virt           德          F=11    basic   
-  moral          德ᴹ         F=22    basic   
-
-【炫】 2件
-  parad          炫          F=8     pejvo   
-  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
-
 【东】 2件
   orient         东          F=43    basic   
   oriental       东ᴼᴸ        F=2     pejvo   
@@ -8451,13 +8442,13 @@
   mitoz          丝分         F=2     piv     【生】有糸分裂
   kariokinez     丝分ᴷ        F=1     piv     
 
-【举】 2件
-  lev            举          F=44    basic   
-  kondut         举ᴷ         F=9     basic   
-
 【义】 2件
   justic         义          F=9     pejvo   
   deont          义ᴰ         F=2     piv     【哲】義務論・倫理学
+
+【举】 2件
+  lev            举          F=44    basic   
+  kondut         举ᴷ         F=9     basic   
 
 【书】 2件
   libr           书          F=93    basic   
@@ -8635,6 +8626,10 @@
   atribu         归          F=3     pejvo   
   atribut        归ᴬᵀ        F=1     pejvo   
 
+【德】 2件
+  virt           德          F=11    basic   
+  moral          德ᴹ         F=22    basic   
+
 【忧】 2件
   angor          忧          F=5     pejvo   
   anksi          忧ᴬᴷ        F=2     piv     【医】不安
@@ -8790,6 +8785,10 @@
 【灵】 2件
   spirit         灵          F=23    basic   
   spiritual      灵ˢᴸ        F=2     pejvo   
+
+【炫】 2件
+  parad          炫          F=8     pejvo   
+  bravur         炫ᴮ         F=2     piv     【楽】超絶技巧
 
 【炼】 2件
   kupel          炼          F=3     piv     【化】灰吹きする

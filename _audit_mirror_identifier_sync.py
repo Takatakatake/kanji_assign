@@ -22,6 +22,49 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_om8():
+    raw=(ROOT/'_om8_20261230.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='f0a7c59d52b9a6480b069c300e89db7f0273e6f5da249cb637698699702df911', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+om8=load_om8()
+eight_changes={e['root']:e for e in om8['changes']}
+
+def check_om8(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in eight_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(eight_changes)==8 and len(p)==10470
+    for k,v in eight_changes.items():
+        assert master[k][:3]==[om8['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==om8['expected_priority_rows'][k],k
+    for name,sha in om8['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in eight_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in om8['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    context={r['sense_key']:r['disp'] for r in read_rows('_context_identifier_sidecar.tsv')}
+    assert context['om.tumor']=='瘤ᴼᴹ'
+    for k in ('sarkom','ksantom'):
+        assert sc[k]['disp']==eight_changes[k]['old_disp'][:-1]+context['om.tumor']
+    assert [sc[k]['disp'] for k in ('hesperid','hidrastid','hidrokarit','hormin')]==['草ᴴᴾ','草ᴴᴰ','草ᴴᴵ','草ᴴᴼ']
+    assert [sc[k]['disp'] for k in ('centau^re','cinerari','cirsi','cinar')]==['菊ᶜ','菊ᶜᴺ','菊ᶜᴿ','菊ᶜᴵ']
+    assert sc['saponari']['disp']==sc['sap']['disp']+sc['herb']['disp']=='皂草'
+    assert om8['versioned_readings']['皂草o']=={'current':'saponario','legacy':'sapherbo'}
+    print('[MIRROR] PASS 8 approved spellings with 4 reused identifiers')
+
 def load_om19():
     raw=(ROOT/'_om19_20261230.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='5dad08524addd90c584855967f737c134caf193827b8747c01b2812ad7828c45', 'Unapproved inheritance migration'
@@ -51,6 +94,10 @@ def check_om19(inputs_only):
     for k,v in om_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
     for k,v in om19['verification_controls'].items():
+        if k in eight_changes:
+            assert k in ('sarkom','ksantom') and v==eight_changes[k]['old_disp']
+            assert sc[k]==eight_changes[k]['new_row']
+            continue
         assert sc[k]['disp']==v,k
     assert len({r['disp'] for r in sc.values()})==len(sc)
     owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
@@ -349,7 +396,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -362,6 +409,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in eight_changes:
+            x[2]=eight_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in om_changes:
             x[2]=om_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in lip_changes:
@@ -381,6 +430,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(om8['prior_edition_proofs'],om8['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(om19['prior_edition_proofs'],om19['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -453,6 +507,10 @@ def check_current114(inputs_only):
     assert len(sc)==len(gas)==10470 and set(sc)==set(gas)==set(p)
     assert '软玉' not in {r['disp'] for r in sc.values()}
     for k,v in changed114.items():
+        if k in eight_changes:
+            assert k=='hidrokarit' and eight_changes[k]['old_row']==v['new_row']
+            assert sc[k]==eight_changes[k]['new_row']
+            continue
         if k in lip_changes:
             assert k=='pirakant' and sc[k]==lip_changes[k]['new_row']
             continue
@@ -1389,6 +1447,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_om8(inputs_only)
     check_om19(inputs_only)
     check_lip8(inputs_only)
     check_xyl5(inputs_only)
