@@ -22,6 +22,46 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_sap4():
+    raw=(ROOT/'_sap4_20261230.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='1083fd9dc3fb28f5a3f5e09a3fbca35dd61b4e2778db81fb20bd2c0406d4665f', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+sap4=load_sap4()
+sap4_changes={e['root']:e for e in sap4['changes']}
+
+def check_sap4(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in sap4_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(sap4_changes)==4 and len(p)==10470
+    for k,v in sap4_changes.items():
+        assert master[k][:3]==[sap4['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==sap4['expected_priority_rows'][k],k
+    for name,sha in sap4['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in sap4_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in sap4['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    assert sc['sapind']['disp']==sc['sap']['disp']+sc['arb']['disp']=='皂树'
+    assert sc['ksifi']['disp']==sc['glav']['disp']+sc['fiŝ']['disp']=='剑鱼'
+    assert sc['stratiot']['disp']=='草ˢᴼ' and sc['strelici']['disp']=='草ˢᵀᴿ'
+    assert sap4['versioned_readings']['皂树o']=={'current':'sapindo','legacy':'saparbo'}
+    assert sap4['versioned_readings']['剑鱼o']=={'current':'ksifio','legacy':'glavfiŝo'}
+    print('[MIRROR] PASS two independent roots and two shorter identifiers')
+
 def load_om8():
     raw=(ROOT/'_om8_20261230.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='f0a7c59d52b9a6480b069c300e89db7f0273e6f5da249cb637698699702df911', 'Unapproved inheritance migration'
@@ -51,6 +91,10 @@ def check_om8(inputs_only):
     for k,v in eight_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
     for k,v in om8['verification_controls'].items():
+        if k in sap4_changes:
+            assert k in ('stratiot','strelici') and v==sap4_changes[k]['old_disp']
+            assert sc[k]==sap4_changes[k]['new_row']
+            continue
         assert sc[k]['disp']==v,k
     assert len({r['disp'] for r in sc.values()})==len(sc)
     owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
@@ -396,7 +440,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -409,6 +453,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in sap4_changes:
+            x[2]=sap4_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in eight_changes:
             x[2]=eight_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in om_changes:
@@ -430,6 +476,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(sap4['prior_edition_proofs'],sap4['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(om8['prior_edition_proofs'],om8['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1447,6 +1498,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_sap4(inputs_only)
     check_om8(inputs_only)
     check_om19(inputs_only)
     check_lip8(inputs_only)
