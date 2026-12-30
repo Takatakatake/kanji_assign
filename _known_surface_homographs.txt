@@ -18,7 +18,7 @@
 学習者版	六角a	# heksagon/a / ses/angul/a
 学習者版	六角o	# ses/angul/o / heksagon/o
 学習者版	兽医a	# best/kurac/a / veterinar/a
-学習者版	内渗o	# end/osmoz/o / en/osmoz/o
+学習者版	内ᴱᴰ渗o	# end/osmoz/o / endo/osmoz/o
 学習者版	再见i	# adiau^/i / re/vid/i
 学習者版	再见o	# adiau^/o / re/vid/o
 学習者版	十二面ᴱo	# dek/du/edr/o / dodeka/edr/o
@@ -109,7 +109,7 @@
 学術版	六角a	# heksagon/a / ses/angul/a
 学術版	六角o	# ses/angul/o / heksagon/o
 学術版	兽医a	# best/kurac/a / veterinar/a
-学術版	内渗o	# endosmoz/o / en/osmoz/o
+学術版	内ᴱᴰ渗o	# endosmoz/o / endo/osmoz/o
 学術版	再见i	# adiau^/i / re/vid/i
 学術版	再见o	# adiau^/o / re/vid/o
 学術版	刨具o	# rabot/il/o / rabotator/o
@@ -279,3 +279,5 @@
 学習者版	三角o	# tri/angul/o / trigon/o
 学習者版	语学ᴵo	# lingvistik/o / lingv/ik/o
 学術版	语学ᴵo	# lingvistik/o / lingv/ik/o
+学習者版	省ᴾ主义o	# provincialism/o / provinc/ism/o
+学術版	省ᴾ主义o	# provincialism/o / provinc/ism/o

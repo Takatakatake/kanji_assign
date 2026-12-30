@@ -43,7 +43,7 @@ kuri疗	kuriterapi	語根表
 上ˢᴾ位ᴾ	superpozici	語根表	
 上校	kolonel	語根表	
 上皮	epiteli	語根表	
-上皮瘤	epiteliom	語根表	
+上皮瘤ᴼᴹ	epiteliom	語根表	
 上诉	apelaci	語根表	
 上院	senat	語根表	
 下	sub	語根表	
@@ -210,7 +210,7 @@ kuri疗	kuriterapi	語根表
 乳ᴹ痛ᴬ	mamalgi	語根表	
 乳ᴹ除ᴱᴷ	mamektomi	語根表	
 乳ᶜ	cic	語根表	
-乳头瘤	papilom	語根表	
+乳头瘤ᴼᴹ	papilom	語根表	
 乳石	stalaktit	語根表	
 乳突	mastoid	語根表	
 乳突炎ᵀ	mastoidit	語根表	
@@ -856,9 +856,9 @@ kuri疗	kuriterapi	語根表
 兽ⱽ	viver	語根表	
 兽医	veterinar	語根表	
 兽相	fau^n	語根表	
-内	en	語根表	曖昧(候補複数)
-内	end	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-内ᴱᴰ	endo	語根表	
+内	en	語根表	
+内ᴱᴰ	end	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+内ᴱᴰ	endo	語根表	曖昧(候補複数)
 内ᴱᴰ分泌	endokrin	語根表	
 内ᴱᴰ分泌学ᴸᴳ	endokrinologi	語根表	
 内ᴱᴰ分泌学家	endokrinolog	語根表	
@@ -866,6 +866,7 @@ kuri疗	kuriterapi	語根表
 内ᴱᴰ心ᴷᴬ	endokard	語根表	
 内ᴱᴰ心ᴷᴬ炎ᵀ	endokardit	語根表	
 内ᴱᴰ浆	endoplasm	語根表	
+内ᴱᴰ渗	endosmoz	語根表	
 内ᴱᴰ热ᵀ	endoterm	語根表	
 内ᴱᴰ生ᴳ	endogen	語根表	
 内ᴱᴰ皮ᴰ	endoderm	語根表	
@@ -879,7 +880,6 @@ kuri疗	kuriterapi	語根表
 内ⱽ	var	同綴異義台帳(sep)	
 内向	introvertit	語根表	
 内壳	pale	語根表	
-内渗	endosmoz	語根表	
 内省	introspekt	語根表	
 内缘	konkub	語根表	
 内裤	kalson	語根表	
@@ -1826,9 +1826,9 @@ kuri疗	kuriterapi	語根表
 唯ˢᴼ	solo	語根表	
 唱	kant	語根表	
 唱名	solfeg^	語根表	
-唾	saliv	語根表	曖昧(候補複数)
-唾	sial	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-唾生ᴳ	sialogen	語根表	
+唾	saliv	語根表	
+唾ˢᴵ	sial	文脈トークン表	
+唾ˢᴵ生ᴳ	sialogen	語根表	
 啃	rod	語根表	
 啃ᴿᴺ	rong^	語根表	
 啄木	peg	語根表	
@@ -1879,8 +1879,8 @@ kuri疗	kuriterapi	語根表
 嘱	testament	語根表	
 嘱ᴷ	kodicil	語根表	
 嘲	mok	語根表	
-嘴	bek	語根表	曖昧(候補複数)
-嘴	rink	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+嘴	bek	語根表	
+嘴ᴿ	rink	文脈トークン表	
 嘶	hen	語根表	
 嘶ˢ	sibl	語根表	
 嘶ˢ̂	s^us^	語根表	
@@ -4417,12 +4417,12 @@ kuri疗	kuriterapi	語根表
 某时	iam	語根表	
 某样	iel	語根表	
 某量	iom	語根表	
-柑	citr	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-柑	citrus	語根表	曖昧(候補複数)
+柑	citrus	語根表	
 柑ᴳ	grapfrukt	語根表	
 柑ᴾ	pampelmus	語根表	
+柑ᶜᴵ	citr	文脈トークン表	
+柑ᶜᴵ盐ᴬ	citrat	語根表	
 柑ᶠ	fortunel	語根表	
-柑盐ᴬ	citrat	語根表	
 染	infekt	語根表	
 染ᴷ	kontag^	語根表	
 染ᵀ	tinktur	語根表	
@@ -4704,7 +4704,7 @@ kuri疗	kuriterapi	語根表
 欢	gaj	語根表	
 欢ᴶ	jovial	語根表	
 欢呼	aklam	語根表	
-欧议	eu^roparlament	語根表	
+欧议会	eu^roparlament	語根表	
 欲	dezir	語根表	
 欲ᴬ	apetit	語根表	
 款	fason	語根表	
@@ -5894,7 +5894,7 @@ kuri疗	kuriterapi	語根表
 畸	terat	語根表	
 畸学ᴸᴳ	teratologi	語根表	
 畸生ᴳ	teratogen	語根表	
-畸瘤	teratom	語根表	
+畸瘤ᴼᴹ	teratom	語根表	
 疏散	evaku	語根表	
 疑	dub	語根表	
 疑ˢ	suspekt	語根表	
@@ -5951,10 +5951,10 @@ kuri疗	kuriterapi	語根表
 痴	demenc	語根表	
 痴ᴵ	imbecil	語根表	
 痴ᴷ	kreten	語根表	
-瘤	om	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
-瘤	veruk	語根表	曖昧(候補複数)
+瘤	veruk	語根表	
 瘤ˢ	spavin	語根表	
 瘤ᴼ	onk	語根表	
+瘤ᴼᴹ	om	文脈トークン表	
 瘤ᴼ学ᴸᴳ	onkologi	語根表	
 瘤ᴼ生ᴳ	onkogen	語根表	
 瘤ᵀ	tumor	語根表	
@@ -6122,7 +6122,7 @@ kuri疗	kuriterapi	語根表
 省ᴳ	guberni	語根表	
 省ᴾ	provinc	語根表	
 省ᴾᴸ	provincial	語根表	
-省主义	provincialism	語根表	
+省ᴾ主义	provincialism	語根表	
 眉	brov	語根表	
 看	rigard	語根表	
 真	ver	語根表	
@@ -6374,7 +6374,7 @@ kuri疗	kuriterapi	語根表
 神经ᴺᵁ̆病ᴾ	neu^ropati	語根表	
 神经ᴺᵁ̆症ᴼ	neu^roz	語根表	
 神经ᴺᵁ̆痛ᴬ	neu^ralgi	語根表	
-神经ᴺᵁ̆瘤	neu^rom	語根表	
+神经ᴺᵁ̆瘤ᴼᴹ	neu^rom	語根表	
 神经ᴺᵁ̆翅	neu^ropter	語根表	
 神经ᴺᵁ̆胞子	neu^rospor	語根表	
 神经学ᴸᴳ	nervologi	語根表	
@@ -6658,7 +6658,7 @@ kuri疗	kuriterapi	語根表
 粒	er	語根表	
 粒ᴳ	grajn	語根表	
 粒ᴳᴺ	granul	語根表	
-粒ᴳᴺ瘤	granulom	語根表	
+粒ᴳᴺ瘤ᴼᴹ	granulom	語根表	
 粒ᴳᴺ胞ᶜᴵ	granulocit	語根表	
 粒ᴳᴺ胞ᶜᴵ血ᴱ	granulocitemi	語根表	
 粒ᴳᴼ	granol	語根表	
@@ -6786,7 +6786,7 @@ kuri疗	kuriterapi	語根表
 纤ᴳ	gracil	語根表	
 纤毛	cili	語根表	
 纤炎ᵀ	fibrit	語根表	
-纤瘤	fibrom	語根表	
+纤瘤ᴼᴹ	fibrom	語根表	
 纤素	celuloz	語根表	
 纤蛋白	fibrin	語根表	
 纤蛋白生ᴳ	fibrinogen	語根表	
@@ -7101,7 +7101,7 @@ kuri疗	kuriterapi	語根表
 肌	mi	同綴異義台帳(sep)	
 肌炎ᵀ	miit	語根表	
 肌病ᴾ	miopati	語根表	
-肌瘤	miom	語根表	
+肌瘤ᴼᴹ	miom	語根表	
 肖	portret	語根表	
 肖ˢ	sozi	語根表	
 肘	kubut	語根表	
@@ -7280,7 +7280,7 @@ kuri疗	kuriterapi	語根表
 脂ᴷⱽ	kopaiv	語根表	
 脂ᴸ	lard	語根表	
 脂ᴸᴵ	lip	文脈トークン表	
-脂ᴸᴵ瘤	lipom	語根表	
+脂ᴸᴵ瘤ᴼᴹ	lipom	語根表	
 脂ᴸᴵ蛋白	lipoprotein	語根表	
 脂ᴸᴵ解ᴸ	lipoliz	語根表	
 脂ᴸᴾ	lipid	語根表	
@@ -7298,7 +7298,7 @@ kuri疗	kuriterapi	語根表
 脉ᴬᴺ	angi	語根表	
 脉ᴬᴺ学ᴸᴳ	angiologi	語根表	
 脉ᴬᴺ炎ᵀ	angiit	語根表	
-脉ᴬᴺ瘤	angiom	語根表	
+脉ᴬᴺ瘤ᴼᴹ	angiom	語根表	
 脉ᴬᴺ种ˢᴿ	angiosperm	語根表	
 脉ᴬ炎ᵀ	arteriit	語根表	
 脉ᴬ除ᴱᴷ	arteriektomi	語根表	
@@ -7384,7 +7384,7 @@ kuri疗	kuriterapi	語根表
 腺ᴬ炎ᵀ	adenit	語根表	
 腺ᴬ病ᴾ	adenpati	語根表	
 腺ᴬ病ᴾᴬᴼ	adenopati	語根表	
-腺ᴬ瘤	adenom	語根表	
+腺ᴬ瘤ᴼᴹ	adenom	語根表	
 腿	krur	語根表	
 腿ˢ	sur	同綴異義台帳(sep)	
 腿ᴳ	gamb	語根表	
@@ -9218,7 +9218,7 @@ kuri疗	kuriterapi	語根表
 软骨	kartilag	語根表	
 软骨ᴷᴺ	kondr	語根表	
 软骨ᴷᴺ炎ᵀ	kondrit	語根表	
-软骨ᴷᴺ瘤	kondrom	語根表	
+软骨ᴷᴺ瘤ᴼᴹ	kondrom	語根表	
 软骨ᴷᴺ除ᴱᴷ	kondrektomi	語根表	
 轰	fulmin	語根表	
 轰ᴮ	bombard	語根表	
@@ -10211,7 +10211,7 @@ kuri疗	kuriterapi	語根表
 骨病ᴾ	ostopati	語根表	
 骨病ᴾᴼᴱ	osteopati	語根表	
 骨痛ᴬ	ostalgi	語根表	
-骨瘤	ostom	語根表	
+骨瘤ᴼᴹ	ostom	語根表	
 骨端	epifiz	語根表	
 骨端炎ᵀ	epifizit	語根表	
 骨除ᴱᴷ	ostektomi	語根表	
@@ -10457,7 +10457,7 @@ kuri疗	kuriterapi	語根表
 鸟ᴼ	ornit	語根表	
 鸟ᴼᴸ	oriol	語根表	
 鸟ᴼᵀ	otid	語根表	
-鸟ᴼ嘴	ornitorink	語根表	
+鸟ᴼ嘴ᴿ	ornitorink	語根表	
 鸟ᴼ坐骨	ornitiski	語根表	
 鸟ᴼ学ᴸᴳ	ornitologi	語根表	
 鸟ᴼ学家	ornitolog	語根表	
@@ -10613,7 +10613,7 @@ kuri疗	kuriterapi	語根表
 黄麻	jut	語根表	
 黑	nigr	語根表	
 黑ᴹ	melan	語根表	
-黑ᴹ瘤	melanom	語根表	
+黑ᴹ瘤ᴼᴹ	melanom	語根表	
 黑ᴹ血ᴱ	melanemi	語根表	
 黑ᴺᴱ	negr	語根表	
 黑穗病	smut	語根表	

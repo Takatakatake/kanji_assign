@@ -503,7 +503,7 @@
 学習者版	9417	別の字になる	en/dok/ig/i	内/船渠/使/i	en/船渠/使/i	［他］【海】ドックに入れる
 学習者版	9423	別の字になる	en/dorm/ig/i	内/睡/使/i	en/睡/使/i	［他］眠りこませる,寝付かせる
 学習者版	9424	別の字になる	en/dorm/ig^/i	内/睡/成/i	en/睡/成/i	［自］眠る,寝付く
-学習者版	9427	別の字になる	end/osmoz/o	内/渗/o	须/渗/o	【生】内方浸透##偽分解(PIV正式分解)##過細分解 e/n/d/osmoz/o
+学習者版	9427	別の字になる	end/osmoz/o	内ᴱᴰ/渗/o	须/渗/o	【生】内方浸透##偽分解(PIV正式分解)##過細分解 e/n/d/osmoz/o
 学習者版	9430	取りこぼし(注入は漢字だが素朴置換は引けない)	en/e	内/e	en/e	内部で,なかで,>>interne
 学習者版	9432	別の字になる	en/e de	内/e 从	en/e 从	〜の内部で（en の強調表現）
 学習者版	9453	別の字になる	en/fad/ad/o	内/淡/行/o	en/淡/行/o	【映】フェードイン,溶明
@@ -727,7 +727,7 @@
 学習者版	10053	別の字になる	et/il/o	乙ᴱᵀ/基ᴵ/o	小/具/o	【化】エチル基##偽分解(PIV正式分解)##過細分解 e/t/il/o
 学習者版	10070	別の字になる	etn/an/o	族ᴱ/员/o	族ᴱ/an/o	民族の一員
 学習者版	10115	取りこぼし(注入は漢字だが素朴置換は引けない)	eu^rop/an/o	eu^rop/员/o	eu^rop/an/o	ヨーロッパ人
-学習者版	10117	別の字になる	eu^roparlament/an/o	欧议/员/o	欧议/an/o	欧州議会議員
+学習者版	10117	別の字になる	eu^roparlament/an/o	欧议会/员/o	欧议会/an/o	欧州議会議員
 学習者版	10139	別の字になる	evangeli/an/o	福音/员/o	福音/an/o	【キ】福音派（信者）
 学習者版	10145	別の字になる	event/o-entrepren/o	事ᴱ/o-办ᴱ/o	事ᴱ/o-entrepren/o	イベントビジネス
 学習者版	10185	取りこぼし(注入は漢字だが素朴置換は引けない)	e-vort/o	e-词/o	e-vort/o	【Ｅ】副詞（語尾-eを持つ単語）,>>adverbo
@@ -751,7 +751,7 @@
 学習者版	10859	別の字になる	fest/o/c^ar/o	庆/o/车ᶜ̂/o	庆/o/因/o	山車（だし）
 学習者版	10886	取りこぼし(注入は漢字だが素朴置換は引けない)	fi-	卑	fi-	［接頭辞］（軽蔑・嫌悪を示す）,>>fiago,>>fiinsekto
 学習者版	10909	別の字になる	fibr/in/o	纤/in/o	纤/女/o	【化】フィブリン,繊維素##偽分解(PIV正式分解)
-学習者版	10911	別の字になる	fibr/om/o	纤/瘤/o	纤/om/o	【病】線維腫（しゅ）##偽分解(PIV正式分解)##過細分解 fibr/o/m/o
+学習者版	10911	別の字になる	fibr/om/o	纤/瘤ᴼᴹ/o	纤/om/o	【病】線維腫（しゅ）##偽分解(PIV正式分解)##過細分解 fibr/o/m/o
 学習者版	10969	別の字になる	fiks/a tele/fon/o	定/a 远/声ᶠᴼ/o	定/a 远/底ᶠᴼ/o	（携帯電話に対して）固定電話,>>pos^telefono##偽分解
 学習者版	10994	別の字になる	fil/antrop/i/o	爱ᶠ/人ᴬ/i/o	儿/人ᴬ/i/o	{Ｏ}博愛,慈善##偽分解##過細分解 f/i/l/antrop/i/o
 学習者版	10995	別の字になる	fil/antrop/o	爱ᶠ/人ᴬ/o	儿/人ᴬ/o	{Ｏ}博愛主義者,慈善家##偽分解##過細分解 f/i/l/antrop/o
@@ -1328,7 +1328,7 @@
 学習者版	28714	別の字になる	orient/a tuj/o	东/a 侧柏/o	东/a 即/o	【植】コノテガシワ（種）
 学習者版	28718	別の字になる	orient/azi/an/o	东/azi/员/o	东/azi/an/o	東アジア人
 学習者版	28767	別の字になる	orkid/it/o	丸ᴼ/炎ᵀ/o	兰/受/o	【病】精巣炎,睾丸炎,=testikinflamo##偽分解
-学習者版	28794	別の字になる	ornit/o/rink/o	鸟ᴼ/o/嘴/o	鸟ᴼ/o/rink/o	【動】カモノハシ（鴨嘴）（属）##偽分解##エス的分解
+学習者版	28794	別の字になる	ornit/o/rink/o	鸟ᴼ/o/嘴ᴿ/o	鸟ᴼ/o/rink/o	【動】カモノハシ（鴨嘴）（属）##偽分解##エス的分解
 学習者版	28846	別の字になる	osmoz/o/metr/o	渗/o/计ᴹ/o	渗/o/米/o	【理】浸透圧計##偽分解
 学習者版	28858	取りこぼし(注入は漢字だが素朴置換は引けない)	os-temp/o	os-时/o	os-temp/o	【Ｇ】未来（時制）,=futuro
 学習者版	28872	取りこぼし(注入は漢字だが素朴置換は引けない)	-ot-	待	-ot-	{Ｂ}［分詞接尾辞］受動・将然
@@ -1346,7 +1346,7 @@
 学習者版	29162	別の字になる	pan/kromat/a	全ᴾ/色ᴷᴿ/a	面包/色ᴷᴿ/a	【写】（乳剤が）全色性の,パンクロの##偽分解##過細分解 p/a/n/kromat/a
 学習者版	29181	別の字になる	pan/te/ism/o	全ᴾ/神ᵀ/主义/o	面包/茶/主义/o	{Ｏ}【哲】汎神論（はんしんろん）##偽分解##過細分解 p/a/n/t/e/ism/o
 学習者版	29182	別の字になる	pan/te/ist/o	全ᴾ/神ᵀ/家/o	面包/茶/家/o	{Ｏ}【哲】汎神論者##偽分解##過細分解 p/a/n/t/e/ist/o
-学習者版	29253	取りこぼし(注入は漢字だが素朴置換は引けない)	papil/om/o	papil/瘤/o	papil/om/o	【医】乳頭腫（にゅうとうしゅ）##偽分解(PIV正式分解)##過細分解 papil/o/m/o
+学習者版	29253	取りこぼし(注入は漢字だが素朴置換は引けない)	papil/om/o	papil/瘤ᴼᴹ/o	papil/om/o	【医】乳頭腫（にゅうとうしゅ）##偽分解(PIV正式分解)##過細分解 papil/o/m/o
 学習者版	29312	別の字になる	paralel/o/gram/o	并/o/图ᴳᴹ/o	并/o/克/o	{Ｏ}【数】平行四辺形##偽分解(PIV正式分解)##過細分解 paralel/o/g/r/a/m/o
 学習者版	29351	取りこぼし(注入は漢字だが素朴置換は引けない)	Pardon/on!	恕/on!	Pardon/on!	［間］失礼！
 学習者版	29374	別の字になる	pariet/al/o	壁ᴾ/al/o	壁ᴾ/向/o	【解】頭頂骨,=parietosto##偽分解(PIV正式分解)##過細分解 pariet/a/l/o
@@ -1698,7 +1698,7 @@
 学習者版	42308	取りこぼし(注入は漢字だが素朴置換は引けない)	urugvaj/an/o	urugvaj/员/o	urugvaj/an/o	ウルグアイ人
 学習者版	42318	取りこぼし(注入は漢字だが素朴置換は引けない)	us-mod/o	us-式ᴹᴰ/o	us-mod/o	【Ｅ】（動詞の）条件法,=kondicionalo
 学習者版	42323	取りこぼし(注入は漢字だが素朴置換は引けない)	uson/an/o	uson/员/o	uson/an/o	アメリカ人,米国人
-学習者版	42339	別の字になる	uter/a mi/om/o	子宫/a 肌/瘤/o	子宫/a 我/om/o	【病】子宮筋腫##偽分解(PIV正式分解)##過細分解 uter/a mi/o/m/o
+学習者版	42339	別の字になる	uter/a mi/om/o	子宫/a 肌/瘤ᴼᴹ/o	子宫/a 我/om/o	【病】子宮筋腫##偽分解(PIV正式分解)##過細分解 uter/a mi/o/m/o
 学習者版	42360	別の字になる	utopi/an/ism/o	utopi/员/主义/o	utopi/an/主义/o	=utopiismo（ユートピア思想）
 学習者版	42361	取りこぼし(注入は漢字だが素朴置換は引けない)	utopi/an/o	utopi/员/o	utopi/an/o	ユートピアン,=utopiulo
 学習者版	42406	別の字になる	uzurp/ator/o	篡/员ᴬᵀ/o	篡/具ᴬ/o	=uzurpulo（簒奪者）##偽分解(PIV正式分解)
@@ -1783,7 +1783,7 @@
 学習者版	44480	別の字になる	acid/i/metr/o	酸/i/计ᴹ/o	酸/i/米/o	【PIV】= acidometro.##偽分解
 学習者版	44488	別の字になる	aden/it/o	腺ᴬ/炎ᵀ/o	腺ᴬ/受/o	【PIV】Kn (Kolektiva nomo) de la glandaj inflamoj.##偽分解(PIV正式分
 学習者版	44491	別の字になる	aden/oid/it/o	腺ᴬ/似ᴼ/炎ᵀ/o	腺ᴬ/似ᴼ/受/o	【医】【PIV】Inflamo de la adenoidaj vegetaj^oj.##偽分解(PIV正式分解)
-学習者版	44492	別の字になる	aden/om/o	腺ᴬ/瘤/o	腺ᴬ/om/o	【PIV】Glanda tumoro.##偽分解(PIV正式分解)##過細分解 aden/o/m/o
+学習者版	44492	別の字になる	aden/om/o	腺ᴬ/瘤ᴼᴹ/o	腺ᴬ/om/o	【PIV】Glanda tumoro.##偽分解(PIV正式分解)##過細分解 aden/o/m/o
 学習者版	44493	別の字になる	aden/pati/o	腺ᴬ/病ᴾ/o	腺ᴬ/情/o	【PIV】C^iu afekcio de glando.##偽分解(PIV正式分解)
 学習者版	44494	別の字になる	aden/o/pati/o	腺ᴬ/o/病ᴾ/o	腺ᴬ/o/情/o	【PIV】C^iu afekcio de glando.##偽分解(PIV正式分解)
 学習者版	44501	別の字になる	adip/oz/o	脂ᴬ/症ᴼ/o	脂ᴬ/富ᴼ/o	【医】【PIV】Patologia trograseco. -> adipoc^elo, steatozo.
@@ -1845,7 +1845,7 @@
 学習者版	45026	別の字になる	anet/ol/o	伞ᴬ/ol/o	伞ᴬ/比/o	【化】【PIV】Etero, 4-metoksi-alilbenzeno, CH 3-O-C 6 H 4-CH=CH-C
 学習者版	45027	別の字になる	an/eu^/ploid/a	无ᴬ/良ᴱ/倍ᴾ/a	an/良ᴱ/倍ᴾ/a	【生】【PIV】1 (pp (se paroli pri) nukleo k c^elo) Havanta nenorm
 学習者版	45031	別の字になる	angi/it/o	脉ᴬᴺ/炎ᵀ/o	脉ᴬᴺ/受/o	【医】【PIV】Kn (Kolektiva nomo) de c^iuj angiaj inflamoj.##偽分解
-学習者版	45033	別の字になる	angi/om/o	脉ᴬᴺ/瘤/o	脉ᴬᴺ/om/o	【医】【PIV】Tumorsimila formacio, konsistanta el angioj, aparte 
+学習者版	45033	別の字になる	angi/om/o	脉ᴬᴺ/瘤ᴼᴹ/o	脉ᴬᴺ/om/o	【医】【PIV】Tumorsimila formacio, konsistanta el angioj, aparte 
 学習者版	45035	別の字になる	angi/o/sperm/oj	脉ᴬᴺ/o/种ˢᴿ/oj	脉ᴬᴺ/o/精液/oj	【植】【PIV】Unu el la du filumoj de la spermatofitoj (flor-au^ s
 学習者版	45060	別の字になる	aniz/ol/o	果ᴬ/ol/o	果ᴬ/比/o	【化】【PIV】Nenatura, malagrable anizodora substanco, metoksiben
 学習者版	45066	別の字になる	an/izo/trop/a	无ᴬ/等ᴵ/向ᵀ/a	an/等ᴵ/喻/a	【PIV】(evi (evitinda)) = neizotropa.##偽分解##過細分解 a/n/izo/trop/
@@ -1957,8 +1957,8 @@
 学習者版	46387	別の字になる	cito/sol/o	胞ᶜᵀ/液ˢ/o	胞ᶜᵀ/唯/o	【生】【PIV】C^elsolo.##偽分解
 学習者版	46388	別の字になる	cito/trop/a	胞ᶜᵀ/向ᵀ/a	胞ᶜᵀ/喻/a	【生】【医】【PIV】Afina al la c^eloj: citotropa viruso. Sin. (sinon
 学習者版	46389	別の字になる	cit/oz/o	胞ᶜᴵ/症ᴼ/o	引/富ᴼ/o	【生】【PIV】(pp (se paroli pri) c^elo) Formig^o k movig^o de vez
-学習者版	46391	別の字になる	citr/al/o	柑/al/o	琴ᶜ/向/o	【化】【PIV】La aldehido de geraniolo, C 9 H 15 CHO, citronodora.
-学習者版	46392	別の字になる	citr/at/o	柑/盐ᴬ/o	琴ᶜ/被/o	【化】【PIV】Salo de citrata acido, HOOC-C(OH)(CH 2-COOH)-CH 2-CO
+学習者版	46391	別の字になる	citr/al/o	柑ᶜᴵ/al/o	琴ᶜ/向/o	【化】【PIV】La aldehido de geraniolo, C 9 H 15 CHO, citronodora.
+学習者版	46392	別の字になる	citr/at/o	柑ᶜᴵ/盐ᴬ/o	琴ᶜ/被/o	【化】【PIV】Salo de citrata acido, HOOC-C(OH)(CH 2-COOH)-CH 2-CO
 学習者版	46394	別の字になる	citrol/in/o	瓜ᶜ/in/o	瓜ᶜ/女/o	【化】【PIV】Aminacido, NH 2 CO-NH-(CH 2) 3-CHNH 2-COOH, malkovri
 学習者版	46396	別の字になる	citronel/al/o	香茅/al/o	香茅/向/o	【化】【PIV】La efika substanco el citronela esenco, C 10 H 18 O,
 学習者版	46442	取りこぼし(注入は漢字だが素朴置換は引けない)	to-c^emiz/o	to-衫/o	to-c^emiz/o	【PIV】C^emizo au^ subc^emizo proks. (proksimume) en formo de 
@@ -2018,7 +2018,7 @@
 学習者版	47305	別の字になる	epifiz/it/o	骨端/炎ᵀ/o	骨端/受/o	【医】【PIV】Epifiza ostito.##偽分解
 学習者版	47314	別の字になる	epi/gram/ist/o	表ᴱ/字ᴳᴹ/家/o	表ᴱ/克/家/o	【PIV】Au^toro de epigramoj.##偽分解##過細分解 epi/g/r/a/m/ist/o
 学習者版	47327	別の字になる	epi/paleo/lit/ik/o	后ᴱ/古ᴾ/石ᴸᵀ/纪/o	表ᴱ/古ᴾ/床/学ᴵ/o	【PIV】Tuto de la paleolitikaj kulturoj post la malapero de la
-学習者版	47343	別の字になる	epiteli/om/o	上皮/瘤/o	上皮/om/o	【医】【PIV】Kancera tumoro, devenanta el epitelio: glanda epitel
+学習者版	47343	別の字になる	epiteli/om/o	上皮/瘤ᴼᴹ/o	上皮/om/o	【医】【PIV】Kancera tumoro, devenanta el epitelio: glanda epitel
 学習者版	47364	別の字になる	ergot/oz/o	麦角/症ᴼ/o	麦角/富ᴼ/o	【植】【PIV】Malsano de sekalo k.a. (kaj aliaj) poacoj, kiun kau^
 学習者版	47379	別の字になる	eritr/o/poez/in/o	红ᴱ/o/生ᴾ/in/o	红ᴱ/o/生ᴾ/女/o	【PIV】Poezino, stimulanta la produktadon de eritrocitoj en la
 学習者版	47383	別の字になる	erizif/al/oj	菌ᴱᴿ/al/oj	菌ᴱᴿ/向/oj	【植】【PIV】Ordo (Erysiphales el askomikotoj) de fungoj, estigan
@@ -2116,8 +2116,8 @@
 学習者版	48495	別の字になる	graf/uj/o	伯/器/o	记ᴳ/器/o	【PIV】Lando iam regata de grafo.
 学習者版	48507	別の字になる	gram/negativ/a	gram/否/a	克/否/a	【化】【PIV】(pp (se paroli pri) mikrobo) Tia, ke elmetita al gra
 学習者版	48508	別の字になる	gram/pozitiv/a	gram/正ᴾ/a	克/正ᴾ/a	【PIV】(pp (se paroli pri) mikrobo) Tia, ke, en la samaj kondi
-学習者版	48519	別の字になる	granul/om/o	粒ᴳᴺ/瘤/o	粒ᴳᴺ/om/o	【医】【PIV】Nomo de inflamaj tumoroj, kau^zataj de diversaj infe
-学習者版	48520	別の字になる	granul/om/oz/o	粒ᴳᴺ/om/症ᴼ/o	粒ᴳᴺ/om/富ᴼ/o	【PIV】Nomo de kelkaj malsanoj, karakterizataj de la c^eesto d
+学習者版	48519	別の字になる	granul/om/o	粒ᴳᴺ/瘤ᴼᴹ/o	粒ᴳᴺ/om/o	【医】【PIV】Nomo de inflamaj tumoroj, kau^zataj de diversaj infe
+学習者版	48520	別の字になる	granul/om/oz/o	粒ᴳᴺ/瘤ᴼᴹ/症ᴼ/o	粒ᴳᴺ/om/富ᴼ/o	【PIV】Nomo de kelkaj malsanoj, karakterizataj de la c^eesto d
 学習者版	48521	別の字になる	granul/o/cit/o	粒ᴳᴺ/o/胞ᶜᴵ/o	粒ᴳᴺ/o/引/o	【解】【PIV】Vario de leu^kocito, kun profunde entranc^a nukleo k
 学習者版	48541	別の字になる	gravit/o/metr/o	引ᴳ/o/计ᴹ/o	引ᴳ/o/米/o	【地質】【PIV】Aparato por mezuri graviton.##偽分解
 学習者版	48588	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	guan/in/o	guan/in/o	guan/女/o	【化】【生】【PIV】Purina nukleobazo, eltrovita en guano.##偽分解(PIV正式
@@ -2242,7 +2242,7 @@
 学習者版	50639	別の字になる	komun/an/o	共ᴷᴹ/员/o	共ᴷᴹ/an/o	【史】【PIV】Ano de la Pariza revolucia Komun(um)o.
 学習者版	50640	別の字になる	komun/um/an/o	共ᴷᴹ/um/员/o	共ᴷᴹ/um/an/o	【史】【PIV】Ano de la Pariza revolucia Komun(um)o.
 学習者版	50659	別の字になる	kondr/it/o	软骨ᴷᴺ/炎ᵀ/o	软骨ᴷᴺ/受/o	【医】【地質】【PIV】1 Inflamo de kartilago. 2 Aerolito, precipe kons
-学習者版	50660	別の字になる	kondr/om/o	软骨ᴷᴺ/瘤/o	软骨ᴷᴺ/om/o	【PIV】Tumoro el kartilaga histo.##偽分解(PIV正式分解)##過細分解 kondr/o/
+学習者版	50660	別の字になる	kondr/om/o	软骨ᴷᴺ/瘤ᴼᴹ/o	软骨ᴷᴺ/om/o	【PIV】Tumoro el kartilaga histo.##偽分解(PIV正式分解)##過細分解 kondr/o/
 学習者版	50687	別の字になる	koni/in/o	毒参/in/o	毒参/女/o	【化】【PIV】Venena alkaloido, C 8 H 17 N, el la makula konio.##偽
 学習者版	50774	別の字になる	konvert/or/o	转ᴷ/or/o	转ᴷ/金/o	【電】【PIV】Aparato, uzata por transformi: 1 kurenton en alispec
 学習者版	50814	別の字になる	kord/it/o	弦/炎ᵀ/o	弦/受/o	【医】【PIV】Inflamo de la voc^kordoj.##偽分解
@@ -2281,7 +2281,7 @@
 学習者版	51464	別の字になる	limf/o/cit/o	淋ᴸ/o/胞ᶜᴵ/o	淋ᴸ/o/引/o	【生】【PIV】Blanka globulo kun unu dika globa nukleo. Vd leu^koc
 学習者版	51488	別の字になる	lip/az/o	脂ᴸᴵ/az/o	唇/az/o	【化】【生】【PIV】Enzimo, katalizanta la hidrolizon de lipidoj: pan
 学習者版	51489	別の字になる	lip/o/liz/o	脂ᴸᴵ/o/解ᴸ/o	唇/o/解ᴸ/o	【生】【化】【PIV】Hidrolizo de la lipidoj en la organismo.##偽分解(PIV
-学習者版	51490	別の字になる	lip/om/o	脂ᴸᴵ/瘤/o	唇/om/o	【医】【PIV】Negrava tumoro, konsistanta el subhau^ta grashisto.#
+学習者版	51490	別の字になる	lip/om/o	脂ᴸᴵ/瘤ᴼᴹ/o	唇/om/o	【医】【PIV】Negrava tumoro, konsistanta el subhau^ta grashisto.#
 学習者版	51491	別の字になる	lip/o/protein/o	脂ᴸᴵ/o/蛋白/o	唇/o/蛋白/o	【PIV】Vd (vidu) proteino.##偽分解(PIV正式分解)##過細分解 l/i/p/o/protein
 学習者版	51499	別の字になる	listeri/oz/o	listeri/症ᴼ/o	listeri/富ᴼ/o	【医】【PIV】Sepsemio, kau^zata de listerio, aparte grava c^e nov
 学習者版	51501	別の字になる	liter/a-cifer/a	字/a-数ᶜ/a	字/a-cifer/a	【情】【PIV】(pp (se paroli pri) signaro, kodo au^ datenoj) Estan
@@ -2303,7 +2303,7 @@
 学習者版	51848	別の字になる	mega/teri/o	巨ᴹᴱ/兽ᵀ/o	百万ᴹᴳ/兽ᵀ/o	【動】【PIV】G. (Genro) (Megatherium), parenca al bradipo, de gig
 学習者版	51850	別の字になる	megom/metr/o	兆ᴹ/计ᴹ/o	兆ᴹ/米/o	【PIV】Aparato por mezuri tre altajn rezistancojn. Vd izolmetr
 学習者版	51860	別の字になる	mejbom/it/o	mejbom/炎ᵀ/o	mejbom/受/o	【医】【PIV】Inflamo de mejboma(j) glando(j).##偽分解(PIV正式分解)
-学習者版	51869	別の字になる	melan/om/o	黑ᴹ/瘤/o	黑ᴹ/om/o	【PIV】1 Malbonprognoza kancero de hau^to k apuda mukozo; g^i 
+学習者版	51869	別の字になる	melan/om/o	黑ᴹ/瘤ᴼᴹ/o	黑ᴹ/om/o	【PIV】1 Malbonprognoza kancero de hau^to k apuda mukozo; g^i 
 学習者版	51870	別の字になる	melan/in/o	黑ᴹ/in/o	黑ᴹ/女/o	【生】【PIV】(kn (kolektiva nomo)) Malhela pigmento de la hau^to,
 学習者版	51882	別の字になる	melo/mani/o	melo/狂/o	甲ᴹᴼ/狂/o	【PIV】Amo al la muziko.##偽分解##過細分解 m/e/l/o/mani/o
 学習者版	51897	別の字になる	mening/o/kok/o	脑膜/o/菌ᴷᴷ/o	脑膜/o/鸡/o	【生】【PIV】Sp. (Specio) de eu^bakterio (Neisseria meningitidis)
@@ -2318,7 +2318,7 @@
 学習者版	51991	別の字になる	mez/o/lit/ik/o	中/o/石ᴸᵀ/纪/o	中/o/床/学ᴵ/o	【PIV】Transira facio, post la paleolitiko k antau^ la neoliti
 学習者版	52004	別の字になる	mi/o	肌/o	我/o	【解】【医】【生】【PIV】Muskolo (en kunmetaj^oj): mialgio, miastenio, 
 学習者版	52005	別の字になる	mi/it/o	肌/炎ᵀ/o	我/受/o	【医】【PIV】Inflamo de la muskola histo.##偽分解(PIV正式分解)
-学習者版	52006	別の字になる	mi/om/o	肌/瘤/o	我/om/o	【医】【PIV】Muskola tumoro.##偽分解(PIV正式分解)##過細分解 mi/o/m/o
+学習者版	52006	別の字になる	mi/om/o	肌/瘤ᴼᴹ/o	我/om/o	【医】【PIV】Muskola tumoro.##偽分解(PIV正式分解)##過細分解 mi/o/m/o
 学習者版	52007	別の字になる	mi/on/o	肌/on/o	我/on/o	【生】【PIV】Funkcia unuo de la muskolo.##偽分解(PIV正式分解)##過細分解 mi/o
 学習者版	52008	別の字になる	mi/o/pati/o	肌/o/病ᴾ/o	我/o/情/o	【PIV】Grava, hereda muskola atrofio.##偽分解(PIV正式分解)
 学習者版	52014	別の字になる	micet/oz/o	菌ᴹᶜ/症ᴼ/o	菌ᴹᶜ/富ᴼ/o	【PIV】= fungozo.
@@ -2358,7 +2358,7 @@
 学習者版	52443	取りこぼし(注入は漢字だが素朴置換は引けない)	nestori/an/o	nestori/员/o	nestori/an/o	【PIV】Ano de la doktrino de Nestorio, lau^ kiu la du naturoj 
 学習者版	52444	別の字になる	nestori/an/ism/o	nestori/员/主义/o	nestori/an/主义/o	【PIV】Tiu doktrino, kondamnita kiel hereza, sed vaste disvast
 学習者版	52448	別の字になる	neu^r/it/o	神经ᴺᵁ̆/炎ᵀ/o	神经ᴺᵁ̆/受/o	【医】【PIV】Kn (Kolektiva nomo) de inflamaj au^ degeneraj lezoj 
-学習者版	52450	別の字になる	neu^r/om/o	神经ᴺᵁ̆/瘤/o	神经ᴺᵁ̆/om/o	【PIV】Tumoro el la nerva histo.##偽分解(PIV正式分解)##過細分解 neu^r/o/m
+学習者版	52450	別の字になる	neu^r/om/o	神经ᴺᵁ̆/瘤ᴼᴹ/o	神经ᴺᵁ̆/om/o	【PIV】Tumoro el la nerva histo.##偽分解(PIV正式分解)##過細分解 neu^r/o/m
 学習者版	52453	別の字になる	neu^r/o/pati/o	神经ᴺᵁ̆/o/病ᴾ/o	神经ᴺᵁ̆/o/情/o	【医】【心】【PIV】1 (kn (kolektiva nomo)) Nerva afekcio: neu^ropati
 学習者版	52454	別の字になる	neu^r/o/trop/a	神经ᴺᵁ̆/o/向ᵀ/a	神经ᴺᵁ̆/o/喻/a	【PIV】(pp (se paroli pri) kemia substanco, mikrobo, viruso kt
 学習者版	52483	別の字になる	niob/at/o	金ᴺᴮ/盐ᴬ/o	金ᴺᴮ/被/o	【化】【PIV】Salo de niobata acido H 3 NbO 4.##偽分解(PIV正式分解)
@@ -2393,7 +2393,7 @@
 学習者版	52863	別の字になる	osmoz/metr/o	渗/计ᴹ/o	渗/米/o	【PIV】Aparato, por mezuri la osmozan premon.##偽分解
 学習者版	52865	別の字になる	ost/it/o	骨/炎ᵀ/o	骨/受/o	【医】【PIV】Inflamo de osto(j). Vd ostomedolito.##偽分解
 学習者版	52870	別の字になる	ost/in/o	骨/in/o	骨/女/o	【生】【化】【PIV】(ark. (arkaismo, arkaisme)) Proteina parto de la 
-学習者版	52871	別の字になる	ost/om/o	骨/瘤/o	骨/om/o	【医】【PIV】Tumoro el osta histo.##偽分解(PIV正式分解)##過細分解 ost/o/m/o
+学習者版	52871	別の字になる	ost/om/o	骨/瘤ᴼᴹ/o	骨/om/o	【医】【PIV】Tumoro el osta histo.##偽分解(PIV正式分解)##過細分解 ost/o/m/o
 学習者版	52872	別の字になる	ost/o/pati/o	骨/o/病ᴾ/o	骨/o/情/o	【医】【PIV】C^iu osta afekcio.##偽分解(PIV正式分解)
 学習者版	52875	別の字になる	ost/e/in/o	骨/e/in/o	骨/e/女/o	【PIV】= ostino.##偽分解(PIV正式分解)
 学習者版	52878	別の字になる	ost/e/o/pati/o	骨/e/o/病ᴾ/o	骨/e/o/情/o	【PIV】Tiu kuracometodo. Vd kiropraktiko. -> ostopatio.##偽分解
@@ -2419,7 +2419,7 @@
 学習者版	53017	別の字になる	papaj/in/o	木瓜/in/o	木瓜/女/o	【化】【PIV】Enzimo, proteinazo, ekstraktata el la latekso de pap
 学習者版	53020	別の字になる	papav/in/o	草ᴾᴾ/in/o	草ᴾᴾ/女/o	【化】【PIV】Alkaloido de opio, malpli toksa ol morfino, sedative
 学習者版	53022	別の字になる	papaver/in/o	草ᴾⱽ/in/o	草ᴾⱽ/女/o	【化】【PIV】Papavino.##偽分解(PIV正式分解)
-学習者版	53028	別の字になる	papil/om/oz/o	papil/om/症ᴼ/o	papil/om/富ᴼ/o	【医】【PIV】Kontag^a afekcio, karakterizata de papilomoj, ofta c
+学習者版	53028	別の字になる	papil/om/oz/o	papil/瘤ᴼᴹ/症ᴼ/o	papil/om/富ᴼ/o	【医】【PIV】Kontag^a afekcio, karakterizata de papilomoj, ofta c
 学習者版	53058	別の字になる	parazit/oz/o	寄生/症ᴼ/o	寄生/富ᴼ/o	【医】【PIV】(kn (kolektiva nomo)) Malsano, kau^zata de parazito.
 学習者版	53085	別の字になる	paroh^/an/o	堂区ᴾᴴ̂/员/o	堂区ᴾᴴ̂/an/o	【PIV】Membro de paroh^o.
 学習者版	53095	別の字になる	parotid/it/o	腮腺/炎ᵀ/o	腮腺/受/o	【医】【PIV】Inflamo de unu au^ ambau^ parotidoj: epidemia paroti
@@ -2529,7 +2529,7 @@
 学習者版	54409	★偽の友(注入はラテンだが素朴置換は漢字を当てる)	rikeci/al/oj	rikeci/al/oj	rikeci/向/oj	【PIV】Ordo (Rickettsiales) de diversformaj malgrandaj eu^bakt
 学習者版	54410	別の字になる	rikeci/oz/oj	rikeci/症ᴼ/oj	rikeci/富ᴼ/oj	【医】【PIV】Diversaj tifoj, kau^zataj de sp-oj (specioj) de rike
 学習者版	54426	別の字になる	rin/it/o	鼻ᴿ/炎ᵀ/o	鼻ᴿ/受/o	【医】【PIV】Inflamo de la naza mukozo.##偽分解(PIV正式分解)
-学習者版	54439	別の字になる	rink/o/cefal/oj	嘴/o/头ᶜ/oj	rink/o/头ᶜ/oj	【動】【PIV】Ordo (Rhynchocephalia) de reptilioj, kiujn karakteri
+学習者版	54439	別の字になる	rink/o/cefal/oj	嘴ᴿ/o/头ᶜ/oj	rink/o/头ᶜ/oj	【動】【PIV】Ordo (Rhynchocephalia) de reptilioj, kiujn karakteri
 学習者版	54440	別の字になる	rin/o/cer/ed/oj	犀/科ᴱ/oj	鼻ᴿ/o/cer/科ᴱ/oj	【動】【PIV】Fam. (Familio) (Rhinocerotidae) de neparhufuloj, kie
 学習者版	54466	別の字になる	riz/o/morf/o	根ᴿᶻ/o/形ᴹ/o	米ᴿ/o/形ᴹ/o	【植】【PIV】(pp (se paroli pri) fungoj) Radikforma organo el kun
 学習者版	54467	別の字になる	riz/o/pod/oj	根ᴿᶻ/o/足ᴾᴼ/oj	米ᴿ/o/足ᴾᴼ/oj	【動】【PIV】Superklaso (Rhizopoda) de protozooj kun c^efa formo 
@@ -2563,8 +2563,8 @@
 学習者版	54832	取りこぼし(注入は漢字だが素朴置換は引けない)	cinerari-seneci/o	菊ᶜᴺ-菊ˢ/o	cinerari-seneci/o	【PIV】Sp. (Specio) de senecio (S. cineraria) plurjara herbo e
 学習者版	54881	別の字になる	ser/oz/o	血清/症ᴼ/o	血清/富ᴼ/o	【解】【PIV】Membrano, konsistanta el du lamenoj (parieta k visce
 学習者版	54882	別の字になる	ser/oz/aj^/o	血清/症ᴼ/物/o	血清/富ᴼ/物/o	【PIV】Likvo koagulig^anta, kiel la limfo, k entenata en kavo 
-学習者版	54933	別の字になる	sial/o/gen/a	唾/o/生ᴳ/a	硅铝/o/生ᴳ/a	【PIV】Estiganta salivon: sialogena reflekso.##偽分解(PIV正式分解)
-学習者版	54934	別の字になる	sial/ore/o	唾/ore/o	硅铝/ore/o	【PIV】Tro abunda saliva sekrecio (g^is 4,5 litroj).##偽分解(PIV正
+学習者版	54933	別の字になる	sial/o/gen/a	唾ˢᴵ/o/生ᴳ/a	硅铝/o/生ᴳ/a	【PIV】Estiganta salivon: sialogena reflekso.##偽分解(PIV正式分解)
+学習者版	54934	別の字になる	sial/ore/o	唾ˢᴵ/ore/o	硅铝/ore/o	【PIV】Tro abunda saliva sekrecio (g^is 4,5 litroj).##偽分解(PIV正
 学習者版	54973	別の字になる	silic/oz/o	硅/症ᴼ/o	硅/富ᴼ/o	【医】【PIV】Pneu^monokoniozo, kau^zata de silico: silicozo ofte 
 学習者版	54974	別の字になる	silici/at/o	硅ˢᴵ/盐ᴬ/o	硅ˢᴵ/被/o	【化】【PIV】1 Salo de siliciata acido, H 2 SiO 3 au^ alia hidrat
 学習者版	54975	別の字になる	silici/id/o	硅ˢᴵ/化ᴵᴰ/o	硅ˢᴵ/子/o	【PIV】Kombinaj^o de metalo kun silicio: zirkonia siliciido (Z
@@ -2647,7 +2647,7 @@
 学習者版	56063	別の字になる	tenur/an/o	封ᵀ/员/o	封ᵀ/an/o	【PIV】Tiu, kiu prilaboras tenuron. Vd vasalo.
 学習者版	56065	別の字になる	teobrom/in/o	木ᵀᴮ/in/o	木ᵀᴮ/女/o	【化】【PIV】Alkaloido, C 7 H 8 O 2 N 4, trovig^anta precipe en k
 学習者版	56072	別の字になる	te/o/goni/o	神ᵀ/o/源ᴳᴼ/o	茶/o/角ᴳ/o	【宗】【PIV】Genealogio de la dioj de politeisma popolo.##偽分解##過細
-学習者版	56089	別の字になる	terat/om/o	畸/瘤/o	畸/om/o	【医】【PIV】Nomo de kompleksaj tumoroj kun multaj histoj.##偽分解(P
+学習者版	56089	別の字になる	terat/om/o	畸/瘤ᴼᴹ/o	畸/om/o	【医】【PIV】Nomo de kompleksaj tumoroj kun multaj histoj.##偽分解(P
 学習者版	56093	別の字になる	terebint/in/o	木ᵀᴿ/in/o	木ᵀᴿ/女/o	【PIV】1 Flava au^ bruna, duonfluida esencrezino (vera terebin
 学習者版	56126	別の字になる	testik/it/o	丸ᵀ/炎ᵀ/o	丸ᵀ/受/o	【医】【PIV】Orkidito.##偽分解
 学習者版	56133	別の字になる	tetr/	四ᵀ/	琴鸡/	【化】【PIV】Pref. (Prefikso), montranta, ke sakarido konsistas e
@@ -2764,6 +2764,7 @@
 学習者版	57519	別の字になる	frid/an/estez/o	冷ᶠ/无ᴬ/感ᴱ/o	冷ᶠ/an/感ᴱ/o	【PIV】Anestezo per malvarmo.##偽分解##過細分解 frid/a/n/estez/o
 学習者版	57521	別の字になる	kole/angi/it/o	胆ᴷ/脉ᴬᴺ/炎ᵀ/o	胆ᴷ/脉ᴬᴺ/受/o	【医】【PIV】Inflamo de la galaj kanaloj.##偽分解(PIV正式分解)
 学習者版	57522	別の字になる	limf/angi/it/o	淋ᴸ/脉ᴬᴺ/炎ᵀ/o	淋ᴸ/脉ᴬᴺ/受/o	【PIV】Limfangito.##偽分解
+学習者版	57523	別の字になる	limf/angi/om/o	淋ᴸ/脉ᴬᴺ/瘤ᴼᴹ/o	淋ᴸ/脉ᴬᴺ/om/o	【PIV】Angiomo el limfaj angioj.##偽分解(PIV正式分解)##過細分解 limf/angi
 学習者版	57544	別の字になる	but/il/hidr/oksi/aniz/ol/o	丁/基ᴵ/水ᴴ/氧/果ᴬ/ol/o	培/具/水ᴴ/氧/果ᴬ/比/o	【化】【PIV】C 11 H 16 O 2 (BHA), antioksidanto uzata por malhelp
 学習者版	57658	別の字になる	di/azot/o	二ᴰᴵ/氮ᴬ/o	神/氮ᴬ/o	【化】【PIV】La funkcio N=N ^+ k la tre reakciema radikalo-N=N·: 
 学習者版	57659	別の字になる	di/azot/i	二ᴰᴵ/氮ᴬ/i	神/氮ᴬ/i	【化】【PIV】(tr (transitiva)) Enkonduki diazotan grupon en molek
@@ -3623,7 +3624,7 @@
 学術版	10008	取りこぼし(注入は漢字だが素朴置換は引けない)	-et-	小	-et-	{Ｂ}［接尾辞］（弱小を示す）,>>lageto,>>varmeta
 学術版	10070	別の字になる	etn/an/o	族ᴱ/员/o	族ᴱ/an/o	民族の一員
 学術版	10115	取りこぼし(注入は漢字だが素朴置換は引けない)	eu^rop/an/o	eu^rop/员/o	eu^rop/an/o	ヨーロッパ人
-学術版	10117	別の字になる	eu^roparlament/an/o	欧议/员/o	欧议/an/o	欧州議会議員
+学術版	10117	別の字になる	eu^roparlament/an/o	欧议会/员/o	欧议会/an/o	欧州議会議員
 学術版	10139	別の字になる	evangeli/an/o	福音/员/o	福音/an/o	【キ】福音派（信者）
 学術版	10145	別の字になる	event/o-entrepren/o	事ᴱ/o-办ᴱ/o	事ᴱ/o-entrepren/o	イベントビジネス
 学術版	10185	取りこぼし(注入は漢字だが素朴置換は引けない)	e-vort/o	e-词/o	e-vort/o	【Ｅ】副詞（語尾-eを持つ単語）,>>adverbo
@@ -4307,7 +4308,7 @@
 学術版	48495	別の字になる	graf/uj/o	伯/器/o	记ᴳ/器/o	【PIV】Lando iam regata de grafo.
 学術版	48507	別の字になる	gram/negativ/a	gram/否/a	克/否/a	【化】【PIV】(pp (se paroli pri) mikrobo) Tia, ke elmetita al gra
 学術版	48508	別の字になる	gram/pozitiv/a	gram/正ᴾ/a	克/正ᴾ/a	【PIV】(pp (se paroli pri) mikrobo) Tia, ke, en la samaj kondi
-学術版	48520	別の字になる	granulom/oz/o	粒ᴳᴺ瘤/症ᴼ/o	粒ᴳᴺ瘤/富ᴼ/o	【PIV】Nomo de kelkaj malsanoj, karakterizataj de la c^eesto d
+学術版	48520	別の字になる	granulom/oz/o	粒ᴳᴺ瘤ᴼᴹ/症ᴼ/o	粒ᴳᴺ瘤ᴼᴹ/富ᴼ/o	【PIV】Nomo de kelkaj malsanoj, karakterizataj de la c^eesto d
 学術版	48599	別の字になる	gum/oz/o	胶ᴳᴹ/症ᴼ/o	胶ᴳᴹ/富ᴼ/o	【植】【PIV】Plantmalsano, karakterizata de la s^vitado de abunda
 学術版	48721	別の字になる	halucin/oz/o	幻ᴴ/症ᴼ/o	幻ᴴ/富ᴼ/o	【PIV】Psika perturbo, karakterizata de multoblaj halucinoj, o
 学術版	48735	取りこぼし(注入は漢字だが素朴置換は引けない)	hans/an/o	hans/员/o	hans/an/o	【PIV】Ano de hanso.
@@ -4386,7 +4387,7 @@
 学術版	52887	別の字になる	ot/a	耳ᴼᵀ/a	待/a	【PIV】Rilata al la orelo: otaj medikamentoj.
 学術版	52892	別の字になる	ot/o-rin/o-laringolog/o	耳ᴼᵀ/o-鼻ᴿ/o-喉ᴸ学家/o	待/o-rin/o-laringolog/o	【PIV】Specialisto pri la malsanoj de orelo, nazo k laringo.
 学術版	52911	別の字になる	oz/o	糖ᴼ/o	富ᴼ/o	【化】【PIV】Monosakarido; malofte uzata memstare, g^enerale en k
-学術版	53028	別の字になる	papilom/oz/o	乳头瘤/症ᴼ/o	乳头瘤/富ᴼ/o	【医】【PIV】Kontag^a afekcio, karakterizata de papilomoj, ofta c
+学術版	53028	別の字になる	papilom/oz/o	乳头瘤ᴼᴹ/症ᴼ/o	乳头瘤ᴼᴹ/富ᴼ/o	【医】【PIV】Kontag^a afekcio, karakterizata de papilomoj, ofta c
 学術版	53058	別の字になる	parazit/oz/o	寄生/症ᴼ/o	寄生/富ᴼ/o	【医】【PIV】(kn (kolektiva nomo)) Malsano, kau^zata de parazito.
 学術版	53085	別の字になる	paroh^/an/o	堂区ᴾᴴ̂/员/o	堂区ᴾᴴ̂/an/o	【PIV】Membro de paroh^o.
 学術版	53105	別の字になる	parti/an/ec/o	党/员/性/o	党/an/性/o	【PIV】Stato de iu, kiu estas membro de partio.

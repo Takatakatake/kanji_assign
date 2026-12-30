@@ -37,16 +37,16 @@ KNOWN = set([
     # 2026-12-19 炭素鎖の4分節は識別済み。無印での再出現を新規不一致として検出する。
     # 2026-12-28 化学 di・il で二ᴰᴵ・基ᴵを継承する。無印の再発を検出する。
     # (b) 同一語族の綴り違い/大文字違い = 逆復号先が実質同語根
-    ('arh^eo','古ᴬᴴ̂'), ('kastan','栗'), ('citr','柑'), ('tuj','侧柏'),
+    ('arh^eo','古ᴬᴴ̂'), ('kastan','栗'), ('tuj','侧柏'),
     ('pask','庆ᴾ'), ('meso','中'),
     # (c) 結合形が別語根の master を借用(意味は正・逆復号のみ別着地)
     # ('nau^t','航') は 2026-07-26 続29 で解消。nau^t を正式語根(k=航・band=pejvo・P=5)として
     #   登録し、インライン規則の $tok='航' 直書きを撤去した → 自前の識別子 航ᴺᴬ を取得。
     #   無印の航は所有者 aviad(CSV2890・F=30)に戻り、§9 の逆復号が正しく着地する。
-    ('dur','币'), ('end','内'),
-    ('om','瘤'), ('himen','膜'), ('rink','嘴'), ('cer','角'),
+    ('dur','币'),
+    ('himen','膜'), ('cer','角'),
     ('kat','股'), ('mes','中'), ('ort','直'),
-    ('po','草'), ('sial','唾'), ('torn','旋'), ('lizin','解'),
+    ('po','草'), ('torn','旋'), ('lizin','解'),
 ])
 
 def tohsys(s):
@@ -102,6 +102,10 @@ for ed, inj in [('学習者版', '漢字注入_学習者版_20260620.txt'),
                     continue
                 owners = disp2root.get(k)
                 if not owners or s in owners:
+                    continue
+                # Only the short form of endo in endosmozo inherits its identifier.
+                if (ed=='学習者版' and (s,k)==('end','内ᴱᴰ') and owners=={'endo'}
+                        and (head,kanji)==('end/osmoz/o','内ᴱᴰ/渗/o')):
                     continue
                 # The initial ne of Neornithes corresponds to neo, retaining the original split.
                 if (ed=='学習者版' and (s,k)==('ne','新ᴺᴱ') and owners=={'neo'}

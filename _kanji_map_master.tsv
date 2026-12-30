@@ -4930,7 +4930,7 @@ content	tamburin	铃鼓
 content	lisp	咬舌
 content	apostat	叛
 content	vezir	相
-content	eu^roparlament	欧议
+content	eu^roparlament	欧议会
 content	glac	玻
 content	muskardin	僵病
 content	mikoz	菌ᴹ症ᴼ
@@ -5005,7 +5005,7 @@ content	hermetik	封
 content	deterg	洗
 content	inkub	梦魔
 content	labi	唇
-content	papilom	乳头瘤
+content	papilom	乳头瘤ᴼᴹ
 content	streptokok	链球菌
 content	cerebr	脑
 content	marionet	偶
@@ -5442,7 +5442,7 @@ content	pleb	民
 content	kladik	支ᴷ学ᴵ
 content	skoli	注
 content	tak	倾
-content	miom	肌瘤
+content	miom	肌瘤ᴼᴹ
 content	paletr	调色板
 content	esamen	蜂群
 content	veto	否
@@ -5592,7 +5592,7 @@ content	epitet	修饰
 content	iliak	盆骨
 content	klif	崖
 content	pad	径
-content	granulom	粒ᴳᴺ瘤
+content	granulom	粒ᴳᴺ瘤ᴼᴹ
 content	sob	下
 content	postic^	伪
 content	amanit	茸
@@ -6167,7 +6167,7 @@ content	propuls	推
 content	talk	滑石
 content	banderol	带
 content	kvadratur	求积
-content	angiom	脉ᴬᴺ瘤
+content	angiom	脉ᴬᴺ瘤ᴼᴹ
 content	sinod	宗议
 content	kompendi	概
 content	asfiksi	窒
@@ -8325,7 +8325,7 @@ piv	acetat	醋盐ᴬ
 piv	acidimetr	酸计ᴹ
 piv	adaptometri	适ᴬ计ᴹᵀ
 piv	adenoidit	腺ᴬ似ᴼ炎ᵀ
-piv	adenom	腺ᴬ瘤
+piv	adenom	腺ᴬ瘤ᴼᴹ
 piv	adenpati	腺ᴬ病ᴾ
 piv	adipogenez	脂ᴬ源ᴳ
 piv	administrator	管ᴬ员ᴬᵀ
@@ -8543,7 +8543,7 @@ piv	citoplasm	胞ᶜᵀ浆
 piv	citoskelet	胞ᶜᵀ骨ˢ
 piv	citosol	胞ᶜᵀ液ˢ
 piv	citotrop	胞ᶜᵀ向ᵀ
-piv	citrat	柑盐ᴬ
+piv	citrat	柑ᶜᴵ盐ᴬ
 piv	dakriocistit	泪囊ᶜ炎ᵀ
 piv	daktilograf	指ᴰ记ᴳ
 piv	daktiloskopi	指ᴰ镜ˢᴷ
@@ -8657,7 +8657,7 @@ piv	endokrinologi	内ᴱᴰ分泌学ᴸᴳ
 piv	endomorfi	内ᴱᴰ形ᴹᴵ
 piv	endoplasm	内ᴱᴰ浆
 piv	endoskop	内ᴱᴰ镜ˢᴷ
-piv	endosmoz	内渗
+piv	endosmoz	内ᴱᴰ渗
 piv	endosperm	内ᴱᴰ种ˢᴿ
 piv	endoterm	内ᴱᴰ热ᵀ
 piv	enteralgi	肠ᴱ痛ᴬ
@@ -8678,7 +8678,7 @@ piv	epiglot	表ᴱ声门
 piv	epilog	后ᴱ话ᴸ
 piv	epimorfi	表ᴱ形ᴹᴵ
 piv	epipaleolitik	后ᴱ古ᴾ石ᴸᵀ纪
-piv	epiteliom	上皮瘤
+piv	epiteliom	上皮瘤ᴼᴹ
 piv	eritroblast	红ᴱ胚ᴮ
 piv	eritropoez	红ᴱ生ᴾ
 piv	eritropoezin	红ᴱ生ᴾ素
@@ -8713,7 +8713,7 @@ piv	fenomenologi	现ᶠ学ᴸᴳ
 piv	fenotip	现ᶠᴱ型
 piv	ferocian	铁青
 piv	fibrinogen	纤蛋白生ᴳ
-piv	fibrom	纤瘤
+piv	fibrom	纤瘤ᴼᴹ
 piv	fibroskop	纤镜ˢᴷ
 piv	filantrop	爱人
 piv	filantropi	爱人
@@ -9069,7 +9069,7 @@ piv	komutator	换具ᴬ
 piv	kondensator	凝ᴷᴺ具ᴬ
 piv	kondrektomi	软骨ᴷᴺ除ᴱᴷ
 piv	kondrit	软骨ᴷᴺ炎ᵀ
-piv	kondrom	软骨ᴷᴺ瘤
+piv	kondrom	软骨ᴷᴺ瘤ᴼᴹ
 piv	konjunktivit	结膜炎ᵀ
 piv	konkologi	贝学ᴸᴳ
 piv	konvulsiterapi	抽风疗
@@ -9138,7 +9138,7 @@ piv	lienit	脾炎ᵀ
 piv	limfatism	淋ᴸᵀ主义
 piv	limfocit	淋ᴸ胞ᶜᴵ
 piv	lipoliz	脂ᴸᴵ解ᴸ
-piv	lipom	脂ᴸᴵ瘤
+piv	lipom	脂ᴸᴵ瘤ᴼᴹ
 piv	lipoprotein	脂ᴸᴵ蛋白
 piv	litografi	石ᴸᵀ志ᴳ
 piv	litologi	石ᴸᵀ学ᴸᴳ
@@ -9185,7 +9185,7 @@ piv	meh^anografi	械ᴹᴺ志ᴳ
 piv	meh^anoterapi	械ᴹᴺ疗
 piv	mekanikoterapi	械疗
 piv	melanemi	黑ᴹ血ᴱ
-piv	melanom	黑ᴹ瘤
+piv	melanom	黑ᴹ瘤ᴼᴹ
 piv	meningit	脑膜炎ᵀ
 piv	mesenter	中肠ᴱ
 piv	mesoenter	中肠ᴱ
@@ -9295,7 +9295,7 @@ piv	neu^rasteni	神经ᴺᵁ̆弱ᴬ
 piv	neu^rokirurgi	神经ᴺᵁ̆外科i
 piv	neu^rolog	神经ᴺᵁ̆学家
 piv	neu^rologi	神经ᴺᵁ̆学ᴸᴳ
-piv	neu^rom	神经ᴺᵁ̆瘤
+piv	neu^rom	神经ᴺᵁ̆瘤ᴼᴹ
 piv	neu^ropati	神经ᴺᵁ̆病ᴾ
 piv	neu^ropter	神经ᴺᵁ̆翅
 piv	neu^rospor	神经ᴺᵁ̆胞子
@@ -9347,7 +9347,7 @@ piv	orkidoterapi	丸ᴼ疗
 piv	ornitolog	鸟ᴼ学家
 piv	ornitologi	鸟ᴼ学ᴸᴳ
 piv	ornitopod	鸟ᴼ足ᴾᴼ
-piv	ornitorink	鸟ᴼ嘴
+piv	ornitorink	鸟ᴼ嘴ᴿ
 piv	ortogenez	直ᴼ源ᴳ
 piv	ortogram	直ᴼ图ᴳᴹ
 piv	ortopter	直ᴼ翅
@@ -9365,7 +9365,7 @@ piv	ostit	骨炎ᵀ
 piv	ostogen	骨生ᴳ
 piv	ostogenez	骨源ᴳ
 piv	ostologi	骨学ᴸᴳ
-piv	ostom	骨瘤
+piv	ostom	骨瘤ᴼᴹ
 piv	ostopati	骨病ᴾ
 piv	ostotomi	骨切ᵀᴹ
 piv	ostrakoderm	陶片皮ᴰ
@@ -9511,7 +9511,7 @@ piv	protopter	原ᴾᵀ翅
 piv	prototip	原ᴾᵀ型
 piv	proverbolog	谚学家
 piv	proverbologi	谚学ᴸᴳ
-piv	provincialism	省主义
+piv	provincialism	省ᴾ主义
 piv	provirus	前ᴾᴼ毒ⱽᴿ
 piv	pseu^doartr	伪ᴾ节ᴬᴿ
 piv	pseu^donim	伪ᴾ名ᴺᴵ
@@ -9596,7 +9596,7 @@ piv	sferometr	球ˢ计ᴹ
 piv	sfigmograf	脉ˢ记ᴳ
 piv	sfigmografi	脉ˢ志ᴳ
 piv	sfinglipid	蛾ˢ脂ᴸᴾ
-piv	sialogen	唾生ᴳ
+piv	sialogen	唾ˢᴵ生ᴳ
 piv	siliciid	硅ˢᴵ化ᴵᴰ
 piv	silikat	硅ˢᴷ盐ᴬ
 piv	silikoz	硅ˢᴷ症ᴼ
@@ -9706,7 +9706,7 @@ piv	teokrati	神ᵀ治ᴷᴵ
 piv	teolog	神ᵀ学家
 piv	teratogen	畸生ᴳ
 piv	teratologi	畸学ᴸᴳ
-piv	teratom	畸瘤
+piv	teratom	畸瘤ᴼᴹ
 piv	terminolog	词ᵀ学家
 piv	terminologi	词ᵀ学ᴸᴳ
 piv	termoban	热ᵀ浴

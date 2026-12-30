@@ -26,7 +26,7 @@ CJK = lambda c: '一' <= c <= '鿿'
 KNOWN = {
     '中/o':       '(b) mez/o まん中 ↔ meso/o 腹膜ひだ。meso-(希mesos)は mez と同源ゆえ 中 に統一する設計(_inject_final.ps1 L140)',
     '中/肠ᴱ/o':   '(a) mes/enter/o ・ meso/enter/o ・ mez/enter/o = すべて腸間膜(mesentero)の綴り変種',
-    '内/渗/o':    '(a) end/osmoz/o ・ en/osmoz/o = ともに内方浸透(endosmosis)',
+    '内ᴱᴰ/渗/o':  '(a) end/osmoz/o ・ endo/osmoz/o = ともに内方浸透(endosmosis)',
     '马ᴴ/栗/o':   '(a) hipo/kas^tan/o ・ hipo/kastan/o = ともにマロニエ',
     '币/o':       '(c) valut/o 通貨 ↔ dur/o ドゥーロ銀貨(【史】)。ともに貨幣領域で隣接',
     '草/o':       '(c) herb/o 草 ↔ po/o イチゴツナギ属(Poa=イネ科)。Poaは草そのものなので隣接',
@@ -127,6 +127,11 @@ APPROVED_SURFACE_HEADS = {
     # 2026-11-07: only this adopted rail-component root and existing compound.
     ('学習者版','轨叉o'): {'rel/fork/o','frog/o'},
     ('学術版','轨叉o'): {'rel/fork/o','frog/o'},
+    # Same-sense variants only. Any third reading still requires review.
+    ('学習者版','内ᴱᴰ渗o'): {'end/osmoz/o','endo/osmoz/o'},
+    ('学術版','内ᴱᴰ渗o'): {'endosmoz/o','endo/osmoz/o'},
+    ('学習者版','省ᴾ主义o'): {'provinc/ism/o','provincialism/o'},
+    ('学術版','省ᴾ主义o'): {'provinc/ism/o','provincialism/o'},
 }
 new_surf_total = 0
 surf_counts = {}
