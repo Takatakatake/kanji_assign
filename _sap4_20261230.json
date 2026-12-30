@@ -1,0 +1,510 @@
+{
+  "release": "sap4-20261230",
+  "approval": "ムクロジ属の皂树、メカジキ属の剑鱼と草の識別子",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-30",
+  "changes": [
+    {
+      "root": "sapind",
+      "old_k": "木",
+      "new_k": "皂树",
+      "old_disp": "木ˢᴰ",
+      "new_disp": "皂树",
+      "old_row": {
+        "root": "sapind",
+        "kanji": "木",
+        "id": "sd",
+        "id_super": "ˢᴰ",
+        "disp": "木ˢᴰ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "木"
+      },
+      "new_row": {
+        "root": "sapind",
+        "kanji": "皂树",
+        "id": "",
+        "id_super": "",
+        "disp": "皂树",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "皂树"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "木"
+    },
+    {
+      "root": "ksifi",
+      "old_k": "鱼",
+      "new_k": "剑鱼",
+      "old_disp": "鱼ᴷˢ",
+      "new_disp": "剑鱼",
+      "old_row": {
+        "root": "ksifi",
+        "kanji": "鱼",
+        "id": "ks",
+        "id_super": "ᴷˢ",
+        "disp": "鱼ᴷˢ",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "鱼"
+      },
+      "new_row": {
+        "root": "ksifi",
+        "kanji": "剑鱼",
+        "id": "",
+        "id_super": "",
+        "disp": "剑鱼",
+        "band": "pejvo",
+        "F": "1",
+        "groupkey": "剑鱼"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "鱼"
+    },
+    {
+      "root": "stratiot",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ˢᵀᴿ",
+      "new_disp": "草ˢᴼ",
+      "old_row": {
+        "root": "stratiot",
+        "kanji": "草",
+        "id": "str",
+        "id_super": "ˢᵀᴿ",
+        "disp": "草ˢᵀᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "stratiot",
+        "kanji": "草",
+        "id": "so",
+        "id_super": "ˢᴼ",
+        "disp": "草ˢᴼ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "so",
+      "k_changed": false,
+      "old_master": "草"
+    },
+    {
+      "root": "strelici",
+      "old_k": "草",
+      "new_k": "草",
+      "old_disp": "草ˢᵀᴿᴱ",
+      "new_disp": "草ˢᵀᴿ",
+      "old_row": {
+        "root": "strelici",
+        "kanji": "草",
+        "id": "stre",
+        "id_super": "ˢᵀᴿᴱ",
+        "disp": "草ˢᵀᴿᴱ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_row": {
+        "root": "strelici",
+        "kanji": "草",
+        "id": "str",
+        "id_super": "ˢᵀᴿ",
+        "disp": "草ˢᵀᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "草"
+      },
+      "new_id": "str",
+      "k_changed": false,
+      "old_master": "草"
+    }
+  ],
+  "assignment_roots": [
+    "sapind",
+    "ksifi"
+  ],
+  "identifier_only_roots": [
+    "stratiot",
+    "strelici"
+  ],
+  "literal_i_roots": [],
+  "linked_roots": [
+    "strelici"
+  ],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "sapind": {
+      "root": "sapind",
+      "k": "皂树",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "16",
+      "lat": "6",
+      "E": "0.375",
+      "D": "16",
+      "P": "0.794"
+    },
+    "ksifi": {
+      "root": "ksifi",
+      "k": "剑鱼",
+      "band": "pejvo",
+      "br": "1",
+      "F": "1",
+      "st": "17",
+      "lat": "5",
+      "E": "0.2941",
+      "D": "17",
+      "P": "5"
+    },
+    "stratiot": {
+      "root": "stratiot",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    },
+    "strelici": {
+      "root": "strelici",
+      "k": "草",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "9",
+      "lat": "8",
+      "E": "0.8889",
+      "D": "9",
+      "P": "-0.06"
+    }
+  },
+  "expected_master_classification": {
+    "sapind": "piv",
+    "ksifi": "content",
+    "stratiot": "piv",
+    "strelici": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "arkiteu^t": "鱼ᴬᴷ",
+    "micen": "茸ᴹ",
+    "foliot": "茸ᶠ",
+    "entolom": "茸ᴱ",
+    "strofari": "茸ˢ",
+    "volvariel": "茸ⱽ",
+    "bakteriofag": "菌ᴮ吞ᶠᴳ",
+    "fagocit": "吞ᶠᴳ胞ᶜᴵ",
+    "antropofag": "人ᴬ吞ᶠᴳ",
+    "makrofag": "宏ᴹ吞ᶠᴳ",
+    "fototipi": "拍型i",
+    "elektrotipi": "电型i",
+    "hektar": "百ᴴ亩",
+    "anuri": "无ᴬ尿ᵁᴿ",
+    "albuminuri": "白蛋白尿ᵁᴿ",
+    "azoturi": "氮ᴬ尿ᵁᴿ",
+    "fosfaturi": "磷盐ᴬ尿ᵁᴿ",
+    "glukuri": "糖ᴳᴸ尿ᵁᴿ",
+    "glukozuri": "糖ᴳ尿ᵁᴿ",
+    "mirmekofag": "蚁吞ᶠᴳ",
+    "anatomi": "剖i",
+    "demagogi": "煽动i",
+    "difeomorfi": "微分同胚i",
+    "filozofi": "哲i",
+    "homoteti": "位似i",
+    "homotopi": "同伦i",
+    "kirurgi": "外科i",
+    "pedagogi": "教ᴾi",
+    "neu^rokirurgi": "神经ᴺᵁ̆外科i",
+    "hematoksil": "血ᴴᵀ木ᴷ",
+    "eritroksil": "红ᴱ木ᴷ",
+    "podokarp": "足ᴾᴼ果",
+    "latimeri": "矛尾鱼ᴸ",
+    "artokarp": "面包果",
+    "hortensi": "木ᴴᵀ",
+    "eŭkalipt": "木ᴱᴷ",
+    "palisandr": "木ᴾᴰ",
+    "hipurid": "马ᴴ尾",
+    "pirakant": "火ᴾ刺ᴬ",
+    "lipoliz": "脂ᴸᴵ解ᴸ",
+    "lipoprotein": "脂ᴸᴵ蛋白",
+    "kardiografi": "心ᴷᴰ记ᴳi",
+    "lingvistik": "语学ᴵ",
+    "interlingvistik": "间语学ᴵ",
+    "ornitorink": "鸟ᴼ嘴ᴿ",
+    "sialogen": "唾ˢᴵ生ᴳ",
+    "endosmoz": "内ᴱᴰ渗",
+    "citrat": "柑ᶜᴵ盐ᴬ",
+    "eu^roparlament": "欧议会",
+    "adenom": "腺ᴬ瘤ᴼᴹ",
+    "angiom": "脉ᴬᴺ瘤ᴼᴹ",
+    "epiteliom": "上皮瘤ᴼᴹ",
+    "fibrom": "纤瘤ᴼᴹ",
+    "granulom": "粒ᴳᴺ瘤ᴼᴹ",
+    "kondrom": "软骨ᴷᴺ瘤ᴼᴹ",
+    "lipom": "脂ᴸᴵ瘤ᴼᴹ",
+    "melanom": "黑ᴹ瘤ᴼᴹ",
+    "miom": "肌瘤ᴼᴹ",
+    "neu^rom": "神经ᴺᵁ̆瘤ᴼᴹ",
+    "ostom": "骨瘤ᴼᴹ",
+    "papilom": "乳头瘤ᴼᴹ",
+    "teratom": "畸瘤ᴼᴹ",
+    "provincialism": "省ᴾ主义",
+    "sap": "皂",
+    "herb": "草",
+    "sapozid": "皂糖ᴼ子",
+    "sarkom": "肉瘤ᴼᴹ",
+    "ksantom": "黄瘤ᴼᴹ",
+    "hesperid": "草ᴴᴾ",
+    "hidrastid": "草ᴴᴰ",
+    "hidrokarit": "草ᴴᴵ",
+    "hormin": "草ᴴᴼ",
+    "cinar": "菊ᶜᴵ",
+    "saponari": "皂草",
+    "glav": "剑",
+    "fiŝ": "鱼",
+    "arb": "树",
+    "spad": "剑ˢ",
+    "kredit": "信受",
+    "recit": "再引",
+    "roman": "小说"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {},
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 20455,
+      "learner_rendered_head": "ksifi/o⟦鱼ᴷˢ/o⟧",
+      "academic_rendered_head": "ksifi/o⟦鱼ᴷˢ/o⟧"
+    },
+    {
+      "line": 54682,
+      "learner_rendered_head": "sapind/o⟦木ˢᴰ/o⟧",
+      "academic_rendered_head": "sapind/o⟦木ˢᴰ/o⟧"
+    },
+    {
+      "line": 55496,
+      "learner_rendered_head": "stratiot/o⟦草ˢᵀᴿ/o⟧",
+      "academic_rendered_head": "stratiot/o⟦草ˢᵀᴿ/o⟧"
+    },
+    {
+      "line": 55506,
+      "learner_rendered_head": "strelici/o⟦草ˢᵀᴿᴱ/o⟧",
+      "academic_rendered_head": "strelici/o⟦草ˢᵀᴿᴱ/o⟧"
+    }
+  ],
+  "versioned_readings": {
+    "皂树o": {
+      "current": "sapindo",
+      "legacy": "saparbo"
+    },
+    "剑鱼o": {
+      "current": "ksifio",
+      "legacy": "glavfiŝo"
+    },
+    "草ˢᴼo": {
+      "current": "stratioto",
+      "legacy": "saponario"
+    },
+    "草ˢᵀᴿo": {
+      "current": "strelicio",
+      "legacy": "stratioto"
+    }
+  },
+  "decision_history": [
+    "sapind と ksifi はそれぞれ独立語根のまま、複合語 saparbo と glavfiŝo は既存の分解と注釈を保つ。字面の共有だけを理由に識別子を増やさない。",
+    "皂树o と 剑鱼o は新版で sapindo と ksifio、固定旧版で saparbo と glavfiŝo を優先する。",
+    "草ˢᴼo と 草ˢᵀᴿo は新版で stratioto と strelicio、固定旧版で saponario と stratioto を優先する。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {},
+  "reverse_compatibility": {
+    "木ˢᴰ": "sapind",
+    "鱼ᴷˢ": "ksifi",
+    "草ˢᵀᴿᴱ": "strelici"
+  },
+  "edition_proofs": [
+    {
+      "line": 20455,
+      "learner_rendered_head": "ksifi/o⟦剑鱼/o⟧",
+      "academic_rendered_head": "ksifi/o⟦剑鱼/o⟧"
+    },
+    {
+      "line": 54682,
+      "learner_rendered_head": "sapind/o⟦皂树/o⟧",
+      "academic_rendered_head": "sapind/o⟦皂树/o⟧"
+    },
+    {
+      "line": 55496,
+      "learner_rendered_head": "stratiot/o⟦草ˢᴼ/o⟧",
+      "academic_rendered_head": "stratiot/o⟦草ˢᴼ/o⟧"
+    },
+    {
+      "line": 55506,
+      "learner_rendered_head": "strelici/o⟦草ˢᵀᴿ/o⟧",
+      "academic_rendered_head": "strelici/o⟦草ˢᵀᴿ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "sapind": "ムクロジ属。代表的な木の果皮が石けんのように泡立つことと、既存の saparbo の意味を手掛かりに、sap＝皂 と arb＝树 を無印で共用する。",
+    "ksifi": "メカジキ属。剣のような上あごと、既存の glavfiŝo の意味を手掛かりに、glav＝剑 と fiŝ＝鱼 を無印で共用する。",
+    "stratiot": "saponari が皂草に移って空いた草ˢᴼを再利用する。stratiot の s と o を使って上付きを3字から2字に短縮する。",
+    "strelici": "stratiot が空けた草ˢᵀᴿに移る。strelici の先頭 str を使って上付きを4字から3字に短縮する。"
+  },
+  "references": {
+    "直前の決定": "_om8_20261230.json",
+    "複合語の分解": "words.html",
+    "語根の割り当て": "kanji.html"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_om8_20261230.json": "f0a7c59d52b9a6480b069c300e89db7f0273e6f5da249cb637698699702df911"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {
+    "草ˢᴼo": "saponario",
+    "草ˢᵀᴿo": "stratioto",
+    "皂树o": "saparbo",
+    "剑鱼o": "glavfiŝo"
+  },
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [],
+  "related_forms": [],
+  "reassigned_identifiers": {
+    "皂树o": {
+      "current": "sapindo",
+      "legacy": "saparbo"
+    },
+    "剑鱼o": {
+      "current": "ksifio",
+      "legacy": "glavfiŝo"
+    },
+    "草ˢᴼo": {
+      "current": "stratioto",
+      "legacy": "saponario"
+    },
+    "草ˢᵀᴿo": {
+      "current": "strelicio",
+      "legacy": "stratioto"
+    }
+  },
+  "historical_priority_inputs": {
+    "sapind": {
+      "k": "木",
+      "id": "sd",
+      "band": "piv",
+      "F": 1,
+      "P": -0.743
+    },
+    "ksifi": {
+      "k": "鱼",
+      "id": "ks",
+      "band": "pejvo",
+      "F": 1,
+      "P": 5.0
+    }
+  }
+}

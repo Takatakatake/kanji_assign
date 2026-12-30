@@ -143,6 +143,16 @@ foreach ($plantRoot in @('cinar','saponari')) {
   $plant[0].P=[double]$prior.P
   $plant[0].C=$BR[$plant[0].band]*1000.0+$plant[0].P
 }
+# Keep both former groups stable before applying today's four changes.
+$sapFour=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_sap4_20261230.json') | ConvertFrom-Json
+foreach ($entry in $sapFour.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $plant=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($plant.Count -ne 1 -or $plant[0].band -cne $prior.band -or $plant[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $plant[0].k=$prior.k
+  $plant[0].P=[double]$prior.P
+  $plant[0].C=$BR[$plant[0].band]*1000.0+$plant[0].P
+}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -291,6 +301,24 @@ foreach($e in $omEight.changes){
   $appliedEight++
 }
 if($appliedEight -ne 6){throw 'Unexpected plant scope'}
+# Move only the four approved rows. A released suffix may be reused.
+$liveByRoot=@{}
+$usedByGroup=@{'草'=@{};'木'=@{};'鱼'=@{};'皂树'=@{};'剑鱼'=@{}}
+foreach($r in $out){
+  if(-not $usedByGroup.ContainsKey($r.k)){continue}
+  $liveByRoot[$r.root]=$r
+  $usedByGroup[$r.k].Add([string]$r.id,$r.root)
+}
+if($sapFour.changes.Count -ne 4){throw 'Unexpected change count'}
+foreach($e in $sapFour.changes){
+  $r=$liveByRoot[$e.root]
+  if(-not $r -or $r.k -cne $e.old_k -or $r.id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
+  if($usedByGroup[$e.new_k].ContainsKey($e.new_id)){throw "Occupied identifier: $($e.new_disp)"}
+  $usedByGroup[$r.k].Remove($r.id)
+  $usedByGroup[$e.new_k].Add($e.new_id,$e.root)
+  $r.k=$e.new_k
+  $r.id=$e.new_id
+}
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){

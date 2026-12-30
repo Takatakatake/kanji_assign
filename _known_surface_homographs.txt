@@ -285,3 +285,9 @@
 # 2026-12-30　サボンソウ属と代表種の別名の分解を保つ。皂草o は新版で saponario、固定旧版で sapherbo を優先。
 学習者版	皂草o	# saponari/o / sap/herb/o
 学術版	皂草o	# saponari/o / sap/herb/o
+
+# 2026-12-30　ムクロジとメカジキの独立語根と複合語の表面共有を認め、元の分解と語釈を保つ。
+学習者版	皂树o	# sapind/o / sap/arb/o
+学習者版	剑鱼o	# ksifi/o / glav/fis^/o
+学術版	皂树o	# sapind/o / sap/arb/o
+学術版	剑鱼o	# ksifi/o / glav/fis^/o
