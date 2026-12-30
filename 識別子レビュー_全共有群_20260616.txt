@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 327件
+【草】 326件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -14,10 +14,10 @@
   veratr         草ⱽ         F=3     pejvo   
   eu^forbi       草ᴱ         F=2     pejvo   
   helebor        草ᴴᴸ        F=2     pejvo   
-  krokiz         草ᴷᴷ        F=2     pejvo   
   kokleari       草ᴷᴸ        F=2     pejvo   
   kenopodi       草ᴷᴺ        F=2     pejvo   
   kareks         草ᴷˢ        F=2     pejvo   
+  krokiz         草ᴷᶻ        F=2     pejvo   
   alc^emil       草ᴬᶜ̂       F=1     pejvo   
   adonid         草ᴬᴰᴼ       F=1     pejvo   
   agrimoni       草ᴬᴳᴿ       F=1     pejvo   
@@ -186,13 +186,13 @@
   jazion         草ᴶ         F=1     piv     
   kala           草ᴷᴬ        F=1     piv     
   kalamint       草ᴷᴬᴸ       F=1     piv     
-  kalitrik       草ᴷᴬᴸᴵ      F=1     piv     
   katarant       草ᴷᴬᵀ       F=1     piv     
   kalceolari     草ᴷᶜ        F=1     piv     
   kaladi         草ᴷᴰ        F=1     piv     
   kalate         草ᴷᴱ        F=1     piv     
   krozofor       草ᴷᶠ        F=1     piv     
   keir           草ᴷᴵ        F=1     piv     
+  kalitrik       草ᴷᴷ        F=1     piv     
   klematit       草ᴷᴸᴱ       F=1     piv     
   kleom          草ᴷᴹ        F=1     piv     
   korkor         草ᴷᴼ        F=1     piv     
@@ -310,7 +310,6 @@
   tradeskanti    草ᵀᴰ        F=1     piv     
   tormentil      草ᵀᴱ        F=1     piv     
   tife           草ᵀᶠ        F=1     piv     
-  tetragoni      草ᵀᴳ        F=1     piv     
   timele         草ᵀᴵ        F=1     piv     
   trakeli        草ᵀᴷ        F=1     piv     
   tlasp          草ᵀᴸ        F=1     piv     
@@ -329,7 +328,7 @@
   zigofil        草ᶻ         F=1     piv     
   zoster         草ᶻˢ        F=1     piv     
 
-【木】 213件
+【木】 212件
   lign           木          F=51    basic   
   ksil           木ᴷ         F=6     pejvo   
   muskat         木ᴹ         F=6     pejvo   
@@ -364,7 +363,6 @@
   tamarik        木ᵀᴬ        F=1     pejvo   
   terebint       木ᵀᴿ        F=1     pejvo   
   viburn         木ⱽ         F=1     pejvo   
-  zantoksil      木ᶻᴺ        F=1     pejvo   
   andromed       木ᴬᴰ        F=3     piv     
   grumis^am      木ᴳᴹ        F=3     piv     
   angostur       木ᴬˢ        F=2     piv     
@@ -487,7 +485,6 @@
   lorant         木ᴸᵀ        F=1     piv     
   lavsoni        木ᴸⱽ        F=1     piv     
   manilkar       木ᴹᴬ        F=1     piv     
-  mangostan      木ᴹᴬᴺ       F=1     piv     
   maduk          木ᴹᴰ        F=1     piv     
   mahagon        木ᴹᴴ        F=1     piv     
   miroksil       木ᴹᴵ        F=1     piv     
@@ -496,6 +493,7 @@
   musend         木ᴹᴺ        F=1     piv     
   monodor        木ᴹᴼ        F=1     piv     
   mirik          木ᴹᴿ        F=1     piv     
+  mangostan      木ᴹˢ        F=1     piv     
   miristik       木ᴹᵀ        F=1     piv     
   melaleu^k      木ᴹᵁ̆       F=1     piv     
   mangrov        木ᴹⱽ        F=1     piv     
@@ -521,7 +519,6 @@
   ravenal        木ᴿⱽ        F=1     piv     
   simarub        木ˢ         F=1     piv     
   sparti         木ˢᴬ        F=1     piv     
-  santal         木ˢᴬᴺ       F=1     piv     
   sorbus         木ˢᴮ        F=1     piv     
   semekarp       木ˢᴱ        F=1     piv     
   skin           木ˢᴷ        F=1     piv     
@@ -530,6 +527,7 @@
   strofant       木ˢᴼ        F=1     piv     
   spire          木ˢᴾ        F=1     piv     
   sasafras       木ˢˢ        F=1     piv     
+  santal         木ˢᵀ        F=1     piv     
   sumak          木ˢᵁ        F=1     piv     
   sviteni        木ˢⱽ        F=1     piv     
   teobrom        木ᵀᴮ        F=1     piv     

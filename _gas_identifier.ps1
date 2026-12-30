@@ -173,6 +173,16 @@ foreach ($entry in $fenOne.historical_priority_inputs.PSObject.Properties) {
   $subject[0].P=[double]$prior.P
   $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
 }
+# Reconstruct the two prior memberships before applying the six approved changes.
+$tetSix=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_tet6_20261230.json') | ConvertFrom-Json
+foreach ($entry in $tetSix.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $subject=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($subject.Count -ne 1 -or $subject[0].band -cne $prior.band -or $subject[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $subject[0].k=$prior.k
+  $subject[0].P=[double]$prior.P
+  $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
+}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -365,6 +375,24 @@ if($r.Count -ne 1 -or $r[0].k -cne $redstart.old_k -or $r[0].id -cne $redstart.o
 if($redstart.new_id -cne '' -or $redstart.new_k -cne '红尾'){throw 'Unexpected redstart label'}
 $r[0].k=$redstart.new_k
 $r[0].id=$redstart.new_id
+# Transfer kk only after krokiz has released it. Keep every other label outside the six approved rows.
+$liveByRoot=@{}
+$usedByGroup=@{'草'=@{};'木'=@{};'四ᵀᴬ角ᴳ'=@{};'黄木ᴷ'=@{}}
+foreach($r in $out){
+  if(-not $usedByGroup.ContainsKey($r.k)){continue}
+  $liveByRoot[$r.root]=$r
+  $usedByGroup[$r.k].Add([string]$r.id,$r.root)
+}
+if($tetSix.changes.Count -ne 6){throw 'Unexpected change count'}
+foreach($e in ($tetSix.changes | Sort-Object { $_.root -ceq 'kalitrik' })){
+  $r=$liveByRoot[$e.root]
+  if(-not $r -or $r.k -cne $e.old_k -or $r.id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
+  if($usedByGroup[$e.new_k].ContainsKey($e.new_id)){throw "Occupied identifier: $($e.new_disp)"}
+  $usedByGroup[$r.k].Remove($r.id)
+  $usedByGroup[$e.new_k].Add($e.new_id,$e.root)
+  $r.k=$e.new_k
+  $r.id=$e.new_id
+}
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){
