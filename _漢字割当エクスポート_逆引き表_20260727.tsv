@@ -2457,7 +2457,6 @@ kuri疗	kuriterapi	語根表
 学ˢ	student	語根表	
 学ᴵ	ik	語根表	
 学ᴸᴳ	logi	語根表	
-学ᴸᴺ	lingvistik	語根表	
 学ᴺ	nomi	語根表	
 学ᴺᴼ	nom	同綴異義台帳(sep)	
 学士	bakalau^r	語根表	
@@ -3129,6 +3128,7 @@ kuri疗	kuriterapi	語根表
 心ᴷᴰ病ᴾ	kardiopati	語根表	
 心ᴷᴰ肌病ᴾ	kardimiopati	語根表	
 心ᴷᴰ记ᴳ	kardiograf	語根表	
+心ᴷᴰ记ᴳi	kardiografi	語根表	
 心ᴹ	mens	語根表	
 心ᴾ	psik	語根表	
 心ᴾ医	psikiatr	語根表	
@@ -3139,7 +3139,6 @@ kuri疗	kuriterapi	語根表
 心ᴾ病ᴾᴬ	psikopat	語根表	
 心ᴾ症ᴼ	psikoz	語根表	
 心皮	karpel	語根表	
-心记	kardiografi	語根表	
 必	neces	語根表	
 必ᴺᴾ	nepr	語根表	
 忍	toler	語根表	
@@ -4173,7 +4172,6 @@ kuri疗	kuriterapi	語根表
 木ᴾˢ	psidi	語根表	
 木ᴾᴰ	palisandr	語根表	
 木ᴾᴶ	pajen	語根表	
-木ᴾᴷ	pirakant	語根表	
 木ᴾᴸ	palakvi	語根表	
 木ᴾᴺ	pandan	語根表	
 木ᴾᴾ	papau^	語根表	
@@ -5308,6 +5306,7 @@ kuri疗	kuriterapi	語根表
 火	fajr	語根表	
 火ᴹ	mard	語根表	
 火ᴾ	pir	同綴異義台帳(sep)	
+火ᴾ刺ᴬ	pirakant	語根表	
 火ᴾ地ᴳ计ᴹ	pirgeometr	語根表	
 火ᴾ技	piroteknik	語根表	
 火ᴾ日ᴴᴱ计ᴹ	pirheliometr	語根表	
@@ -7270,8 +7269,7 @@ kuri疗	kuriterapi	語根表
 能ᴵ	iv	語根表	
 能ᴷ	kapabl	語根表	
 能ᴷᴹ	kompetent	語根表	
-脂	gras	語根表	曖昧(候補複数)
-脂	lip	文脈共有(この字の表上の所有者は別語根)	曖昧(候補複数)
+脂	gras	語根表	
 脂ˢ	seb	語根表	
 脂ˢ̂	s^malc	語根表	
 脂ˢᵀ	steat	語根表	
@@ -7281,14 +7279,15 @@ kuri疗	kuriterapi	語根表
 脂ᴷ	kopal	語根表	
 脂ᴷⱽ	kopaiv	語根表	
 脂ᴸ	lard	語根表	
+脂ᴸᴵ	lip	文脈トークン表	
+脂ᴸᴵ瘤	lipom	語根表	
+脂ᴸᴵ蛋白	lipoprotein	語根表	
+脂ᴸᴵ解ᴸ	lipoliz	語根表	
 脂ᴸᴾ	lipid	語根表	
 脂ᴾ	panikl	同綴異義台帳(amb)	
 脂ᴾ	panikl	同綴異義台帳(sep)	
 脂ᴾ炎ᵀ	paniklit	語根表	
 脂ᴿ	rezin	語根表	
-脂瘤	lipom	語根表	
-脂蛋白	lipoprotein	語根表	
-脂解ᴸ	lipoliz	語根表	
 脆	fragil	語根表	
 脆樱	bigarel	語根表	
 脉	vejn	語根表	
@@ -7851,7 +7850,6 @@ kuri疗	kuriterapi	語根表
 草ᴴᴺ	hemant	語根表	
 草ᴴᴼ	hidrokarit	語根表	
 草ᴴᴼᴿ	hormin	語根表	
-草ᴴᴾ	hipurid	語根表	
 草ᴴᴿ	herniari	語根表	
 草ᴴᵀ	hipeastr	語根表	
 草ᴵ	iksi	語根表	
@@ -8799,6 +8797,7 @@ kuri疗	kuriterapi	語根表
 议堂	kapitol	語根表	
 记	memor	語根表	
 记ᴳ	graf	語根表	
+记ᴳi	grafi	文脈トークン表	
 记ᴳ主义	grafism	語根表	
 记ᴳ学ᴸᴳ	grafologi	語根表	
 记ᴳ学家	grafolog	語根表	
@@ -8885,6 +8884,7 @@ kuri疗	kuriterapi	語根表
 语	lingv	語根表	曖昧(候補複数)
 语ᴳ	glos	同綴異義台帳(sep)	
 语ᴵ	idiom	語根表	
+语学ᴵ	lingvistik	語根表	
 语法	gramatik	語根表	
 语素	morfem	語根表	
 误	mis	語根表	
@@ -9760,8 +9760,8 @@ kuri疗	kuriterapi	語根表
 闲职	sinekur	語根表	
 间	inter	語根表	
 间声ᶠᴼ	interfon	語根表	
-间学ᴸᴺ	interlingvistik	語根表	
 间星	interstel	語根表	
+间语学ᴵ	interlingvistik	語根表	
 间语家	interlingvist	語根表	
 间隔	interval	語根表	
 间面	interfac	語根表	
@@ -10143,6 +10143,7 @@ kuri疗	kuriterapi	語根表
 马ᴱ	ekv	語根表	
 马ᴱ尾	ekvizet	語根表	
 马ᴴ	hipo	文脈トークン表	
+马ᴴ尾	hipurid	語根表	
 马ᴴ栗	hipokas^tan	語根表	
 马ᴴ河ᴾ	hipopotam	語根表	
 马ᴴ狮鹰	hipogrif	語根表	

@@ -118,6 +118,20 @@ foreach($change in $woodWave.changes){
   $affected[$change.new_k]=$true
 }
 if($renumber.Count -ne 83){throw 'Unexpected wood scope'}
+# Preserve previously approved identifiers for other members of 草, 木 and 学.
+# Reproduce the preceding allocation before moving these three into their own groups.
+$lipWave=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_lip8_20261230.json') | ConvertFrom-Json
+$moved=@{}
+foreach($entry in $lipWave.historical_priority_inputs.PSObject.Properties){
+  $former=$entry.Value
+  $row=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($row.Count -ne 1 -or $row[0].band -cne $former.band -or $row[0].F -ne $former.F){ throw "Prior priority drift: $($entry.Name)" }
+  $moved[$entry.Name]=$row[0].k
+  $row[0].k=$former.k
+  $row[0].P=[double]$former.P
+  $row[0].C=$BR[$former.band]*1000.0+$row[0].P
+}
+if($moved.Count -ne 3){throw 'Unexpected prior group scope'}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -237,6 +251,14 @@ foreach($change in $shortWave.changes){
   $shortened++
 }
 if($shortened -ne 6){throw 'Unexpected shortening scope'}
+foreach($entry in $moved.GetEnumerator()){
+  $owner=@($out | Where-Object { $_.root -ceq $entry.Key })
+  $prior=$lipWave.historical_priority_inputs.($entry.Key)
+  if($owner.Count -ne 1 -or $owner[0].k -cne $prior.k -or $owner[0].id -cne $prior.id){ throw "Prior owner drift: $($entry.Key)" }
+  if(@($out | Where-Object { $_.k -ceq $entry.Value }).Count){ throw "Occupied compound: $($entry.Value)" }
+  $owner[0].k=$entry.Value
+  $owner[0].id=''
+}
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){

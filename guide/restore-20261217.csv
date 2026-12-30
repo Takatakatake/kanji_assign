@@ -176,6 +176,7 @@ kardiotomi,心ᴷᴰ切ᵀᴹ,0
 kardiogram,心ᴷᴰ图ᴳᴹ,0
 kardiologi,心ᴷᴰ学ᴸᴳ,0
 kardimiopati,心ᴷᴰ肌病ᴾ,0
+kardiografi,心ᴷᴰ记ᴳi,0
 psikologi,心ᴾˢ学ᴸᴳ,0
 psikopat,心ᴾˢ病ᴾᴬ,0
 sensometri,感ˢˢ测ᴹᵀ,0
@@ -766,6 +767,8 @@ citoskelet,胞ᶜᵀ骨ˢ,0
 sporogoni,胞子源ᴳᴼ,0
 sporangi,胞子脉ᴬᴺ,0
 stetoskop,胸ˢ镜ˢᴷ,0
+lipoprotein,脂ᴸᴵ蛋白,0
+lipoliz,脂ᴸᴵ解ᴸ,0
 angiit,脉ᴬᴺ炎ᵀ,0
 arteriektomi,脉ᴬ除ᴱᴷ,0
 flebotomi,脉ᶠ切ᵀᴹ,0
@@ -1407,6 +1410,7 @@ gveril,游击ᴳⱽ,0
 etimolog,源ᴱ学家,0
 greb,潜鸟ᴳᴿ,0
 arbed,灌木ᴬᴰ,0
+pirakant,火ᴾ刺ᴬ,0
 pirogajl,火ᴾ树瘤,0
 piroz,火ᴾ症ᴼ,0
 piroliz,火ᴾ解ᴸ,0
@@ -1621,7 +1625,10 @@ sporofit,胞子植ᶠ,0
 insulinoterapi,胰岛素疗,0
 pankreatektomi,胰除ᴱᴷ,0
 pleŭrit,胸膜炎ᵀ,0
+lipoprotein,脂o蛋白,0
+lipoliz,脂o解ᴸ,0
 adipogenez,脂ᴬ源ᴳ,0
+lipom,脂ᴸᴵ瘤,0
 paniklit,脂ᴾ炎ᵀ,0
 sfigmografi,脉ˢ志ᴳ,0
 sfigmograf,脉ˢ记ᴳ,0
@@ -1878,6 +1885,7 @@ feromagnet,铁ᶠᴼ磁,0
 akrocianoz,锐青症ᴼ,0
 interfon,间声ᶠᴼ,0
 interlingvistik,间学ᴸᴺ,0
+interlingvistik,间语学ᴵ,0
 taĉment,队ᵀᶜ̂,0
 penisit,阴茎炎ᵀ,0
 vaginism,阴道主义,0
@@ -3550,9 +3558,11 @@ gum,胶ᴳᴹ,0
 koloid,胶ᴷᴸ,0
 bust,胸ᴮˢ,0
 kompetent,能ᴷᴹ,0
+lipaz,脂az,0
 ŝmalc,脂ˢ̂,0
 steat,脂ˢᵀ,0
 kopaiv,脂ᴷⱽ,0
+lip,脂ᴸᴵ,0
 lipid,脂ᴸᴾ,0
 lipoprotein,脂蛋白,0
 lipoliz,脂解ᴸ,0
@@ -4267,6 +4277,7 @@ koment,评ᴷᴹ,0
 apel,诉ᴬᴾ,0
 poet,诗ᴾᵀ,0
 poezi,诗ᴾᶻ,0
+lingvistik,语学ᴵ,0
 indukci,诱ᴵᶜ,0
 modul,调ᴹᴰ,0
 tonal,调ᵀᴸ,0
@@ -4575,6 +4586,7 @@ paĉul,香草ᴾ,0
 rosmaren,香草ᴿ,0
 latir,香豌豆,0
 ekvizet,马ᴱ尾,0
+hipurid,马ᴴ尾,0
 hipokaŝtan,马ᴴ栗,0
 hipopotam,马河ᴾ,0
 hipogrif,马狮鹰,0

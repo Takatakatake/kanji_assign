@@ -93,6 +93,9 @@ if os.path.exists(SURF_BASELINE):
 # 2026-10-20: the approved automatic root shares its visible form only
 # with the existing same-meaning mem/mov/a. Do not whitelist a third head.
 APPROVED_SURFACE_HEADS = {
+    # 2026-12-30: the two spellings for linguistics deliberately share a reading.
+    ('学習者版', '语学ᴵo'): {'lingvistik/o','lingv/ik/o'},
+    ('学術版', '语学ᴵo'): {'lingvistik/o','lingv/ik/o'},
     ('学習者版', '足球o'): {'futbal/o', 'pied/pilk/o'},
     ('学習者版', '足球家o'): {'futbal/ist/o', 'pied/pilk/ist/o'},
     ('学習者版', '足球所o'): {'futbal/ej/o', 'pied/pilk/ej/o'},
