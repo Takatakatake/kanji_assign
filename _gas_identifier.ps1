@@ -153,6 +153,16 @@ foreach ($entry in $sapFour.historical_priority_inputs.PSObject.Properties) {
   $plant[0].P=[double]$prior.P
   $plant[0].C=$BR[$plant[0].band]*1000.0+$plant[0].P
 }
+# Replay the pre-migration priority inputs before changing the approved six owners.
+$memSix=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_mem6_20261230.json') | ConvertFrom-Json
+foreach ($entry in $memSix.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $subject=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($subject.Count -ne 1 -or $subject[0].band -cne $prior.band -or $subject[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $subject[0].k=$prior.k
+  $subject[0].P=[double]$prior.P
+  $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
+}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -311,6 +321,24 @@ foreach($r in $out){
 }
 if($sapFour.changes.Count -ne 4){throw 'Unexpected change count'}
 foreach($e in $sapFour.changes){
+  $r=$liveByRoot[$e.root]
+  if(-not $r -or $r.k -cne $e.old_k -or $r.id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
+  if($usedByGroup[$e.new_k].ContainsKey($e.new_id)){throw "Occupied identifier: $($e.new_disp)"}
+  $usedByGroup[$r.k].Remove($r.id)
+  $usedByGroup[$e.new_k].Add($e.new_id,$e.root)
+  $r.k=$e.new_k
+  $r.id=$e.new_id
+}
+# Release permeabl and menisperm before assigning their former labels to perfor and melampir.
+$liveByRoot=@{}
+$usedByGroup=@{'草'=@{};'穿'=@{};'透'=@{};'石ᴸᵀ种ˢᴿ'=@{};'月种ˢᴿ'=@{}}
+foreach($r in $out){
+  if(-not $usedByGroup.ContainsKey($r.k)){continue}
+  $liveByRoot[$r.root]=$r
+  $usedByGroup[$r.k].Add([string]$r.id,$r.root)
+}
+if($memSix.changes.Count -ne 6){throw 'Unexpected change count'}
+foreach($e in $memSix.changes){
   $r=$liveByRoot[$e.root]
   if(-not $r -or $r.k -cne $e.old_k -or $r.id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
   if($usedByGroup[$e.new_k].ContainsKey($e.new_id)){throw "Occupied identifier: $($e.new_disp)"}

@@ -24836,7 +24836,7 @@ Meksik/o:【地名】=Meksikurbo（メキシコシティ）
 Meksik/uj/o:【国名】=>Meksiko（メキシコ）
 Meksik/urb/o:【地名】メキシコシティ（メキシコの首都）
 Meksik-urb/o:【地名】メキシコシティ（メキシコの首都）
-melampir/o⟦草ᴹᴹ/o⟧:【植】ママコナ（属）
+melampir/o⟦草ᴹᴾ/o⟧:【植】ママコナ（属）
 Melanezi/o:【地名】メラネシア（太平洋南西部の島々）
 melankoli/a⟦郁ᴹ/a⟧:憂鬱な,ふさぎ込んだ,もの悲しい;鬱病の
 melankoli/o⟦郁ᴹ/o⟧:{Ｏ}憂鬱（ゆううつ）,哀愁,メランコリー,もの悲しくふさぎ込んだ気分;【病】鬱病（うつびょう）,=deprimo
@@ -30017,9 +30017,9 @@ perl/o/konk/o⟦珠/o/贝/o⟧:真珠貝
 perl/ostr/o⟦珠/蚌/o⟧:真珠貝
 per/man/e⟦以/手/e⟧:手で,手作業で
 per/mangan/at/o⟦过ᴾᴱᴿ/锰/盐ᴬ/o⟧:【化】過マンガン酸塩##偽分解(PIV正式分解)##過細分解 p/e/r/mangan/at/o
-permeabl/a⟦穿ᴾᴿ/a⟧:【理】=tralasa（浸透性の）
-permeabl/o⟦穿ᴾᴿ/o⟧:【理】透磁率
-permeabl/o de vaku/o⟦穿ᴾᴿ/o 从 空ⱽᵁ/o⟧:【理】真空の透磁率
+permeabl/a⟦透ᴾ/a⟧:【理】=tralasa（浸透性の）
+permeabl/o⟦透ᴾ/o⟧:【理】透磁率
+permeabl/o de vaku/o⟦透ᴾ/o 从 空ⱽᵁ/o⟧:【理】真空の透磁率
 permeanc/o:【理】パーミアンス,>>reluktanco
 permes/ebl/a⟦许/可/a⟧:許せる,さしつかえない
 permes/i⟦许/i⟧:{Ｂ}［他］許す,許可する,容認する;（状況が）許す,可能にする
@@ -33622,7 +33622,7 @@ relativ/a⟦相/a⟧:{Ｂ}相対的な,比較的な,ある程度の
 relativ/a adres/o⟦相/a 址/o⟧:【情】相対アドレス,相対番地
 relativ/a apertur/o⟦相/a 孔/o⟧:【光】口径比
 relativ/a mov/ad/o⟦相/a 动/行/o⟧:【理】相対運動
-relativ/a permeabl/o⟦相/a 穿ᴾᴿ/o⟧:【理】比透磁率
+relativ/a permeabl/o⟦相/a 透ᴾ/o⟧:【理】比透磁率
 relativ/a permitiv/o⟦相/a 介电/o⟧:【理】比誘電率
 relativ/a rapid/o⟦相/a 速/o⟧:【理】相対速度
 relativ/a son/sent/o⟦相/a 声/感/o⟧:【楽】相対音感
@@ -46230,7 +46230,7 @@ cent/il/o⟦百/具/o⟧:【PIV】(pp (se paroli pri) finia vico de nombroj) Nom
 cent/obl/ig/i⟦百/倍/使/i⟧:【PIV】Fari centoble pli granda, grandnombra: akiri por nia movado ian grandegan au^toritaton, kiu per unu fojo centobligus nian forton .
 cent/op/o⟦百/组/o⟧:【PIV】Grupo de cent aferoj au^ personoj.
 cent/foj/e⟦百/次/e⟧:【PIV】Vd (vidu) fojo.
-centau^ri/o⟦草ᶜᵁ̆/o⟧:【植】【PIV】G. (Genro) (Centaurium el gencianacoj) de unu-, du-k plur-jaraj herboj kun integraj, senpetiolaj folioj k kun cumo el purpuraj, rozaj au^ malofte flavaj floroj; c^. (c^irkau^) 20 sp-oj (specioj), precipe N-hemisferaj, i.a. (interalie, inter aliaj) eritreo. -> centau^reo.
+centau^ri/o⟦草ᶜᴺ/o⟧:【植】【PIV】G. (Genro) (Centaurium el gencianacoj) de unu-, du-k plur-jaraj herboj kun integraj, senpetiolaj folioj k kun cumo el purpuraj, rozaj au^ malofte flavaj floroj; c^. (c^irkau^) 20 sp-oj (specioj), precipe N-hemisferaj, i.a. (interalie, inter aliaj) eritreo. -> centau^reo.
 cent/i/foli/o⟦百/i/叶/o⟧:【植】【PIV】Centfolia rozo. Vd muskrozo. -> trifolio, milfolio.##偽分解
 centi/grad/a⟦厘/度/a⟧:【PIV】= centezimala, centuma.##偽分解
 centipeli/o:【動】【PIV】(centipellio) La dua stomaka pos^o de la remac^uloj, trovig^anta post la rumeno. Sin. (sinonimo) retostomako. Vd abomaso, omaso, rumeno.
@@ -51506,7 +51506,7 @@ litops/o⟦生石花/o⟧:【植】【PIV】G. (Genro) (Lithops el aizoacoj) de 
 litorn/o⟦鸟ᴸᵀ/o⟧:【動】【PIV】Granda sp. de turdo (Turdus pilaris) kun grizaj verto, kapo k postdorso. Sin. (sinonimo) griza turdo.
 lit/o/sfer/o⟦石ᴸᵀ/o/球ˢ/o⟧:【地質】【PIV】Supra, rigida tavolego de la terglobo, ampleksanta la kruston k la ekstremsupran parton de la mantelo. Vd astenosfero.##偽分解##過細分解 l/i/t/o/sfer/o
 lit/o/skop/o⟦石ᴸᵀ/o/镜ˢᴷ/o⟧:【医】【PIV】Ilo, uzata por vidi k mezuri s^tonon en la veziko.##偽分解##過細分解 l/i/t/o/skop/o
-litosperm/o⟦草ᴸᴿ/o⟧:【植】【PIV】1 (ss (striktasence)) G. (Genro) (Lithospermum el boragacoj) de c^. (c^irkau^) 45 sp-oj (specioj) de unu-k plur-jaraj herboj el la mezvarmaj regionoj. 2 (vs (vastasence)) Litospermo 1 k parencaj g-oj (genroj), herboj, arbustetoj k arbustoj kun blankaj, flavaj, bluaj au^ violbluaj floroj en skorpioidaj cumoj; c^. (c^irkau^) 55 sp-oj (specioj), kelkaj pororname kultivataj.
+litosperm/o⟦石ᴸᵀ种ˢᴿ/o⟧:【植】【PIV】1 (ss (striktasence)) G. (Genro) (Lithospermum el boragacoj) de c^. (c^irkau^) 45 sp-oj (specioj) de unu-k plur-jaraj herboj el la mezvarmaj regionoj. 2 (vs (vastasence)) Litospermo 1 k parencaj g-oj (genroj), herboj, arbustetoj k arbustoj kun blankaj, flavaj, bluaj au^ violbluaj floroj en skorpioidaj cumoj; c^. (c^irkau^) 55 sp-oj (specioj), kelkaj pororname kultivataj.
 lit/o/tomi/o⟦石ᴸᵀ/o/切ᵀᴹ/o⟧:【医】【PIV】Fragmentigo k eltiro de s^tono el la urina veziko.##偽分解##過細分解 l/i/t/o/tomi/o
 litotrici/o:【医】【PIV】Disrompo de s^tono en la urina veziko, por ke g^i elfluu kune kun la urino.
 litrum/o⟦草ᴸᴹ/o⟧:【植】【PIV】G. (Genro) (Lythrum el litrumacoj) de unu-k plur-jaraj herboj - iuj malsupraparte lignecaj - kun purpuraj, rozaj au^ blankaj periginaj floroj en verticiloj arig^intaj en apeksajn spikojn, k kun dukameraj kapsuloj multasemaj; kosmopolita g. (genro) de c^. (c^irkau^) 35 sp-oj (specioj), i.a. (interalie, inter aliaj) salikario.
@@ -51895,7 +51895,7 @@ Menela/o:【PIV】Mita edzo de Heleno k frato de Agamemnono.
 menestrel/o:【PIV】Mezepoka poeto-muzikisto. -> aedo, bardo, rapsodo, skaldo.
 meniant/o⟦草ᴹᴱ/o⟧:【植】【PIV】G. (Genro) (Menyanthes el meniantacoj) de nur unu sp. (M. trifoliata), plurjara herbo kun rampa rizomo, kun longe petiolaj, trifolieraj folioj k kun grapolo el rozete blankaj floroj, kies korolo estas frang^a-barba; ofta en marc^oj k borde de lagoj en la mez-k mal-varmaj regionoj de la N hemisfero; uzata por produktado de medikamento i.a. (interalie, inter aliaj) digestiga k apetitodona.
 mening/o/kok/o⟦脑膜/o/菌ᴷᴷ/o⟧:【生】【PIV】Sp. (Specio) de eu^bakterio (Neisseria meningitidis) kun malgrandaj, globaj c^eloj, aganto de homa malsano, la cerebrospina meningokokito.##偽分解
-menisperm/o⟦草ᴹᴾ/o⟧:【植】【PIV】G. (Genro) (Menispermum el menispermacoj) de falfoliaj, dioikaj, lignecaj lianoj kun nigraj beroj, kies semoj similas al duonluno; 2−4 sp-oj (specioj) el NE Ameriko k E Azio, uzataj por ornamo k medicino. Sin. (sinonimo) lunsemo.
+menisperm/o⟦月种ˢᴿ/o⟧:【植】【PIV】G. (Genro) (Menispermum el menispermacoj) de falfoliaj, dioikaj, lignecaj lianoj kun nigraj beroj, kies semoj similas al duonluno; 2−4 sp-oj (specioj) el NE Ameriko k E Azio, uzataj por ornamo k medicino. Sin. (sinonimo) lunsemo.
 menonit/o:【キ】【PIV】Ano de movado, deveninta el la frua Reformacio, rifuzanta la bapton de infanoj, la eklezian au^toritaton k la kunlaboron kun la s^tatoj; menonitoj vivas nun kolonie en C k S Ameriko: tiuj mirigaj menonitoj observas la dian ordonon: «Ne mortigu!» .
 mensog/ad/o⟦谎/行/o⟧:【PIV】Konduto de tiu, kiu multe mensogas.
 mensog/aj^/o⟦谎/物/o⟧:【PIV】Eldiro, teksto ks (kaj simile, kaj similaj), bazita sur mensogoj: G^i (la instruo de Dio) farig^is ja mensogaj^o per la mensoga skribilo de la skribistoj .
@@ -53261,8 +53261,8 @@ perestrojk/o:【史】【PIV】Tuto de la reformoj («re-k ali-konstruado»), ki
 perfekt/aj^/o⟦完/物/o⟧:【PIV】Io perfekta: c^u tio estas la urbo, kiun oni nomis perfektaj^o de beleco? .
 perfekt/ul/o⟦完/者/o⟧:【宗】【PIV】Iu plene inicita (ekz. (ekzemple) en katarismo).
 perfekt/iv/o⟦完/能ᴵ/o⟧:【語】【PIV】Verba aspekto, per kiu la procezo estas prezentata kiel havanta limojn. En E. unu el la sencoj de la limiteco, la plenumiteco, estas esprimata per la morfemoj int k it, k povas esti uzata kun inf. (infinitivo): esti lavita ; kun prezenco: mi estas farinta ; g^i estas lavita ; kun preterito: mi estis farinta ; vi estis lavita ; kun futuro: mi estos farinta ; vi estos lavita ; kun volitivo: estu lavita ; estu dirinta al mi la veron ; kun fiktivo: se li estus dirinta al mi la veron . see imperfektivo.
-perfor/i⟦穿ᴾᶠ/i⟧:【PIV】(tr (transitiva)) Okazigi perforadon.
-perfor/ad/o⟦穿ᴾᶠ/行/o⟧:【医】【PIV】Subita k akcidenta aperturo en organo, au^ pro trau^mato, au^ pro patologia lezo (ulcero ks (kaj simile, kaj similaj)).
+perfor/i⟦穿ᴾᴿ/i⟧:【PIV】(tr (transitiva)) Okazigi perforadon.
+perfor/ad/o⟦穿ᴾᴿ/行/o⟧:【医】【PIV】Subita k akcidenta aperturo en organo, au^ pro trau^mato, au^ pro patologia lezo (ulcero ks (kaj simile, kaj similaj)).
 perfuz/i:【医】【PIV】(tr (transitiva)) Malrapide k seninterrompe injekti likvon (nutran, kuracan ks (kaj simile, kaj similaj)) au^ sangon en organon au^ organismon, g^enerale per la vaskula vojo.
 perfuz/il/o⟦perfuz/具/o⟧:【PIV】La ilaro necesa al perfuzado.
 Pergam/o:【史】【PIV】1 La citadelo de Trojo. 2 Antikva urbo en Malgrandazio (27°12′E, 39°07′N).
@@ -53298,8 +53298,8 @@ perlit/o:【技】【PIV】Alojo de fero k 0,8% da karbono, konsistanta el mikro
 perlon/o:【服】【PIV】Germana ekvivalento de nilono.
 permaloj/o:【技】【PIV】Alojo el nikelo k fero, havanta grandan tralasecon por la magnetaj fortoj, uzata por la kerno de la telegrafaj kabloj.
 permanent/a⟦恒ᴾ/a⟧:【PIV】Dau^ranta sen interrompo k s^ang^ig^o. Vd konstanta.
-permeabl/ec/o⟦穿ᴾᴿ/性/o⟧:【PIV】Eco de io tralasa.
-permeabl/az/o⟦穿ᴾᴿ/az/o⟧:【生】【PIV】Enzimeca faktoro proteina, kiu regas la eniron au^ eliron de specifaj molekuloj tra la c^elmembrano.##偽分解(PIV正式分解)
+permeabl/ec/o⟦透ᴾ/性/o⟧:【PIV】Eco de io tralasa.
+permeabl/az/o⟦透ᴾ/az/o⟧:【生】【PIV】Enzimeca faktoro proteina, kiu regas la eniron au^ eliron de specifaj molekuloj tra la c^elmembrano.##偽分解(PIV正式分解)
 permut/a⟦换ᴾ/a⟧:【PIV】Rilata al permuto: permuta reakcio (c^e kiu jonoj inters^ang^as sian lokon en la substanco).
 permut/ad/o⟦换ᴾ/行/o⟧:【電】【PIV】S^ang^a arang^o lau^ spiralo de la tri konduktiloj de trifaza transsenda energidukto, por malpliigi la efikojn de kapacita malsimetrio.
 permut/ebl/a⟦换ᴾ/可/a⟧:【PIV】Tia, ke oni povas permuti g^in kun alia samspeca elemento.
@@ -60317,7 +60317,7 @@ lum/period/ism/o⟦光/期ᴾ/主义/o⟧:【PIV】Fenomeno de reago de la vivul
 mal/lum/period/o⟦反/光/期ᴾ/o⟧:【生】【PIV】Noktodau^ro (eksperimente mallumigdau^ro), koncerne ties efikojn al la vivuloj.
 kontrau^/peristalt/a⟦对/蠕ᴾ/a⟧:【医】【PIV】Samspeca, sed kontrau^direkta al peristalto: kontrau^ peristalta segmento de intesto (operacie inversita por kuraci tro rapidan peristalton).
 sun/perk/o⟦阳/鱼ᴾ/o⟧:【PIV】Sp. (Specio) (Lepomis gibbosus) de okulfrape kolora fis^o el la ordo de perkoformaj, kun alta korpo flanke plata, origina el NU Ameriko, enkondukita en Eu^ropon, vivanta en nesala akvo sen-au^ malrapid-flua.
-du/on/permeabl/a⟦二/分/穿ᴾᴿ/a⟧:【PIV】Duontralasa.
+du/on/permeabl/a⟦二/分/透ᴾ/a⟧:【PIV】Duontralasa.
 en/person/ig/i⟦内/人ᴾ/使/i⟧:【PIV】1 Ludi la rolon de teatra persono: s^i enpersonigis Desdemonan en «Otelo». 2 (f (figurasence)) S^ajnigi esti ia persono (ofte por trompi). Vd hipokriti.
 sen/perturb/ig/i⟦无/扰ᴾ/使/i⟧:【理】【電】【PIV】Forigi perturbojn en aparatoj, konduktlineoj ks (kaj simile, kaj similaj).
 anim/pes/ad/o⟦魂/衡ᴾ/行/o⟧:【宗】【PIV】Simbola pesado de la animoj de mortintoj, kiu difinas ilian postmortan felic^on au^ malfelic^on: la anim pesado estis elpensita de la Egiptoj, k de ili g^in pruntis mazdaismo, kristanismo k islamo.

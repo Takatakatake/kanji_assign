@@ -230,6 +230,7 @@ rektumoskopi,直肠镜ˢᴷi,0
 amfibraĥ,短长短ᴬᴴ̂,0
 litotomi,石ᴸᵀ切ᵀᴹ,0
 litologi,石ᴸᵀ学ᴸᴳ,0
+litosperm,石ᴸᵀ种ˢᴿ,0
 litoskop,石ᴸᵀ镜ˢᴷ,0
 mineralogi,矿ᴹᴵ学ᴸᴳ,0
 siliciid,硅ˢᴵ化ᴵᴰ,0
@@ -1295,6 +1296,7 @@ astrolog,星ᴬ学家,0
 enantiotrop,映ᴱ向ᵀ,0
 enantiomorf,映ᴱ形ᴹ,0
 kinoskop,映镜ˢᴷ,0
+menisperm,月种ˢᴿ,0
 santal,木ˢᴬᴺ,0
 sekvoj,木ˢᴱᴷ,0
 aŝok,木ᴬˢ̂,0
@@ -3454,7 +3456,7 @@ procedur,程ᴾᴰ,0
 proces,程ᴾᶜ,0
 procez,程ᴾᶻ,0
 vaku,空ⱽᵁ,0
-permeabl,穿ᴾᴿ,0
+perfor,穿ᴾᴿ,0
 perfor,穿ᴾᶠ,0
 tred,穿ᵀᴰ,0
 manis,穿山甲,0
@@ -3856,7 +3858,7 @@ mirabil,草ᴹᴸ,0
 melampir,草ᴹᴹ,0
 monard,草ᴹᴺ,0
 monster,草ᴹᴼ,0
-menisperm,草ᴹᴾ,0
+melampir,草ᴹᴾ,0
 marant,草ᴹᴿ,0
 matiol,草ᴹᵀ,0
 merkurial,草ᴹᵁ,0
@@ -3928,7 +3930,7 @@ cinodont,草ᶜᴰ,0
 centrant,草ᶜᴱ,0
 cinoglos,草ᶜᴳ,0
 cimbalari,草ᶜᴹ,0
-cinar,草ᶜᴺ,0
+centaŭri,草ᶜᴺ,0
 ciper,草ᶜᴾ,0
 circe,草ᶜᴿ,0
 citin,草ᶜᵀ,0
@@ -8771,6 +8773,7 @@ selekt,选ˢ,0
 antologi,选ᴬ,0
 opci,选ᴼ,0
 atlet,选手,0
+permeabl,透ᴾ,0
 dializ,透析,0
 diafanoskopi,透照,0
 aĵur,透空,0
