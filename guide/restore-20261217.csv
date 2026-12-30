@@ -20,6 +20,7 @@ biontologi,生ᴮᴵ在ᴼ学ᴸᴳ,0
 oftalmoskopi,目ᴼᶠ镜ˢᴷᴼᴵ,0
 neŭrokirurgi,神经ᴺᵁ̆外科i,0
 neŭrologi,神经ᴺᵁ̆学ᴸᴳ,0
+neŭrom,神经ᴺᵁ̆瘤ᴼᴹ,0
 granulocitemi,粒ᴳᴺ胞ᶜᴵ血ᴱ,0
 otoskopi,耳ᴼᵀ镜ˢᴷᴼᴵ,0
 kromolitografi,色ᴷᴹ石ᴸᵀ志ᴳ,0
@@ -90,12 +91,14 @@ artritism,节ᴬᴿ炎ᵀ主义,0
 polenologi,花粉ᴾᴸ学ᴸᴳ,0
 bangiofic,藻ᴮ藻ᶠᶜᴮᴼ,0
 epidiaskop,表ᴱ通ᴰ镜ˢᴷ,0
+kondrom,软骨ᴷᴺ瘤ᴼᴹ,0
 kondrektomi,软骨ᴷᴺ除ᴱᴷ,0
 permanganat,过ᴾᴱᴿ锰盐ᴬ,0
 stroboskopi,闪ˢ镜ˢᴷˢᴵ,0
 ezofagoskopi,食管镜ˢᴷᴱᴵ,0
 medolopati,髓ᴹᴰ病ᴾᴹᴼ,0
 iĥtiopterig,鱼ᴵᴴ̂翅ᴾᴳ,0
+papilom,papil瘤,0
 butilhidroksi,丁基ᴵ水ᴴ氧,0
 trigonometri,三角o计ᴹᵀ,0
 mezolitik,中o石ᴸᵀ纪,0
@@ -238,6 +241,7 @@ stereoskopi,立体镜ˢᴷi,0
 pedofilio,童ᴾ爱ᶠio,0
 semiologi,符ˢᴱ学ᴸᴳ,0
 polenologi,粉ᴾᴺ学ᴸᴳ,0
+granulom,粒ᴳᴺ瘤ᴼᴹ,0
 granulocit,粒ᴳᴺ胞ᶜᴵ,0
 glukuri,糖ᴳᴸ尿ᵁᴿ,0
 papirolog,纸草ᴾᴬ学家,0
@@ -253,7 +257,9 @@ gastroskopi,胃ᴳ镜ˢᴷi,0
 kolecistit,胆ᴷ囊ᶜ炎ᵀ,0
 embriotomi,胚切ᵀᴹᴱᴼ,0
 citologi,胞ᶜᵀ学ᴸᴳ,0
+lipom,脂ᴸᴵ瘤ᴼᴹ,0
 angiologi,脉ᴬᴺ学ᴸᴳ,0
+angiom,脉ᴬᴺ瘤ᴼᴹ,0
 angiosperm,脉ᴬᴺ种ˢᴿ,0
 adenoidit,腺ᴬ似ᴼ炎ᵀ,0
 adenopati,腺ᴬ病ᴾᴬᴼ,0
@@ -292,6 +298,7 @@ butilhidroksi,丁基水ᴴ氧,0
 deltoid,三角洲似ᴼ,0
 trigonometri,三角计ᴹᵀ,0
 superpozici,上ˢᴾ位ᴾ,0
+epiteliom,上皮瘤ᴼᴹ,0
 agnostikism,不可知主义,0
 sterilizator,不育化具ᴬ,0
 orientalism,东ᴼᴸ主义,0
@@ -305,6 +312,7 @@ orkidektomi,丸ᴼ除ᴱᴷ,0
 deontologi,义ᴰ学ᴸᴳ,0
 optimism,乐ᴼᴾ主义,0
 mamektomi,乳ᴹ除ᴱᴷ,0
+papilom,乳头瘤ᴼᴹ,0
 divalent,二ᴰᴵ价ⱽ,0
 diploid,二ᴰᴵ倍ᴾ,0
 dikotiledon,二ᴰᴵ子叶,0
@@ -417,6 +425,7 @@ monarĥ,君主ᴹᴴ̂,0
 fagocit,吞o胞ᶜᴵ,0
 pacifism,和ᴾᶠ主义,0
 faringoskopi,咽镜ˢᴷi,0
+sialogen,唾ˢᴵ生ᴳ,0
 laringotomi,喉ᴸ切ᵀᴹ,0
 laringologi,喉ᴸ学ᴸᴳ,0
 laringoskopi,喉ᴸ镜ˢᴷ,0
@@ -572,6 +581,7 @@ paroksism,极ᴾᴷ主义,0
 polarografi,极ᴾᴿ志ᴳ,0
 polarimetr,极ᴾᴿ计ᴹ,0
 polarograf,极ᴾᴿ记ᴳ,0
+citrat,柑ᶜᴵ盐ᴬ,0
 salikilat,柳基ᴵ盐ᴬ,0
 dendrologi,树ᴰ学ᴸᴳ,0
 trombocit,栓ᵀ胞ᶜᴵ,0
@@ -781,6 +791,7 @@ saprozo,腐ˢᴿ兽ᶻ,0
 saprofit,腐ˢᴿ植ᶠ,0
 laparotomi,腹ᴸ切ᵀᴹ,0
 laparoskopi,腹ᴸ镜ˢᴷ,0
+adenom,腺ᴬ瘤ᴼᴹ,0
 aŭtomorfi,自ᴬ形ᴹᴵ,0
 glosektomi,舌ᴳ除ᴱᴷ,0
 naŭtik,航ᴺᴬ学ᴵ,0
@@ -911,6 +922,7 @@ iktiolog,鱼ᴵᴷ学家,0
 iĥtiosaŭr,鱼龙ᴵᴴ̂,0
 ornitologi,鸟ᴼ学ᴸᴳ,0
 ornitopod,鸟ᴼ足ᴾᴼ,0
+melanom,黑ᴹ瘤ᴼᴹ,0
 miringotomi,鼓膜切ᵀᴹ,0
 rinoplasti,鼻ᴿ塑ᴾᴸ,0
 rinologi,鼻ᴿ学ᴸᴳ,0
@@ -987,6 +999,7 @@ zoolog,兽ᶻ学家,0
 zoomorf,兽ᶻ形ᴹ,0
 zoofit,兽ᶻ植ᶠ,0
 endoplasm,内ᴱᴰ浆,0
+endosmoz,内ᴱᴰ渗,0
 resonator,再声具ᴬ,0
 militarism,军ᴹ主义,0
 agronom,农学ᴺᴼ,0
@@ -1077,8 +1090,11 @@ monarĥi,君主ᴹᴼ,0
 fagocit,吞胞ᶜᴵ,0
 pacifist,和ᴾᶠ家,0
 faringoskop,咽镜ˢᴷ,0
+sialore,唾ore,0
+sialogen,唾o生ᴳ,0
 laringolog,喉ᴸ学家,0
 laringit,喉ᴸ炎ᵀ,0
+rinkocefal,嘴o头ᶜ,0
 organism,器ᴼ主义,0
 bursit,囊ᴮ炎ᵀ,0
 foliklit,囊ᶠ炎ᵀ,0
@@ -1463,6 +1479,7 @@ elektrofon,电声ᶠᴼ,0
 elektrolit,电解ᴸᵀ,0
 elektroskop,电镜ˢᴷ,0
 teratologi,畸学ᴸᴳ,0
+teratom,畸瘤ᴼᴹ,0
 terapeŭtik,疗ᵀᵁ̆,0
 malariologi,疟学ᴸᴳ,0
 epidemiologi,疫学ᴸᴳ,0
@@ -1490,6 +1507,7 @@ ortografi,直ᴼ志ᴳ,0
 ortogenez,直ᴼ源ᴳ,0
 ciklogir,直升机ᶜ,0
 korelativ,相关ᴷᵀ,0
+provincialism,省ᴾ主义,0
 aŭtent,真ᴬᵁ̆,0
 tarzit,眼板炎ᵀ,0
 aspid,眼镜蛇ᴬ,0
@@ -1562,6 +1580,7 @@ genealog,系ᴳ学家,0
 eritroksil,红ᴱ木ᴷ,0
 eritropoez,红ᴱ生ᴾ,0
 eritroblast,红ᴱ胚ᴮ,0
+fibrom,纤瘤ᴼᴹ,0
 fibrinogen,纤蛋白生,0
 fibroskop,纤镜ˢᴷ,0
 hierarĥi,级ᴴᴴ̂,0
@@ -1595,6 +1614,7 @@ pteropod,翅足ᴾᴼ,0
 pteraspidmorf,翼甲形ᴹ,0
 orelstrig,耳猫头鹰,0
 pubi,耻骨ᴾᴵ,0
+miom,肌瘤ᴼᴹ,0
 enterit,肠ᴱ炎ᵀ,0
 enteralgi,肠ᴱ痛ᴬ,0
 skapolalgi,肩ˢ痛ᴬ,0
@@ -1919,6 +1939,7 @@ ekzorciz,驱魔ᴱᶻ,0
 empirist,验ᴱᴾ家,0
 ostotomi,骨切ᵀᴹ,0
 ostologi,骨学ᴸᴳ,0
+ostom,骨瘤ᴼᴹ,0
 epifizit,骨端炎ᵀ,0
 ostektomi,骨除ᴱᴷ,0
 hipsometr,高ᴴ计ᴹ,0
@@ -1939,6 +1960,8 @@ aŭk,鸟ᴬᵁ̆,0
 koturn,鸟ᴷᴼᵀ,0
 krakt,鸟ᴷᴿᴬ,0
 kurl,鸟ᴷᵁᴿ,0
+ornitorink,鸟ᴼo嘴,0
+ornitorink,鸟ᴼ嘴ᴿ,0
 ornitiski,鸟ᴼ坐骨,0
 ornitolog,鸟ᴼ学家,0
 poliplektr,鸟ᴾᴼᴸ,0
@@ -2353,6 +2376,7 @@ filozofi,哲ᶠᴵ,0
 labi,唇ᴸᴮ,0
 labial,唇ᴸᴸ,0
 solo,唯ˢᴼ,0
+sial,唾ˢᴵ,0
 sialogen,唾生ᴳ,0
 ronĝ,啃ᴿᴺ,0
 kvocient,商ᴷⱽ,0
@@ -3001,6 +3025,8 @@ nikte,枭ᴺᴷ,0
 skafald,架ˢᴷ,0
 ĉarpent,架ᶜ̂,0
 kameciparis,柏ᴷᴹ,0
+citral,柑al,0
+citr,柑ᶜᴵ,0
 citrat,柑盐ᴬ,0
 kromosom,染色体,0
 kromatin,染色质,0
@@ -3039,6 +3065,7 @@ elips,椭圆ᴱ,0
 kompendi,概ᴷᴹ,0
 ŝablon,模ˢ̂,0
 deficit,欠ᴰᶠ,0
+eŭroparlament,欧议会,0
 vodevil,歌舞剧,0
 promen,步ᴾᴿ,0
 kripl,残ᴷᴾ,0
@@ -3301,6 +3328,7 @@ langvor,疲ᴸᴺ,0
 ekzem,疹ᴱᴹ,0
 tifoid,疹似ᴼ,0
 sindrom,症ˢᴺ,0
+om,瘤ᴼᴹ,0
 varik,瘤ⱽᴬ,0
 plegi,瘫ᴾᴸ,0
 paraliz,瘫ᴾᴿ,0
@@ -5783,6 +5811,7 @@ metafor,喻ᴹ,0
 snuf,嗅ˢ,0
 olfakt,嗅ᴼ,0
 kodicil,嘱ᴷ,0
+rink,嘴ᴿ,0
 sibl,嘶ˢ,0
 aparat,器ᴬ,0
 instrument,器ᴵ,0

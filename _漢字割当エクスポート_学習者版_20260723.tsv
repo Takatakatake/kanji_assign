@@ -9427,7 +9427,7 @@ en/dorm/ig/i	内/睡/使/i	endormigi	内睡使i
 en/dorm/ig^/i	内/睡/成/i	endormig^i	内睡成i
 endos/i	endos/i	endosi	endosi
 endo/skop/o	内ᴱᴰ/镜ˢᴷ/o	endoskopo	内ᴱᴰ镜ˢᴷo
-end/osmoz/o	内/渗/o	endosmozo	内渗o
+end/osmoz/o	内ᴱᴰ/渗/o	endosmozo	内ᴱᴰ渗o
 endo/term/a	内ᴱᴰ/热ᵀ/a	endoterma	内ᴱᴰ热ᵀa
 endo/term/a reakci/o	内ᴱᴰ/热ᵀ/a 反应/o	endoterma reakcio	内ᴱᴰ热ᵀa 反应o
 en/e	内/e	ene	内e
@@ -10117,7 +10117,7 @@ Eu^rop/a Konsili/o	Eu^rop/a Konsili/o	Eu^ropa Konsilio	Eu^ropa Konsilio
 Eu^rop/a larik/o	Eu^rop/a 落松/o	Eu^ropa lariko	Eu^ropa 落松o
 eu^rop/an/o	eu^rop/员/o	eu^ropano	eu^rop员o
 Eu^rop/a Parlament/o	Eu^rop/a Parlament/o	Eu^ropa Parlamento	Eu^ropa Parlamento
-eu^roparlament/an/o	欧议/员/o	eu^roparlamentano	欧议员o
+eu^roparlament/an/o	欧议会/员/o	eu^roparlamentano	欧议会员o
 Eu^roparlament/o	Eu^roparlament/o	Eu^roparlamento	Eu^roparlamento
 Eu^rop/a Uni/o	Eu^rop/a Uni/o	Eu^ropa Unio	Eu^ropa Unio
 eu^rop/ec/a	eu^rop/性/a	eu^ropeca	eu^rop性a
@@ -10911,7 +10911,7 @@ fibr/et/o	纤/小/o	fibreto	纤小o
 fibr/ig^/i	纤/成/i	fibrig^i	纤成i
 fibr/in/o	纤/in/o	fibrino	纤ino
 fibr/o	纤/o	fibro	纤o
-fibr/om/o	纤/瘤/o	fibromo	纤瘤o
+fibr/om/o	纤/瘤ᴼᴹ/o	fibromo	纤瘤ᴼᴹo
 fibr/o/skop/o	纤/o/镜ˢᴷ/o	fibroskopo	纤o镜ˢᴷo
 fibul/o	fibul/o	fibulo	fibulo
 fid/ebl/a	信ᶠ/可/a	fidebla	信ᶠ可a
@@ -28794,7 +28794,7 @@ ornam/vest/oj	饰/衣/oj	ornamvestoj	饰衣oj
 ornat/o	ornat/o	ornato	ornato
 ornit/o/logi/o	鸟ᴼ/o/学ᴸᴳ/o	ornitologio	鸟ᴼo学ᴸᴳo
 ornit/o/log/o	鸟ᴼ/o/学家/o	ornitologo	鸟ᴼo学家o
-ornit/o/rink/o	鸟ᴼ/o/嘴/o	ornitorinko	鸟ᴼo嘴o
+ornit/o/rink/o	鸟ᴼ/o/嘴ᴿ/o	ornitorinko	鸟ᴼo嘴ᴿo
 or/o	金/o	oro	金o
 oro/grafi/o	oro/志ᴳ/o	orografio	oro志ᴳo
 or/polv/o	金/尘/o	orpolvo	金尘o
@@ -29253,7 +29253,7 @@ papili/o	蝶/o	papilio	蝶o
 papilion/ed/oj	蝶ᴾᴺ/科ᴱ/oj	papilionedoj	蝶ᴾᴺ科ᴱoj
 papilion/o	蝶ᴾᴺ/o	papiliono	蝶ᴾᴺo
 papili/um/i	蝶/um/i	papiliumi	蝶umi
-papil/om/o	papil/瘤/o	papilomo	papil瘤o
+papil/om/o	papil/瘤ᴼᴹ/o	papilomo	papil瘤ᴼᴹo
 papirus/o	纸草/o	papiruso	纸草o
 pap/ism/o	教皇/主义/o	papismo	教皇主义o
 pap/ist/o	教皇/家/o	papisto	教皇家o
@@ -32464,7 +32464,7 @@ provinc/a	省ᴾ/a	provinca	省ᴾa
 provinc/an/ism/o	省ᴾ/员/主义/o	provincanismo	省ᴾ员主义o
 provinc/an/o	省ᴾ/员/o	provincano	省ᴾ员o
 provinc/estr/o	省ᴾ/长ᴱ/o	provincestro	省ᴾ长ᴱo
-provincialism/o	省主义/o	provincialismo	省主义o
+provincialism/o	省ᴾ主义/o	provincialismo	省ᴾ主义o
 provinc/ism/o	省ᴾ/主义/o	provincismo	省ᴾ主义o
 provinc/o	省ᴾ/o	provinco	省ᴾo
 proviz/a	供ᴾ/a	proviza	供ᴾa
@@ -42339,7 +42339,7 @@ Utar-Prades^/o	Utar-Prades^/o	Utar-Prades^o	Utar-Prades^o
 UTC	UTC	UTC	UTC
 uter/a	子宫/a	utera	子宫a
 uter/a kancer/o	子宫/a 癌/o	utera kancero	子宫a 癌o
-uter/a mi/om/o	子宫/a 肌/瘤/o	utera miomo	子宫a 肌瘤o
+uter/a mi/om/o	子宫/a 肌/瘤ᴼᴹ/o	utera miomo	子宫a 肌瘤ᴼᴹo
 uter/a tub/o	子宫/a 管/o	utera tubo	子宫a 管o
 uter/cervik/a kancer/o	子宫/颈ᶜ/a 癌/o	utercervika kancero	子宫颈ᶜa 癌o
 uter/cervik/o	子宫/颈ᶜ/o	utercerviko	子宫颈ᶜo
@@ -44491,7 +44491,7 @@ aden/it/o	腺ᴬ/炎ᵀ/o	adenito	腺ᴬ炎ᵀo
 aden/oid/a	腺ᴬ/似ᴼ/a	adenoida	腺ᴬ似ᴼa
 aden/oid/ism/o	腺ᴬ/似ᴼ/主义/o	adenoidismo	腺ᴬ似ᴼ主义o
 aden/oid/it/o	腺ᴬ/似ᴼ/炎ᵀ/o	adenoidito	腺ᴬ似ᴼ炎ᵀo
-aden/om/o	腺ᴬ/瘤/o	adenomo	腺ᴬ瘤o
+aden/om/o	腺ᴬ/瘤ᴼᴹ/o	adenomo	腺ᴬ瘤ᴼᴹo
 aden/pati/o	腺ᴬ/病ᴾ/o	adenpatio	腺ᴬ病ᴾo
 aden/o/pati/o	腺ᴬ/o/病ᴾ/o	adenopatio	腺ᴬo病ᴾo
 Aden/a	Aden/a	Adena	Adena
@@ -45032,7 +45032,7 @@ Angel/in/o	Angel/in/o	Angelino	Angelino
 angi/a	脉ᴬᴺ/a	angia	脉ᴬᴺa
 angi/it/o	脉ᴬᴺ/炎ᵀ/o	angiito	脉ᴬᴺ炎ᵀo
 angi/o/logi/o	脉ᴬᴺ/o/学ᴸᴳ/o	angiologio	脉ᴬᴺo学ᴸᴳo
-angi/om/o	脉ᴬᴺ/瘤/o	angiomo	脉ᴬᴺ瘤o
+angi/om/o	脉ᴬᴺ/瘤ᴼᴹ/o	angiomo	脉ᴬᴺ瘤ᴼᴹo
 angil/o/form/aj	鱼ᴬ/o/形/aj	angiloformaj	鱼ᴬo形aj
 angi/o/sperm/oj	脉ᴬᴺ/o/种ˢᴿ/oj	angiospermoj	脉ᴬᴺo种ˢᴿoj
 angiotensin/o	angiotensin/o	angiotensino	angiotensino
@@ -46389,8 +46389,8 @@ cito/sol/o	胞ᶜᵀ/液ˢ/o	citosolo	胞ᶜᵀ液ˢo
 cito/trop/a	胞ᶜᵀ/向ᵀ/a	citotropa	胞ᶜᵀ向ᵀa
 cit/oz/o	胞ᶜᴵ/症ᴼ/o	citozo	胞ᶜᴵ症ᴼo
 citozin/o	citozin/o	citozino	citozino
-citr/al/o	柑/al/o	citralo	柑alo
-citr/at/o	柑/盐ᴬ/o	citrato	柑盐ᴬo
+citr/al/o	柑ᶜᴵ/al/o	citralo	柑ᶜᴵalo
+citr/at/o	柑ᶜᴵ/盐ᴬ/o	citrato	柑ᶜᴵ盐ᴬo
 citrol/o	瓜ᶜ/o	citrolo	瓜ᶜo
 citrol/in/o	瓜ᶜ/in/o	citrolino	瓜ᶜino
 citronel/o	香茅/o	citronelo	香茅o
@@ -47341,7 +47341,7 @@ epistol/a	信ᴱ/a	epistola	信ᴱa
 epitaksi/o	epitaksi/o	epitaksio	epitaksio
 epitalam/o	epitalam/o	epitalamo	epitalamo
 epiteli/a	上皮/a	epitelia	上皮a
-epiteli/om/o	上皮/瘤/o	epiteliomo	上皮瘤o
+epiteli/om/o	上皮/瘤ᴼᴹ/o	epiteliomo	上皮瘤ᴼᴹo
 epitom/i	概ᴱ/i	epitomi	概ᴱi
 epod/o	epod/o	epodo	epodo
 epoksi/o	环氧/o	epoksio	环氧o
@@ -48515,8 +48515,8 @@ grandioz/ec/o	宏/性/o	grandiozeco	宏性o
 granit/oid/o	花岗岩/似ᴼ/o	granitoido	花岗岩似ᴼo
 granul/a	粒ᴳᴺ/a	granula	粒ᴳᴺa
 granul/aj^/o	粒ᴳᴺ/物/o	granulaj^o	粒ᴳᴺ物o
-granul/om/o	粒ᴳᴺ/瘤/o	granulomo	粒ᴳᴺ瘤o
-granul/om/oz/o	粒ᴳᴺ/om/症ᴼ/o	granulomozo	粒ᴳᴺom症ᴼo
+granul/om/o	粒ᴳᴺ/瘤ᴼᴹ/o	granulomo	粒ᴳᴺ瘤ᴼᴹo
+granul/om/oz/o	粒ᴳᴺ/瘤ᴼᴹ/症ᴼ/o	granulomozo	粒ᴳᴺ瘤ᴼᴹ症ᴼo
 granul/o/cit/o	粒ᴳᴺ/o/胞ᶜᴵ/o	granulocito	粒ᴳᴺo胞ᶜᴵo
 grapfrukt/uj/o	柑ᴳ/器/o	grapfruktujo	柑ᴳ器o
 grapol/ec/a	串/性/a	grapoleca	串性a
@@ -50656,7 +50656,7 @@ kondilom/o	kondilom/o	kondilomo	kondilomo
 kondiment/uj/o	佐/器/o	kondimentujo	佐器o
 kondr/o	软骨ᴷᴺ/o	kondro	软骨ᴷᴺo
 kondr/it/o	软骨ᴷᴺ/炎ᵀ/o	kondrito	软骨ᴷᴺ炎ᵀo
-kondr/om/o	软骨ᴷᴺ/瘤/o	kondromo	软骨ᴷᴺ瘤o
+kondr/om/o	软骨ᴷᴺ/瘤ᴼᴹ/o	kondromo	软骨ᴷᴺ瘤ᴼᴹo
 kondr/ektomi/o	软骨ᴷᴺ/除ᴱᴷ/o	kondrektomio	软骨ᴷᴺ除ᴱᴷo
 kondroste/oj	kondroste/oj	kondrosteoj	kondrosteoj
 kondrostom/o	鱼ᴷᴰ/o	kondrostomo	鱼ᴷᴰo
@@ -51486,7 +51486,7 @@ lip/et/o	唇/小/o	lipeto	唇小o
 lip/eg/o	唇/巨/o	lipego	唇巨o
 lip/az/o	脂ᴸᴵ/az/o	lipazo	脂ᴸᴵazo
 lip/o/liz/o	脂ᴸᴵ/o/解ᴸ/o	lipolizo	脂ᴸᴵo解ᴸo
-lip/om/o	脂ᴸᴵ/瘤/o	lipomo	脂ᴸᴵ瘤o
+lip/om/o	脂ᴸᴵ/瘤ᴼᴹ/o	lipomo	脂ᴸᴵ瘤ᴼᴹo
 lip/o/protein/o	脂ᴸᴵ/o/蛋白/o	lipoproteino	脂ᴸᴵo蛋白o
 lipid/o	脂ᴸᴾ/o	lipido	脂ᴸᴾo
 lipid/az/o	脂ᴸᴾ/az/o	lipidazo	脂ᴸᴾazo
@@ -51865,7 +51865,7 @@ melaleu^k/o	木ᴹᵁ̆/o	melaleu^ko	木ᴹᵁ̆o
 melan/o	黑ᴹ/o	melano	黑ᴹo
 melan/ism/o	黑ᴹ/主义/o	melanismo	黑ᴹ主义o
 melan/emi/o	黑ᴹ/血ᴱ/o	melanemio	黑ᴹ血ᴱo
-melan/om/o	黑ᴹ/瘤/o	melanomo	黑ᴹ瘤o
+melan/om/o	黑ᴹ/瘤ᴼᴹ/o	melanomo	黑ᴹ瘤ᴼᴹo
 melan/in/o	黑ᴹ/in/o	melanino	黑ᴹino
 melb/o	melb/o	melbo	melbo
 meleagren/o	贝ᴹᴸ/o	meleagreno	贝ᴹᴸo
@@ -52001,7 +52001,7 @@ mezur/ig^/i	测/成/i	mezurig^i	测成i
 mezur/ist/o	测/家/o	mezuristo	测家o
 mi/o	肌/o	mio	肌o
 mi/it/o	肌/炎ᵀ/o	miito	肌炎ᵀo
-mi/om/o	肌/瘤/o	miomo	肌瘤o
+mi/om/o	肌/瘤ᴼᴹ/o	miomo	肌瘤ᴼᴹo
 mi/on/o	肌/on/o	miono	肌ono
 mi/o/pati/o	肌/o/病ᴾ/o	miopatio	肌o病ᴾo
 mi/aj^/o	我/物/o	miaj^o	我物o
@@ -52445,7 +52445,7 @@ neu^m/o	neu^m/o	neu^mo	neu^mo
 neu^r/o	神经ᴺᵁ̆/o	neu^ro	神经ᴺᵁ̆o
 neu^r/it/o	神经ᴺᵁ̆/炎ᵀ/o	neu^rito	神经ᴺᵁ̆炎ᵀo
 neu^r/o/log/o	神经ᴺᵁ̆/o/学家/o	neu^rologo	神经ᴺᵁ̆o学家o
-neu^r/om/o	神经ᴺᵁ̆/瘤/o	neu^romo	神经ᴺᵁ̆瘤o
+neu^r/om/o	神经ᴺᵁ̆/瘤ᴼᴹ/o	neu^romo	神经ᴺᵁ̆瘤ᴼᴹo
 neu^r/on/o	神经ᴺᵁ̆/on/o	neu^rono	神经ᴺᵁ̆ono
 neu^r/asteni/a	神经ᴺᵁ̆/弱ᴬ/a	neu^rastenia	神经ᴺᵁ̆弱ᴬa
 neu^r/o/pati/o	神经ᴺᵁ̆/o/病ᴾ/o	neu^ropatio	神经ᴺᵁ̆o病ᴾo
@@ -52866,7 +52866,7 @@ ost/ektomi/o	骨/除ᴱᴷ/o	ostektomio	骨除ᴱᴷo
 ost/o/gen/a	骨/o/生ᴳ/a	ostogena	骨o生ᴳa
 ost/o/genez/o	骨/o/源ᴳ/o	ostogenezo	骨o源ᴳo
 ost/in/o	骨/in/o	ostino	骨ino
-ost/om/o	骨/瘤/o	ostomo	骨瘤o
+ost/om/o	骨/瘤ᴼᴹ/o	ostomo	骨瘤ᴼᴹo
 ost/o/pati/o	骨/o/病ᴾ/o	ostopatio	骨o病ᴾo
 ost/o/substanc/o	骨/o/质ˢ/o	ostosubstanco	骨o质ˢo
 ost/o/tomi/o	骨/o/切ᵀᴹ/o	ostotomio	骨o切ᵀᴹo
@@ -53023,7 +53023,7 @@ paper/et/o	纸/小/o	papereto	纸小o
 paper/ist/o	纸/家/o	paperisto	纸家o
 papiament/o	papiament/o	papiamento	papiamento
 papil/o	papil/o	papilo	papilo
-papil/om/oz/o	papil/om/症ᴼ/o	papilomozo	papilom症ᴼo
+papil/om/oz/o	papil/瘤ᴼᴹ/症ᴼ/o	papilomozo	papil瘤ᴼᴹ症ᴼo
 papili/form/a	蝶/形/a	papiliforma	蝶形a
 papilot/o	papilot/o	papiloto	papiloto
 papir/o	纸草ᴾᴬ/o	papiro	纸草ᴾᴬo
@@ -54434,7 +54434,7 @@ ring/ig/i	环/使/i	ringigi	环使i
 ring/iz/i	环/化/i	ringizi	环化i
 ring/uj/o	环/器/o	ringujo	环器o
 rinh^ocefal/oj	rinh^ocefal/oj	rinh^ocefaloj	rinh^ocefaloj
-rink/o/cefal/oj	嘴/o/头ᶜ/oj	rinkocefaloj	嘴o头ᶜoj
+rink/o/cefal/oj	嘴ᴿ/o/头ᶜ/oj	rinkocefaloj	嘴ᴿo头ᶜoj
 rin/o/cer/ed/oj	犀/科ᴱ/oj	rinoceredoj	犀科ᴱoj
 riolit/o	riolit/o	riolito	riolito
 rip/a	肋/a	ripa	肋a
@@ -54928,8 +54928,8 @@ sfingol/o	sfingol/o	sfingolo	sfingolo
 sfing/lipid/o	蛾ˢ/脂ᴸᴾ/o	sfinglipido	蛾ˢ脂ᴸᴾo
 sfingozin/o	sfingozin/o	sfingozino	sfingozino
 sial/o	硅铝/o	sialo	硅铝o
-sial/o/gen/a	唾/o/生ᴳ/a	sialogena	唾o生ᴳa
-sial/ore/o	唾/ore/o	sialoreo	唾oreo
+sial/o/gen/a	唾ˢᴵ/o/生ᴳ/a	sialogena	唾ˢᴵo生ᴳa
+sial/ore/o	唾ˢᴵ/ore/o	sialoreo	唾ˢᴵoreo
 Siam/a	Siam/a	Siama	Siama
 Siberi/a	Siberi/a	Siberia	Siberia
 sibil/o	sibil/o	sibilo	sibilo
@@ -56084,7 +56084,7 @@ terapsid/oj	terapsid/oj	terapsidoj	terapsidoj
 terari/o	terari/o	terario	terario
 terat/o	畸/o	terato	畸o
 terat/o/gen/a	畸/o/生ᴳ/a	teratogena	畸o生ᴳa
-terat/om/o	畸/瘤/o	teratomo	畸瘤o
+terat/om/o	畸/瘤ᴼᴹ/o	teratomo	畸瘤ᴼᴹo
 terbi/o	金ᵀᴮ/o	terbio	金ᵀᴮo
 tercian/a	tercian/a	terciana	terciana
 tercin/o	tercin/o	tercino	tercino
@@ -57485,7 +57485,7 @@ frid/an/estez/o	冷ᶠ/无ᴬ/感ᴱ/o	fridanestezo	冷ᶠ无ᴬ感ᴱo
 g^arden/angelik/o	园/伞ᴬᴳ/o	g^ardenangeliko	园伞ᴬᴳo
 kole/angi/it/o	胆ᴷ/脉ᴬᴺ/炎ᵀ/o	koleangiito	胆ᴷ脉ᴬᴺ炎ᵀo
 limf/angi/it/o	淋ᴸ/脉ᴬᴺ/炎ᵀ/o	limfangiito	淋ᴸ脉ᴬᴺ炎ᵀo
-limf/angi/om/o	淋ᴸ/脉ᴬᴺ/om/o	limfangiomo	淋ᴸ脉ᴬᴺomo
+limf/angi/om/o	淋ᴸ/脉ᴬᴺ/瘤ᴼᴹ/o	limfangiomo	淋ᴸ脉ᴬᴺ瘤ᴼᴹo
 brust/angin/o	胸/咽炎/o	brustangino	胸咽炎o
 s^ajn/angostur/o	像/木ᴬˢ/o	s^ajnangosturo	像木ᴬˢo
 kvar/angul/a	四/角/a	kvarangula	四角a

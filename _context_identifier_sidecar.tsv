@@ -1,8 +1,8 @@
 sense_key	segment	canonical_segment	kanji	id	id_super	disp	rule_id	position	head_regex	gloss_regex	note
-end.endo	end	end	内	en	ᴱᴺ	内ᴱᴺ	endo_prefix	first	^end/osmoz(?:/|$)		endo-osmosis の end-=内方。義務接尾辞 -end- と別。
+end.endo	end	endo	内	ed	ᴱᴰ	内ᴱᴰ	endo_prefix	first	^end/osmoz(?:/|$)		endo-osmosis の end-=内方。義務接尾辞 -end- と別。
 fag.phago	fag	fag	吞	fg	ᶠᴳ	吞ᶠᴳ	phago_combining	any	^(?:bakteri/o/fag/o|fag/o/cit(?:/|$)|antrop/o/fag(?:/|$)|makro/fag(?:/|$))		-phago-/-phage=貪食。ブナ fag/o と別。
 sial.saliva	sial	sial	唾	si	ˢᴵ	唾ˢᴵ	sialo_combining	first	^sial/.+/	(?i)saliv	複合語内の sial-=唾液。地質 SiAl と別。
-rink.beak	rink	rink	嘴	r	ᴿ	嘴ᴿ	rhyncho_combining	nonfirst	^ornit/o/rink(?:/|$)		ornithorhynchus の -rhynch-=嘴。
+rink.beak	rink	rink	嘴	r	ᴿ	嘴ᴿ	rhyncho_combining	any	^(?:ornit/o/rink/o|rink/o/cefal/oj)$		ornithorhynchus の -rhynch-=嘴。
 uri.uria	uri	ur	尿	ur	ᵁᴿ	尿ᵁᴿ	uria_suffix	nonfirst			非語頭 -uria=尿症。同系結合形 ur- と同一alias。鳥 Uria と別。
 citr.citrus	citr	citr	柑	ci	ᶜᴵ	柑ᶜᴵ	citro_chemical	any		【化】	化学語中の citr-=柑橘。弦楽器 citr/o と別。
 met.methoxy	met	met	甲	me	ᴹᴱ	甲ᴹᴱ	methoxy_prefix	any	(?:^met/$|(?:^|/)met/oksi(?:/|$))		methoxy/meth- の met-=メチル基。単独の化学接頭辞見出し met/ を含み、動詞 met/i と別。

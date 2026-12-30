@@ -1,0 +1,1530 @@
+{
+  "release": "om19-20261230",
+  "approval": "くちばし・唾液・内方浸透・クエン酸塩・地方語、医学の瘤と欧州議会",
+  "status": "APPROVED_EXPLICIT_USER_ADOPTION",
+  "approved": true,
+  "user_adoption_date": "2026-12-30",
+  "changes": [
+    {
+      "root": "ornitorink",
+      "old_k": "鸟ᴼ嘴",
+      "new_k": "鸟ᴼ嘴ᴿ",
+      "old_disp": "鸟ᴼ嘴",
+      "new_disp": "鸟ᴼ嘴ᴿ",
+      "old_row": {
+        "root": "ornitorink",
+        "kanji": "鸟ᴼ嘴",
+        "id": "",
+        "id_super": "",
+        "disp": "鸟ᴼ嘴",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟ᴼ嘴"
+      },
+      "new_row": {
+        "root": "ornitorink",
+        "kanji": "鸟ᴼ嘴ᴿ",
+        "id": "",
+        "id_super": "",
+        "disp": "鸟ᴼ嘴ᴿ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "鸟ᴼ嘴ᴿ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "鸟ᴼ嘴"
+    },
+    {
+      "root": "sialogen",
+      "old_k": "唾生ᴳ",
+      "new_k": "唾ˢᴵ生ᴳ",
+      "old_disp": "唾生ᴳ",
+      "new_disp": "唾ˢᴵ生ᴳ",
+      "old_row": {
+        "root": "sialogen",
+        "kanji": "唾生ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "唾生ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "唾生ᴳ"
+      },
+      "new_row": {
+        "root": "sialogen",
+        "kanji": "唾ˢᴵ生ᴳ",
+        "id": "",
+        "id_super": "",
+        "disp": "唾ˢᴵ生ᴳ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "唾ˢᴵ生ᴳ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "唾生ᴳ"
+    },
+    {
+      "root": "endosmoz",
+      "old_k": "内渗",
+      "new_k": "内ᴱᴰ渗",
+      "old_disp": "内渗",
+      "new_disp": "内ᴱᴰ渗",
+      "old_row": {
+        "root": "endosmoz",
+        "kanji": "内渗",
+        "id": "",
+        "id_super": "",
+        "disp": "内渗",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内渗"
+      },
+      "new_row": {
+        "root": "endosmoz",
+        "kanji": "内ᴱᴰ渗",
+        "id": "",
+        "id_super": "",
+        "disp": "内ᴱᴰ渗",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "内ᴱᴰ渗"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "内渗"
+    },
+    {
+      "root": "citrat",
+      "old_k": "柑盐ᴬ",
+      "new_k": "柑ᶜᴵ盐ᴬ",
+      "old_disp": "柑盐ᴬ",
+      "new_disp": "柑ᶜᴵ盐ᴬ",
+      "old_row": {
+        "root": "citrat",
+        "kanji": "柑盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "柑盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柑盐ᴬ"
+      },
+      "new_row": {
+        "root": "citrat",
+        "kanji": "柑ᶜᴵ盐ᴬ",
+        "id": "",
+        "id_super": "",
+        "disp": "柑ᶜᴵ盐ᴬ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "柑ᶜᴵ盐ᴬ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "柑盐ᴬ"
+    },
+    {
+      "root": "eu^roparlament",
+      "old_k": "欧议",
+      "new_k": "欧议会",
+      "old_disp": "欧议",
+      "new_disp": "欧议会",
+      "old_row": {
+        "root": "eu^roparlament",
+        "kanji": "欧议",
+        "id": "",
+        "id_super": "",
+        "disp": "欧议",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "欧议"
+      },
+      "new_row": {
+        "root": "eu^roparlament",
+        "kanji": "欧议会",
+        "id": "",
+        "id_super": "",
+        "disp": "欧议会",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "欧议会"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "欧议"
+    },
+    {
+      "root": "adenom",
+      "old_k": "腺ᴬ瘤",
+      "new_k": "腺ᴬ瘤ᴼᴹ",
+      "old_disp": "腺ᴬ瘤",
+      "new_disp": "腺ᴬ瘤ᴼᴹ",
+      "old_row": {
+        "root": "adenom",
+        "kanji": "腺ᴬ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "腺ᴬ瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "腺ᴬ瘤"
+      },
+      "new_row": {
+        "root": "adenom",
+        "kanji": "腺ᴬ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "腺ᴬ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "腺ᴬ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "腺ᴬ瘤"
+    },
+    {
+      "root": "angiom",
+      "old_k": "脉ᴬᴺ瘤",
+      "new_k": "脉ᴬᴺ瘤ᴼᴹ",
+      "old_disp": "脉ᴬᴺ瘤",
+      "new_disp": "脉ᴬᴺ瘤ᴼᴹ",
+      "old_row": {
+        "root": "angiom",
+        "kanji": "脉ᴬᴺ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "脉ᴬᴺ瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "脉ᴬᴺ瘤"
+      },
+      "new_row": {
+        "root": "angiom",
+        "kanji": "脉ᴬᴺ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "脉ᴬᴺ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "脉ᴬᴺ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "脉ᴬᴺ瘤"
+    },
+    {
+      "root": "epiteliom",
+      "old_k": "上皮瘤",
+      "new_k": "上皮瘤ᴼᴹ",
+      "old_disp": "上皮瘤",
+      "new_disp": "上皮瘤ᴼᴹ",
+      "old_row": {
+        "root": "epiteliom",
+        "kanji": "上皮瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "上皮瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "上皮瘤"
+      },
+      "new_row": {
+        "root": "epiteliom",
+        "kanji": "上皮瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "上皮瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "上皮瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "上皮瘤"
+    },
+    {
+      "root": "fibrom",
+      "old_k": "纤瘤",
+      "new_k": "纤瘤ᴼᴹ",
+      "old_disp": "纤瘤",
+      "new_disp": "纤瘤ᴼᴹ",
+      "old_row": {
+        "root": "fibrom",
+        "kanji": "纤瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "纤瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "纤瘤"
+      },
+      "new_row": {
+        "root": "fibrom",
+        "kanji": "纤瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "纤瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "纤瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "纤瘤"
+    },
+    {
+      "root": "granulom",
+      "old_k": "粒ᴳᴺ瘤",
+      "new_k": "粒ᴳᴺ瘤ᴼᴹ",
+      "old_disp": "粒ᴳᴺ瘤",
+      "new_disp": "粒ᴳᴺ瘤ᴼᴹ",
+      "old_row": {
+        "root": "granulom",
+        "kanji": "粒ᴳᴺ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "粒ᴳᴺ瘤",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "粒ᴳᴺ瘤"
+      },
+      "new_row": {
+        "root": "granulom",
+        "kanji": "粒ᴳᴺ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "粒ᴳᴺ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "2",
+        "groupkey": "粒ᴳᴺ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "粒ᴳᴺ瘤"
+    },
+    {
+      "root": "kondrom",
+      "old_k": "软骨ᴷᴺ瘤",
+      "new_k": "软骨ᴷᴺ瘤ᴼᴹ",
+      "old_disp": "软骨ᴷᴺ瘤",
+      "new_disp": "软骨ᴷᴺ瘤ᴼᴹ",
+      "old_row": {
+        "root": "kondrom",
+        "kanji": "软骨ᴷᴺ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "软骨ᴷᴺ瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "软骨ᴷᴺ瘤"
+      },
+      "new_row": {
+        "root": "kondrom",
+        "kanji": "软骨ᴷᴺ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "软骨ᴷᴺ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "软骨ᴷᴺ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "软骨ᴷᴺ瘤"
+    },
+    {
+      "root": "lipom",
+      "old_k": "脂ᴸᴵ瘤",
+      "new_k": "脂ᴸᴵ瘤ᴼᴹ",
+      "old_disp": "脂ᴸᴵ瘤",
+      "new_disp": "脂ᴸᴵ瘤ᴼᴹ",
+      "old_row": {
+        "root": "lipom",
+        "kanji": "脂ᴸᴵ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "脂ᴸᴵ瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂ᴸᴵ瘤"
+      },
+      "new_row": {
+        "root": "lipom",
+        "kanji": "脂ᴸᴵ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "脂ᴸᴵ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "脂ᴸᴵ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "脂ᴸᴵ瘤"
+    },
+    {
+      "root": "melanom",
+      "old_k": "黑ᴹ瘤",
+      "new_k": "黑ᴹ瘤ᴼᴹ",
+      "old_disp": "黑ᴹ瘤",
+      "new_disp": "黑ᴹ瘤ᴼᴹ",
+      "old_row": {
+        "root": "melanom",
+        "kanji": "黑ᴹ瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "黑ᴹ瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "黑ᴹ瘤"
+      },
+      "new_row": {
+        "root": "melanom",
+        "kanji": "黑ᴹ瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "黑ᴹ瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "黑ᴹ瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "黑ᴹ瘤"
+    },
+    {
+      "root": "miom",
+      "old_k": "肌瘤",
+      "new_k": "肌瘤ᴼᴹ",
+      "old_disp": "肌瘤",
+      "new_disp": "肌瘤ᴼᴹ",
+      "old_row": {
+        "root": "miom",
+        "kanji": "肌瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "肌瘤",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "肌瘤"
+      },
+      "new_row": {
+        "root": "miom",
+        "kanji": "肌瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "肌瘤ᴼᴹ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "肌瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "肌瘤"
+    },
+    {
+      "root": "neu^rom",
+      "old_k": "神经ᴺᵁ̆瘤",
+      "new_k": "神经ᴺᵁ̆瘤ᴼᴹ",
+      "old_disp": "神经ᴺᵁ̆瘤",
+      "new_disp": "神经ᴺᵁ̆瘤ᴼᴹ",
+      "old_row": {
+        "root": "neu^rom",
+        "kanji": "神经ᴺᵁ̆瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "神经ᴺᵁ̆瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神经ᴺᵁ̆瘤"
+      },
+      "new_row": {
+        "root": "neu^rom",
+        "kanji": "神经ᴺᵁ̆瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "神经ᴺᵁ̆瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "神经ᴺᵁ̆瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "神经ᴺᵁ̆瘤"
+    },
+    {
+      "root": "ostom",
+      "old_k": "骨瘤",
+      "new_k": "骨瘤ᴼᴹ",
+      "old_disp": "骨瘤",
+      "new_disp": "骨瘤ᴼᴹ",
+      "old_row": {
+        "root": "ostom",
+        "kanji": "骨瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "骨瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "骨瘤"
+      },
+      "new_row": {
+        "root": "ostom",
+        "kanji": "骨瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "骨瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "骨瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "骨瘤"
+    },
+    {
+      "root": "papilom",
+      "old_k": "乳头瘤",
+      "new_k": "乳头瘤ᴼᴹ",
+      "old_disp": "乳头瘤",
+      "new_disp": "乳头瘤ᴼᴹ",
+      "old_row": {
+        "root": "papilom",
+        "kanji": "乳头瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "乳头瘤",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "乳头瘤"
+      },
+      "new_row": {
+        "root": "papilom",
+        "kanji": "乳头瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "乳头瘤ᴼᴹ",
+        "band": "pejvo",
+        "F": "2",
+        "groupkey": "乳头瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "乳头瘤"
+    },
+    {
+      "root": "teratom",
+      "old_k": "畸瘤",
+      "new_k": "畸瘤ᴼᴹ",
+      "old_disp": "畸瘤",
+      "new_disp": "畸瘤ᴼᴹ",
+      "old_row": {
+        "root": "teratom",
+        "kanji": "畸瘤",
+        "id": "",
+        "id_super": "",
+        "disp": "畸瘤",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "畸瘤"
+      },
+      "new_row": {
+        "root": "teratom",
+        "kanji": "畸瘤ᴼᴹ",
+        "id": "",
+        "id_super": "",
+        "disp": "畸瘤ᴼᴹ",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "畸瘤ᴼᴹ"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "畸瘤"
+    },
+    {
+      "root": "provincialism",
+      "old_k": "省主义",
+      "new_k": "省ᴾ主义",
+      "old_disp": "省主义",
+      "new_disp": "省ᴾ主义",
+      "old_row": {
+        "root": "provincialism",
+        "kanji": "省主义",
+        "id": "",
+        "id_super": "",
+        "disp": "省主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "省主义"
+      },
+      "new_row": {
+        "root": "provincialism",
+        "kanji": "省ᴾ主义",
+        "id": "",
+        "id_super": "",
+        "disp": "省ᴾ主义",
+        "band": "piv",
+        "F": "1",
+        "groupkey": "省ᴾ主义"
+      },
+      "new_id": "",
+      "k_changed": true,
+      "old_master": "省主义"
+    }
+  ],
+  "assignment_roots": [
+    "ornitorink",
+    "sialogen",
+    "endosmoz",
+    "citrat",
+    "eu^roparlament",
+    "adenom",
+    "angiom",
+    "epiteliom",
+    "fibrom",
+    "granulom",
+    "kondrom",
+    "lipom",
+    "melanom",
+    "miom",
+    "neu^rom",
+    "ostom",
+    "papilom",
+    "teratom",
+    "provincialism"
+  ],
+  "identifier_only_roots": [],
+  "literal_i_roots": [],
+  "linked_roots": [],
+  "pending_decisions": [],
+  "expected_priority_rows": {
+    "ornitorink": {
+      "root": "ornitorink",
+      "k": "鸟ᴼ嘴ᴿ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "10",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "sialogen": {
+      "root": "sialogen",
+      "k": "唾ˢᴵ生ᴳ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "endosmoz": {
+      "root": "endosmoz",
+      "k": "内ᴱᴰ渗",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "8",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "citrat": {
+      "root": "citrat",
+      "k": "柑ᶜᴵ盐ᴬ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "eu^roparlament": {
+      "root": "eu^roparlament",
+      "k": "欧议会",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "19",
+      "lat": "13",
+      "E": "0.6842",
+      "D": "19",
+      "P": "0.596"
+    },
+    "adenom": {
+      "root": "adenom",
+      "k": "腺ᴬ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "angiom": {
+      "root": "angiom",
+      "k": "脉ᴬᴺ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "24",
+      "lat": "6",
+      "E": "0.25",
+      "D": "24",
+      "P": "1.226"
+    },
+    "epiteliom": {
+      "root": "epiteliom",
+      "k": "上皮瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "9",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "fibrom": {
+      "root": "fibrom",
+      "k": "纤瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "6",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "granulom": {
+      "root": "granulom",
+      "k": "粒ᴳᴺ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "2",
+      "st": "26",
+      "lat": "8",
+      "E": "0.3077",
+      "D": "26",
+      "P": "1.409"
+    },
+    "kondrom": {
+      "root": "kondrom",
+      "k": "软骨ᴷᴺ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "7",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "lipom": {
+      "root": "lipom",
+      "k": "脂ᴸᴵ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "5",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "melanom": {
+      "root": "melanom",
+      "k": "黑ᴹ瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "miom": {
+      "root": "miom",
+      "k": "肌瘤ᴼᴹ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "21",
+      "lat": "4",
+      "E": "0.19",
+      "D": "21",
+      "P": "0.944"
+    },
+    "neu^rom": {
+      "root": "neu^rom",
+      "k": "神经ᴺᵁ̆瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "6",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    },
+    "ostom": {
+      "root": "ostom",
+      "k": "骨瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "5",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "papilom": {
+      "root": "papilom",
+      "k": "乳头瘤ᴼᴹ",
+      "band": "pejvo",
+      "br": "1",
+      "F": "2",
+      "st": "28",
+      "lat": "7",
+      "E": "0.25",
+      "D": "28",
+      "P": "1.626"
+    },
+    "teratom": {
+      "root": "teratom",
+      "k": "畸瘤ᴼᴹ",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "2",
+      "lat": "7",
+      "E": "1",
+      "D": "2",
+      "P": "5"
+    },
+    "provincialism": {
+      "root": "provincialism",
+      "k": "省ᴾ主义",
+      "band": "piv",
+      "br": "2",
+      "F": "1",
+      "st": "3",
+      "lat": "13",
+      "E": "1",
+      "D": "3",
+      "P": "5"
+    }
+  },
+  "expected_master_classification": {
+    "ornitorink": "piv",
+    "sialogen": "piv",
+    "endosmoz": "piv",
+    "citrat": "piv",
+    "eu^roparlament": "content",
+    "adenom": "piv",
+    "angiom": "content",
+    "epiteliom": "piv",
+    "fibrom": "piv",
+    "granulom": "content",
+    "kondrom": "piv",
+    "lipom": "piv",
+    "melanom": "piv",
+    "miom": "content",
+    "neu^rom": "piv",
+    "ostom": "piv",
+    "papilom": "content",
+    "teratom": "piv",
+    "provincialism": "piv"
+  },
+  "verification_controls": {
+    "metodologi": "法ᴹ学ᴸᴳ",
+    "ontologi": "在ᴼ学ᴸᴳ",
+    "leu^kemi": "白ᴸᴱ血ᴱ病",
+    "anemi": "贫血ᴱ",
+    "metod": "法ᴹ",
+    "logi": "学ᴸᴳ",
+    "ont": "将",
+    "sulfid": "硫化ᴵᴰ",
+    "vulkan": "火山",
+    "afrodit": "虫ᴬᴰ",
+    "etil": "乙",
+    "metil": "甲ᴹ",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "efedrin": "麻黄碱",
+    "magneton": "磁子ᴼ",
+    "uratemi": "尿酸盐血ᴱ",
+    "fibrinogen": "纤蛋白生ᴳ",
+    "taoism": "道ᵀ主义",
+    "taoist": "道ᵀ家",
+    "salikilat": "柳基ᴵ盐ᴬ",
+    "butilhidroksi": "丁基ᴵ水ᴴ氧",
+    "dimetoksi": "二ᴰᴵ甲ᴹᴱ氧",
+    "dietil": "二ᴰᴵ乙ᴱᵀ基ᴵ",
+    "anastigmat": "无ᴬ散光",
+    "mikoriz": "菌ᴹ根ᴿᶻ",
+    "teozof": "神ᵀ智",
+    "dakriocist": "泪囊ᶜ",
+    "dakriocistit": "泪囊ᶜ炎ᵀ",
+    "telefoni": "远声ᶠᴼi",
+    "dodekafoni": "十二声ᶠᴼi",
+    "bibliofili": "经爱ᶠi",
+    "organizaci": "器ᴼ化",
+    "dikro": "二ᴰᴵ色",
+    "polikro": "多ᴾ色",
+    "iktiosau^r": "鱼ᴵᴷ龙",
+    "ih^tiosau^r": "鱼ᴵᴴ̂龙",
+    "dekalog": "十ᴰᴬ戒",
+    "ekv": "马ᴱ",
+    "ĉeval": "马",
+    "vost": "尾",
+    "estez": "感ᴱ",
+    "sent": "感",
+    "hiperestez": "超感ᴱ",
+    "hiper": "超",
+    "simetri": "称ˢ",
+    "arke": "方舟",
+    "astre": "茸ᴬ",
+    "fung": "菌",
+    "antrop": "人ᴬ",
+    "ornit": "鸟ᴼ",
+    "bird": "鸟",
+    "helio": "日ᴴ",
+    "graf": "记ᴳ",
+    "grafi": "志ᴳ",
+    "hom": "人",
+    "alomorf": "异ᴬᴸ形ᴹ",
+    "der": "豆ᴰᴿ",
+    "psik": "心ᴾ",
+    "kilo": "千ᴷ",
+    "bi": "生ᴮ",
+    "heliograf": "日ᴴ记ᴳ",
+    "heliografi": "日ᴴ志ᴳ",
+    "mizantrop": "厌人ᴬ",
+    "dinornit": "恐鸟ᴼ",
+    "epiornit": "隆鸟ᴼ",
+    "hesperornit": "黄昏鸟ᴼ",
+    "alotrop": "异ᴬᴸ形",
+    "ditionat": "二ᴰᴵ硫ᵀ",
+    "tetrationat": "四ᵀᴬ硫ᵀ",
+    "aneroid": "无ᴬ液",
+    "hipodrom": "马ᴴ道ᴰ",
+    "hipogrif": "马ᴴ狮鹰",
+    "hipokas^tan": "马ᴴ栗",
+    "hipopotam": "马ᴴ河ᴾ",
+    "trigon": "三角",
+    "trigonometri": "三角计ᴹᵀ",
+    "iluminaci": "照ᴵᶜ",
+    "fotografi": "拍志ᴳ",
+    "fot": "拍",
+    "nov": "新",
+    "neo": "新ᴺᴱ",
+    "fotograf": "拍记ᴳ",
+    "ilumin": "照",
+    "neornit": "新ᴺᴱ鸟ᴼ",
+    "arkiteu^t": "鱼ᴬᴷ",
+    "micen": "茸ᴹ",
+    "foliot": "茸ᶠ",
+    "entolom": "茸ᴱ",
+    "strofari": "茸ˢ",
+    "volvariel": "茸ⱽ",
+    "bakteriofag": "菌ᴮ吞ᶠᴳ",
+    "fagocit": "吞ᶠᴳ胞ᶜᴵ",
+    "antropofag": "人ᴬ吞ᶠᴳ",
+    "makrofag": "宏ᴹ吞ᶠᴳ",
+    "fototipi": "拍型i",
+    "elektrotipi": "电型i",
+    "hektar": "百ᴴ亩",
+    "anuri": "无ᴬ尿ᵁᴿ",
+    "albuminuri": "白蛋白尿ᵁᴿ",
+    "azoturi": "氮ᴬ尿ᵁᴿ",
+    "fosfaturi": "磷盐ᴬ尿ᵁᴿ",
+    "glukuri": "糖ᴳᴸ尿ᵁᴿ",
+    "glukozuri": "糖ᴳ尿ᵁᴿ",
+    "mirmekofag": "蚁吞ᶠᴳ",
+    "anatomi": "剖i",
+    "demagogi": "煽动i",
+    "difeomorfi": "微分同胚i",
+    "filozofi": "哲i",
+    "homoteti": "位似i",
+    "homotopi": "同伦i",
+    "kirurgi": "外科i",
+    "pedagogi": "教ᴾi",
+    "neu^rokirurgi": "神经ᴺᵁ̆外科i",
+    "hematoksil": "血ᴴᵀ木ᴷ",
+    "eritroksil": "红ᴱ木ᴷ",
+    "podokarp": "足ᴾᴼ果",
+    "latimeri": "矛尾鱼ᴸ",
+    "artokarp": "面包果",
+    "hortensi": "木ᴴᵀ",
+    "eŭkalipt": "木ᴱᴷ",
+    "palisandr": "木ᴾᴰ",
+    "hipurid": "马ᴴ尾",
+    "pirakant": "火ᴾ刺ᴬ",
+    "lipoliz": "脂ᴸᴵ解ᴸ",
+    "lipoprotein": "脂ᴸᴵ蛋白",
+    "kardiografi": "心ᴷᴰ记ᴳi",
+    "lingvistik": "语学ᴵ",
+    "interlingvistik": "间语学ᴵ",
+    "bek": "嘴",
+    "veruk": "瘤",
+    "onk": "瘤ᴼ",
+    "tumor": "瘤ᵀ",
+    "kil": "龙骨",
+    "sial": "硅铝",
+    "saliv": "唾",
+    "citr": "琴ᶜ",
+    "citrus": "柑",
+    "provinc": "省ᴾ",
+    "provincial": "省ᴾᴸ",
+    "parlament": "议会",
+    "kongres": "会",
+    "en": "内",
+    "end": "须",
+    "endo": "内ᴱᴰ",
+    "osmoz": "渗",
+    "gen": "生ᴳ",
+    "vaginism": "阴道主义",
+    "ksiloste": "木ᴷˢᴵ",
+    "rinant": "草ᴿᵀ",
+    "akvifoli": "木ᴬᶠ",
+    "sarkom": "肉瘤",
+    "ksantom": "黄瘤"
+  },
+  "explicit_keep": {
+    "simetri": "称ˢ"
+  },
+  "retained_reasons": {
+    "simetri": "つり合う形から対称を連想できる。無印の称は pretend。"
+  },
+  "base_owners": {},
+  "superseded_keeps": {
+    "eu^roparlament": "欧议"
+  },
+  "additional_identifier_groups": [],
+  "prior_edition_proofs": [
+    {
+      "line": 9427,
+      "learner_rendered_head": "end/osmoz/o⟦内/渗/o⟧",
+      "academic_rendered_head": "endosmoz/o⟦内渗/o⟧"
+    },
+    {
+      "line": 10117,
+      "learner_rendered_head": "eu^roparlament/an/o⟦欧议/员/o⟧",
+      "academic_rendered_head": "eu^roparlament/an/o⟦欧议/员/o⟧"
+    },
+    {
+      "line": 10911,
+      "learner_rendered_head": "fibr/om/o⟦纤/瘤/o⟧",
+      "academic_rendered_head": "fibrom/o⟦纤瘤/o⟧"
+    },
+    {
+      "line": 28794,
+      "learner_rendered_head": "ornit/o/rink/o⟦鸟ᴼ/o/嘴/o⟧",
+      "academic_rendered_head": "ornitorink/o⟦鸟ᴼ嘴/o⟧"
+    },
+    {
+      "line": 29253,
+      "learner_rendered_head": "papil/om/o⟦papil/瘤/o⟧",
+      "academic_rendered_head": "papilom/o⟦乳头瘤/o⟧"
+    },
+    {
+      "line": 32464,
+      "learner_rendered_head": "provincialism/o⟦省主义/o⟧",
+      "academic_rendered_head": "provincialism/o⟦省主义/o⟧"
+    },
+    {
+      "line": 42339,
+      "learner_rendered_head": "uter/a mi/om/o⟦子宫/a 肌/瘤/o⟧",
+      "academic_rendered_head": "uter/a miom/o⟦子宫/a 肌瘤/o⟧"
+    },
+    {
+      "line": 44492,
+      "learner_rendered_head": "aden/om/o⟦腺ᴬ/瘤/o⟧",
+      "academic_rendered_head": "adenom/o⟦腺ᴬ瘤/o⟧"
+    },
+    {
+      "line": 45033,
+      "learner_rendered_head": "angi/om/o⟦脉ᴬᴺ/瘤/o⟧",
+      "academic_rendered_head": "angiom/o⟦脉ᴬᴺ瘤/o⟧"
+    },
+    {
+      "line": 46391,
+      "learner_rendered_head": "citr/al/o⟦柑/al/o⟧",
+      "academic_rendered_head": "citral/o"
+    },
+    {
+      "line": 46392,
+      "learner_rendered_head": "citr/at/o⟦柑/盐ᴬ/o⟧",
+      "academic_rendered_head": "citrat/o⟦柑盐ᴬ/o⟧"
+    },
+    {
+      "line": 47343,
+      "learner_rendered_head": "epiteli/om/o⟦上皮/瘤/o⟧",
+      "academic_rendered_head": "epiteliom/o⟦上皮瘤/o⟧"
+    },
+    {
+      "line": 48519,
+      "learner_rendered_head": "granul/om/o⟦粒ᴳᴺ/瘤/o⟧",
+      "academic_rendered_head": "granulom/o⟦粒ᴳᴺ瘤/o⟧"
+    },
+    {
+      "line": 48520,
+      "learner_rendered_head": "granul/om/oz/o⟦粒ᴳᴺ/om/症ᴼ/o⟧",
+      "academic_rendered_head": "granulom/oz/o⟦粒ᴳᴺ瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 50660,
+      "learner_rendered_head": "kondr/om/o⟦软骨ᴷᴺ/瘤/o⟧",
+      "academic_rendered_head": "kondrom/o⟦软骨ᴷᴺ瘤/o⟧"
+    },
+    {
+      "line": 51490,
+      "learner_rendered_head": "lip/om/o⟦脂ᴸᴵ/瘤/o⟧",
+      "academic_rendered_head": "lipom/o⟦脂ᴸᴵ瘤/o⟧"
+    },
+    {
+      "line": 51869,
+      "learner_rendered_head": "melan/om/o⟦黑ᴹ/瘤/o⟧",
+      "academic_rendered_head": "melanom/o⟦黑ᴹ瘤/o⟧"
+    },
+    {
+      "line": 52006,
+      "learner_rendered_head": "mi/om/o⟦肌/瘤/o⟧",
+      "academic_rendered_head": "miom/o⟦肌瘤/o⟧"
+    },
+    {
+      "line": 52450,
+      "learner_rendered_head": "neu^r/om/o⟦神经ᴺᵁ̆/瘤/o⟧",
+      "academic_rendered_head": "neu^rom/o⟦神经ᴺᵁ̆瘤/o⟧"
+    },
+    {
+      "line": 52871,
+      "learner_rendered_head": "ost/om/o⟦骨/瘤/o⟧",
+      "academic_rendered_head": "ostom/o⟦骨瘤/o⟧"
+    },
+    {
+      "line": 53028,
+      "learner_rendered_head": "papil/om/oz/o⟦papil/om/症ᴼ/o⟧",
+      "academic_rendered_head": "papilom/oz/o⟦乳头瘤/症ᴼ/o⟧"
+    },
+    {
+      "line": 54439,
+      "learner_rendered_head": "rink/o/cefal/oj⟦嘴/o/头ᶜ/oj⟧",
+      "academic_rendered_head": "rinkocefal/oj"
+    },
+    {
+      "line": 54933,
+      "learner_rendered_head": "sial/o/gen/a⟦唾/o/生ᴳ/a⟧",
+      "academic_rendered_head": "sialogen/a⟦唾生ᴳ/a⟧"
+    },
+    {
+      "line": 54934,
+      "learner_rendered_head": "sial/ore/o⟦唾/ore/o⟧",
+      "academic_rendered_head": "sialore/o"
+    },
+    {
+      "line": 56089,
+      "learner_rendered_head": "terat/om/o⟦畸/瘤/o⟧",
+      "academic_rendered_head": "teratom/o⟦畸瘤/o⟧"
+    },
+    {
+      "line": 57523,
+      "learner_rendered_head": "limf/angi/om/o⟦淋ᴸ/脉ᴬᴺ/om/o⟧",
+      "academic_rendered_head": "limf/angiom/o⟦淋ᴸ/脉ᴬᴺ瘤/o⟧"
+    }
+  ],
+  "versioned_readings": {},
+  "decision_history": [
+    "語を構成する同じ意味の成分は上付きまで継承する。sialoreo、rinkocefaloj、citralo でも唾ˢᴵ、嘴ᴿ、柑ᶜᴵを使う。内方を示す end は endo の内ᴱᴰを継ぐ。",
+    "腫瘍名などに繰り返し現れる医学の om は、共通の構成要素として瘤ᴼᴹを使う。以前は angiom、granulom、lipom の末尾に無印の瘤を採用したが、同じ組み立ての13語根をそろえる。瘤は veruk、瘤ᴼは onk で使う。電気抵抗の単位 om は対象外。",
+    "provincialism は独立語根を保ちながら、地方を示す省ᴾを使う。eu^roparlament は欧议会とする。逆変換の都合は漢字割り当ての採否に影響させない。"
+  ],
+  "retired_identifiers": {},
+  "retired_whole_displays": {
+    "鸟ᴼ嘴": "ornitorink",
+    "唾生ᴳ": "sialogen",
+    "内渗": "endosmoz",
+    "柑盐ᴬ": "citrat",
+    "欧议": "eu^roparlament",
+    "腺ᴬ瘤": "adenom",
+    "脉ᴬᴺ瘤": "angiom",
+    "上皮瘤": "epiteliom",
+    "纤瘤": "fibrom",
+    "粒ᴳᴺ瘤": "granulom",
+    "软骨ᴷᴺ瘤": "kondrom",
+    "脂ᴸᴵ瘤": "lipom",
+    "黑ᴹ瘤": "melanom",
+    "肌瘤": "miom",
+    "神经ᴺᵁ̆瘤": "neu^rom",
+    "骨瘤": "ostom",
+    "乳头瘤": "papilom",
+    "畸瘤": "teratom",
+    "省主义": "provincialism"
+  },
+  "reverse_compatibility": {
+    "鸟ᴼ嘴": "ornitorink",
+    "唾生ᴳ": "sialogen",
+    "内渗": "endosmoz",
+    "柑盐ᴬ": "citrat",
+    "欧议": "eu^roparlament",
+    "腺ᴬ瘤": "adenom",
+    "脉ᴬᴺ瘤": "angiom",
+    "上皮瘤": "epiteliom",
+    "纤瘤": "fibrom",
+    "粒ᴳᴺ瘤": "granulom",
+    "软骨ᴷᴺ瘤": "kondrom",
+    "脂ᴸᴵ瘤": "lipom",
+    "黑ᴹ瘤": "melanom",
+    "肌瘤": "miom",
+    "神经ᴺᵁ̆瘤": "neu^rom",
+    "骨瘤": "ostom",
+    "乳头瘤": "papilom",
+    "畸瘤": "teratom",
+    "省主义": "provincialism"
+  },
+  "edition_proofs": [
+    {
+      "line": 9427,
+      "learner_rendered_head": "end/osmoz/o⟦内ᴱᴰ/渗/o⟧",
+      "academic_rendered_head": "endosmoz/o⟦内ᴱᴰ渗/o⟧"
+    },
+    {
+      "line": 10117,
+      "learner_rendered_head": "eu^roparlament/an/o⟦欧议会/员/o⟧",
+      "academic_rendered_head": "eu^roparlament/an/o⟦欧议会/员/o⟧"
+    },
+    {
+      "line": 10911,
+      "learner_rendered_head": "fibr/om/o⟦纤/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "fibrom/o⟦纤瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 28794,
+      "learner_rendered_head": "ornit/o/rink/o⟦鸟ᴼ/o/嘴ᴿ/o⟧",
+      "academic_rendered_head": "ornitorink/o⟦鸟ᴼ嘴ᴿ/o⟧"
+    },
+    {
+      "line": 29253,
+      "learner_rendered_head": "papil/om/o⟦papil/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "papilom/o⟦乳头瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 32464,
+      "learner_rendered_head": "provincialism/o⟦省ᴾ主义/o⟧",
+      "academic_rendered_head": "provincialism/o⟦省ᴾ主义/o⟧"
+    },
+    {
+      "line": 42339,
+      "learner_rendered_head": "uter/a mi/om/o⟦子宫/a 肌/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "uter/a miom/o⟦子宫/a 肌瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 44492,
+      "learner_rendered_head": "aden/om/o⟦腺ᴬ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "adenom/o⟦腺ᴬ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 45033,
+      "learner_rendered_head": "angi/om/o⟦脉ᴬᴺ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "angiom/o⟦脉ᴬᴺ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 46391,
+      "learner_rendered_head": "citr/al/o⟦柑ᶜᴵ/al/o⟧",
+      "academic_rendered_head": "citral/o"
+    },
+    {
+      "line": 46392,
+      "learner_rendered_head": "citr/at/o⟦柑ᶜᴵ/盐ᴬ/o⟧",
+      "academic_rendered_head": "citrat/o⟦柑ᶜᴵ盐ᴬ/o⟧"
+    },
+    {
+      "line": 47343,
+      "learner_rendered_head": "epiteli/om/o⟦上皮/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "epiteliom/o⟦上皮瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 48519,
+      "learner_rendered_head": "granul/om/o⟦粒ᴳᴺ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "granulom/o⟦粒ᴳᴺ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 48520,
+      "learner_rendered_head": "granul/om/oz/o⟦粒ᴳᴺ/瘤ᴼᴹ/症ᴼ/o⟧",
+      "academic_rendered_head": "granulom/oz/o⟦粒ᴳᴺ瘤ᴼᴹ/症ᴼ/o⟧"
+    },
+    {
+      "line": 50660,
+      "learner_rendered_head": "kondr/om/o⟦软骨ᴷᴺ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "kondrom/o⟦软骨ᴷᴺ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 51490,
+      "learner_rendered_head": "lip/om/o⟦脂ᴸᴵ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "lipom/o⟦脂ᴸᴵ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 51869,
+      "learner_rendered_head": "melan/om/o⟦黑ᴹ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "melanom/o⟦黑ᴹ瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 52006,
+      "learner_rendered_head": "mi/om/o⟦肌/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "miom/o⟦肌瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 52450,
+      "learner_rendered_head": "neu^r/om/o⟦神经ᴺᵁ̆/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "neu^rom/o⟦神经ᴺᵁ̆瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 52871,
+      "learner_rendered_head": "ost/om/o⟦骨/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "ostom/o⟦骨瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 53028,
+      "learner_rendered_head": "papil/om/oz/o⟦papil/瘤ᴼᴹ/症ᴼ/o⟧",
+      "academic_rendered_head": "papilom/oz/o⟦乳头瘤ᴼᴹ/症ᴼ/o⟧"
+    },
+    {
+      "line": 54439,
+      "learner_rendered_head": "rink/o/cefal/oj⟦嘴ᴿ/o/头ᶜ/oj⟧",
+      "academic_rendered_head": "rinkocefal/oj"
+    },
+    {
+      "line": 54933,
+      "learner_rendered_head": "sial/o/gen/a⟦唾ˢᴵ/o/生ᴳ/a⟧",
+      "academic_rendered_head": "sialogen/a⟦唾ˢᴵ生ᴳ/a⟧"
+    },
+    {
+      "line": 54934,
+      "learner_rendered_head": "sial/ore/o⟦唾ˢᴵ/ore/o⟧",
+      "academic_rendered_head": "sialore/o"
+    },
+    {
+      "line": 56089,
+      "learner_rendered_head": "terat/om/o⟦畸/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "teratom/o⟦畸瘤ᴼᴹ/o⟧"
+    },
+    {
+      "line": 57523,
+      "learner_rendered_head": "limf/angi/om/o⟦淋ᴸ/脉ᴬᴺ/瘤ᴼᴹ/o⟧",
+      "academic_rendered_head": "limf/angiom/o⟦淋ᴸ/脉ᴬᴺ瘤ᴼᴹ/o⟧"
+    }
+  ],
+  "rationale_by_root": {
+    "ornitorink": "カモノハシ。鳥を表す ornit の鸟ᴼと、くちばしを表す rink の嘴ᴿを組み合わせる。ムカシトカゲ目の rinkocefaloj も同じ印を継ぐ。無印の嘴は bek。",
+    "sialogen": "唾液の分泌を促す。唾液を表す sial の唾ˢᴵと、生成を表す gen の生ᴳを継ぐ。sialoreo にも同じ印を用いる。無印の唾は saliv、地質の sial は硅铝。",
+    "endosmoz": "内方浸透。endo の母音が落ちた end も内方を示すので内ᴱᴰを継ぎ、浸透の osmoz＝渗と組み合わせる。en は内、義務の end は须を維持する。",
+    "citrat": "クエン酸塩。化学の citr は citral と共通の柑ᶜᴵを使い、塩を表す at の盐ᴬを続ける。楽器の citr＝琴ᶜと、ミカン属の citrus＝柑を保つ。",
+    "eu^roparlament": "欧州議会。欧州の欧と parlament の议会を合わせる。議事を表す议と代表者の集まりを示す会が両方とも意味に寄与する。以前は6画増と逆変換での重なりから欧议を維持した。今回は議会の表記をそのまま継承する。",
+    "adenom": "腺腫。腺を表す腺ᴬに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "angiom": "血管腫。脈管を表す脉ᴬᴺに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "epiteliom": "上皮腫。上皮を示す上皮に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "fibrom": "線維腫。線維を示す纤に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "granulom": "肉芽腫。粒状の構造を示す粒ᴳᴺに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "kondrom": "軟骨腫。軟骨を示す软骨ᴷᴺに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "lipom": "脂肪腫。脂質の lip に対応する脂ᴸᴵに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "melanom": "黒色腫。黒を示す黑ᴹに、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "miom": "筋腫。筋肉を示す肌に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "neu^rom": "神経腫。神経を示す神经ᴺᵁ̆に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "ostom": "骨腫。骨を示す骨に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "papilom": "乳頭腫。乳頭状の形を示す乳头に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "teratom": "奇形腫。奇形を示す畸に、医学で腫瘍や腫瘤を示す共通の結合形 om の瘤ᴼᴹを続ける。",
+    "provincialism": "地方なまり。PIV の provincialismo は provincismo と同義なので地方の provinc＝省ᴾと ism＝主义を合わせる。管区長 provincial＝省ᴾᴸとは区別し、既存の独立した区切りも保つ。"
+  },
+  "references": {
+    "直前の決定": "_lip8_20261230.json",
+    "結合形の識別子": "_context_identifier_sidecar.tsv",
+    "腫瘍を表す語尾": "https://dicciomed.usal.es/sufijo/o-ma",
+    "内方浸透": "https://dicciomed.usal.es/palabra/endosmosis",
+    "唾液を表す語源": "https://dicciomed.usal.es/palabra/sialorrea",
+    "くちばしと頭": "https://www.gla.ac.uk/schools/bohvm/taxonomy/chordata/vertebrata/reptilia/rhynchocephalia/"
+  },
+  "reviewed_ja_glosses": {},
+  "reviewed_word_glosses": {},
+  "preserved_ledger_sha256": {
+    "_lip8_20261230.json": "cd3f96d8dc91fbc68624d30942f60dbad9bac53b51494c5eeb057ca0b104f13c"
+  },
+  "reserved_component_identifiers": {},
+  "previous_current_readings": {},
+  "restored_identifiers": {},
+  "sense_changes": [],
+  "component_changes": [
+    {
+      "line": 9427,
+      "segment": "end",
+      "old": "内",
+      "new": "内ᴱᴰ"
+    },
+    {
+      "line": 10911,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 28794,
+      "segment": "rink",
+      "old": "嘴",
+      "new": "嘴ᴿ"
+    },
+    {
+      "line": 29253,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 42339,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 44492,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 45033,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 46391,
+      "segment": "citr",
+      "old": "柑",
+      "new": "柑ᶜᴵ"
+    },
+    {
+      "line": 46392,
+      "segment": "citr",
+      "old": "柑",
+      "new": "柑ᶜᴵ"
+    },
+    {
+      "line": 47343,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 48519,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 48520,
+      "segment": "om",
+      "old": "om",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 50660,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 51490,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 51869,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 52006,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 52450,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 52871,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 53028,
+      "segment": "om",
+      "old": "om",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 54439,
+      "segment": "rink",
+      "old": "嘴",
+      "new": "嘴ᴿ"
+    },
+    {
+      "line": 54933,
+      "segment": "sial",
+      "old": "唾",
+      "new": "唾ˢᴵ"
+    },
+    {
+      "line": 54934,
+      "segment": "sial",
+      "old": "唾",
+      "new": "唾ˢᴵ"
+    },
+    {
+      "line": 56089,
+      "segment": "om",
+      "old": "瘤",
+      "new": "瘤ᴼᴹ"
+    },
+    {
+      "line": 57523,
+      "segment": "om",
+      "old": "om",
+      "new": "瘤ᴼᴹ"
+    }
+  ],
+  "related_forms": [
+    "rinkocefaloj",
+    "citralo",
+    "sialoreo",
+    "utera miomo",
+    "granulomozo",
+    "papilomozo",
+    "limfangiomo",
+    "eu^roparlamentano"
+  ],
+  "reassigned_identifiers": {},
+  "historical_priority_inputs": {}
+}
