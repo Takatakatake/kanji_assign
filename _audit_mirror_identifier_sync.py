@@ -22,6 +22,46 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_mei2():
+    raw=(ROOT/'_mei2_20261230.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='ee90a95dde02fe97c6ab2e583026e8b5359c01ca47f28621d4013f31aef3e6d0', 'Unapproved inheritance migration'
+    return json.loads(raw)
+
+mei2=load_mei2()
+mei2_changes={e['root']:e for e in mei2['changes']}
+
+def check_mei2(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in mei2_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(mei2_changes)==2 and len(p)==10470
+    for k,v in mei2_changes.items():
+        assert master[k][:3]==[mei2['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==mei2['expected_priority_rows'][k],k
+    for name,sha in mei2['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in mei2_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in mei2['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    assert sc['superstiĉ']['disp']=='迷信' and sc['zelot']['disp']=='迷'
+    assert sc['kred']['disp']=='信' and sc['meloman']['disp']=='乐迷'
+    assert mei2['versioned_readings']['迷o']=={'current':'zeloto','legacy':'superstiĉo'}
+    assert mei2['reverse_compatibility']['迷ᶻ']=='zelot'
+    assert not mei2['pending_decisions']
+    print('[MIRROR] PASS superstition and the single unmarked fan')
+
 def load_fen1():
     raw=(ROOT/'_fen1_20261230.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='d2e3d72ebebf19359394835a75846eccf3b9ade2e8d0278cd8d18de39a3c8eef', 'Unapproved inheritance migration'
@@ -51,7 +91,11 @@ def check_fen1(inputs_only):
     for k,v in fen1_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
     for k,v in fen1['verification_controls'].items():
-        assert sc[k]['disp']==v,k
+        if k in mei2_changes:
+            assert k in ('superstiĉ','zelot') and v==mei2_changes[k]['old_disp']
+            assert sc[k]==mei2_changes[k]['new_row']
+        else:
+            assert sc[k]['disp']==v,k
     assert len({r['disp'] for r in sc.values()})==len(sc)
     owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
     assert all(owners[r['groupkey']]==1 for r in sc.values())
@@ -88,7 +132,10 @@ def check_mem6(inputs_only):
     for k,v in mem6_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
     for k,v in mem6['verification_controls'].items():
-        if k in fen1_changes:
+        if k in mei2_changes:
+            assert k in ('superstiĉ','zelot') and v==mei2_changes[k]['old_disp']
+            assert sc[k]==mei2_changes[k]['new_row']
+        elif k in fen1_changes:
             assert k=='fenikur' and v==fen1_changes[k]['old_disp']
             assert sc[k]==fen1_changes[k]['new_row']
         else:
@@ -522,7 +569,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root']) or mei2_changes.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -535,6 +582,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in mei2_changes:
+            x[2]=mei2_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in fen1_changes:
             x[2]=fen1_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in mem6_changes:
@@ -562,6 +611,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(mei2['prior_edition_proofs'],mei2['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(fen1['prior_edition_proofs'],fen1['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1594,6 +1648,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_mei2(inputs_only)
     check_fen1(inputs_only)
     check_mem6(inputs_only)
     check_sap4(inputs_only)
