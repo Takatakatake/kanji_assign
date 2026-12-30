@@ -163,6 +163,16 @@ foreach ($entry in $memSix.historical_priority_inputs.PSObject.Properties) {
   $subject[0].P=[double]$prior.P
   $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
 }
+# Replay the pre-migration priority inputs before changing the redstart.
+$fenOne=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_fen1_20261230.json') | ConvertFrom-Json
+foreach ($entry in $fenOne.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $subject=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($subject.Count -ne 1 -or $subject[0].band -cne $prior.band -or $subject[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $subject[0].k=$prior.k
+  $subject[0].P=[double]$prior.P
+  $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
+}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -347,6 +357,14 @@ foreach($e in $memSix.changes){
   $r.k=$e.new_k
   $r.id=$e.new_id
 }
+# Use the existing unmarked displays for red and tail in the new spelling.
+if($fenOne.changes.Count -ne 1){throw 'Unexpected change count'}
+$redstart=$fenOne.changes[0]
+$r=@($out | Where-Object { $_.root -ceq 'fenikur' })
+if($r.Count -ne 1 -or $r[0].k -cne $redstart.old_k -or $r[0].id -cne $redstart.old_row.id){throw 'Prior owner drift: fenikur'}
+if($redstart.new_id -cne '' -or $redstart.new_k -cne '红尾'){throw 'Unexpected redstart label'}
+$r[0].k=$redstart.new_k
+$r[0].id=$redstart.new_id
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){
