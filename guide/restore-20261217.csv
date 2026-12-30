@@ -1614,6 +1614,7 @@ pteropod,翅足ᴾᴼ,0
 pteraspidmorf,翼甲形ᴹ,0
 orelstrig,耳猫头鹰,0
 pubi,耻骨ᴾᴵ,0
+sarkom,肉瘤ᴼᴹ,0
 miom,肌瘤ᴼᴹ,0
 enterit,肠ᴱ炎ᵀ,0
 enteralgi,肠ᴱ痛ᴬ,0
@@ -1972,6 +1973,7 @@ maltoz,麦芽糖ᴼ,0
 efedrin,麻黄碱ᴵ,0
 hesperornit,黄昏鸟ᴼ,0
 buterometr,黄油计ᴹ,0
+ksantom,黄瘤ᴼᴹ,0
 melanemi,黑ᴹ血ᴱ,0
 timpanit,鼓室炎ᵀ,0
 miringit,鼓膜炎ᵀ,0
@@ -3784,17 +3786,17 @@ geum,草ᴳᵁ,0
 glorioz,草ᴳᶻ,0
 holost,草ᴴˢ,0
 heliantem,草ᴴᴬ,0
-hesperid,草ᴴᴰ,0
+hidrastid,草ᴴᴰ,0
 hiperik,草ᴴᴱ,0
 harpagofit,草ᴴᴳ,0
-hidrastid,草ᴴᴵ,0
+hidrokarit,草ᴴᴵ,0
 hotujni,草ᴴᴶ,0
 helikoni,草ᴴᴷ,0
 helebor,草ᴴᴸ,0
 humul,草ᴴᴹ,0
 hemant,草ᴴᴺ,0
-hidrokarit,草ᴴᴼ,0
-hipurid,草ᴴᴾ,0
+hormin,草ᴴᴼ,0
+hesperid,草ᴴᴾ,0
 herniari,草ᴴᴿ,0
 hipeastr,草ᴴᵀ,0
 halofit,草ᴴᶠ,0
@@ -4009,6 +4011,7 @@ taget,菊ᵀᴳ,0
 topinambur,菊ᵀᴺ,0
 tragopog,菊ᵀᴾ,0
 taraksak,菊ᵀᴿ,0
+cinar,菊ᶜᴵ,0
 cinerari,菊ᶜᴺ,0
 cirsi,菊ᶜᴿ,0
 verbezen,菊ⱽᶻ,0
@@ -7543,6 +7546,7 @@ hektar,百亩,0
 centifoli,百叶,0
 lili,百合,0
 centuri,百队,0
+saponari,皂草,0
 rota,皇院,0
 bast,皮ᴮ,0
 derm,皮ᴰ,0

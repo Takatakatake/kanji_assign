@@ -132,6 +132,17 @@ foreach($entry in $lipWave.historical_priority_inputs.PSObject.Properties){
   $row[0].C=$BR[$former.band]*1000.0+$row[0].P
 }
 if($moved.Count -ne 3){throw 'Unexpected prior group scope'}
+# Preserve the approved historical priority of cinar and saponari until the previous round is complete.
+$omEight=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_om8_20261230.json') | ConvertFrom-Json
+foreach ($plantRoot in @('cinar','saponari')) {
+  $prior=$omEight.historical_priority_inputs.$plantRoot
+  $expected=if ($plantRoot -ceq 'cinar'){'菊'}else{'皂草'}
+  $plant=@($rows | Where-Object { $_.root -ceq $plantRoot })
+  if($plant.Count -ne 1 -or $plant[0].k -cne $expected -or $prior.k -cne '草'){throw "Unexpected group for $plantRoot"}
+  $plant[0].k=$prior.k
+  $plant[0].P=[double]$prior.P
+  $plant[0].C=$BR[$plant[0].band]*1000.0+$plant[0].P
+}
 $liveInput=$rows
 foreach($activeOnly in @($false,$true)){
   if($activeOnly){
@@ -259,6 +270,27 @@ foreach($entry in $moved.GetEnumerator()){
   $owner[0].k=$entry.Value
   $owner[0].id=''
 }
+# Reuse released labels in order. No other owner in these groups may move.
+$liveByRoot=@{}
+$usedByGroup=@{'草'=@{};'菊'=@{};'皂草'=@{}}
+foreach($r in $out){
+  if(-not $usedByGroup.ContainsKey($r.k)){continue}
+  $liveByRoot[$r.root]=$r
+  $usedByGroup[$r.k].Add([string]$r.id,$r.root)
+}
+$appliedEight=0
+foreach($e in $omEight.changes){
+  if($e.new_k -cnotin @('草','菊','皂草')){continue}
+  $r=$liveByRoot[$e.root]
+  if(-not $r -or $r.k -cne $e.old_k -or $r.id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
+  if($usedByGroup[$e.new_k].ContainsKey($e.new_id)){throw "Occupied identifier: $($e.new_disp)"}
+  $usedByGroup[$r.k].Remove($r.id)
+  $usedByGroup[$e.new_k].Add($e.new_id,$e.root)
+  $r.k=$e.new_k
+  $r.id=$e.new_id
+  $appliedEight++
+}
+if($appliedEight -ne 6){throw 'Unexpected plant scope'}
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
 foreach($assigned in $out){
