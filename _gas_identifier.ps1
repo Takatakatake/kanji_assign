@@ -27,6 +27,11 @@ $rows=Import-Csv "$dir\_p_work.csv" -Encoding UTF8 | ForEach-Object {
 # Track the groups in the active assignment table before inserting historical seats.
 $liveBareOwners=[Collections.Generic.Dictionary[string,int]]::new([StringComparer]::Ordinal)
 foreach($row in $rows){ $liveBareOwners[[string]$row.k]=0 }
+# Save the current membership before replaying the historical input rows.
+$flowers=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_flower8_20270101.json') | ConvertFrom-Json
+$flowerGroups=@{}
+foreach($e in $flowers.changes){ $flowerGroups[$e.new_k]=$true }
+$flowerInput=@($rows | Where-Object { $flowerGroups.ContainsKey($_.k) } | Select-Object *)
 # Older labels remain available to reverse conversion. Reinsert their former
 # candidates at the original input positions for GAS ordering; emit only live rows.
 $retired=@{klementin=@{k='木';id='kle';band='piv';F=4;P=-1.884}}
@@ -183,9 +188,23 @@ foreach ($entry in $tetSix.historical_priority_inputs.PSObject.Properties) {
   $subject[0].P=[double]$prior.P
   $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
 }
+foreach ($entry in $flowers.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $subject=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($subject.Count -ne 1 -or $subject[0].band -cne $prior.band -or $subject[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $subject[0].k=$prior.k
+  $subject[0].P=[double]$prior.P
+  $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
+}
 $liveInput=$rows
-foreach($activeOnly in @($false,$true)){
-  if($activeOnly){
+foreach($pass in @('historical','previous','flowers')){
+  if($pass -eq 'flowers'){
+    # Run the original algorithm on current roots without reservations or fixed suffixes.
+    $rows=$flowerInput
+    $reservedSuffixes=@{}
+    $retired=@{}
+    $fixedIds=@{}
+  } elseif($pass -eq 'previous'){
     $rows=@($liveInput | Where-Object { $affected.ContainsKey($_.k) })
     $reservedSuffixes=@{}
     $retired=@{}
@@ -275,10 +294,13 @@ foreach($grp in ($rows | Group-Object k)){
     }
     $null=$out.Add([pscustomobject]@{root=$p.row.root;k=$p.row.k;id=$p.id;band=$p.row.band;F=$p.row.F}) }
 }
-  if(-not $activeOnly){$history=$out}
+  if($pass -eq 'historical'){$history=$out}
+  if($pass -eq 'previous'){$previousActive=$out}
 }
+$flowerByRoot=@{}
+foreach($r in $out){$flowerByRoot[$r.root]=$r}
 $activeByRoot=@{}
-foreach($r in $out){$activeByRoot[$r.root]=$r}
+foreach($r in $previousActive){$activeByRoot[$r.root]=$r}
 $applied=0
 foreach($r in $history){
   if(-not $renumber.ContainsKey($r.root)){continue}
@@ -392,6 +414,18 @@ foreach($e in ($tetSix.changes | Sort-Object { $_.root -ceq 'kalitrik' })){
   $usedByGroup[$e.new_k].Add($e.new_id,$e.root)
   $r.k=$e.new_k
   $r.id=$e.new_id
+}
+# Use only the eight approved results of the live calculation. Check the prior
+# spelling and ensure the new label is free before changing each row.
+if($flowers.changes.Count -ne 8){throw 'Unexpected daylily release scope'}
+foreach($e in $flowers.changes){
+  $a=$flowerByRoot[$e.root]
+  if(-not $a -or $a.k -cne $e.new_k -or $a.id -cne $e.new_id){throw "Recheck live identifier for $($e.root)"}
+  $prior=@($out | Where-Object { $_.root -ceq $e.root })
+  if($prior.Count -ne 1 -or $prior[0].k -cne $e.old_k -or $prior[0].id -cne $e.old_row.id){throw "Prior owner drift: $($e.root)"}
+  if(@($out | Where-Object { $_.k -ceq $a.k -and $_.id -ceq $a.id }).Count){throw "Occupied identifier: $($e.new_disp)"}
+  $prior[0].k=$a.k
+  $prior[0].id=$a.id
 }
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.

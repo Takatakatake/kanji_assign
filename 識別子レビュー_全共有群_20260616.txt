@@ -1,6 +1,6 @@
 ﻿# 識別子レビュー(GAS/§5位置・§3厳密・§6a別文字・特殊字修正・base上書き版): 全共有群・全メンバー・語義付き
 
-【草】 326件
+【草】 324件
   herb           草          F=67    basic   
   pajl           草ᴾ         F=18    basic   
   skiz           草ˢ         F=6     basic   
@@ -49,8 +49,6 @@
   glau^ci        草ᴳᵁ̆       F=1     pejvo   
   heliantem      草ᴴᴬ        F=1     pejvo   
   hiperik        草ᴴᴱ        F=1     pejvo   
-  hemerokal      草ᴴᴱᴹ       F=1     pejvo   
-  hemerokalid    草ᴴᴱᴹᴱ      F=1     pejvo   
   hotujni        草ᴴᴶ        F=1     pejvo   
   hormin         草ᴴᴼ        F=1     pejvo   
   junk           草ᴶᴺ        F=1     pejvo   
@@ -341,7 +339,7 @@
   ardizi         木ᴬᴿᴰ       F=1     pejvo   
   berberis       木ᴮ         F=1     pejvo   
   evonim         木ᴱ         F=1     pejvo   
-  eleagn         木ᴱᴬ        F=1     pejvo   
+  eleagn         木ᴱᴸ        F=1     pejvo   
   frangol        木ᶠᴳ        F=1     pejvo   
   fraksen        木ᶠˢ        F=1     pejvo   
   fatsi          木ᶠᵀ        F=1     pejvo   
@@ -907,7 +905,7 @@
   elatr          虫ᴱᵀ        F=1     pejvo   
   filokser       虫ᶠᴷ        F=1     pejvo   
   fasciol        虫ᶠˢ        F=1     pejvo   
-  iksod          虫ᴵᴰ        F=1     pejvo   
+  iksod          虫ᴵᴷ        F=1     pejvo   
   komatul        虫ᴷᴹ        F=1     pejvo   
   lumbrik        虫ᴸᴮ        F=1     pejvo   
   lepism         虫ᴸᴹ        F=1     pejvo   
@@ -930,7 +928,7 @@
   eh^inokok      虫ᴱᴴ̂       F=1     piv     
   ekinokok       虫ᴱᴷ        F=1     piv     
   ftir           虫ᶠ         F=1     piv     
-  flebotom       虫ᶠᴮ        F=1     piv     
+  flebotom       虫ᶠᴸ        F=1     piv     
   frigan         虫ᶠᴿ        F=1     piv     
   fuzulin        虫ᶠᶻ        F=1     piv     
   geris          虫ᴳˢ        F=1     piv     
@@ -1057,7 +1055,7 @@
   bacil          菌ᴮᶜ        F=7     basic   
   skizofit       菌ˢᴷ        F=1     basic   
   fungus         菌ᶠˢ        F=3     pejvo   
-  kladoni        菌ᴷᴰ        F=1     pejvo   
+  kladoni        菌ᴷᴸ        F=1     pejvo   
   micet          菌ᴹᶜ        F=17    piv     【生】菌(放線菌)
   miko           菌ᴹ         F=6     piv     【生】菌類
   kandid         菌ᴷ         F=3     piv     【菌】カンジダ
@@ -1081,7 +1079,7 @@
   parmeli        菌ᴾ         F=1     piv     
   pukcini        菌ᴾᶜ        F=1     piv     
   penicili       菌ᴾᴵ        F=1     piv     
-  plasmopar      菌ᴾᴹ        F=1     piv     
+  plasmopar      菌ᴾᴸ        F=1     piv     
   penicil        菌ᴾᴺ        F=1     piv     
   peronospor     菌ᴾˢ        F=1     piv     
   rokcel         菌ᴿ         F=1     piv     
@@ -1320,7 +1318,7 @@
   silikv         果ˢ         F=1     pejvo   
   kurm           果ᴷᴿ        F=2     piv     【植】ナナカマドの実
   c^erimoli      果ᶜ̂        F=1     piv     
-  graviol        果ᴳᴸ        F=1     piv     
+  graviol        果ᴳᴿ        F=1     piv     
   kamemor        果ᴷᴹ        F=1     piv     
   loganber       果ᴸᴳ        F=1     piv     
 
@@ -1349,7 +1347,7 @@
   vakame         藻ⱽ         F=1     piv     
   volvok         藻ⱽᴸ        F=1     piv     
 
-【花】 21件
+【花】 23件
   flor           花          F=87    basic   
   gerani         花ᴳ         F=3     pejvo   
   irid           花ᴵ         F=3     pejvo   
@@ -1364,6 +1362,8 @@
   epilobi        花ᴱᴾ        F=1     pejvo   
   fuksi          花ᶠᴷ        F=1     pejvo   
   gladiol        花ᴳᴸ        F=1     pejvo   
+  hemerokal      花ᴴ         F=1     pejvo   
+  hemerokalid    花ᴴᴰ        F=1     pejvo   
   likorid        花ᴸ         F=1     pejvo   
   primol         花ᴾ         F=1     pejvo   
   pelargoni      花ᴾᴸ        F=1     pejvo   
