@@ -196,6 +196,16 @@ foreach ($entry in $flowers.historical_priority_inputs.PSObject.Properties) {
   $subject[0].P=[double]$prior.P
   $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
 }
+# Replay interpol in its former group solely to verify the historical calculation.
+$interThree=Get-Content -Raw -Encoding UTF8 (Join-Path $dir '_inter3_20270102.json') | ConvertFrom-Json
+foreach ($entry in $interThree.historical_priority_inputs.PSObject.Properties) {
+  $prior=$entry.Value
+  $subject=@($rows | Where-Object { $_.root -ceq $entry.Name })
+  if($subject.Count -ne 1 -or $subject[0].band -cne $prior.band -or $subject[0].F -ne $prior.F){throw "Prior priority drift: $($entry.Name)"}
+  $subject[0].k=$prior.k
+  $subject[0].P=[double]$prior.P
+  $subject[0].C=$BR[$subject[0].band]*1000.0+$subject[0].P
+}
 $liveInput=$rows
 foreach($pass in @('historical','previous','flowers')){
   if($pass -eq 'flowers'){
@@ -426,6 +436,18 @@ foreach($e in $flowers.changes){
   if(@($out | Where-Object { $_.k -ceq $a.k -and $_.id -ceq $a.id }).Count){throw "Occupied identifier: $($e.new_disp)"}
   $prior[0].k=$a.k
   $prior[0].id=$a.id
+}
+# The three composed forms inherit the marks of their constituents.
+if($interThree.changes.Count -ne 3){throw 'Unexpected composition scope'}
+foreach($e in $interThree.changes){
+  $item=@($out | Where-Object { $_.root -ceq $e.root })
+  if($item.Count -ne 1 -or $e.new_id){throw "Unexpected label: $($e.root)"}
+  if($e.root -ceq 'interpol'){
+    if($item[0].k -cne $e.old_k -or $item[0].id -cne $e.old_row.id){throw "Prior identifier drift: $($e.root)"}
+    $item[0].k=$e.new_k
+    $item[0].id=''
+  }
+  if($item[0].k -cne $e.new_k -or $item[0].id -or @($out | Where-Object { $_.k -ceq $e.new_k }).Count -ne 1){throw "Check composition: $($e.root)"}
 }
 # The unmarked display always belongs to exactly one independent root.
 # Check emitted rows after retired rows have been removed, before touching the output file.
