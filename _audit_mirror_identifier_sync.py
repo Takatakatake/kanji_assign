@@ -22,6 +22,46 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_inter3():
+    raw=(ROOT/'_inter3_20270102.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='afbd4ad6b2015c74d0b2bc4f19a59da5637c2b9a0a078448318f7286bea06c61', 'Unexpected composition metadata'
+    return json.loads(raw)
+
+inter3=load_inter3()
+inter3_changes={e['root']:e for e in inter3['changes']}
+
+def check_inter3(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in inter3_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(inter3_changes)==3 and len(p)==10470
+    for k,v in inter3_changes.items():
+        assert master[k][:3]==[inter3['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==inter3['expected_priority_rows'][k],k
+    for name,sha in inter3['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in inter3_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in inter3['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    assert sc['interpol']['disp']==sc['inter']['disp']+'插ᴾ'=='间插ᴾ'
+    assert sc['filantrop']['disp']=='爱ᶠ'+sc['antrop']['disp']=='爱ᶠ人ᴬ'
+    assert sc['filantropi']['disp']==sc['filantrop']['disp']+'i'
+    assert not any(sc[k]['id'] for k in inter3_changes)
+    assert sc['inciziv']['disp']=='切ᴵ能ᴵ' and sc['sporangi']['disp']=='胞子脉ᴬᴺ' and sc['simetri']['disp']=='称ˢ'
+    print('[MIRROR] PASS interpol, filantrop and filantropi')
+
 def load_flower8():
     raw=(ROOT/'_flower8_20270101.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='74139b07e3bcd84768c4301fdb96d0e353bba0fec8f3f9eca366658e2ecb2624', 'Unapproved daylily or label migration'
@@ -650,7 +690,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root']) or mei2_changes.get(row['root']) or tet6_changes.get(row['root']) or flower8_changes.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root']) or mei2_changes.get(row['root']) or tet6_changes.get(row['root']) or flower8_changes.get(row['root']) or inter3_changes.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -663,6 +703,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in inter3_changes:
+            x[2]=inter3_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in flower8_changes:
             x[2]=flower8_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in tet6_changes:
@@ -696,6 +738,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(inter3['prior_edition_proofs'],inter3['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(flower8['prior_edition_proofs'],flower8['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1747,6 +1794,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_inter3(inputs_only)
     check_flower8(inputs_only)
     check_tet6(inputs_only)
     check_mei2(inputs_only)
