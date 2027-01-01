@@ -8812,7 +8812,7 @@ Eldorad/o:【文】エルドラド,黄金郷
 el/dorlot/i⟦出/宠/i⟧:［他］過保護に育てる
 el/dorlot/it/o⟦出/宠/受/o⟧:甘ったれ
 el/e⟦出/e⟧:=ekstere（外で）
-eleagn/o⟦木ᴱᴬ/o⟧:【植】グミ（属）
+eleagn/o⟦木ᴱᴸ/o⟧:【植】グミ（属）
 elefantiaz/o:【医】象皮病
 Elefantin/o:【地名】エレファンティン島（ナイル川中流の島，遺跡がある）
 elefant/o⟦象/o⟧:{Ｂ}【動】ゾウ（象）
@@ -14170,8 +14170,8 @@ Helvet/i/o:【史】ヘルベティア（古代ローマ，スイス地域）
 helvet/o:【史】ヘルベティア人（スイス地域に住んでいたケルト人の一派）
 hel/viol/a⟦亮/紫花/a⟧:うす紫色の
 hematit/o⟦赤铁矿/o⟧:【鉱】赤鉄鉱,=rug^a fererco
-hemerokalid/o⟦草ᴴᴱᴹᴱ/o⟧:【植】キスゲ（属）,カンゾウ,ヘメロカリス
-hemerokal/o⟦草ᴴᴱᴹ/o⟧:【植】=hemerokalido（キスゲ）
+hemerokalid/o⟦花ᴴᴰ/o⟧:【植】キスゲ（属）,カンゾウ,ヘメロカリス
+hemerokal/o⟦花ᴴ/o⟧:【植】=hemerokalido（キスゲ）
 hemi/krani/o⟦半/颅/o⟧:【医】=migreno（偏頭痛）##偽分解(PIV正式分解)
 hemion/o⟦驴ᴴ/o⟧:【動】アジアノロバ
 hemi/pter/a⟦半/翅/a⟧:【虫】半翅類の##偽分解##エス的分解
@@ -14930,7 +14930,7 @@ ikon/o⟦像ᴵ/o⟧:【キ】（ギリシア正教の）聖画像,イコン,=sa
 ikon/romp/ist/o⟦像ᴵ/破/家/o⟧:【キ】聖像破壊者;《転》偶像破壊者,因習打破主義者
 iks/krur/a⟦iks/腿/a⟧:Ｘ脚の,エックス脚の
 iks/o:{Ｏ}エックス（ラテン文字Ｘ，ｘの名称）
-iksod/o⟦虫ᴵᴰ/o⟧:【動】マダニ（真ダニ）（科の総称）,>>akaro
+iksod/o⟦虫ᴵᴷ/o⟧:【動】マダニ（真ダニ）（科の総称）,>>akaro
 iks/radi/o/aparat/o⟦iks/射ᴿ/o/器ᴬ/o⟧:Ｘ線装置
 iks/radi/oj⟦iks/射ᴿ/oj⟧:【理】Ｘ線,エックス線
 ikter/o:【病】黄疸（おうだん）,>>flavmalsano
@@ -17925,7 +17925,7 @@ klac^/em/a⟦谣/倾/a⟧:陰口の好きな,ゴシップ好きの
 klac^/gazet/o⟦谣/报/o⟧:ゴシップ雑誌
 klac^/i⟦谣/i⟧:{Ｏ}［自］悪口をいいふらす,陰口をきく,悪いうわさ話をする
 klac^/o⟦谣/o⟧:悪口,陰口,ゴシップ
-kladoni/o⟦菌ᴷᴰ/o⟧:【植】ハナゴケ（属）
+kladoni/o⟦菌ᴷᴸ/o⟧:【植】ハナゴケ（属）
 klaft/o⟦寻ᴷ/o⟧:{Ｏ}【史】両手を広げた長さの単位（約1.8〜2.1m）,尋（ひろ）
 klak':［擬］カチッ,バチッ,（戸の）バタン,（むちの）ピシッ,（銃の）バン
 klak/c^apel/o⟦响ᴷ/帽/o⟧:オペラハット
@@ -47851,7 +47851,7 @@ Flavi/o:【PIV】Latina vira nomo: la Flavia familio (de la Romiaj imperiestroj 
 flavon/o:【化】【PIV】2-fenil-benzo-γ-pirono, C 15 H 10 O 2, baza substanco de flavaj koloraj^oj el floroj.
 fle/o⟦禾ᶠ/o⟧:【植】【PIV】G. (Genro) (Phleum el poacoj) de unu-k plur-jaraj herboj kun unufloraj spiketoj en infloresko (cilindra spiko au^ spikforma paniklo) simila al ratvosto; c^. (c^irkau^) 15 sp-oj (specioj) el la mezvarmaj regionoj.
 fleb/it/o⟦脉ᶠ/炎ᵀ/o⟧:【医】【PIV】Inflamo de vejno, ofte c^e la malsupraj membroj; iafoje formig^as koagulaj^o, kiu povas kau^zi embolozon.##偽分解
-flebotom/o⟦虫ᶠᴮ/o⟧:【動】【PIV】G. (Genro) (Phlebotomus) de sangosuc^aj insektoj el la ordo de dipteroj, kiuj iom parencas al kulo, sed tenas la flugilojn duone levitaj dum ripozo; la ino sin nutras per la sango de homo, reptilioj k anuroj k povas transdoni parazitajn protozoojn, la lejs^maniojn.
+flebotom/o⟦虫ᶠᴸ/o⟧:【動】【PIV】G. (Genro) (Phlebotomus) de sangosuc^aj insektoj el la ordo de dipteroj, kiuj iom parencas al kulo, sed tenas la flugilojn duone levitaj dum ripozo; la ino sin nutras per la sango de homo, reptilioj k anuroj k povas transdoni parazitajn protozoojn, la lejs^maniojn.
 fleb/o/tomi/o⟦脉ᶠ/o/切ᵀᴹ/o⟧:【医】【PIV】Eltiro de vejna sango ordinare c^e la kubutfaldo.##偽分解
 fleg/ant/o⟦护ᶠ/在/o⟧:【PIV】Tiu, kiu flegas pro helpemo, amo, kompato: s^i farig^is flegantino de la reg^o ; la Morto levis sin inter la infano en la lulilo k g^ia flegantino (la patrino).
 fleg/ant/in/o⟦护ᶠ/在/女/o⟧:【PIV】Tiu, kiu flegas pro helpemo, amo, kompato: s^i farig^is flegantino de la reg^o ; la Morto levis sin inter la infano en la lulilo k g^ia flegantino (la patrino).
@@ -48534,10 +48534,10 @@ grau^l/i:【PIV】(ntr (netransitiva)) 1 (pp (se paroli pri) hundo) Kolermurmuri
 grau^vak/o:【地質】【PIV】Detrita sedimenta petro, el la grupo de psamitoj, konsistanta el sufic^e abunda cemento (c^. (c^irkau^) 20%), ric^a je klorito k argilaj mineraloj, kiu c^irkau^as kvarcgrajnojn k feldspatojn, iom da glimo k abundajn (c^. (c^irkau^) 30%) pecojn de fajngrajnaj petroj magmaj au^ skistaj.
 graveti/o:【PIV】Kultura facio de la malfrua paleolitiko, inter la au^rignacio k la solutreo, karakterizata i.a. (interalie, inter aliaj) de steatopugaj Venusoj.
 grav/i/metri/o⟦重ᴳ/i/计ᴹᵀ/o⟧:【化】【PIV】Kvanta analizo, c^e kiu oni transigas la determinotan substancon en peseblan formon. Vd titri. -> gravitometrio.##偽分解##過細分解 g/r/a/v/i/metri/o
-graviol/o⟦果ᴳᴸ/o⟧:【植】【PIV】1 Sp. (Specio) de anono (A. muricata), arbeto kun tre grandaj, moldornaj, bongustaj fruktoj utiligataj en S Ameriko por prepari refres^igaj^ojn. Sin. (sinonimo) moldorna anono. 2 Frukto de graviolo 1. Sin. (sinonimo) graviolbero.
-graviol/uj/o⟦果ᴳᴸ/器/o⟧:【PIV】Graviolo 1.
-graviol/arb/o⟦果ᴳᴸ/树/o⟧:【PIV】Graviolo 1.
-graviol/ber/o⟦果ᴳᴸ/浆果/o⟧:【PIV】Graviolo 2.
+graviol/o⟦果ᴳᴿ/o⟧:【植】【PIV】1 Sp. (Specio) de anono (A. muricata), arbeto kun tre grandaj, moldornaj, bongustaj fruktoj utiligataj en S Ameriko por prepari refres^igaj^ojn. Sin. (sinonimo) moldorna anono. 2 Frukto de graviolo 1. Sin. (sinonimo) graviolbero.
+graviol/uj/o⟦果ᴳᴿ/器/o⟧:【PIV】Graviolo 1.
+graviol/arb/o⟦果ᴳᴿ/树/o⟧:【PIV】Graviolo 1.
+graviol/ber/o⟦果ᴳᴿ/浆果/o⟧:【PIV】Graviolo 2.
 gravit/o/metr/o⟦引ᴳ/o/计ᴹ/o⟧:【地質】【PIV】Aparato por mezuri graviton.##偽分解
 gravit/o/metri/o⟦引ᴳ/o/计ᴹᵀ/o⟧:【PIV】Mezuro de gravito, pli speciale en geofiziko k geodezio.##偽分解
 graviton/o:【理】【PIV】Elementa partiklo, peranta la gravitan forton.
@@ -53526,7 +53526,7 @@ plasmid/o:【生】【PIV】Molekulo de DNA, kiu trovig^as ekster la kromosomo(j
 plasmod/o:【植】【動】【PIV】Maso el migranta protoplasmo, senforma, sensepta, multanuklea, precipe c^e miksomikotoj sed ankau^ c^e iuj algoj. Vd sincitio, sifono 3.
 plasmodesm/o:【植】【PIV】C^iu el g^enerale multaj c^elplasmaj fadenoj, kunligantaj la protoplasmojn de du najbaraj c^eloj tra kanaletoj de ilia c^elmuro.
 plasmodi/o:【動】【PIV】1 G. (Genro) (Plasmodium) de protozooj el la klaso de sporozooj, parazitaj en la sango de homoj, kie ili kau^zas malarion; ili estas transportataj de homo al homo fare de sp. de anofelo. 2 (evi (evitinda)) = plasmodo.
-plasmopar/o⟦菌ᴾᴹ/o⟧:【植】【PIV】G. (Genro) (Plasmopara el peronosporaloj) de c^. (c^irkau^) 20, tre disvastig^intaj sp-oj (specioj) de oomikotoj, el kiuj P. viticola estigas la folis^imon de vinberujo. Vd fitoftoro, folis^imo, peronosporo.
+plasmopar/o⟦菌ᴾᴸ/o⟧:【植】【PIV】G. (Genro) (Plasmopara el peronosporaloj) de c^. (c^irkau^) 20, tre disvastig^intaj sp-oj (specioj) de oomikotoj, el kiuj P. viticola estigas la folis^imon de vinberujo. Vd fitoftoro, folis^imo, peronosporo.
 plast/ig/i⟦塑/使/i⟧:【PIV】Transformi en plaston.
 plast/ig/aj^/o⟦塑/使/物/o⟧:【化】【PIV】Substanco, uzata por plastigi materialon: ftalatoj, ekz. (ekzemple) p-di(2-etilheksil)ftalato estas plastigaj^oj; plastigaj^oj por kau^c^uko, celulozaj lakoj ktp (kaj tiel plu).
 plast/iz/i⟦塑/化/i⟧:【PIV】Tegi per plasto.
