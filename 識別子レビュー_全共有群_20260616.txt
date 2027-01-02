@@ -644,7 +644,7 @@
   zeu^s          鱼ᶻ         F=1     piv     
   zoarc          鱼ᶻᴿ        F=1     piv     
 
-【鸟】 102件
+【鸟】 101件
   bird           鸟          F=63    basic   
   cikoni         鸟ᶜ         F=3     basic   
   arde           鸟ᴬ         F=4     pejvo   
@@ -674,7 +674,6 @@
   upup           鸟ᵁ         F=1     pejvo   
   vanel          鸟ⱽ         F=1     pejvo   
   karadri        鸟ᴷᴵ        F=3     piv     【動】チドリ
-  apterig        鸟ᴬᴾ        F=2     piv     【動】キーウィ
   pluvi          鸟ᴾⱽ        F=2     piv     【動】チドリ
   sit            鸟ˢᴵ        F=2     piv     
   alka           鸟ᴬᴬ        F=1     piv     
@@ -4838,11 +4837,10 @@
   empiri         验ᴱᴹ        F=7     pejvo   
   empir          验ᴱᴾ        F=3     pejvo   
 
-【鲸】 4件
+【鲸】 3件
   balen          鲸          F=14    basic   
   cetac          鲸ᶜ         F=3     pejvo   
   kac^alot       鲸ᴷ         F=1     pejvo   
-  narval         鲸ᴺ         F=1     pejvo   
 
 【鳄】 4件
   krokodil       鳄          F=6     basic   
