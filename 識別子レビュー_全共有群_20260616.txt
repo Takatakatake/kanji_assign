@@ -3796,9 +3796,8 @@
   klient         客ᴷ         F=3     basic   
   objektiv       客ᴼ         F=0     basic   
 
-【教】 4件
+【教】 3件
   instru         教          F=40    basic   
-  civiliz        教ᶜ         F=0     basic   
   didaktik       教ᴰ         F=2     pejvo   
   pedagog        教ᴾ         F=2     pejvo   
 
@@ -4246,11 +4245,10 @@
   cito           胞ᶜᵀ        F=6     piv     【生】細胞
   citoz          胞ᶜᶻ        F=5     piv     【生】サイトーシス(小胞輸送)
 
-【防】 4件
+【防】 3件
   defend         防          F=24    basic   
   prevent        防ᴾ         F=10    pejvo   
-  profilaktik    防ᴾᶠ        F=2     pejvo   
-  profilakt      防ᴾᴿ        F=1     piv     
+  profilakt      防ᴾᶠ        F=1     piv     
 
 【牧】 4件
   paŝt           牧          F=14    basic   
@@ -8528,10 +8526,6 @@
 【发】 2件
   lanĉ           发          F=9     basic   
   emisi          发ᴱ         F=4     pejvo   
-
-【发电】 2件
-  dinam          发电         F=7     pejvo   
-  generator      发电ᴳ        F=11    pejvo   
 
 【变色龙】 2件
   kameleon       变色龙        F=2     pejvo   

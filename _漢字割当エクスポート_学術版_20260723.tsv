@@ -945,7 +945,7 @@ akv/o/flor/o	水/o/花/o	akvofloro	水o花o
 akv/o/flu/o	水/o/流/o	akvofluo	水o流o
 akv/o/fobi/o	水/o/怕ᶠ/o	akvofobio	水o怕ᶠo
 akv/o/fort/o	水/o/强/o	akvoforto	水o强o
-akv/o/generator/o	水/o/发电ᴳ/o	akvogeneratoro	水o发电ᴳo
+akv/o/generator/o	水/o/生ᴳᴿ具ᴬ/o	akvogeneratoro	水o生ᴳᴿ具ᴬo
 akv/o/gut/o	水/o/滴/o	akvoguto	水o滴o
 akv/o/hiacint/o	水/o/风信子/o	akvohiacinto	水o风信子o
 akv/o/horlog^/o	水/o/钟ᴴᴸ/o	akvohorlog^o	水o钟ᴴᴸo
@@ -1362,7 +1362,7 @@ alternativ/o	替ᴬᵀ/o	alternativo	替ᴬᵀo
 alternator/o	替具ᴬ/o	alternatoro	替具ᴬo
 altern/e	替/e	alterne	替e
 altern/i	替/i	alterni	替i
-altern/kurent/a generator/o	替/电流/a 发电ᴳ/o	alternkurenta generatoro	替电流a 发电ᴳo
+altern/kurent/a generator/o	替/电流/a 生ᴳᴿ具ᴬ/o	alternkurenta generatoro	替电流a 生ᴳᴿ具ᴬo
 altern/o	替/o	alterno	替o
 altern/o/kurent/a cirkvit/o	替/o/电流/a 路ᶜ/o	alternokurenta cirkvito	替o电流a 路ᶜo
 alt/forn/o	高/炉/o	altforno	高炉o
@@ -7304,7 +7304,7 @@ divizor/i	约数/i	divizori	约数i
 divizor/o	约数/o	divizoro	约数o
 divorc/i	离婚/i	divorci	离婚i
 divorc/o	离婚/o	divorco	离婚o
-dizel/generator/o	柴油/发电ᴳ/o	dizelgeneratoro	柴油发电ᴳo
+dizel/generator/o	柴油/生ᴳᴿ具ᴬ/o	dizelgeneratoro	柴油生ᴳᴿ具ᴬo
 dizel/lokomotiv/o	柴油/机车/o	dizellokomotivo	柴油机车o
 dizel/motor/o	柴油/动ᴹᵀ/o	dizelmotoro	柴油动ᴹᵀo
 dizel/o	柴油/o	dizelo	柴油o
@@ -12775,7 +12775,7 @@ general/ec/o	将ᴳ/性/o	generaleco	将ᴳ性o
 general-leu^tenant/o	将ᴳ-尉/o	general-leu^tenanto	将ᴳ-尉o
 general/o	将ᴳ/o	generalo	将ᴳo
 gener/a organ/o	生ᴳᴿ/a 器ᴼ/o	genera organo	生ᴳᴿa 器ᴼo
-generator/o	发电ᴳ/o	generatoro	发电ᴳo
+generator/o	生ᴳᴿ具ᴬ/o	generatoro	生ᴳᴿ具ᴬo
 gener/i	生ᴳᴿ/i	generi	生ᴳᴿi
 gener/il/oj	生ᴳᴿ/具/oj	generiloj	生ᴳᴿ具oj
 gener/o	生ᴳᴿ/o	genero	生ᴳᴿo
@@ -15235,7 +15235,7 @@ indonezi/a lingv/o	indonezi/a 语/o	indonezia lingvo	indonezia 语o
 indonezi/an/o	indonezi/员/o	indoneziano	indonezi员o
 Indonezi/o	Indonezi/o	Indonezio	Indonezio
 Indr/o	Indr/o	Indro	Indro
-induk/elektr/a generator/o	感ᴵ/电/a 发电ᴳ/o	indukelektra generatoro	感ᴵ电a 发电ᴳo
+induk/elektr/a generator/o	感ᴵ/电/a 生ᴳᴿ具ᴬ/o	indukelektra generatoro	感ᴵ电a 生ᴳᴿ具ᴬo
 induk/elektr/o	感ᴵ/电/o	indukelektro	感ᴵ电o
 induk/i	感ᴵ/i	induki	感ᴵi
 induk/o	感ᴵ/o	induko	感ᴵo
@@ -19392,7 +19392,7 @@ kontinu/i	续ᴷ/i	kontinui	续ᴷi
 kontinu/ig/i	续ᴷ/使/i	kontinuigi	续ᴷ使i
 kontinu/ig/il/o	续ᴷ/使/具/o	kontinuigilo	续ᴷ使具o
 kontinu/kurent/a cirkvit/o	续ᴷ/电流/a 路ᶜ/o	kontinukurenta cirkvito	续ᴷ电流a 路ᶜo
-kontinu/kurent/a generator/o	续ᴷ/电流/a 发电ᴳ/o	kontinukurenta generatoro	续ᴷ电流a 发电ᴳo
+kontinu/kurent/a generator/o	续ᴷ/电流/a 生ᴳᴿ具ᴬ/o	kontinukurenta generatoro	续ᴷ电流a 生ᴳᴿ具ᴬo
 kont/ist/o	账/家/o	kontisto	账家o
 kont/o	账/o	konto	账o
 kont/o/libr/o	账/o/书/o	kontolibro	账o书o
@@ -26287,7 +26287,7 @@ motor/boat/a konkurs/o	动ᴹᵀ/舟/a 竞ᴷˢ/o	motorboata konkurso	动ᴹᵀ�
 motor/boat/o	动ᴹᵀ/舟/o	motorboato	动ᴹᵀ舟o
 motor/cikl/o	动ᴹᵀ/环ᶜ/o	motorciklo	动ᴹᵀ环ᶜo
 motor/fiakr/o	动ᴹᵀ/马车/o	motorfiakro	动ᴹᵀ马车o
-motor/generator/o	动ᴹᵀ/发电ᴳ/o	motorgeneratoro	动ᴹᵀ发电ᴳo
+motor/generator/o	动ᴹᵀ/生ᴳᴿ具ᴬ/o	motorgeneratoro	动ᴹᵀ生ᴳᴿ具ᴬo
 motor/ist/o	动ᴹᵀ/家/o	motoristo	动ᴹᵀ家o
 motor/iz/i	动ᴹᵀ/化/i	motorizi	动ᴹᵀ化i
 motor/kultiv/ad/o	动ᴹᵀ/栽/行/o	motorkultivado	动ᴹᵀ栽行o
@@ -32166,8 +32166,8 @@ profet/aj^/o	先知/物/o	profetaj^o	先知物o
 profet/i	先知/i	profeti	先知i
 profet/o	先知/o	profeto	先知o
 profil/a	廓/a	profila	廓a
-profilaktik/a	防ᴾᶠ/a	profilaktika	防ᴾᶠa
-profilaktik/o	防ᴾᶠ/o	profilaktiko	防ᴾᶠo
+profilaktik/a	防ᴾᶠ学ᴵ/a	profilaktika	防ᴾᶠ学ᴵa
+profilaktik/o	防ᴾᶠ学ᴵ/o	profilaktiko	防ᴾᶠ学ᴵo
 profil/i	廓/i	profili	廓i
 profil/ig^/i	廓/成/i	profilig^i	廓成i
 profil/o	廓/o	profilo	廓o
@@ -41797,7 +41797,7 @@ tun/o	吨/o	tuno	吨o
 turban/o	头巾/o	turbano	头巾o
 turb/i	旋ᵀ/i	turbi	旋ᵀi
 turbin/a	涡ᵀ/a	turbina	涡ᵀa
-turbin/generator/o	涡ᵀ/发电ᴳ/o	turbingeneratoro	涡ᵀ发电ᴳo
+turbin/generator/o	涡ᵀ/生ᴳᴿ具ᴬ/o	turbingeneratoro	涡ᵀ生ᴳᴿ具ᴬo
 turbin/motor/o	涡ᵀ/动ᴹᵀ/o	turbinmotoro	涡ᵀ动ᴹᵀo
 turbin/o	涡ᵀ/o	turbino	涡ᵀo
 turbin/pump/il/o	涡ᵀ/泵/具/o	turbinpumpilo	涡ᵀ泵具o
@@ -42608,7 +42608,7 @@ vapor/a turbin/o	汽/a 涡ᵀ/o	vapora turbino	汽a 涡ᵀo
 vapor/ban/ej/o	汽/浴/所/o	vaporbanejo	汽浴所o
 vapor/ban/o	汽/浴/o	vaporbano	汽浴o
 vapor/blov/i	汽/吹/i	vaporblovi	汽吹i
-vapor/generator/o	汽/发电ᴳ/o	vaporgeneratoro	汽发电ᴳo
+vapor/generator/o	汽/生ᴳᴿ具ᴬ/o	vaporgeneratoro	汽生ᴳᴿ具ᴬo
 vapor/glad/il/o	汽/烫/具/o	vaporgladilo	汽烫具o
 vapor/hejt/ad/o	汽/热/行/o	vaporhejtado	汽热行o
 vapor/i	汽/i	vapori	汽i
@@ -42972,7 +42972,7 @@ vent/eg/bird/o	风/巨/鸟/o	ventegbirdo	风巨鸟o
 vent/eg/o	风/巨/o	ventego	风巨o
 vent/energi/o	风/能ᴱ/o	ventenergio	风能ᴱo
 vent/et/o	风/小/o	venteto	风小o
-vent/generator/o	风/发电ᴳ/o	ventgeneratoro	风发电ᴳo
+vent/generator/o	风/生ᴳᴿ具ᴬ/o	ventgeneratoro	风生ᴳᴿ具ᴬo
 vent/i	风/i	venti	风i
 vent/indic/o	风/指ᴵᶜ/o	ventindico	风指ᴵᶜo
 vent/kap/a	风/头/a	ventkapa	风头a
@@ -53846,7 +53846,7 @@ profaz/o	前ᴾᴼ相ᶠ/o	profazo	前ᴾᴼ相ᶠo
 profesor/a	授/a	profesora	授a
 profet/in/o	先知/女/o	profetino	先知女o
 profet/ism/o	先知/主义/o	profetismo	先知主义o
-profilakt/i	防ᴾᴿ/i	profilakti	防ᴾᴿi
+profilakt/i	防ᴾᶠ/i	profilakti	防ᴾᶠi
 profit/e	利ᴾ/e	profite	利ᴾe
 profit/il/o	利ᴾ/具/o	profitilo	利ᴾ具o
 progesteron/o	progesteron/o	progesterono	progesterono
@@ -58705,7 +58705,7 @@ en/gast/ig^/i	内/客/成/i	engastig^i	内客成i
 radi/o/gazet/o	射ᴿ/o/报/o	radiogazeto	射ᴿo报o
 trans/gen/a	越/生ᴳ/a	transgena	越生ᴳa
 trans/gen/ig/i	越/生ᴳ/使/i	transgenigi	越生ᴳ使i
-sun/generator/o	阳/发电ᴳ/o	sungeneratoro	阳发电ᴳo
+sun/generator/o	阳/生ᴳᴿ具ᴬ/o	sungeneratoro	阳生ᴳᴿ具ᴬo
 biogenez/o	生ᴮᴼ源ᴳ/o	biogenezo	生ᴮᴼ源ᴳo
 form/genr/o	形/属ᴳ/o	formgenro	形属ᴳo
 inter/gent/a	间/族ᴳ/a	intergenta	间族ᴳa

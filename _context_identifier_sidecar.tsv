@@ -24,7 +24,6 @@ celuloz.fiber	celul	celul	纤	c	ᶜ	纤ᶜ	cellulose_restore	any	(?:^|/)celul/oz
 celuloz.substance	oz	oz	素	o	ᴼ	素ᴼ	cellulose_restore	nonfirst	(?:^|/)celul/oz(?:/|$)		旧whole-root celuloz=纤素を復元。病症・糖・富のoz文脈とは別。
 varianc.square	vari	vari	方	v	ⱽ	方ⱽ	variance_restore	any	(?:^|/)vari/anc(?:/|$)		旧whole-root varianc=方差を接頭複合を含む現行分節へ復元する方。
 varianc.difference	anc	anc	差	an	ᴬᴺ	差ᴬᴺ	variance_restore	nonfirst	(?:^|/)vari/anc(?:/|$)		旧whole-root varianc=方差を接頭複合を含む現行分節へ復元する差。
-civiliz.teach	civil	civiliz	教	c	ᶜ	教ᶜ	civilize_restore	any	(?:^|/)civil/iz(?:/|$)		CSV2890で裁定済みだった旧civiliz=教を接頭複合を含む現行分節へ復元。civil単独=民は維持。
 dekrement.decrease	de	dekrement	减	dk	ᴰᴷ	减ᴰᴷ	decrement_restore	first	^de/krement(?:/|$)		旧whole-root dekrement=减を現行分節へ復元。krement=变と組み合わせて减/变。
 himen.membrane	himen	himen	膜	h	ᴴ	膜ᴴ	hymeno_combining	first	^himen/o/(?:pter|micet)(?:/|$)		Hymenoptera/Hymenomycetes の hymen-=膜。処女膜 himen/o と別。
 nau^t.naut	nau^t	nau^t	航	na	ᴺᴬ	航ᴺᴬ	naut_suffix	nonfirst			非語頭 -naut-=航海者。nau^t/o と別。

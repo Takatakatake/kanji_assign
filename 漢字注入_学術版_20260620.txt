@@ -942,7 +942,7 @@ akv/o/flor/o⟦水/o/花/o⟧:【環】アオコ（青粉）,水の華,=akvoverd
 akv/o/flu/o⟦水/o/流/o⟧:水流
 akv/o/fobi/o⟦水/o/怕ᶠ/o⟧:【病】水恐怖症;恐水病,=hidrofobio
 akv/o/fort/o⟦水/o/强/o⟧:水力
-akv/o/generator/o⟦水/o/发电ᴳ/o⟧:【機】水力発電機
+akv/o/generator/o⟦水/o/生ᴳᴿ具ᴬ/o⟧:【機】水力発電機
 akv/o/gut/o⟦水/o/滴/o⟧:水滴
 akv/o/hiacint/o⟦水/o/风信子/o⟧:【植】ホテイアオイ（布袋葵）,=s^velpetiola ejs^hornio
 akv/o/horlog^/o⟦水/o/钟ᴴᴸ/o⟧:水時計
@@ -1359,7 +1359,7 @@ alternativ/o⟦替ᴬᵀ/o⟧:{Ｏ}二者択一;（従来のものに代わる�
 alternator/o⟦替具ᴬ/o⟧:【電】交流発電機
 altern/e⟦替/e⟧:交互に,交替で
 altern/i⟦替/i⟧:{Ｂ}［自］交互に起こる
-altern/kurent/a generator/o⟦替/电流/a 发电ᴳ/o⟧:【電】交流発電機
+altern/kurent/a generator/o⟦替/电流/a 生ᴳᴿ具ᴬ/o⟧:【電】交流発電機
 altern/o⟦替/o⟧:交替
 altern/o/kurent/a cirkvit/o⟦替/o/电流/a 路ᶜ/o⟧:【電】交流回路
 alt/forn/o⟦高/炉/o⟧:高炉
@@ -7301,7 +7301,7 @@ divizor/i⟦约数/i⟧:［自］【数】約数である
 divizor/o⟦约数/o⟧:【数】約数,>>dividanto
 divorc/i⟦离婚/i⟧:［自］離婚する,=eksgeedzig^i
 divorc/o⟦离婚/o⟧:離婚,=eksgeedzig^o
-dizel/generator/o⟦柴油/发电ᴳ/o⟧:【機】ディーゼル発電機
+dizel/generator/o⟦柴油/生ᴳᴿ具ᴬ/o⟧:【機】ディーゼル発電機
 dizel/lokomotiv/o⟦柴油/机车/o⟧:【鉄】ディーゼル機関車
 dizel/motor/o⟦柴油/动ᴹᵀ/o⟧:【機】ディーゼルエンジン
 dizel/o⟦柴油/o⟧:【機】ディーゼル機関
@@ -12772,7 +12772,7 @@ general/ec/o⟦将ᴳ/性/o⟧:将官の地位,将官職
 general-leu^tenant/o⟦将ᴳ-尉/o⟧:【軍】中将
 general/o⟦将ᴳ/o⟧:{Ｂ}【軍】将軍;将官
 gener/a organ/o⟦生ᴳᴿ/a 器ᴼ/o⟧:【解】性器,生殖器官
-generator/o⟦发电ᴳ/o⟧:【電】発電機;【理】起電機
+generator/o⟦生ᴳᴿ具ᴬ/o⟧:【電】発電機;【理】起電機
 gener/i⟦生ᴳᴿ/i⟧:［他］【聖】（男が子を）なす,作る;【生】（子を）産む;《転》生み出す
 gener/il/oj⟦生ᴳᴿ/具/oj⟧:【生】生殖器
 gener/o⟦生ᴳᴿ/o⟧:（男が）子を産ませること;《古》=idaro（子孫）
@@ -15232,7 +15232,7 @@ indonezi/a lingv/o⟦indonezi/a 语/o⟧:（la 〜）インドネシア語
 indonezi/an/o⟦indonezi/员/o⟧:インドネシア人
 Indonezi/o:【国名】インドネシア（アジア）
 Indr/o:【神】インドラ（インド神話の最高神）;【仏】帝釈天（たいしゃくてん）
-induk/elektr/a generator/o⟦感ᴵ/电/a 发电ᴳ/o⟧:【理】誘導起電機
+induk/elektr/a generator/o⟦感ᴵ/电/a 生ᴳᴿ具ᴬ/o⟧:【理】誘導起電機
 induk/elektr/o⟦感ᴵ/电/o⟧:【理】誘導電気
 induk/i⟦感ᴵ/i⟧:［他］【理】静電誘導する,磁気誘導する
 induk/o⟦感ᴵ/o⟧:【理】静電誘導,磁気誘導
@@ -19389,7 +19389,7 @@ kontinu/i⟦续ᴷ/i⟧:［自］連続している,継続している
 kontinu/ig/i⟦续ᴷ/使/i⟧:［他］続けさせる;【電】整流する
 kontinu/ig/il/o⟦续ᴷ/使/具/o⟧:【電】整流器
 kontinu/kurent/a cirkvit/o⟦续ᴷ/电流/a 路ᶜ/o⟧:【電】直流回路
-kontinu/kurent/a generator/o⟦续ᴷ/电流/a 发电ᴳ/o⟧:【電】直流発電機
+kontinu/kurent/a generator/o⟦续ᴷ/电流/a 生ᴳᴿ具ᴬ/o⟧:【電】直流発電機
 kont/ist/o⟦账/家/o⟧:簿記係,帳簿係,経理係,>>librotenisto
 kont/o⟦账/o⟧:{Ｏ}【商】勘定口座,貸借勘定;【情】アカウント
 kont/o/libr/o⟦账/o/书/o⟧:【商】貸借勘定元帳,帳簿
@@ -26284,7 +26284,7 @@ motor/boat/a konkurs/o⟦动ᴹᵀ/舟/a 竞ᴷˢ/o⟧:競艇
 motor/boat/o⟦动ᴹᵀ/舟/o⟧:モーターボート
 motor/cikl/o⟦动ᴹᵀ/环ᶜ/o⟧:【機】オートバイ
 motor/fiakr/o⟦动ᴹᵀ/马车/o⟧:《古》=taksio（タクシー）
-motor/generator/o⟦动ᴹᵀ/发电ᴳ/o⟧:【電】電動発電機
+motor/generator/o⟦动ᴹᵀ/生ᴳᴿ具ᴬ/o⟧:【電】電動発電機
 motor/ist/o⟦动ᴹᵀ/家/o⟧:運転士,運転手
 motor/iz/i⟦动ᴹᵀ/化/i⟧:［他］モーターを取り付ける;機械化する
 motor/kultiv/ad/o⟦动ᴹᵀ/栽/行/o⟧:機械化農業
@@ -32163,8 +32163,8 @@ profet/aj^/o⟦先知/物/o⟧:【宗】預言
 profet/i⟦先知/i⟧:［他］【宗】預言する;《般》予言する,>>antau^diri
 profet/o⟦先知/o⟧:{Ｂ}【宗】預言者;《般》予言者,=antau^diristo
 profil/a⟦廓/a⟧:横顔の;縦断面の;輪郭の
-profilaktik/a⟦防ᴾᶠ/a⟧:【医】予防の
-profilaktik/o⟦防ᴾᶠ/o⟧:【医】（病気の）予防,予防法
+profilaktik/a⟦防ᴾᶠ学ᴵ/a⟧:【医】予防の
+profilaktik/o⟦防ᴾᶠ学ᴵ/o⟧:【医】（病気の）予防,予防法
 profil/i⟦廓/i⟧:［他］横顔を描く;【建】【機】縦断面（図）を描く;輪郭を示す,>>konturi
 profil/ig^/i⟦廓/成/i⟧:［自］側面を見せる,輪郭を現す,>>konturig^i
 profil/o⟦廓/o⟧:{Ｏ}横顔;【建】【機】縦断面（図）,>>sekco;側面,輪郭,>>konturo
@@ -41794,7 +41794,7 @@ tun/o⟦吨/o⟧:{Ｂ}【単】トン（1t=1000kg）
 turban/o⟦头巾/o⟧:{Ｏ}【服】ターバン
 turb/i⟦旋ᵀ/i⟧:［自］（こまのように）くるくる回る,旋回する;ろくろかんなをかける
 turbin/a⟦涡ᵀ/a⟧:タービンの
-turbin/generator/o⟦涡ᵀ/发电ᴳ/o⟧:【機】タービン発電機
+turbin/generator/o⟦涡ᵀ/生ᴳᴿ具ᴬ/o⟧:【機】タービン発電機
 turbin/motor/o⟦涡ᵀ/动ᴹᵀ/o⟧:【機】ターボモーター,ターボエンジン
 turbin/o⟦涡ᵀ/o⟧:{Ｏ}【機】タービン
 turbin/pump/il/o⟦涡ᵀ/泵/具/o⟧:【機】タービンポンプ
@@ -42605,7 +42605,7 @@ vapor/a turbin/o⟦汽/a 涡ᵀ/o⟧:【機】蒸気タービン
 vapor/ban/ej/o⟦汽/浴/所/o⟧:蒸し風呂（浴場）
 vapor/ban/o⟦汽/浴/o⟧:蒸し風呂（浴）
 vapor/blov/i⟦汽/吹/i⟧:［自］湯気（白い息）を吐く
-vapor/generator/o⟦汽/发电ᴳ/o⟧:【機】蒸気発電機
+vapor/generator/o⟦汽/生ᴳᴿ具ᴬ/o⟧:【機】蒸気発電機
 vapor/glad/il/o⟦汽/烫/具/o⟧:スチームアイロン
 vapor/hejt/ad/o⟦汽/热/行/o⟧:蒸気暖房,スチーム暖房
 vapor/i⟦汽/i⟧:［自］蒸気を出す,湯気を立てる
@@ -42969,7 +42969,7 @@ vent/eg/bird/o⟦风/巨/鸟/o⟧:=s^tormobirdo（ミズナギドリ，ウミツ
 vent/eg/o⟦风/巨/o⟧:暴風,大風,>>s^tormo,>>tempesto,>>uragano
 vent/energi/o⟦风/能ᴱ/o⟧:【環】風力エネルギー
 vent/et/o⟦风/小/o⟧:微風,そよ風
-vent/generator/o⟦风/发电ᴳ/o⟧:【環】風力発電機
+vent/generator/o⟦风/生ᴳᴿ具ᴬ/o⟧:【環】風力発電機
 vent/i⟦风/i⟧:［自］（無主語）風が吹く
 vent/indic/o⟦风/指ᴵᶜ/o⟧:【気】風力階級
 vent/kap/a⟦风/头/a⟧:頭の空っぽな,軽率な,思慮の浅い
@@ -53848,7 +53848,7 @@ profaz/o⟦前ᴾᴼ相ᶠ/o⟧:【生】【PIV】Unua fazo de la mitozo k de la
 profesor/a⟦授/a⟧:【PIV】Rilata al profesoro: profesora kurso; profesora tono, au^toritato.
 profet/in/o⟦先知/女/o⟧:【PIV】Virino, kiu profetas: Debora, profetino .
 profet/ism/o⟦先知/主义/o⟧:【PIV】Psika-religia fenomeno, kiu faras el homo profeton: profetismo s^ajnas specifa trajto de la semidaj religioj.
-profilakt/i⟦防ᴾᴿ/i⟧:【PIV】(tr (transitiva)) = preventi.
+profilakt/i⟦防ᴾᶠ/i⟧:【PIV】(tr (transitiva)) = preventi.
 profit/e⟦利ᴾ/e⟧:【PIV】En profita maniero au^ cirkonstanco: estus pli profite por la maljuna paro vendi la c^evalon ; kio vendig^as kas^ite, vendig^as plej profite .
 profit/il/o⟦利ᴾ/具/o⟧:【PIV】Tio, per kio oni povas profiti: tiuj, kiuj vidas en E. nur malvarman provizoran komprenilon k profitilon .
 progesteron/o:【生】【PIV】Steroida hormono, C 21 H 30 O 2, sekreciata de la flava korpo (de la ovario) dum la dua fazo de la oestra ciklo, k preparanta la uteron al eventuala gravedeco.
@@ -58740,7 +58740,7 @@ en/gast/ig^/i⟦内/客/成/i⟧:【PIV】Ig^i la gasto de iu: li engastig^is en
 radi/o/gazet/o⟦射ᴿ/o/报/o⟧:【PIV】Gazeto, regule elsendata per radiotelefonio.
 trans/gen/a⟦越/生ᴳ/a⟧:【生】【PIV】(pp (se paroli pri) c^elo, c^elaro au^ individuo) Ricevinta kroma(j)n geno(j)n de fremdaj c^eloj pro transdono, transformo au^ alia neseksa procezo. Vd manipulado.
 trans/gen/ig/i⟦越/生ᴳ/使/i⟧:【PIV】Fari c^el(ar)on au^ individuon trans gena.
-sun/generator/o⟦阳/发电ᴳ/o⟧:【PIV】Generatoro, uzanta la energion de la suno por produkti elektron.
+sun/generator/o⟦阳/生ᴳᴿ具ᴬ/o⟧:【PIV】Generatoro, uzanta la energion de la suno por produkti elektron.
 biogenez/o⟦生ᴮᴼ源ᴳ/o⟧:【生】【PIV】1 Estig^o de la vivo sur tero. 2 (ark. (arkaismo, arkaisme)) Estig^o de vivulo el alia vivulo. Vd ontogenezo, filogenezo, abiogenezo.
 form/genr/o⟦形/属ᴳ/o⟧:【植】【PIV】Genro, pasintece uzata por neperfektaj formoj de fungoj.
 inter/gent/a⟦间/族ᴳ/a⟧:【PIV】Okazanta inter la gentoj: herede nutri inter gentan disecon ; la inter genta malamo .
