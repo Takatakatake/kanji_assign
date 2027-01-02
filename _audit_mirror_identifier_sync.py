@@ -22,6 +22,47 @@ def read_rows(name,delimiter='\t'):
 # Older approvals below use their own historical spellings in memory.
 # The current assertions are checked against the released tables first.
 # Older approvals below use their own historical spellings in memory.
+def load_wing2():
+    raw=(ROOT/'_wing2_20270103.json').read_bytes().replace(b'\r\n',b'\n')
+    assert hashlib.sha256(raw).hexdigest()=='49a7c250c9d68d3715e92a9013cdc043e7b05c820605006fd860b1c406006fb5', 'Unexpected kiwi and narwhal metadata'
+    return json.loads(raw)
+
+wing2=load_wing2()
+wing2_changes={e['root']:e for e in wing2['changes']}
+
+def check_wing2(inputs_only):
+    master={}
+    for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
+        row=line.split('\t')
+        if len(row)>=3 and row[1] in wing2_changes:
+            assert row[1] not in master
+            master[row[1]]=row
+    p={r['root']:r for r in read_rows('_p_work.csv',',')}
+    assert len(master)==len(wing2_changes)==2 and len(p)==10470
+    for k,v in wing2_changes.items():
+        assert master[k][:3]==[wing2['expected_master_classification'][k],k,v['new_k']],k
+        assert p[k]==wing2['expected_priority_rows'][k],k
+    for name,sha in wing2['preserved_ledger_sha256'].items():
+        assert hashlib.sha256((ROOT/name).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==sha,name
+    if inputs_only:return
+    sc={r['root']:r for r in read_rows('_identifier_sidecar.tsv')}
+    gas={r['root']:r for r in read_rows('_gas_identifier_out.csv',',')}
+    assert len(sc)==10470 and sc.keys()==gas.keys()==p.keys()
+    for k,v in wing2_changes.items():
+        assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
+    for k,v in wing2['verification_controls'].items():
+        assert sc[k]['disp']==v,k
+    assert len({r['disp'] for r in sc.values()})==len(sc)
+    owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
+    assert all(owners[r['groupkey']]==1 for r in sc.values())
+    def label(k):
+        return sc[k]['disp']
+    assert label('narval')=='一角鲸'
+    assert label('apterig')=='无ᴬ'+label('pterig')=='无ᴬ翅ᴾᴳ'
+    assert (label('sen'),label('pter'),label('balen'),label('bird'))==('无','翅','鲸','鸟')
+    assert not {'鲸ᴺ','鸟ᴬᴾ'} & {r['disp'] for r in sc.values()}
+    print('[MIRROR] PASS narval and apterig')
+
 def load_prof4():
     raw=(ROOT/'_prof4_20270102.json').read_bytes().replace(b'\r\n',b'\n')
     assert hashlib.sha256(raw).hexdigest()=='547fc320234f6c020e0ca9760af84d5b6d8ed4f0240758e081f8c30f348d066d', 'Unexpected prophylaxis metadata'
@@ -51,7 +92,10 @@ def check_prof4(inputs_only):
     for k,v in prof4_changes.items():
         assert sc[k]==v['new_row'] and (gas[k]['k'],gas[k]['id'])==(v['new_k'],v['new_id']),k
     for k,v in prof4['verification_controls'].items():
-        assert sc[k]['disp']==v,k
+        if k in wing2_changes:
+            assert k in prof4['pending_decisions'] and v==wing2_changes[k]['old_disp'] and sc[k]==wing2_changes[k]['new_row'],k
+        else:
+            assert sc[k]['disp']==v,k
     assert len({r['disp'] for r in sc.values()})==len(sc)
     owners=collections.Counter(r['groupkey'] for r in sc.values() if not r['id'])
     assert all(owners[r['groupkey']]==1 for r in sc.values())
@@ -733,7 +777,7 @@ def rows(name,delimiter='\t'):
     if name not in ('_identifier_sidecar.tsv','_p_work.csv','_gas_identifier_out.csv'):
         return data
     for row in data:
-        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root']) or mei2_changes.get(row['root']) or tet6_changes.get(row['root']) or flower8_changes.get(row['root']) or inter3_changes.get(row['root']) or prof4_changes.get(row['root'])
+        v=changed114.get(row['root']) if row['root'] in (xyl_changes.keys() | lip_changes.keys()) and row['root'] in changed114 else lip_changes.get(row['root']) or xyl_changes.get(row['root']) or fag_changes.get(row['root']) or photo_changes.get(row['root']) or primary9.get(row['root']) or primary8.get(row['root']) or changed114.get(row['root']) or om_changes.get(row['root']) or eight_changes.get(row['root']) or sap4_changes.get(row['root']) or mem6_changes.get(row['root']) or fen1_changes.get(row['root']) or mei2_changes.get(row['root']) or tet6_changes.get(row['root']) or flower8_changes.get(row['root']) or inter3_changes.get(row['root']) or prof4_changes.get(row['root']) or wing2_changes.get(row['root'])
         if v:
             if name=='_identifier_sidecar.tsv':
                 row.update(v['old_row'])
@@ -746,6 +790,8 @@ def rows(name,delimiter='\t'):
 def historical_master():
     for line in (ROOT/'_kanji_map_master.tsv').read_text(encoding='utf-8-sig').splitlines():
         x=line.split('\t')
+        if len(x)>=3 and x[1] in wing2_changes:
+            x[2]=wing2_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in prof4_changes:
             x[2]=prof4_changes[x[1]]['old_master']
         if len(x)>=3 and x[1] in inter3_changes:
@@ -783,6 +829,11 @@ def historical_master():
         yield '\t'.join(x)
 
 def historical_heads(entries,edition):
+    for before,after in zip(wing2['prior_edition_proofs'],wing2['edition_proofs'],strict=True):
+        n=after['line']
+        assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
+        assert before[edition].split('⟦',1)[0]==after[edition].split('⟦',1)[0]
+        entries[n-1]=before[edition]+entries[n-1][len(after[edition]):]
     for before,after in zip(prof4['prior_edition_proofs'],prof4['edition_proofs'],strict=True):
         n=after['line']
         assert before['line']==n and entries[n-1].split(':',1)[0]==after[edition],(n,edition)
@@ -1844,6 +1895,7 @@ def checked_assignment_approval(name, digest, superseded_keeps=None, revised_row
     return approval
 
 def audit(inputs_only=False,core_only=False):
+    check_wing2(inputs_only)
     check_prof4(inputs_only)
     check_inter3(inputs_only)
     check_flower8(inputs_only)
